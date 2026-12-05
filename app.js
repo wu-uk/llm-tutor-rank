@@ -12,7 +12,7 @@
     ['香港大学','港大','https://www.hku.hk/adobe/dynamicmedia/deliver/dm-aid--afc8d43c-587a-43f0-b93c-26f8bd397e0e/logo-hku.svg.webp?preferwebp=true&width=208'],
     ['香港科技大学','港科','https://hkust.edu.hk/sites/default/files/2024-03/HKUST_logo_1.svg'],
     ['香港中文大学','港中大','https://www.cpr.cuhk.edu.hk/wp-content/uploads/logoR_CUHK-1.png'],
-    ['南京大学','南大','https://www.nju.edu.cn/images/logo.png'],
+    ['南京大学','南大','https://dawww.nju.edu.cn/__local/8/D1/36/80BA42FDEAF0EFC33128F2704AE_A8B786CF_3D81E.jpg'],
     ['滑铁卢大学','UW','https://uwaterloo.ca/brand/sites/ca.brand/files/universityofwaterloo_logo_vert_rgb.png'],
     ['华盛顿大学','UW','https://cdn.uw.edu/wp-content/uploads/sites/230/2023/11/02134808/W-Logo_Purple_Hex.png'],
     ['中国人民大学','人大','https://cdn.urongda.com/images/normal/medium/renmin-university-of-china-logo-1024px.png'],
@@ -68,10 +68,37 @@
     }
     return row;
   }
-  el('snapshot').dateTime=d.asOf;el('snapshot').textContent=d.asOf;
-  for(const [n,label] of [[d.counts.teachers,'计分教师'],[d.counts.pairs,'去重师生组合'],[d.counts.scored_papers,'计分论文'],[d.counts.eligible,'纳入论文']]){
-    const x=make('div',undefined,'metric');x.append(make('strong',fmt(n)),make('span',label));el('stats').append(x);
+  const clock=el('calendar-clock'), date=el('calendar-date'), weekday=el('calendar-weekday');
+  if(clock?.tagName==='TIME'&&date&&weekday){
+    const beijing=new Intl.DateTimeFormat('zh-CN',{timeZone:'Asia/Shanghai',year:'numeric',month:'2-digit',day:'2-digit',weekday:'long',hour:'2-digit',minute:'2-digit',second:'2-digit',hourCycle:'h23'});
+    function tick(){
+      const p=Object.fromEntries(beijing.formatToParts(new Date()).map(({type,value})=>[type,value]));
+      date.dateTime=p.year+'-'+p.month+'-'+p.day;
+      date.textContent=p.year+' / '+p.month+' / '+p.day;
+      const tm=p.hour+':'+p.minute+':'+p.second;
+      clock.textContent=tm;clock.dateTime=tm;weekday.textContent=p.weekday;
+    }
+    tick();setInterval(tick,250);
   }
+  const submission=el('submission-form');
+  if(submission&&submission.elements)submission.addEventListener('submit',event=>{
+    const fields=['name','school','vendor','evidence'].map(field=>el('submission-'+field));
+    const values=fields.map(field=>field.value.trim());
+    const invalid=fields.slice(0,3).find((field,i)=>!values[i]);
+    if(invalid){event.preventDefault();invalid.setCustomValidity('请填写此项');invalid.reportValidity();invalid.addEventListener('input',()=>invalid.setCustomValidity(''),{once:true});return;}
+    const [name,school,vendor,evidence]=values;
+    if(evidence&&!/^https?:\/\//i.test(evidence)){
+      event.preventDefault();fields[3].setCustomValidity('请输入 http 或 https 开头的公开链接');fields[3].reportValidity();
+      fields[3].addEventListener('input',()=>fields[3].setCustomValidity(''),{once:true});return;
+    }
+    submission.elements.namedItem('title').value='[榜单投稿] '+name+' · '+school;
+    const escape=value=>value.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/@/g,'&#64;');
+    submission.elements.namedItem('body').value=[
+      '<!-- llm-tutor-rank-submission -->','### 导师姓名',escape(name),'','### 学校',escape(school),'','### 模型厂商',escape(vendor),'',
+      '### 公开论文 / 证明链接',evidence||'（请补充可公开核验的来源）','','### 证明截图',
+      '<!-- 在此粘贴或上传截图；内容公开，请勿附个人隐私或未公开材料。 -->'
+    ].join('\n');
+  });
   const vendor=el('vendor'),search=el('search'),sort=el('sort');
   for(const v of [...new Set(d.teachers.flatMap(t=>t.vendors))].sort((a,b)=>a.localeCompare(b,'zh-CN'))){
     const o=make('option',v);o.value=v;vendor.append(o);
@@ -197,3 +224,4 @@
     }
   }
 })();
+
