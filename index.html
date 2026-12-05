@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="按可核实的共同署名记录统计高校教师和学生在厂商大模型论文中的合作。">
+<title>选AI导师，进大厂实习！ · LLM Tutor Rank</title>
+<link rel="stylesheet" href="./style.css">
+<script defer src="./rank-data.js"></script><script defer src="./update-data.js"></script><script defer src="./app.js"></script>
+</head>
+<body>
+<a href="#ranking" class="skip">跳到榜单</a>
+<header class="top"><div class="shell top-inner"><a class="brand" href="#top"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span> LLM Tutor Rank</a><nav aria-label="页面导航"><a href="#ranking">榜单</a><a href="#coverage">数据覆盖</a><a href="#methods">统计口径</a></nav></div></header>
+<main class="shell" id="top">
+<section class="intro" aria-labelledby="title">
+  <div class="intro-copy">
+    <div class="eyebrow"><i></i> 研究观察 <span> / </span> INDEX 001</div>
+    <h1 id="title">选AI导师，<span>进大厂实习！</span></h1>
+  </div>
+  <aside class="data-card" aria-label="榜单概览">
+    <div class="data-top">数据概览<span>快照 <time id="snapshot"></time></span></div>
+    <div id="stats" class="stats"></div>
+  </aside>
+</section>
+<section class="highlights" aria-label="榜单前三席">
+  <div class="highlight-label"><span>榜首速览</span><span>TOP OF THE INDEX <b aria-hidden="true">↓</b></span></div>
+  <div id="leaders" class="leaders"></div>
+</section>
+<section id="ranking" class="section">
+<div class="heading"><div><div class="kicker">01 / FULL RANKING</div><h2>完整榜单</h2></div><p>点击教师姓名查看计分论文与身份来源。</p></div>
+<div class="panel">
+<div class="toolbar">
+<label class="search">搜索<input type="search" id="search" autocomplete="off" placeholder="搜索教师、学校或厂商"></label>
+<label>厂商筛选<select id="vendor"><option value="">全部厂商</option></select></label>
+<label>排序<select id="sort"><option value="rank">默认名次</option><option value="papers">计分论文数</option><option value="gain">较基线新增人数</option><option value="name">教师姓名</option></select></label>
+<button id="clear" type="button">清除筛选</button>
+</div>
+<p class="results" id="result" aria-live="polite"></p>
+<div class="scroll"><table><caption class="sr">教师共同署名排行榜</caption><thead><tr><th scope="col">名次</th><th scope="col">教师 / 机构</th><th scope="col">不同学生</th><th scope="col">计分论文</th><th scope="col">较基线新增</th><th scope="col">涉及厂商</th></tr></thead><tbody id="rows"></tbody></table></div>
+</div>
+</section>
+<section id="coverage" class="section">
+<div class="heading"><div><div class="kicker">02 / COVERAGE</div><h2>数据覆盖</h2></div><p>“纳入”指已核对论文归属和主题，不代表已有师生计分。</p></div>
+<div class="panel coverage" id="vendors"></div>
+</section>
+<section id="methods" class="section methods">
+<div class="heading"><div><div class="kicker">03 / METHODOLOGY</div><h2>统计口径</h2></div></div>
+<div class="method-grid">
+<article><h3>计数与并列</h3><p>教师与学生在同一篇入选论文中均具备已核实身份，才计入。相同教师和学生跨篇、跨机构只算一次。学生数相同则并列；筛选不会改写全榜名次或重新计分。</p></article>
+<article><h3>基线与边界</h3><p>原始基线是指定版本的 17 篇论文。榜单不是师生指导关系、实习、有无通讯作者或科研质量的排名。未计分不代表没有相关合作。</p></article>
+<article><h3>新增候选</h3><p id="fresh">当前显示已核实快照，尚无在线同步记录。</p><details id="candidate-panel" hidden><summary>查看待核论文</summary><ul id="candidates"></ul></details></article>
+</div>
+</section>
+<noscript>此页面需要启用 JavaScript 来显示榜单和筛选功能。</noscript>
+</main>
+<dialog id="detail" aria-labelledby="detail-title"><div class="dialog-inner"><form method="dialog"><button aria-label="关闭详情" class="close">×</button></form><div class="kicker">PAPER EVIDENCE / 计分依据</div><h2 id="detail-title"></h2><p id="detail-meta"></p><div id="detail-source"></div><ol id="detail-list"></ol></div></dialog>
+<footer><div class="shell">LLM Tutor Rank <span>·</span> 来源：<a href="https://huggingface.co/papers">Hugging Face Papers</a> / <a href="https://arxiv.org/">arXiv</a> / <a href="https://seed.bytedance.com/en/public_papers/">Seed</a></div></footer>
+</body>
+</html>
