@@ -29,6 +29,17 @@ jobs:
           node check-ui.cjs
           mkdir -p _site
           cp index.html style.css app.js rank-data.js update-data.js _site/
+          python3 - <<'PY'
+          from hashlib import sha256
+          from pathlib import Path
+          dest = Path("_site")
+          index = dest / "index.html"
+          html = index.read_text(encoding="utf-8")
+          for name in ("style.css", "app.js", "rank-data.js", "update-data.js"):
+              version = sha256((dest / name).read_bytes()).hexdigest()[:12]
+              html = html.replace(f'"./{name}"', f'"./{name}?v={version}"')
+          index.write_text(html, encoding="utf-8")
+          PY
       - uses: actions/upload-pages-artifact@v4
         with:
           path: _site
