@@ -6,7 +6,14 @@
 - [HunyuanOCR 1.0](https://arxiv.org/abs/2511.19575v2) 和 [HunyuanOCR 1.5 的首版署名](https://arxiv.org/html/2607.04884v1) 支持新增两位计分教师：[周宇（南开）](https://cc.nankai.edu.cn/2021/0323/c13619a548854/page.htm)、[马灿（国科大／中科院信工所）](https://people.ucas.ac.cn/~macan)。周宇的两篇记录含同一已核实学生，去重后计 1 人；马灿计 1 人。
 - 腾讯覆盖由「纳入 3 篇、计分 0 篇」更新为「纳入 5 篇、计分 2 篇」。全站由 46 位计分教师增至 48 位。其他未核实署名不计入，也不据此判定实际指导或实习关系。
 
+## 京东 JoyAI 补查（2026-12-06，北京时间）
+
+- [JoyAI-Video-Edit 技术报告 v1](https://arxiv.org/abs/2608.03974v1)，2026-08-04：香港大学[齐晓娟](https://hub.hku.hk/cris/rp/rp02666)与 2 位经核实的同期学生共同署名。
+- [JoyAI-RA 0.1 技术报告 v1](https://arxiv.org/abs/2604.20100v1)，2026-04-22：中山大学[林倞](https://cse.sysu.edu.cn/teacher/LinLiang)与 1 位经核实的同期学生共同署名。纳入依据与既有具身基础模型报告一致。
+- 仅纳入论文正式具名署名且身份已核实的组合。未把扩展致谢或只有同名的条目计入。
+
 ## 厂商官方来源
 
 [定时采集结果](https://wu-uk.github.io/llm-tutor-rank/update-data.js)与计分数据分开。定时检查只发现线索，不自动改变纳入数或排名。
+
 
