@@ -6,9 +6,9 @@ LLM Tutor Rank 汇总了高校研究者在大模型厂商和模型研发机构�
 
 ## 数据覆盖
 
-2026 年 12 月 5 日快照共纳入 **234 篇论文**，涉及 **22 家模型研发机构**。其中 **56 篇**有通过核对的共同署名记录，覆盖 **46 位高校教师**和 **354 对去重的教师–学生组合**。
+当前快照纳入 **236 篇论文**，涉及 **22 家模型研发机构**。其中 **58 篇**有通过核对的共同署名记录，覆盖 **48 位高校教师**和 **356 对去重的教师–学生组合**。代表模型、覆盖数字和论文证据可在榜单中查看；本次补录见[数据更新记录](DATA-UPDATES.md)。
 
-公开线索来自 [Hugging Face Papers](https://huggingface.co/papers)、[arXiv](https://arxiv.org/) 和[厂商论文目录](https://seed.bytedance.com/en/public_papers/)。榜单可按姓名、学校或厂商查找；点击教师姓名可查看计分论文及教职来源。
+公开线索来自 [Hugging Face Papers](https://huggingface.co/papers)、[arXiv](https://arxiv.org/) 和[厂商论文目录](https://seed.bytedance.com/en/public_papers/)。榜单可按姓名、学校或厂商查找；点击教师姓名可查看计分论文及教职来源。另有[厂商官方来源目录](https://wu-uk.github.io/llm-tutor-rank/#official)，收集官网博客、模型卡和发布仓库。
 
 ## 怎么读榜单
 
