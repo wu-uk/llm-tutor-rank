@@ -1,0 +1,47 @@
+name: Publish LLM Tutor Rank
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+  schedule:
+    - cron: "17 */2 * * *"
+permissions:
+  contents: read
+concurrency:
+  group: llm-tutor-rank-pages
+  cancel-in-progress: false
+jobs:
+  build:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/configure-pages@v5
+      - name: Refresh recent public candidate papers
+        if: github.event_name != 'push'
+        run: python3 refresh.py
+      - name: Validate and stage public website
+        run: |
+          python3 check.py
+          node check-ui.cjs
+          mkdir -p _site
+          cp index.html style.css app.js rank-data.js update-data.js _site/
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/deploy-pages@v4
+        id: deployment
