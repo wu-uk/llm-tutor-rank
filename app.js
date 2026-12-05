@@ -1,6 +1,6 @@
 'use strict';
 (() => {
-  const d=window.RANK_DATA, u=window.RANK_UPDATE, el=id=>document.getElementById(id);
+  const d=window.RANK_DATA, el=id=>document.getElementById(id);
   const make=(tag,txt,cls)=>{const n=document.createElement(tag); if(txt!==undefined)n.textContent=txt;if(cls)n.className=cls;return n;};
   const ext=(txt,url)=>{try{const p=new URL(url);if(p.protocol!=='https:'||p.username||p.password)return make('span',txt);const a=make('a',txt);a.href=p.href;a.rel='noopener noreferrer';a.target='_blank';return a;}catch{return make('span',txt);}};
   const fmt=n=>new Intl.NumberFormat('zh-CN').format(n);
@@ -99,129 +99,40 @@
       '<!-- 在此粘贴或上传截图；内容公开，请勿附个人隐私或未公开材料。 -->'
     ].join('\n');
   });
-  const vendor=el('vendor'),search=el('search'),sort=el('sort');
+  const contributionLink=el('contribute-link');
+  if(contributionLink)contributionLink.onclick=()=>{el('contribute').open=true;};
+  const vendor=el('vendor'),search=el('search');
   for(const v of [...new Set(d.teachers.flatMap(t=>t.vendors))].sort((a,b)=>a.localeCompare(b,'zh-CN'))){
     const o=make('option',v);o.value=v;vendor.append(o);
   }
   function detail(t){
     el('detail-title').textContent=t.name;
-    el('detail-meta').textContent=t.org+' · '+t.students+' 位不同学生 · '+t.papers+' 篇计分论文';
+    el('detail-meta').textContent=t.org+' · '+t.students+' 位共同署名学生 · '+t.papers+' 篇相关论文';
     el('detail-source').replaceChildren(ext('查看教职来源 ↗',t.source));
     el('detail-list').replaceChildren(...t.evidence.map(e=>{
-      const li=make('li');li.append(ext(e.title,e.url),make('small',[e.vendor,e.date,e.count+' 位已核对学生'].filter(Boolean).join(' · ')));return li;
+      const li=make('li');li.append(ext(e.title,e.url),make('small',[e.vendor,e.date,e.count+' 位共同署名学生'].filter(Boolean).join(' · ')));return li;
     }));
     el('detail').showModal();
-  }
-  const top = d.teachers.slice(0,3);
-  const tieCounts = new Map();
-  for (const t of d.teachers) tieCounts.set(t.rank,(tieCounts.get(t.rank)||0)+1);
-  for (const t of top) {
-    const tile=make('button',undefined,'leader'+(t.rank===1?' is-first':''));
-    tile.type='button';
-    tile.setAttribute('aria-label',t.name+'，第 '+t.rank+' 名，'+t.students+' 位共同署名学生，查看论文');
-    const kicker=make('span',undefined,'leader-rank');
-    kicker.append(make('span','NO. '+String(t.rank).padStart(2,'0')),make('span',tieCounts.get(t.rank)>1?'并列':'','tie'));
-    const identity=make('span',undefined,'leader-identity');
-    const head=make('span',undefined,'identity-head leader-head');head.append(make('strong',t.name),brands(t));
-    identity.append(head,make('span',t.org,'leader-org'));
-    const score=make('span',undefined,'leader-score');
-    score.append(make('strong',String(t.students)),make('span','位学生'));
-    tile.append(kicker,identity,score,make('span','↗','leader-arrow'));
-    tile.onclick=()=>detail(t);
-    el('leaders').append(tile);
   }
   const normalize=s=>s.normalize('NFKC').toLocaleLowerCase().trim();
   function render(){
     const terms=normalize(search.value).split(/\s+/).filter(Boolean);
-    const ts=d.teachers.filter(t=>(!vendor.value||t.vendors.includes(vendor.value))&&terms.every(q=>normalize([t.name,t.org,...t.vendors].join(' ')).includes(q)));
-    const rank=(a,b)=>a.rank-b.rank, gain=t=>t.students-t.baseline;
-    const sorter={rank,papers:(a,b)=>b.papers-a.papers||rank(a,b),gain:(a,b)=>gain(b)-gain(a)||rank(a,b),name:(a,b)=>a.name.localeCompare(b.name,'zh-CN')};
-    ts.sort(sorter[sort.value]||rank);
-    el('result').textContent='显示 '+ts.length+' / '+d.teachers.length+' 位教师'+(vendor.value?' · 保留全榜分数':'');
+    const ts=d.teachers.filter(t=>(!vendor.value||t.vendors.includes(vendor.value))&&terms.every(q=>normalize([t.name,t.org,...t.vendors.flatMap(v=>[v,modelByVendor[v]?.[0]||''])].join(' ')).includes(q)));
+    ts.sort((a,b)=>a.rank-b.rank);
+    el('result').textContent='显示 '+ts.length+' / '+d.teachers.length+' 位教师'+(vendor.value?' · 人数和名次按全部论文统计':'');
     const rows=ts.map(t=>{
       const tr=make('tr'),r=make('td'),n=make('td'),pub=make('td'),b=make('button',t.name,'teacher'),tags=make('div',undefined,'tags');
       r.append(make('span',String(t.rank),'badge'+(t.rank<=3?' lead':'')));
       b.type='button';b.onclick=()=>detail(t);const nameLine=make('span',undefined,'identity-head');nameLine.append(b,brands(t));n.append(nameLine,make('span',t.org,'org'));
       tags.append(...t.vendors.map(v=>make('span',v,'tag')));pub.append(tags);
-      const delta=gain(t),g=make('td',(delta>0?'+':'')+delta,'num delta');g.append(make('small',' / 基线 '+t.baseline));
-      tr.append(r,n,make('td',String(t.students),'num score'),make('td',String(t.papers),'num papers'),g,pub);return tr;
+      tr.append(r,n,make('td',String(t.students),'num score'),make('td',String(t.papers),'num papers'),pub);return tr;
     });
-    if(!rows.length){const tr=make('tr'),td=make('td','没有符合条件的教师。');td.colSpan=6;tr.append(td);rows.push(tr);}
+    if(!rows.length){const tr=make('tr'),td=make('td','没有符合条件的教师。');td.colSpan=5;tr.append(td);rows.push(tr);}
     el('rows').replaceChildren(...rows);
   }
-  search.oninput=render; vendor.onchange=render; sort.onchange=render;
-  el('clear').onclick=()=>{search.value='';vendor.value='';sort.value='rank';render();search.focus();};
+  search.oninput=render; vendor.onchange=render;
+  el('clear').onclick=()=>{search.value='';vendor.value='';render();search.focus();};
   render();
-  for(const x of d.coverage){
-    const div=make('div',undefined,'cover'),bar=make('span',undefined,'bar'),fill=make('i');bar.title='计分论文 / 纳入论文';fill.style.width=(100*x.scored/x.eligible)+'%';bar.append(fill);
-    div.append(make('strong',x.vendor),make('small',x.scored+' / '+x.eligible),bar);el('vendors').append(div);
-  }
-  const officialSources=[
-    ['小米 MiMo',[
-      ['官方更新日志','https://mimo.mi.com/docs/updates/model'],
-      ['MiMo-V2.5 开源公告','https://mimo.mi.com/docs/en-US/news/latest/v2.5-open-sourced'],
-      ['MiMo-V2.6 模型卡合集','https://huggingface.co/collections/XiaomiMiMo/mimo-v26'],
-      ['MiMo-V2-Flash 技术资料','https://github.com/XiaomiMiMo/MiMo-V2-Flash'],
-      ['MiMo-Audio 具名报告','https://arxiv.org/abs/2512.23808'],
-      ['MiMo-VL-Miloco 具名报告','https://arxiv.org/abs/2512.17436']]],
-    ['腾讯混元',[
-      ['Hy3 官方发布','https://www.tencent.com/en-us/articles/2202386.html'],
-      ['Hy3 官方仓库','https://github.com/Tencent-Hunyuan/Hy3'],
-      ['Hunyuan-A13B 技术报告','https://arxiv.org/abs/2609.27284'],
-      ['HunyuanOCR 模型卡','https://huggingface.co/tencent/HunyuanOCR']]],
-    ['百度文心 ERNIE',[
-      ['百度文心官方研究索引','https://ernie.baidu.com/research'],
-      ['ERNIE 5.5 Flash 官方发布','https://ernie.baidu.com/release/ernie-5-5-flash-base/'],
-      ['ERNIE 5.0 技术报告','https://arxiv.org/abs/2602.04705'],
-      ['ERNIE 4.5 模型卡','https://huggingface.co/baidu/ERNIE-4.5-300B-A47B-Paddle']]],
-    ['华为 openPangu',[
-      ['昇腾官方开源社区','https://gitcode.com/ascend-tribe'],
-      ['openPangu 2.0 Pro 官方发布','https://www.huawei.com/cn/news/2026/7/openpangu'],
-      ['openPangu 2.0 Pro 模型卡','https://huggingface.co/openpangu/openPangu-2.0-Pro'],
-      ['openPangu 模型卡','https://huggingface.co/openpangu/openPangu-Embedded-1B-V1.1']]],
-    ['快手 KAT',[
-      ['KAT 官方发布页','https://kwaipilot.github.io/KAT-Coder/'],
-      ['KAT-Coder V2 技术报告','https://arxiv.org/abs/2603.27703'],
-      ['KAT-Coder-V2.5 技术报告','https://arxiv.org/abs/2607.05471'],
-      ['KAT-Coder-V2.5-Dev 模型卡','https://huggingface.co/Kwaipilot/KAT-Coder-V2.5-Dev']]],
-    ['美团 LongCat',[
-      ['LongCat-2.0 官方博客','https://tech.meituan.com/2026/07/12/LongCat-2.0-Open-source.html'],
-      ['LongCat-2.0 官方仓库','https://github.com/meituan-longcat/longcat-2.0'],
-      ['LongCat-2.5 官方博客','https://tech.meituan.com/2026/11/10/Meituan-LongCat-2.5-Open-Source.html'],
-      ['LongCat 模型卡目录','https://huggingface.co/meituan-longcat']]],
-    ['蚂蚁 inclusionAI',[
-      ['Ling-V2 官方仓库','https://github.com/inclusionAI/Ling-V2'],
-      ['Ring-V2 官方仓库','https://github.com/inclusionAI/Ring-V2'],
-      ['Ring-flash-2.0 模型卡','https://huggingface.co/inclusionAI/Ring-flash-2.0'],
-      ['Ling/Ring 2.6 具名报告','https://arxiv.org/abs/2606.15079']]],
-    ['京东 JoyAI',[
-      ['JoyAI-Image 官方仓库','https://github.com/jd-opensource/JoyAI-Image'],
-      ['JoyAI-Image 具名报告','https://arxiv.org/abs/2605.04128'],
-      ['JoyAI-Video-Edit 官方仓库','https://github.com/jd-opensource/JoyAI-Video-Edit'],
-      ['JoyAI-Video-Edit 具名报告','https://arxiv.org/abs/2608.03974']]]
-  ];
-  el('official-list').append(...officialSources.map(([name,links])=>{
-    const box=make('article'), ul=make('ul');box.append(make('h3',name),ul);
-    for(const [label,url] of links){const li=make('li');li.append(ext(label,url));ul.append(li);}
-    return box;
-  }));
-  if(u&&Array.isArray(u.modelCards)){
-    const missed=Array.isArray(u.modelSourceFailures)?u.modelSourceFailures.length:0;
-    el('model-feed-status').textContent='本轮检查 '+(u.modelSources-missed)+' / '+u.modelSources+' 家官方账号，展示近 45 天登记的模型卡（每家最多 2 项）。这些记录不计分。'+(u.modelCards.length?'':' 暂无符合筛选的模型卡。');
-    el('model-feed').append(...u.modelCards.map(x=>{const li=make('li');li.append(ext(x.title,x.url),make('small',x.vendor+' · '+x.date));return li;}));
-  }
-  if(u&&Array.isArray(u.modelReleases)){
-    const missed=Array.isArray(u.modelReleaseSourceFailures)?u.modelReleaseSourceFailures.length:0;
-    el('release-feed-status').textContent='本轮检查 '+(u.modelReleaseSources-missed)+' / '+u.modelReleaseSources+' 个官方仓库。'+(u.modelReleases.length?'':' 近 45 天暂无符合筛选的模型发布。');
-    el('release-feed').append(...u.modelReleases.map(x=>{const li=make('li');li.append(ext(x.title,x.url),make('small',x.vendor+' · '+x.date));return li;}));
-  }
-  if(u&&u.checkedAt&&Array.isArray(u.items)){
-    const t=new Date(u.checkedAt);
-    el('fresh').textContent='上次成功检查：'+new Intl.DateTimeFormat('zh-CN',{dateStyle:'medium',timeStyle:'short',timeZone:'Asia/Shanghai'}).format(t)+'（北京时间）。近 7 天公开来源发现 '+u.items.length+' 条未纳入的主题线索，仅供核查，不参与计分。'+(u.paperSourceFailures?.length?' 其中 '+u.paperSourceFailures.length+' 天的论文源暂不可用。':'');
-    if(u.items.length){
-      el('candidate-panel').hidden=false;
-      el('candidates').replaceChildren(...u.items.map(x=>{const li=make('li');li.append(ext(x.title,x.url));return li;}));
-    }
-  }
 })();
+
 
