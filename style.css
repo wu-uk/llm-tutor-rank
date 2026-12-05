@@ -97,3 +97,7 @@ body{font-size:17px}
 .methods p{margin:0;color:var(--muted);font-size:.94rem;line-height:1.65}
 .paper-feed{border-top:1px solid #16161655;margin-top:13px;padding-top:11px}
 .paper-feed summary{font-size:.84rem;cursor:pointer}
+
+/* Keep AI legible as part of the title, with a single bold typographic accent. */
+.intro h1 .ai-mark{display:inline-block;vertical-align:.08em;margin-inline:.13em .16em;padding:.07em .15em .08em .11em;color:var(--lime);background:var(--black);border:1px solid var(--black);box-shadow:3px 3px 0 #a3a086;font:950 .92em/.91 var(--mono);letter-spacing:-.08em;transform:rotate(-5deg)}
+@media(max-width:750px){.intro h1 .ai-mark{box-shadow:2px 2px 0 #a3a086}}
