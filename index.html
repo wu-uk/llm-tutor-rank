@@ -35,7 +35,7 @@
 <button id="clear" type="button">清除筛选</button>
 </div>
 <p class="results" id="result" aria-live="polite"></p>
-<div class="scroll"><table><caption class="sr">教师共同署名排行榜</caption><thead><tr><th scope="col">名次</th><th scope="col">教师 / 机构</th><th scope="col">不同学生</th><th scope="col">计分论文</th><th scope="col">较基线新增</th><th scope="col">涉及厂商</th></tr></thead><tbody id="rows"></tbody></table></div>
+<div class="scroll"><table role="table"><caption class="sr">教师共同署名排行榜</caption><thead><tr><th scope="col">名次</th><th scope="col">教师 / 机构</th><th scope="col">不同学生</th><th scope="col">计分论文</th><th scope="col">较基线新增</th><th scope="col">涉及厂商</th></tr></thead><tbody role="rowgroup" id="rows"></tbody></table></div>
 </div>
 </section>
 <section id="coverage" class="section">
@@ -45,15 +45,11 @@
 <section id="official" class="section">
 <div class="heading"><div><div class="kicker">03 / OFFICIAL SOURCES</div><h2>厂商官方来源</h2></div><p>官方博客、模型卡和技术报告仅用于发现线索，不自动计分。</p></div>
 <div class="method-grid official-grid" id="official-list"></div>
-<div class="panel official-latest"><h3>近期官方模型卡</h3><p id="model-feed-status">等待下一次来源检查。</p><ul id="model-feed"></ul></div>
+<div class="panel official-latest"><h3>近期官方模型卡</h3><p id="model-feed-status">等待下一次来源检查。</p><ul id="model-feed"></ul><div class="paper-feed"><p id="fresh">当前显示已核实快照，尚无在线同步记录。</p><details id="candidate-panel" hidden><summary>查看待核论文</summary><ul id="candidates"></ul></details></div></div>
 </section>
 <section id="methods" class="section methods">
-<div class="heading"><div><div class="kicker">04 / METHODOLOGY</div><h2>统计口径</h2></div></div>
-<div class="method-grid">
-<article><h3>计数与并列</h3><p>教师与学生在同一篇入选论文中均具备已核实身份，才计入。相同教师和学生跨篇、跨机构只算一次。学生数相同则并列；筛选不会改写全榜名次或重新计分。</p></article>
-<article><h3>基线与边界</h3><p>原始基线是指定版本的 17 篇论文。榜单不是师生指导关系、实习、有无通讯作者或科研质量的排名。未计分不代表没有相关合作。</p></article>
-<article><h3>新增候选</h3><p id="fresh">当前显示已核实快照，尚无在线同步记录。</p><details id="candidate-panel" hidden><summary>查看待核论文</summary><ul id="candidates"></ul></details></article>
-</div>
+<h2>统计口径</h2>
+<p>同篇论文中，教师和学生的身份均经核实才计入。同一组合跨论文只计一次，人数相同则并列；「较基线新增」以首版 17 篇论文为参照。共同署名不等于实际指导关系或实习经历。</p>
 </section>
 <noscript>此页面需要启用 JavaScript 来显示榜单和筛选功能。</noscript>
 </main>

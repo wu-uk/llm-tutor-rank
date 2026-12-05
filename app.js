@@ -5,28 +5,28 @@
   const ext=(txt,url)=>{try{const p=new URL(url);if(p.protocol!=='https:'||p.username||p.password)return make('span',txt);const a=make('a',txt);a.href=p.href;a.rel='noopener noreferrer';a.target='_blank';return a;}catch{return make('span',txt);}};
   const fmt=n=>new Intl.NumberFormat('zh-CN').format(n);
 
-  // Icons identify a listed affiliation or a model named by a scored paper, not endorsement.
+  // Marks identify institutions and provider model families, not authorship or endorsement.
   const schools=[
     ['清华大学','清华','https://upload.wikimedia.org/wikipedia/commons/e/ec/Tsinghua_University_Logo.svg'],
-    ['浙江大学','浙大','https://www.zju.edu.cn/favicon.ico'],
-    ['香港大学','港大','https://www.hku.hk/favicon.ico'],
-    ['香港科技大学','港科','https://hkust.edu.hk/favicon.ico'],
-    ['香港中文大学','港中大','https://www.cuhk.edu.hk/favicon.ico'],
-    ['南京大学','南大','https://www.nju.edu.cn/favicon.ico'],
-    ['滑铁卢大学','UW','https://uwaterloo.ca/favicon.ico'],
-    ['华盛顿大学','UW','https://www.washington.edu/favicon.ico'],
-    ['中国人民大学','人大','https://www.ruc.edu.cn/favicon.ico'],
-    ['苏州大学','苏大','https://www.suda.edu.cn/favicon.ico'],
+    ['浙江大学','浙大','https://www.zju.edu.cn/_upload/article/images/c3/98/1fb1d281492eb477a098ef7a2901/05966b26-ab45-470d-94c1-99b1e02d12f4.png'],
+    ['香港大学','港大','https://www.hku.hk/adobe/dynamicmedia/deliver/dm-aid--afc8d43c-587a-43f0-b93c-26f8bd397e0e/logo-hku.svg.webp?preferwebp=true&width=208'],
+    ['香港科技大学','港科','https://hkust.edu.hk/sites/default/files/2024-03/HKUST_logo_1.svg'],
+    ['香港中文大学','港中大','https://www.cpr.cuhk.edu.hk/wp-content/uploads/logoR_CUHK-1.png'],
+    ['南京大学','南大','https://cdn.urongda.com/images/normal/medium/nanjing-university-logo-1024px.png'],
+    ['滑铁卢大学','UW','https://uwaterloo.ca/brand/sites/ca.brand/files/universityofwaterloo_logo_vert_rgb.png'],
+    ['华盛顿大学','UW','https://cdn.uw.edu/wp-content/uploads/sites/230/2023/11/02134808/W-Logo_Purple_Hex.png'],
+    ['中国人民大学','人大','https://cdn.urongda.com/images/normal/medium/renmin-university-of-china-logo-1024px.png'],
+    ['苏州大学','苏大','https://cdn.urongda.com/images/normal/medium/soochow-university-logo-1024px.png'],
     ['北京大学','北大','https://upload.wikimedia.org/wikipedia/commons/f/f4/Peking_University_seal.svg'],
-    ['新加坡国立大学','NUS','https://nus.edu.sg/favicon.ico'],
-    ['西北大学（美国）','NU','https://www.northwestern.edu/favicon.ico'],
-    ['南开大学','南开','https://www.nankai.edu.cn/favicon.ico'],
-    ['国科大','国科大','https://www.ucas.ac.cn/favicon.ico']
+    ['新加坡国立大学','NUS','https://www.nus.edu.sg/images/default-source/base/logo.png'],
+    ['西北大学（美国）','NU','https://www.northwestern.edu/brand/images/academic-n1.png'],
+    ['南开大学','南开','https://www.nankai.edu.cn/_upload/article/images/77/1f/a7852bfa49c3bdea0f4564630e66/c658ec37-5315-4c7c-b5d5-aee3e3e570d3.jpg'],
+    ['国科大','国科大','https://www.ucas.ac.cn/images/logo_01.png']
   ];
   // One representative model family for each provider present in the ranking.
   const lobe='https://unpkg.com/@lobehub/icons-static-svg@1.94.0/icons/';
   const modelByVendor={
-    '智谱':['GLM','GLM',lobe+'chatglm-color.svg'],
+    '智谱':['GLM','GLM','https://zcode.z.ai/favicon-192x192.png?v=20260707-transparent','官方 ZCode 标志'],
     '阿里 Qwen':['Qwen','Qwen',lobe+'qwen-color.svg'],
     '月之暗面':['Kimi','Kimi','https://raw.githubusercontent.com/MoonshotAI/Branding-Guide/main/scenarios/04-k-only/k-only-color.svg'],
     '面壁智能':['MiniCPM','CPM','https://raw.githubusercontent.com/OpenBMB/MiniCPM/main/assets/minicpm_logo.png'],
@@ -40,15 +40,19 @@
     '腾讯':['混元','混元',lobe+'hunyuan-color.svg']
   };
   function mark(item,kind,description){
-    const [name,abbr,url]=item;
+    const [name,abbr,url,imageLabel]=item;
     const span=make('span',undefined,'brand-mark-small '+kind+(url?' has-image':''));
-    span.title=description;
+    span.title=description+(imageLabel?' · '+imageLabel:'');
     span.setAttribute('role','img');span.setAttribute('aria-label',description);
     const short=make('span',abbr,'mark-fallback');short.setAttribute('aria-hidden','true');
     span.append(short);
     if(url){
-      const icon=make('img');icon.alt='';icon.width=19;icon.height=19;icon.referrerPolicy='no-referrer';icon.decoding='async';
-      icon.onload=()=>{short.hidden=true;};
+      const icon=make('img');icon.alt='';icon.width=36;icon.height=36;icon.referrerPolicy='no-referrer';icon.decoding='async';
+      icon.onload=()=>{
+        if(icon.naturalWidth<12||icon.naturalHeight<12){icon.hidden=true;return;}
+        if(icon.naturalWidth>icon.naturalHeight*1.7)span.className+=' mark-wide';
+        short.hidden=true;
+      };
       icon.onerror=()=>{icon.hidden=true;};
       icon.src=url;span.append(icon);
     }

@@ -37,3 +37,63 @@ a{color:var(--ink)}.top{background:var(--lime);border-bottom:2px solid var(--bla
 .official-latest li{min-width:0;overflow-wrap:anywhere;font-size:.8rem}
 .official-latest small{display:block;color:var(--muted)}
 @media(max-width:390px){.top nav{gap:5px}.top nav a{font-size:.62rem}.brand{font-size:.7rem}}
+
+/* Readable leaderboard at desktop and mobile widths. */
+body{font-size:17px}
+#ranking .heading h2{font-size:clamp(1.65rem,3.1vw,2.18rem)}
+#ranking .heading p,.results{font-size:.91rem}
+.toolbar label{font-size:.87rem}
+.toolbar input,.toolbar select,.toolbar button{min-height:43px;font-size:1rem}
+#ranking table{font-size:1.0625rem}
+#ranking th{font-size:.88rem}
+#ranking td,#ranking th{padding-block:11px}
+#ranking .teacher,.leader-identity strong{font-size:1.28rem}
+#ranking .org,.leader-org{font-size:.95rem}
+#ranking .num{font-size:1.1rem}
+#ranking .score{font-size:1.34rem}
+#ranking .num small{font-size:.81rem}
+.badge{font-size:1.02rem;min-width:32px}
+.tag{font-size:.83rem;padding:2px 6px}
+.identity-head,.person-marks{gap:7px}
+.brand-mark-small{height:40px;min-width:40px;font-size:.76rem;border-width:1.5px}
+.brand-mark-small img{width:34px;height:34px}
+.brand-mark-small.mark-wide img{width:74px;height:34px;padding:2px}
+.leader{grid-template-columns:minmax(0,1fr) auto}
+.leader-head{display:flex}
+.leader-head .person-marks{flex-basis:100%}
+@media(max-width:750px){
+  body{font-size:16px}
+  #ranking .heading p,.results{font-size:.86rem}
+  #ranking .teacher{font-size:1.18rem}
+  #ranking .org,.leader-org{font-size:.83rem}
+  .toolbar label{font-size:.79rem}
+  .toolbar input,.toolbar select,.toolbar button{min-height:41px;font-size:.9rem}
+  .leader{grid-template-columns:minmax(0,1fr)}
+  .leader-identity strong{font-size:1.12rem}
+  .brand-mark-small{height:34px;min-width:34px;font-size:.69rem}
+  .brand-mark-small img{width:28px;height:28px}
+  .brand-mark-small.mark-wide img{width:60px;height:27px}
+  .identity-head,.person-marks{gap:5px}
+}
+@media(max-width:600px){
+  #ranking table,#ranking tbody{display:block;width:100%;min-width:0}
+  #ranking thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(100%)}
+  #ranking tbody tr{display:grid;grid-template-columns:40px minmax(0,1fr) 62px;column-gap:8px;align-items:start;padding:11px 9px;border-bottom:1.5px solid var(--black)}
+  #ranking tbody tr:last-child{border-bottom:0}
+  #ranking tbody td{padding:0;border:0;width:auto;min-width:0}
+  #ranking tbody td:nth-child(2) .identity-head{display:flex;align-items:center}
+  #ranking tbody td:nth-child(3){text-align:right;padding-top:2px}
+  #ranking tbody td:nth-child(3)::after{content:'位学生';display:block;font:650 .73rem/1.25 var(--mono)}
+  #ranking tbody td:nth-child(4){grid-column:2;margin-top:7px;font-size:.85rem}
+  #ranking tbody td:nth-child(4)::after{content:' 篇计分论文'}
+  #ranking tbody td:nth-child(5){grid-column:2;font-size:.81rem;margin-top:3px}
+  #ranking tbody td:nth-child(5)::before{content:'新增 '}
+  #ranking tbody td:nth-child(6){grid-column:2/-1;margin-top:5px}
+  #ranking tbody td[colspan]{grid-column:1/-1}
+}
+
+.methods{max-width:760px;margin-left:0;border-top:2px solid var(--ink);padding-top:12px}
+.methods h2{font-size:1.18rem;margin:0 0 5px}
+.methods p{margin:0;color:var(--muted);font-size:.94rem;line-height:1.65}
+.paper-feed{border-top:1px solid #16161655;margin-top:13px;padding-top:11px}
+.paper-feed summary{font-size:.84rem;cursor:pointer}

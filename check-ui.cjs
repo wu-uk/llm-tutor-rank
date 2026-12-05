@@ -18,7 +18,7 @@ assert.equal(get("leaders").children.length,3);
 assert.equal(tbody.children[0].children[0].children[0].textContent,'1');
 assert.equal(tbody.children[1].children[0].children[0].textContent,'1');
 search.value='唐杰';search.oninput();assert.equal(tbody.children.length,1);
-const head=tbody.children[0].children[1].children[0];const t=head.children[0];assert.ok(head.children[1].children.some(n=>n.title==='学校：清华大学'));assert.ok(head.children[1].children.some(n=>n.title.startsWith('厂商代表模型：GLM')));assert.equal(t.textContent,'唐杰');t.onclick();
+const head=tbody.children[0].children[1].children[0];const t=head.children[0];assert.ok(head.children[1].children.some(n=>n.title==='学校：清华大学'));assert.ok(head.children[1].children.some(n=>n.title.startsWith('厂商代表模型：GLM')&&n.children.some(x=>x.src?.startsWith('https://zcode.z.ai/'))));assert.equal(t.textContent,'唐杰');t.onclick();
 assert.equal(get('detail').open,true);assert.equal(get('detail-title').textContent,'唐杰');assert.ok(get('detail-list').children.length>0);
 get('clear').onclick();assert.equal(tbody.children.length,48);
 assert.equal(get("leaders").children.length,3);
