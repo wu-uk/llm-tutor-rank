@@ -12,11 +12,11 @@ ROOT=Path(__file__).resolve().parent
 # Versioned tokens avoid generic words such as "ring", “KAT”, and "Pangu".
 FAMILY_PATTERNS = {
     'mimo': r'mimo(?:[-_. ]?v?\d+(?:\.\d+)*)?',
-    'hunyuan': r'(?:hunyuan(?:[-_. ]?(?:t1|a13b|large|turbo|lite|ocr|video|3d|v?\d+(?:\.\d+)*))?|hy[-_. ]?(?:[34]|mt\d+)(?:\.\d+)*)',
+    'hunyuan': r'(?:hunyuan(?:[-_. ]?(?:t1|a13b|large|turbo|lite|ocr|video|3d|v?\d+(?:\.\d+)*))?|hy[-_. ]?(?:[34]|mt\d+|nomas)(?:\.\d+)*|wemm[-_. ]video)',
     'ernie': r'ernie[-_. ]?v?\d+(?:\.\d+)*',
     'pangu': r'(?:openpangu|pangu[-_. ]?(?:ultra|pro|lite|v?\d+(?:\.\d+)*))',
     'kat': r'kat[-_. ](?:coder|dev|v?\d+(?:\.\d+)*)',
-    'longcat': r'longcat(?:[-_. ]?v?\d+(?:\.\d+)*)?',
+    'longcat': r'(?:longcat(?:[-_. ]?v?\d+(?:\.\d+)*)?|meigen[-_. ]multitalk|opsd[-_. ]v)',
     'ling_ring': r'(?:(?:ling|ring)(?:[-_. ](?:flash|mini|linear|lite))?[-_. ]v?\d+(?:\.\d+)*|llada[-_. ]?v?\d+(?:\.\d+)*)',
     'joyai': r'joyai[-_. ](?:image|video|llm|text|omni|math|vl|echo|ra)(?:[-_. ](?:edit|v?\d+(?:\.\d+)*))?',
 }
@@ -208,5 +208,6 @@ def main():
     tmp.write_text('window.RANK_UPDATE = '+json.dumps(update,ensure_ascii=False,separators=(',',':'))+';\n',encoding='utf-8')
     tmp.replace(args.output); print(f"候选线索：{len(update['items'])} 条（未计分）")
 if __name__=='__main__': main()
+
 
 

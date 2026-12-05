@@ -11,7 +11,7 @@ class DiscoveryTests(unittest.TestCase):
     def test_paper_terms_and_known_exclusion(self):
         positives = ["MiMo-V2-Flash", "Hy3 Preview", "Hunyuan-A13B", "KAT-V1", "KAT-Coder-V2.5", "Hy4-flash",
                      "LongCat-Flash", "ERNIE 4.5", "openPangu", "Ling-2.6",
-                     "Ring-V2", "Pangu Ultra", "LLaDA2.1 model"]
+                     "Ring-V2", "Pangu Ultra", "LLaDA2.1 model", "WeMM-Video", "Hy-Nomas", "MeiGen-MultiTalk", "OPSD-V"]
         negatives = ["KRAS Ring binding", "yearling variation", "Pangu Festival",
                      "KAT enzyme", "mimosa", "SHY3", "Hy3alpha", "Hyperscanning"]
         names = positives + negatives + ["A Duplicate MiMo"] + ["MiMo already scored"]
@@ -110,5 +110,6 @@ class DiscoveryTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
 
 

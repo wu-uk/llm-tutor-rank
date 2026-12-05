@@ -17,9 +17,16 @@
 - [LLaDA2.1 技术报告 v3](https://arxiv.org/abs/2602.08676v3)，首版 2026-02-09：浙江大学[赵俊博](https://person.zju.edu.cn/jkzhao)和西湖大学[蓝振忠](https://engineering.westlake.edu.cn/Recuitment/202312/t20231215_35730.shtml)与同 3 位核实为同期在读的学生共同署名。
 - [Trajectory Soup v1](https://arxiv.org/abs/2609.37169v1)，2026-09-29：蚂蚁 Ling 团队发表的大语言模型中训练论文，上海交通大学[黄晓霖](https://sais.sjtu.edu.cn/faculty/huangxiaolin.html)有 1 位经核实的同期学生共同署名者。它不代表新的模型权重发布。
 
+## 腾讯与美团补查（2026-12-06，北京时间）
+
+- [WeMM-Video v1](https://arxiv.org/abs/2611.26409v1)，2026-11-19 UTC：腾讯微信视觉团队报告，清华大学[张超](https://web.ee.tsinghua.edu.cn/zhangchao1/zh_CN/zsxx/8502/list/index.htm)与 3 位经核实的同期学生共同署名。四个模型规格共用同一报告，不按规格重复计数。
+- [MultiTalk v1](https://arxiv.org/abs/2505.22647v1)，2025-05-28 UTC：美团参与的开源音视频模型，中山大学[陈冠英](https://scst.sysu.edu.cn/teacher/ChenGuanying)和香港科技大学[罗文寒](https://ece.hkust.edu.hk/whluo)各计 1 位经核实的同期共同署名学生。
+- [OPSD-V v1](https://arxiv.org/abs/2607.08766v1)，2026-07-09 UTC：美团参与的视频基础模型后训练论文，香港科技大学[陈启峰](https://ece.hkust.edu.hk/cqf)与 2 位经核实的同期学生共同署名；不把方法论文表述为新基模发布。
+
 ## 厂商官方来源
 
 [定时采集结果](https://wu-uk.github.io/llm-tutor-rank/update-data.js)与计分数据分开。定时检查只发现线索，不自动改变纳入数或排名。
+
 
 
 
