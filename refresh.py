@@ -17,8 +17,8 @@ FAMILY_PATTERNS = {
     'pangu': r'(?:openpangu|pangu[-_. ]?(?:ultra|pro|lite|v?\d+(?:\.\d+)*))',
     'kat': r'kat[-_. ](?:coder|dev|v?\d+(?:\.\d+)*)',
     'longcat': r'longcat(?:[-_. ]?v?\d+(?:\.\d+)*)?',
-    'ling_ring': r'(?:ling|ring)(?:[-_. ](?:flash|mini|linear|lite))?[-_. ]v?\d+(?:\.\d+)*',
-    'joyai': r'joyai[-_. ](?:image|video|llm|text|omni|math)(?:[-_. ](?:edit|v?\d+(?:\.\d+)*))?',
+    'ling_ring': r'(?:(?:ling|ring)(?:[-_. ](?:flash|mini|linear|lite))?[-_. ]v?\d+(?:\.\d+)*|llada[-_. ]?v?\d+(?:\.\d+)*)',
+    'joyai': r'joyai[-_. ](?:image|video|llm|text|omni|math|vl|echo|ra)(?:[-_. ](?:edit|v?\d+(?:\.\d+)*))?',
 }
 TERMS=re.compile(
     r'(?<![A-Za-z0-9])(?:large language models?|llms?|vision[- ]language models?|'
@@ -32,6 +32,7 @@ ACCOUNTS = [
     ('百度','baidu','ernie'), ('华为','openpangu','pangu'),
     ('快手','Kwaipilot','kat'), ('美团','meituan-longcat','longcat'),
     ('蚂蚁 inclusionAI','inclusionAI','ling_ring'),
+    ('京东','jdopensource','joyai'),
 ]
 # Exact, model-specific official repositories. Not an org-wide search.
 GITHUB_REPOS = [
@@ -44,7 +45,7 @@ GITHUB_REPOS = [
 ]
 MODEL_ID=re.compile(r'[A-Za-z0-9_.-]{1,140}/[A-Za-z0-9_.-]{1,200}')
 ARTIFACT=re.compile(
-    r'(?:[-_](?:gguf|int[248]|fp[348]|awq|gptq|bnb|bitsandbytes|mlx|onnx|'
+    r'(?:[-_](?:gguf|int[248]|fp[348]|nvfp4|awq|gptq|bnb|bitsandbytes|mlx|onnx|diffusers|comfyui|'
     r'w[248]a[12468]+|q[2-8](?:[_-][a-z0-9]+)*))(?:$|[-_])',re.I)
 PRECISION_SUFFIX=re.compile(r'[-_]bf16$',re.I)
 CARD_SUFFIX=re.compile(r'[-_](?:instruct|chat|sft|it)$',re.I)
@@ -207,4 +208,5 @@ def main():
     tmp.write_text('window.RANK_UPDATE = '+json.dumps(update,ensure_ascii=False,separators=(',',':'))+';\n',encoding='utf-8')
     tmp.replace(args.output); print(f"候选线索：{len(update['items'])} 条（未计分）")
 if __name__=='__main__': main()
+
 

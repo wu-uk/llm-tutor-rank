@@ -12,8 +12,14 @@
 - [JoyAI-RA 0.1 技术报告 v1](https://arxiv.org/abs/2604.20100v1)，2026-04-22：中山大学[林倞](https://cse.sysu.edu.cn/teacher/LinLiang)与 1 位经核实的同期学生共同署名。纳入依据与既有具身基础模型报告一致。
 - 仅纳入论文正式具名署名且身份已核实的组合。未把扩展致谢或只有同名的条目计入。
 
+## 蚂蚁 inclusionAI 补查（2026-12-06，北京时间）
+
+- [LLaDA2.1 技术报告 v3](https://arxiv.org/abs/2602.08676v3)，首版 2026-02-09：浙江大学[赵俊博](https://person.zju.edu.cn/jkzhao)和西湖大学[蓝振忠](https://engineering.westlake.edu.cn/Recuitment/202312/t20231215_35730.shtml)与同 3 位核实为同期在读的学生共同署名。
+- [Trajectory Soup v1](https://arxiv.org/abs/2609.37169v1)，2026-09-29：蚂蚁 Ling 团队发表的大语言模型中训练论文，上海交通大学[黄晓霖](https://sais.sjtu.edu.cn/faculty/huangxiaolin.html)有 1 位经核实的同期学生共同署名者。它不代表新的模型权重发布。
+
 ## 厂商官方来源
 
 [定时采集结果](https://wu-uk.github.io/llm-tutor-rank/update-data.js)与计分数据分开。定时检查只发现线索，不自动改变纳入数或排名。
+
 
 

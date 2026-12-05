@@ -11,7 +11,7 @@ class DiscoveryTests(unittest.TestCase):
     def test_paper_terms_and_known_exclusion(self):
         positives = ["MiMo-V2-Flash", "Hy3 Preview", "Hunyuan-A13B", "KAT-V1", "KAT-Coder-V2.5", "Hy4-flash",
                      "LongCat-Flash", "ERNIE 4.5", "openPangu", "Ling-2.6",
-                     "Ring-V2", "Pangu Ultra"]
+                     "Ring-V2", "Pangu Ultra", "LLaDA2.1 model"]
         negatives = ["KRAS Ring binding", "yearling variation", "Pangu Festival",
                      "KAT enzyme", "mimosa", "SHY3", "Hy3alpha", "Hyperscanning"]
         names = positives + negatives + ["A Duplicate MiMo"] + ["MiMo already scored"]
@@ -50,6 +50,24 @@ class DiscoveryTests(unittest.TestCase):
         self.assertEqual([x["title"] for x in results], ["ERNIE-5.5-Flash-Base", "ERNIE-5.5-Flash-Preview"])
         self.assertEqual(crawler.select_models([bf16], "百度", "baidu", "ernie", NOW)[0]["title"],
                          "ERNIE-5.5-Flash-Base-BF16")
+
+    def test_official_jd_cards_exclude_packaging_and_cross_account(self):
+        def card(name, day, owner='jdopensource'):
+            return {'id': owner+'/'+name, 'createdAt': f'2026-11-{day:02d}T00:00:00Z'}
+        cards = [
+            card('JoyAI-VL-Interaction', 20),
+            card('JoyAI-RA-0.1', 19),
+            card('JoyAI-Echo', 18),
+            card('JoyAI-Video-Edit-Diffusers', 29),
+            card('JoyAI-Image-Edit-ComfyUI', 28),
+            card('JoyAI-VL-Interaction-NVFP4', 27),
+            card('JoyAI-LLM-Flash', 30, 'not-jd'),
+            card('JoySafety', 30),
+        ]
+        self.assertIn(('京东', 'jdopensource', 'joyai'), crawler.ACCOUNTS)
+        out = crawler.select_models(cards, '京东', 'jdopensource', 'joyai', NOW)
+        self.assertEqual([x['title'] for x in out], ['JoyAI-VL-Interaction', 'JoyAI-RA-0.1'])
+        self.assertEqual(crawler.select_models(cards[2:3], '京东', 'jdopensource', 'joyai', NOW)[0]['title'], 'JoyAI-Echo')
 
     def test_releases_reject_off_repo_and_nonpublished(self):
         repo = "Tencent-Hunyuan/Hy3"
@@ -92,4 +110,5 @@ class DiscoveryTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
 
