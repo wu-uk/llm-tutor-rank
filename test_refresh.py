@@ -39,6 +39,18 @@ class DiscoveryTests(unittest.TestCase):
         self.assertNotEqual(crawler.model_group("Hy3-7B-Chat"), crawler.model_group("Hy3-70B-Chat"))
         self.assertNotEqual(crawler.model_group("Hy3-Flash"), crawler.model_group("Hy3-Pro"))
 
+    def test_official_base_is_distinct_but_bf16_sibling_is_grouped(self):
+        def card(name, date):
+            return {"id": f"baidu/{name}", "createdAt": date + "T00:00:00Z"}
+        base = card("ERNIE-5.5-Flash-Base", "2026-11-05")
+        bf16 = card("ERNIE-5.5-Flash-Base-BF16", "2026-11-30")
+        preview = card("ERNIE-5.5-Flash-Preview", "2026-11-11")
+        quant = card("ERNIE-5.5-Flash-Base-FP8", "2026-12-01")
+        results = crawler.select_models([base, bf16, preview, quant], "百度", "baidu", "ernie", NOW)
+        self.assertEqual([x["title"] for x in results], ["ERNIE-5.5-Flash-Base", "ERNIE-5.5-Flash-Preview"])
+        self.assertEqual(crawler.select_models([bf16], "百度", "baidu", "ernie", NOW)[0]["title"],
+                         "ERNIE-5.5-Flash-Base-BF16")
+
     def test_releases_reject_off_repo_and_nonpublished(self):
         repo = "Tencent-Hunyuan/Hy3"
         def release(tag, name=None, **extra):
@@ -80,3 +92,4 @@ class DiscoveryTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+

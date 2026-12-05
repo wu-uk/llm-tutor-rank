@@ -45,7 +45,8 @@ GITHUB_REPOS = [
 MODEL_ID=re.compile(r'[A-Za-z0-9_.-]{1,140}/[A-Za-z0-9_.-]{1,200}')
 ARTIFACT=re.compile(
     r'(?:[-_](?:gguf|int[248]|fp[348]|awq|gptq|bnb|bitsandbytes|mlx|onnx|'
-    r'w[248]a[12468]+|q[2-8](?:[_-][a-z0-9]+)*|base))(?:$|[-_])',re.I)
+    r'w[248]a[12468]+|q[2-8](?:[_-][a-z0-9]+)*))(?:$|[-_])',re.I)
+PRECISION_SUFFIX=re.compile(r'[-_]bf16$',re.I)
 CARD_SUFFIX=re.compile(r'[-_](?:instruct|chat|sft|it)$',re.I)
 RELEASE_TAG=re.compile(r'[A-Za-z0-9][A-Za-z0-9._-]{0,119}')
 RELEASE_MAINTENANCE=re.compile(
@@ -85,8 +86,8 @@ def recent_stamp(value, now):
     return None
 
 def model_group(name):
-    """Strip only terminal presentation flavors, not model sizes, versions or modalities."""
-    return re.sub(r'[-_]+','-',CARD_SUFFIX.sub('',name)).casefold()
+    """Group terminal presentation flavors and BF16 siblings, not model stages, sizes or versions."""
+    return re.sub(r'[-_]+','-',CARD_SUFFIX.sub('',PRECISION_SUFFIX.sub('',name))).casefold()
 
 def select_models(entries, vendor, account, family, now):
     grouped={}
@@ -101,7 +102,7 @@ def select_models(entries, vendor, account, family, now):
         if stamp is None: continue
         group=model_group(name)
         # Prefer the canonical card over a sibling in the same model/size/version.
-        priority=(CARD_SUFFIX.search(name) is None,stamp,k.casefold(),k)
+        priority=(PRECISION_SUFFIX.search(name) is None,CARD_SUFFIX.search(name) is None,stamp,k.casefold(),k)
         card=dict(vendor=vendor,title=name,url='https://huggingface.co/'+k,date=stamp.date().isoformat())
         old=grouped.get(group)
         if old is None:
@@ -206,3 +207,4 @@ def main():
     tmp.write_text('window.RANK_UPDATE = '+json.dumps(update,ensure_ascii=False,separators=(',',':'))+';\n',encoding='utf-8')
     tmp.replace(args.output); print(f"候选线索：{len(update['items'])} 条（未计分）")
 if __name__=='__main__': main()
+

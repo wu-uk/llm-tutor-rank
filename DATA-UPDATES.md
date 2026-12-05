@@ -8,4 +8,5 @@
 
 ## 厂商官方来源
 
-[官网、博客、模型卡和技术报告入口](https://wu-uk.github.io/llm-tutor-rank/#official)与计分数据分开。定时检查只发现线索，不自动改变纳入数或排名。
+[定时采集结果](https://wu-uk.github.io/llm-tutor-rank/update-data.js)与计分数据分开。定时检查只发现线索，不自动改变纳入数或排名。
+
