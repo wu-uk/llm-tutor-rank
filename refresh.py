@@ -1,4 +1,4 @@
-"""Fetch bounded recent Hugging Face Daily Papers, never promote leads to scores."""
+"""Fetch bounded public paper, model-card and release leads; never score them."""
 import argparse
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
@@ -9,54 +9,147 @@ from urllib.parse import urlencode
 from urllib.request import Request,urlopen
 
 ROOT=Path(__file__).resolve().parent
-TERMS=re.compile(r'\b(?:large language models?|llms?|vision.language models?|foundation models?|language model training|(?:technical|system) report|qwen|deepseek|hunyuan|nemotron|gemini|llama|mistral|minicpm|olmo|glm|ernie|kimi|seed.oss|gpt.oss)\b',re.I)
+# Versioned tokens avoid generic words such as "ring", “KAT”, and "Pangu".
+FAMILY_PATTERNS = {
+    'mimo': r'mimo(?:[-_. ]?v?\d+(?:\.\d+)*)?',
+    'hunyuan': r'(?:hunyuan(?:[-_. ]?(?:t1|a13b|large|turbo|lite|ocr|video|3d|v?\d+(?:\.\d+)*))?|hy[-_. ]?(?:[34]|mt\d+)(?:\.\d+)*)',
+    'ernie': r'ernie[-_. ]?v?\d+(?:\.\d+)*',
+    'pangu': r'(?:openpangu|pangu[-_. ]?(?:ultra|pro|lite|v?\d+(?:\.\d+)*))',
+    'kat': r'kat[-_. ](?:coder|dev|v?\d+(?:\.\d+)*)',
+    'longcat': r'longcat(?:[-_. ]?v?\d+(?:\.\d+)*)?',
+    'ling_ring': r'(?:ling|ring)(?:[-_. ](?:flash|mini|linear|lite))?[-_. ]v?\d+(?:\.\d+)*',
+    'joyai': r'joyai[-_. ](?:image|video|llm|text|omni|math)(?:[-_. ](?:edit|v?\d+(?:\.\d+)*))?',
+}
+TERMS=re.compile(
+    r'(?<![A-Za-z0-9])(?:large language models?|llms?|vision[- ]language models?|'
+    r'foundation models?|language model training|(?:technical|system) report|'
+    r'qwen|deepseek|nemotron|gemini|llama|mistral|minicpm|olmo|glm|kimi|seed[-. ]oss|gpt[-. ]oss|'
+    + '|'.join(FAMILY_PATTERNS.values()) + r')(?![A-Za-z0-9])', re.I)
 ID=re.compile(r'\d{4}\.\d{4,5}')
 # Curated official namespaces; these are discovery sources, never rank inputs.
 ACCOUNTS = [
-    ('小米','XiaomiMiMo','MiMo-'), ('腾讯','tencent','Hy'),
-    ('百度','baidu','ERNIE-'), ('华为','openpangu','openPangu-'),
-    ('快手','Kwaipilot','KAT-'), ('美团','meituan-longcat','LongCat-'),
-    ('蚂蚁 inclusionAI','inclusionAI',('Ling-','Ring-')),
+    ('小米','XiaomiMiMo','mimo'), ('腾讯','tencent','hunyuan'),
+    ('百度','baidu','ernie'), ('华为','openpangu','pangu'),
+    ('快手','Kwaipilot','kat'), ('美团','meituan-longcat','longcat'),
+    ('蚂蚁 inclusionAI','inclusionAI','ling_ring'),
+]
+# Exact, model-specific official repositories. Not an org-wide search.
+GITHUB_REPOS = [
+    ('腾讯','Tencent-Hunyuan/Hy3'),
+    ('小米','XiaomiMiMo/MiMo-V2-Flash'),
+    ('美团','meituan-longcat/LongCat-2.0'),
+    ('蚂蚁 inclusionAI','inclusionAI/Ling-V2'),
+    ('蚂蚁 inclusionAI','inclusionAI/Ring-V2'),
+    ('京东','jd-opensource/JoyAI-Video-Edit'),
 ]
 MODEL_ID=re.compile(r'[A-Za-z0-9_.-]{1,140}/[A-Za-z0-9_.-]{1,200}')
-def load_models(account):
-    q=urlencode(dict(author=account,sort='createdAt',direction=-1,limit=30))
-    req=Request('https://huggingface.co/api/models?'+q,headers={'User-Agent':'llm-tutor-rank-public-feed/1','Accept':'application/json'})
-    with urlopen(req,timeout=12) as response: body=response.read(2_000_001)
-    if len(body)>2_000_000: raise ValueError('oversized model list')
+ARTIFACT=re.compile(
+    r'(?:[-_](?:gguf|int[248]|fp[348]|awq|gptq|bnb|bitsandbytes|mlx|onnx|'
+    r'w[248]a[12468]+|q[2-8](?:[_-][a-z0-9]+)*|base))(?:$|[-_])',re.I)
+CARD_SUFFIX=re.compile(r'[-_](?:instruct|chat|sft|it)$',re.I)
+RELEASE_TAG=re.compile(r'[A-Za-z0-9][A-Za-z0-9._-]{0,119}')
+RELEASE_MAINTENANCE=re.compile(
+    r'\b(?:sdk|docker|cli|client|docs?|documentation|readme|fix|bugfix|patch|'
+    r'example|examples|inference server|tooling|vllm|sglang)\b', re.I)
+
+def load_json_list(url, limit, timeout=12, *, accept='application/json'):
+    req=Request(url,headers={'User-Agent':'llm-tutor-rank-public-feed/2','Accept':accept})
+    with urlopen(req,timeout=timeout) as response:
+        body=response.read(limit+1)
+    if len(body)>limit:
+        raise ValueError('oversized feed')
     data=json.loads(body)
-    if not isinstance(data,list): raise ValueError('invalid model list')
+    if not isinstance(data,list):
+        raise ValueError('invalid feed')
     return data
 
-def select_models(entries, vendor, account, prefix, now):
-    found=[]
-    seen=set()
+def load_models(account):
+    q=urlencode(dict(author=account,sort='createdAt',direction=-1,limit=30))
+    return load_json_list('https://huggingface.co/api/models?'+q,2_000_000)
+
+def load_releases(repo):
+    if repo not in {name for _, name in GITHUB_REPOS}:
+        raise ValueError('not an allowlisted repository')
+    return load_json_list('https://api.github.com/repos/'+repo+'/releases?per_page=10',
+                          1_000_000,accept='application/vnd.github+json')
+
+def recent_stamp(value, now):
+    if not isinstance(value,str):
+        return None
+    try:
+        stamp=datetime.fromisoformat(value.replace('Z','+00:00'))
+    except ValueError:
+        return None
+    if stamp.utcoffset() is not None and now-timedelta(days=45)<=stamp<=now+timedelta(days=1):
+        return stamp.astimezone(timezone.utc)
+    return None
+
+def model_group(name):
+    """Strip only terminal presentation flavors, not model sizes, versions or modalities."""
+    return re.sub(r'[-_]+','-',CARD_SUFFIX.sub('',name)).casefold()
+
+def select_models(entries, vendor, account, family, now):
+    grouped={}
     for row in entries:
         if not isinstance(row,dict): continue
         k=row.get('id') or row.get('modelId')
-        if not isinstance(k,str) or not MODEL_ID.fullmatch(k) or not k.startswith(account+'/') or k in seen: continue
-        name=k.split('/',1)[1]
-        if not name.startswith(prefix) or row.get('private') or row.get('disabled'): continue
-        when=row.get('createdAt')
-        if not isinstance(when,str): continue
-        try: stamp=datetime.fromisoformat(when.replace('Z','+00:00'))
-        except ValueError: continue
-        if not stamp.tzinfo or not (now-timedelta(days=45)<=stamp<=now+timedelta(days=1)): continue
-        if re.search(r'(?:-gguf|-int4|-int8|-fp8|-fp4|-awq|-gptq|-base)(?:$|-)',name,re.I): continue
-        found.append(dict(vendor=vendor,title=name,url='https://huggingface.co/'+k,date=stamp.date().isoformat()))
-        seen.add(k)
-        if len(found)>=2: break
-    return found
+        if not isinstance(k,str) or not MODEL_ID.fullmatch(k): continue
+        owner,name=k.split('/',1)
+        if owner.casefold()!=account.casefold() or row.get('private') or row.get('disabled'): continue
+        if not re.match(FAMILY_PATTERNS[family]+r'(?=$|[-_.])',name,re.I) or ARTIFACT.search(name): continue
+        stamp=recent_stamp(row.get('createdAt'),now)
+        if stamp is None: continue
+        group=model_group(name)
+        # Prefer the canonical card over a sibling in the same model/size/version.
+        priority=(CARD_SUFFIX.search(name) is None,stamp,k.casefold(),k)
+        card=dict(vendor=vendor,title=name,url='https://huggingface.co/'+k,date=stamp.date().isoformat())
+        old=grouped.get(group)
+        if old is None:
+            grouped[group]=(stamp,priority,card)
+        else:
+            best_priority,best_card=(priority,card) if priority>old[1] else old[1:]
+            grouped[group]=(max(stamp,old[0]),best_priority,best_card)
+    return [card for _,_,card in sorted(grouped.values(),key=lambda x:(x[0],x[2]['title'].casefold()),reverse=True)[:2]]
+
+def select_releases(entries, vendor, repo, now):
+    found={}
+    url_prefix=f'https://github.com/{repo}/releases/tag/'
+    model=repo.split('/',1)[1]
+    for row in entries:
+        if not isinstance(row,dict) or row.get('draft') or row.get('prerelease'): continue
+        tag=row.get('tag_name')
+        if not isinstance(tag,str) or not RELEASE_TAG.fullmatch(tag): continue
+        url=url_prefix+tag
+        if not isinstance(row.get('html_url'),str) or row['html_url']!=url: continue
+        label=row.get('name') or tag
+        if not isinstance(label,str): continue
+        label=' '.join(label.split())[:180]
+        if not label or RELEASE_MAINTENANCE.search(label) or ARTIFACT.search('-'+tag): continue
+        stamp=recent_stamp(row.get('published_at'),now)
+        if stamp is None: continue
+        title=label if model.casefold() in label.casefold() else f'{model} · {label}'
+        card=dict(vendor=vendor,title=title,url=url,date=stamp.date().isoformat())
+        if url not in found or stamp>found[url][0]:
+            found[url]=(stamp,card)
+    return [card for _,card in sorted(found.values(),key=lambda x:(x[0],x[1]['url']),reverse=True)[:2]]
+
+def scan_sources(sources, loader, selector, now, namespace):
+    def work(item):
+        vendor,source,*args=item
+        try:
+            return selector(loader(source),vendor,source,*args,now),None
+        except (OSError, ValueError) as e:
+            print(f'::warning::{namespace} feed unavailable for {source}: {str(e)[:150]}')
+            return [],source
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        results=list(pool.map(work,sources))
+    return [m for rows,_ in results for m in rows],[error for _,error in results if error]
 
 def scan_model_cards(now):
-    def work(item):
-        vendor,account,prefix=item
-        try: return select_models(load_models(account),vendor,account,prefix,now),None
-        except (OSError,ValueError) as e:
-            print('::warning::Model card feed unavailable for '+account+': '+str(e)[:150])
-            return [],vendor
-    with ThreadPoolExecutor(max_workers=4) as pool: results=list(pool.map(work,ACCOUNTS))
-    return [m for rows,_ in results for m in rows],[error for _,error in results if error]
+    return scan_sources(ACCOUNTS,load_models,select_models,now,'Hugging Face model card')
+
+def scan_model_releases(now):
+    return scan_sources(GITHUB_REPOS,load_releases,select_releases,now,'GitHub model release')
 
 def load_day(day):
     q=urlencode(dict(date=day,p=0,limit=100,sort='publishedAt'))
@@ -68,6 +161,20 @@ def load_day(day):
     if not isinstance(rows,list) or any(not isinstance(r,dict) or not isinstance(r.get('paper'),dict) for r in rows):
         raise ValueError('unexpected Daily Papers response')
     return rows
+
+def scan_papers(now):
+    feeds=[]
+    failures=[]
+    for i in range(7):
+        day=(now.date()-timedelta(days=i)).isoformat()
+        try:
+            feeds.append(load_day(day))
+        except (OSError,ValueError) as e:
+            print(f'::warning::Daily Papers unavailable for {day}: {str(e)[:150]}')
+            failures.append(day)
+    if not feeds:
+        raise ValueError('all Daily Papers dates failed; keeping previous snapshot')
+    return feeds,failures
 
 def select(feeds,known):
     found={}
@@ -84,11 +191,17 @@ def main():
     a=argparse.ArgumentParser()
     a.add_argument('--fixture',type=Path,help='local JSON test data: a list of daily response lists')
     a.add_argument('--output',type=Path,default=ROOT/'update-data.js')
+    a.add_argument('--known-ids',type=Path,default=ROOT/'known-ids.json')
     args=a.parse_args(); now=datetime.now(timezone.utc)
-    feeds=json.loads(args.fixture.read_text()) if args.fixture else [load_day((now.date()-timedelta(days=i)).isoformat()) for i in range(7)]
-    known=set(json.loads((ROOT/'known-ids.json').read_text()))
+    feeds,paper_failures=(json.loads(args.fixture.read_text()),[]) if args.fixture else scan_papers(now)
+    known=set(json.loads(args.known_ids.read_text(encoding='utf-8')))
     cards,failures=([],[]) if args.fixture else scan_model_cards(now)
-    update=dict(checkedAt=now.isoformat(),items=select(feeds,known),modelCards=cards,modelSources=len(ACCOUNTS) if not args.fixture else 0,modelSourceFailures=failures)
+    releases,release_failures=([],[]) if args.fixture else scan_model_releases(now)
+    update=dict(checkedAt=now.isoformat(),items=select(feeds,known),paperSourceFailures=paper_failures,
+                modelCards=cards,modelSources=len(ACCOUNTS) if not args.fixture else 0,
+                modelSourceFailures=[vendor for vendor,account,_ in ACCOUNTS if account in failures],
+                modelReleases=releases,modelReleaseSources=len(GITHUB_REPOS) if not args.fixture else 0,
+                modelReleaseSourceFailures=release_failures)
     tmp=args.output.with_suffix('.tmp')
     tmp.write_text('window.RANK_UPDATE = '+json.dumps(update,ensure_ascii=False,separators=(',',':'))+';\n',encoding='utf-8')
     tmp.replace(args.output); print(f"候选线索：{len(update['items'])} 条（未计分）")

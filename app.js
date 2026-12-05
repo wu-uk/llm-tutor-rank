@@ -12,7 +12,7 @@
     ['香港大学','港大','https://www.hku.hk/adobe/dynamicmedia/deliver/dm-aid--afc8d43c-587a-43f0-b93c-26f8bd397e0e/logo-hku.svg.webp?preferwebp=true&width=208'],
     ['香港科技大学','港科','https://hkust.edu.hk/sites/default/files/2024-03/HKUST_logo_1.svg'],
     ['香港中文大学','港中大','https://www.cpr.cuhk.edu.hk/wp-content/uploads/logoR_CUHK-1.png'],
-    ['南京大学','南大','https://cdn.urongda.com/images/normal/medium/nanjing-university-logo-1024px.png'],
+    ['南京大学','南大','https://www.nju.edu.cn/images/logo.png'],
     ['滑铁卢大学','UW','https://uwaterloo.ca/brand/sites/ca.brand/files/universityofwaterloo_logo_vert_rgb.png'],
     ['华盛顿大学','UW','https://cdn.uw.edu/wp-content/uploads/sites/230/2023/11/02134808/W-Logo_Purple_Hex.png'],
     ['中国人民大学','人大','https://cdn.urongda.com/images/normal/medium/renmin-university-of-china-logo-1024px.png'],
@@ -28,7 +28,7 @@
   const modelByVendor={
     '智谱':['GLM','GLM','https://zcode.z.ai/favicon-192x192.png?v=20260707-transparent','官方 ZCode 标志'],
     '阿里 Qwen':['Qwen','Qwen',lobe+'qwen-color.svg'],
-    '月之暗面':['Kimi','Kimi','https://raw.githubusercontent.com/MoonshotAI/Branding-Guide/main/scenarios/04-k-only/k-only-color.svg'],
+    '月之暗面':['Kimi','Kimi','https://raw.githubusercontent.com/MoonshotAI/Branding-Guide/main/scenarios/04-k-only/k-only-light.svg'],
     '面壁智能':['MiniCPM','CPM','https://raw.githubusercontent.com/OpenBMB/MiniCPM/main/assets/minicpm_logo.png'],
     '上海人工智能实验室':['InternLM','InternLM',lobe+'internlm-color.svg'],
     '字节跳动':['豆包','豆包',lobe+'doubao-color.svg'],
@@ -134,29 +134,44 @@
       ['官方更新日志','https://mimo.mi.com/docs/updates/model'],
       ['MiMo-V2.5 开源公告','https://mimo.mi.com/docs/en-US/news/latest/v2.5-open-sourced'],
       ['MiMo-V2.6 模型卡合集','https://huggingface.co/collections/XiaomiMiMo/mimo-v26'],
-      ['MiMo-V2-Flash 技术资料','https://github.com/XiaomiMiMo/MiMo-V2-Flash']]],
+      ['MiMo-V2-Flash 技术资料','https://github.com/XiaomiMiMo/MiMo-V2-Flash'],
+      ['MiMo-Audio 具名报告','https://arxiv.org/abs/2512.23808'],
+      ['MiMo-VL-Miloco 具名报告','https://arxiv.org/abs/2512.17436']]],
     ['腾讯混元',[
       ['Hy3 官方发布','https://www.tencent.com/en-us/articles/2202386.html'],
       ['Hy3 官方仓库','https://github.com/Tencent-Hunyuan/Hy3'],
       ['Hunyuan-A13B 技术报告','https://arxiv.org/abs/2609.27284'],
       ['HunyuanOCR 模型卡','https://huggingface.co/tencent/HunyuanOCR']]],
     ['百度文心 ERNIE',[
+      ['百度文心官方研究索引','https://ernie.baidu.com/research'],
+      ['ERNIE 5.5 Flash 官方发布','https://ernie.baidu.com/release/ernie-5-5-flash-base/'],
       ['ERNIE 5.0 技术报告','https://arxiv.org/abs/2602.04705'],
       ['ERNIE 4.5 模型卡','https://huggingface.co/baidu/ERNIE-4.5-300B-A47B-Paddle']]],
     ['华为 openPangu',[
       ['昇腾官方开源社区','https://gitcode.com/ascend-tribe'],
+      ['openPangu 2.0 Pro 官方发布','https://www.huawei.com/cn/news/2026/7/openpangu'],
+      ['openPangu 2.0 Pro 模型卡','https://huggingface.co/openpangu/openPangu-2.0-Pro'],
       ['openPangu 模型卡','https://huggingface.co/openpangu/openPangu-Embedded-1B-V1.1']]],
     ['快手 KAT',[
-      ['KAT-Coder 技术报告','https://arxiv.org/abs/2603.27703'],
+      ['KAT 官方发布页','https://kwaipilot.github.io/KAT-Coder/'],
+      ['KAT-Coder V2 技术报告','https://arxiv.org/abs/2603.27703'],
+      ['KAT-Coder-V2.5 技术报告','https://arxiv.org/abs/2607.05471'],
       ['KAT-Coder-V2.5-Dev 模型卡','https://huggingface.co/Kwaipilot/KAT-Coder-V2.5-Dev']]],
     ['美团 LongCat',[
       ['LongCat-2.0 官方博客','https://tech.meituan.com/2026/07/12/LongCat-2.0-Open-source.html'],
       ['LongCat-2.0 官方仓库','https://github.com/meituan-longcat/longcat-2.0'],
+      ['LongCat-2.5 官方博客','https://tech.meituan.com/2026/11/10/Meituan-LongCat-2.5-Open-Source.html'],
       ['LongCat 模型卡目录','https://huggingface.co/meituan-longcat']]],
     ['蚂蚁 inclusionAI',[
       ['Ling-V2 官方仓库','https://github.com/inclusionAI/Ling-V2'],
       ['Ring-V2 官方仓库','https://github.com/inclusionAI/Ring-V2'],
-      ['Ring-flash-2.0 模型卡','https://huggingface.co/inclusionAI/Ring-flash-2.0']]]
+      ['Ring-flash-2.0 模型卡','https://huggingface.co/inclusionAI/Ring-flash-2.0'],
+      ['Ling/Ring 2.6 具名报告','https://arxiv.org/abs/2606.15079']]],
+    ['京东 JoyAI',[
+      ['JoyAI-Image 官方仓库','https://github.com/jd-opensource/JoyAI-Image'],
+      ['JoyAI-Image 具名报告','https://arxiv.org/abs/2605.04128'],
+      ['JoyAI-Video-Edit 官方仓库','https://github.com/jd-opensource/JoyAI-Video-Edit'],
+      ['JoyAI-Video-Edit 具名报告','https://arxiv.org/abs/2608.03974']]]
   ];
   el('official-list').append(...officialSources.map(([name,links])=>{
     const box=make('article'), ul=make('ul');box.append(make('h3',name),ul);
@@ -168,9 +183,14 @@
     el('model-feed-status').textContent='本轮检查 '+(u.modelSources-missed)+' / '+u.modelSources+' 家官方账号，展示近 45 天登记的模型卡（每家最多 2 项）。这些记录不计分。'+(u.modelCards.length?'':' 暂无符合筛选的模型卡。');
     el('model-feed').append(...u.modelCards.map(x=>{const li=make('li');li.append(ext(x.title,x.url),make('small',x.vendor+' · '+x.date));return li;}));
   }
+  if(u&&Array.isArray(u.modelReleases)){
+    const missed=Array.isArray(u.modelReleaseSourceFailures)?u.modelReleaseSourceFailures.length:0;
+    el('release-feed-status').textContent='本轮检查 '+(u.modelReleaseSources-missed)+' / '+u.modelReleaseSources+' 个官方仓库。'+(u.modelReleases.length?'':' 近 45 天暂无符合筛选的模型发布。');
+    el('release-feed').append(...u.modelReleases.map(x=>{const li=make('li');li.append(ext(x.title,x.url),make('small',x.vendor+' · '+x.date));return li;}));
+  }
   if(u&&u.checkedAt&&Array.isArray(u.items)){
     const t=new Date(u.checkedAt);
-    el('fresh').textContent='上次成功检查：'+new Intl.DateTimeFormat('zh-CN',{dateStyle:'medium',timeStyle:'short',timeZone:'Asia/Shanghai'}).format(t)+'（北京时间）。近 7 天公开来源发现 '+u.items.length+' 条未纳入的主题线索，仅供核查，不参与计分。';
+    el('fresh').textContent='上次成功检查：'+new Intl.DateTimeFormat('zh-CN',{dateStyle:'medium',timeStyle:'short',timeZone:'Asia/Shanghai'}).format(t)+'（北京时间）。近 7 天公开来源发现 '+u.items.length+' 条未纳入的主题线索，仅供核查，不参与计分。'+(u.paperSourceFailures?.length?' 其中 '+u.paperSourceFailures.length+' 天的论文源暂不可用。':'');
     if(u.items.length){
       el('candidate-panel').hidden=false;
       el('candidates').replaceChildren(...u.items.map(x=>{const li=make('li');li.append(ext(x.title,x.url));return li;}));

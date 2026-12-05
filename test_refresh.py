@@ -1,0 +1,82 @@
+import unittest
+from datetime import datetime, timezone
+from unittest.mock import patch
+
+import refresh as crawler
+
+NOW = datetime(2026, 12, 5, tzinfo=timezone.utc)
+
+
+class DiscoveryTests(unittest.TestCase):
+    def test_paper_terms_and_known_exclusion(self):
+        positives = ["MiMo-V2-Flash", "Hy3 Preview", "Hunyuan-A13B", "KAT-V1", "KAT-Coder-V2.5", "Hy4-flash",
+                     "LongCat-Flash", "ERNIE 4.5", "openPangu", "Ling-2.6",
+                     "Ring-V2", "Pangu Ultra"]
+        negatives = ["KRAS Ring binding", "yearling variation", "Pangu Festival",
+                     "KAT enzyme", "mimosa", "SHY3", "Hy3alpha", "Hyperscanning"]
+        names = positives + negatives + ["A Duplicate MiMo"] + ["MiMo already scored"]
+        rows = [{"paper": {"id": f"2612.{i:05d}", "title": title}} for i, title in enumerate(names)]
+        out = crawler.select([rows, rows], {f"2612.{len(names)-1:05d}"})
+        self.assertEqual([x["title"] for x in out], positives + ["A Duplicate MiMo"])
+        self.assertTrue(all(x["url"].startswith("https://arxiv.org/abs/") for x in out))
+
+    def test_cards_group_artifacts_but_keep_distinct_versions(self):
+        def card(name, date="2026-11-30", owner="XiaomiMiMo", **extra):
+            return {"id": f"{owner}/{name}", "createdAt": date+"T00:00:00Z", **extra}
+        rows = [card("MiMo-V2.6-Flash"),
+                card("MiMo-V2.6-Flash-Chat", "2026-12-01"),
+                card("MiMo-V2.7-Flash-Instruct"),
+                card("MiMo-V2.6-Flash-GGUF", "2026-12-02"),
+                card("MiMo-V2.6-Flash-W4A16", "2026-12-03"),
+                card("MiMo-V2.6-Flash-FP8", "2026-12-04"),
+                card("MiMo-V2.9", owner="unrelated"),
+                card("MiMo-V2.9", private=True),
+                card("MiMo-V2.9", "2026-09-01"),
+                card("MiMo-V2.9", "2026-12-11"),
+                card("MiMosa-V3")]
+        out = crawler.select_models(rows, "小米", "XiaomiMiMo", "mimo", NOW)
+        self.assertEqual([x["title"] for x in out], ["MiMo-V2.6-Flash", "MiMo-V2.7-Flash-Instruct"])
+        self.assertNotEqual(crawler.model_group("Hy3-7B-Chat"), crawler.model_group("Hy3-70B-Chat"))
+        self.assertNotEqual(crawler.model_group("Hy3-Flash"), crawler.model_group("Hy3-Pro"))
+
+    def test_releases_reject_off_repo_and_nonpublished(self):
+        repo = "Tencent-Hunyuan/Hy3"
+        def release(tag, name=None, **extra):
+            return {"tag_name": tag, "html_url": f"https://github.com/{repo}/releases/tag/{tag}",
+                    "name": name, "published_at": "2026-12-01T00:00:00Z", **extra}
+        bad = release("3.1.8")
+        bad["html_url"] = bad["html_url"].replace("/Hy3/", "/Hy30/")
+        rows = [release("v3.1.0", "Hy3-3.1 release"), release("v3.1.0"),
+                release("v3.1.1", "CLI release"), release("v3.1.2", draft=True),
+                release("v3.1.3", prerelease=True), release("v3.1.4-FP8"), bad,
+                release("../bad")]
+        self.assertEqual(crawler.select_releases(rows, "腾讯", repo, NOW), [{
+            "vendor": "腾讯", "title": "Hy3-3.1 release",
+            "url": "https://github.com/Tencent-Hunyuan/Hy3/releases/tag/v3.1.0",
+            "date": "2026-12-01",
+        }])
+
+    def test_partial_api_failure_keeps_other_sources(self):
+        def loader(repo):
+            if repo.endswith("Hy3"):
+                raise OSError("timeout")
+            return [{"tag_name": "v1", "html_url": f"https://github.com/{repo}/releases/tag/v1",
+                     "published_at": "2026-12-01T00:00:00Z"}]
+        with patch.object(crawler,"load_releases",side_effect=loader):
+            cards,failures=crawler.scan_model_releases(NOW)
+        self.assertEqual(len(cards), len(crawler.GITHUB_REPOS)-1)
+        self.assertEqual(failures,["Tencent-Hunyuan/Hy3"])
+
+    def test_paper_partial_failure_and_total_failure(self):
+        rows=[{"paper":{"id":"2612.12345","title":"Hy3-Preview"}}]
+        with patch.object(crawler,"load_day",side_effect=[OSError("timeout"),rows,[],[],[],[],[]]):
+            feeds,failures=crawler.scan_papers(NOW)
+        self.assertEqual(feeds[0],rows)
+        self.assertEqual(failures,["2026-12-05"])
+        with patch.object(crawler,"load_day",side_effect=OSError("timeout")):
+            with self.assertRaisesRegex(ValueError,"keeping previous snapshot"):
+                crawler.scan_papers(NOW)
+
+
+if __name__ == "__main__":
+    unittest.main()
