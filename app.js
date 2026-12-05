@@ -20,6 +20,7 @@
     ['北京大学','北大','https://upload.wikimedia.org/wikipedia/commons/f/f4/Peking_University_seal.svg'],
     ['新加坡国立大学','NUS','https://nus.edu.sg/favicon.ico'],
     ['西北大学（美国）','NU','https://www.northwestern.edu/favicon.ico'],
+    ['南开大学','南开','https://www.nankai.edu.cn/favicon.ico'],
     ['国科大','国科大','https://www.ucas.ac.cn/favicon.ico']
   ];
   // One representative model family for each provider present in the ranking.
@@ -35,7 +36,8 @@
     'MiniMax':['MiniMax','MiniMax',lobe+'minimax-color.svg'],
     '阶跃星辰':['Step','Step',lobe+'stepfun-color.svg'],
     '微软研究院':['Phi','Phi',null],
-    'AI2':['OLMo','OLMo',null]
+    'AI2':['OLMo','OLMo',null],
+    '腾讯':['混元','混元',lobe+'hunyuan-color.svg']
   };
   function mark(item,kind,description){
     const [name,abbr,url]=item;
@@ -122,6 +124,45 @@
   for(const x of d.coverage){
     const div=make('div',undefined,'cover'),bar=make('span',undefined,'bar'),fill=make('i');bar.title='计分论文 / 纳入论文';fill.style.width=(100*x.scored/x.eligible)+'%';bar.append(fill);
     div.append(make('strong',x.vendor),make('small',x.scored+' / '+x.eligible),bar);el('vendors').append(div);
+  }
+  const officialSources=[
+    ['小米 MiMo',[
+      ['官方更新日志','https://mimo.mi.com/docs/updates/model'],
+      ['MiMo-V2.5 开源公告','https://mimo.mi.com/docs/en-US/news/latest/v2.5-open-sourced'],
+      ['MiMo-V2.6 模型卡合集','https://huggingface.co/collections/XiaomiMiMo/mimo-v26'],
+      ['MiMo-V2-Flash 技术资料','https://github.com/XiaomiMiMo/MiMo-V2-Flash']]],
+    ['腾讯混元',[
+      ['Hy3 官方发布','https://www.tencent.com/en-us/articles/2202386.html'],
+      ['Hy3 官方仓库','https://github.com/Tencent-Hunyuan/Hy3'],
+      ['Hunyuan-A13B 技术报告','https://arxiv.org/abs/2609.27284'],
+      ['HunyuanOCR 模型卡','https://huggingface.co/tencent/HunyuanOCR']]],
+    ['百度文心 ERNIE',[
+      ['ERNIE 5.0 技术报告','https://arxiv.org/abs/2602.04705'],
+      ['ERNIE 4.5 模型卡','https://huggingface.co/baidu/ERNIE-4.5-300B-A47B-Paddle']]],
+    ['华为 openPangu',[
+      ['昇腾官方开源社区','https://gitcode.com/ascend-tribe'],
+      ['openPangu 模型卡','https://huggingface.co/openpangu/openPangu-Embedded-1B-V1.1']]],
+    ['快手 KAT',[
+      ['KAT-Coder 技术报告','https://arxiv.org/abs/2603.27703'],
+      ['KAT-Coder-V2.5-Dev 模型卡','https://huggingface.co/Kwaipilot/KAT-Coder-V2.5-Dev']]],
+    ['美团 LongCat',[
+      ['LongCat-2.0 官方博客','https://tech.meituan.com/2026/07/12/LongCat-2.0-Open-source.html'],
+      ['LongCat-2.0 官方仓库','https://github.com/meituan-longcat/longcat-2.0'],
+      ['LongCat 模型卡目录','https://huggingface.co/meituan-longcat']]],
+    ['蚂蚁 inclusionAI',[
+      ['Ling-V2 官方仓库','https://github.com/inclusionAI/Ling-V2'],
+      ['Ring-V2 官方仓库','https://github.com/inclusionAI/Ring-V2'],
+      ['Ring-flash-2.0 模型卡','https://huggingface.co/inclusionAI/Ring-flash-2.0']]]
+  ];
+  el('official-list').append(...officialSources.map(([name,links])=>{
+    const box=make('article'), ul=make('ul');box.append(make('h3',name),ul);
+    for(const [label,url] of links){const li=make('li');li.append(ext(label,url));ul.append(li);}
+    return box;
+  }));
+  if(u&&Array.isArray(u.modelCards)){
+    const missed=Array.isArray(u.modelSourceFailures)?u.modelSourceFailures.length:0;
+    el('model-feed-status').textContent='本轮检查 '+(u.modelSources-missed)+' / '+u.modelSources+' 家官方账号，展示近 45 天登记的模型卡（每家最多 2 项）。这些记录不计分。'+(u.modelCards.length?'':' 暂无符合筛选的模型卡。');
+    el('model-feed').append(...u.modelCards.map(x=>{const li=make('li');li.append(ext(x.title,x.url),make('small',x.vendor+' · '+x.date));return li;}));
   }
   if(u&&u.checkedAt&&Array.isArray(u.items)){
     const t=new Date(u.checkedAt);

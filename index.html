@@ -9,7 +9,7 @@
 </head>
 <body>
 <a href="#ranking" class="skip">跳到榜单</a>
-<header class="top"><div class="shell top-inner"><a class="brand" href="#top"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span> LLM Tutor Rank</a><nav aria-label="页面导航"><a href="#ranking">榜单</a><a href="#coverage">数据覆盖</a><a href="#methods">统计口径</a></nav></div></header>
+<header class="top"><div class="shell top-inner"><a class="brand" href="#top"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span> LLM Tutor Rank</a><nav aria-label="页面导航"><a href="#ranking">榜单</a><a href="#coverage">数据覆盖</a><a href="#official">厂商来源</a><a href="#methods">统计口径</a></nav></div></header>
 <main class="shell" id="top">
 <section class="intro" aria-labelledby="title">
   <div class="intro-copy">
@@ -42,8 +42,13 @@
 <div class="heading"><div><div class="kicker">02 / COVERAGE</div><h2>数据覆盖</h2></div><p>“纳入”指已核对论文归属和主题，不代表已有师生计分。</p></div>
 <div class="panel coverage" id="vendors"></div>
 </section>
+<section id="official" class="section">
+<div class="heading"><div><div class="kicker">03 / OFFICIAL SOURCES</div><h2>厂商官方来源</h2></div><p>官方博客、模型卡和技术报告仅用于发现线索，不自动计分。</p></div>
+<div class="method-grid official-grid" id="official-list"></div>
+<div class="panel official-latest"><h3>近期官方模型卡</h3><p id="model-feed-status">等待下一次来源检查。</p><ul id="model-feed"></ul></div>
+</section>
 <section id="methods" class="section methods">
-<div class="heading"><div><div class="kicker">03 / METHODOLOGY</div><h2>统计口径</h2></div></div>
+<div class="heading"><div><div class="kicker">04 / METHODOLOGY</div><h2>统计口径</h2></div></div>
 <div class="method-grid">
 <article><h3>计数与并列</h3><p>教师与学生在同一篇入选论文中均具备已核实身份，才计入。相同教师和学生跨篇、跨机构只算一次。学生数相同则并列；筛选不会改写全榜名次或重新计分。</p></article>
 <article><h3>基线与边界</h3><p>原始基线是指定版本的 17 篇论文。榜单不是师生指导关系、实习、有无通讯作者或科研质量的排名。未计分不代表没有相关合作。</p></article>
