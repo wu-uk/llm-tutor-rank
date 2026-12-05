@@ -1,23 +1,23 @@
-# LLM Tutor Rank · 论文共同署名榜
+# LLM Tutor Rank
 
-仅展示已核对的共同署名，不推断实际指导、雇佣或实习。默认快照来自上传的 2026-12-05 数据，复算核对 46 位教师、354 对去重组合和 56 篇计分论文。发布包不包含原 ZIP、学生身份表、内部审核备注或原始名录。页面提供教师搜索、厂商筛选、排序、独立论文依据和覆盖统计。
+**[浏览榜单](https://wu-uk.github.io/llm-tutor-rank/)** · [统计口径](https://wu-uk.github.io/llm-tutor-rank/#methods) · [反馈数据问题](https://github.com/wu-uk/llm-tutor-rank/issues)
 
-## 打开与发布
+LLM Tutor Rank 汇总了高校研究者在大模型厂商和模型研发机构公开论文中的合作记录。如果你在了解 AI 导师或课题组，可以从老师的名字出发，看看相关团队做过哪些项目，再点进原论文核对署名和机构。
 
-- 本地：直接打开 `index.html`，不需要依赖或构建工具。
-- GitHub Pages：将此压缩包的**内容**提交到目标仓库根目录的 `main` 分支（保留隐藏的 `.github/` 文件夹）。在 GitHub 仓库的 **Settings → Pages → Build and deployment → Source** 选 **GitHub Actions**。如第一次提交发生在启用 Pages 之前，在 **Actions → Publish LLM Tutor Rank → Run workflow** 对 `main` 手动运行一次。
-- 成功运行时，Actions 的 deployment 显示准确站点地址。GitHub Pages 通常对互联网公开；不要把原始榜单 ZIP 或内部审核文件提交到仓库。只把这个发布包提交到你批准公开的仓库。
-- [GitHub Pages 配置说明](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
+## 数据覆盖
 
-## 每两小时更新
+2026 年 12 月 5 日快照共纳入 **234 篇论文**，涉及 **22 家模型研发机构**。其中 **56 篇**有通过核对的共同署名记录，覆盖 **46 位高校教师**和 **354 对去重的教师–学生组合**。
 
-`17 */2 * * *` 每两小时检查一次 Hugging Face Daily Papers 近七天条目（每天至多 100 条），从标题筛出主题线索，排除当前快照已经发现的 arXiv ID。网站把候选论文和最后成功检查时间单独展示，从不自动把同名作者或待核论文计入榜单。计划可能因 GitHub 队列延迟；公共仓库长期没有活动时 GitHub 可能停用 schedule。来源失败时定时部署失败，已上线版本不受影响。无需给脚本注入 GitHub 或 Hugging Face 个人密钥。
+公开线索来自 [Hugging Face Papers](https://huggingface.co/papers)、[arXiv](https://arxiv.org/) 和[厂商论文目录](https://seed.bytedance.com/en/public_papers/)。榜单可按姓名、学校或厂商查找；点击教师姓名可查看计分论文及教职来源。
 
-公开榜单的分数只由已核复的快照更新。新版原始 ZIP 必须含同步生成的 `snapshot/counts.json`。将 ZIP 保留在仓库外，再执行：
+## 怎么读榜单
 
-```sh
-python3 export.py /path/to/LLM-Tutor-Rank-source.zip
-python3 check.py
-```
+- **计分。** 在同一篇入选论文中，只有教师和学生的身份均有公开资料支持，才计入。两人跨论文、跨厂商重复出现只计一次；人数相同的教师并列。
+- **覆盖。** 未上榜可能是项目未公开、论文未收录或署名未核实，不能据此判断一个课题组没有合作。榜单记录的是公开研究合作线索，不提供实习去向、录取概率或导师质量结论。
+- **更新。** 计划每两小时检查一轮近期候选论文。待核线索与正式榜单分开展示，通过来源和身份核对后才会影响排名。
 
-提交 `rank-data.js` 和 `known-ids.json` 即可更新已核实榜单。自动发现只是原始采集流程的轻量补充，不保证覆盖所有厂商。
+## 查看数据与贡献
+
+公开快照见 [`rank-data.js`](rank-data.js)。在仓库根目录运行 `python3 check.py` 可以核对已发布汇总和并列名次。若发现错配、机构信息有误或有遗漏的论文，欢迎[提交 Issue](https://github.com/wu-uk/llm-tutor-rank/issues/new)，附上论文链接及可公开核验的来源。
+
+维护和部署说明见 [MAINTAINING.md](MAINTAINING.md)。
