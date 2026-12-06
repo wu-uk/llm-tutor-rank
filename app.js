@@ -49,7 +49,9 @@
     '美团':['LongCat','LongCat',null],
     '京东':['JoyAI','JoyAI',null],
     '蚂蚁 inclusionAI':['Ling/Ring','Ling/Ring',null],
-    '蚂蚁 CodeFuse':['CodeFuse','CodeFuse',null]
+    '蚂蚁 CodeFuse':['CodeFuse','CodeFuse',null],
+    'VUI Labs':['Luna-TTS','Luna-TTS',null],
+    '模思智能':['MOVA','MOVA',null]
   };
   function mark(item,kind,description){
     const [name,abbr,url,imageLabel]=item;
@@ -136,7 +138,7 @@
     el('detail').showModal();
   }
   const normalize=s=>s.normalize('NFKC').toLocaleLowerCase().trim();
-  const evidenceAliases={'2612.03383':'D²RO D2RO PaddleOCR','2512.25066':'X-Dub'};
+  const evidenceAliases={'2612.03383':'D²RO D2RO PaddleOCR','2512.25066':'X-Dub','2512.07831':'UnityVideo','2608.11593':'Luna-TTS 宇生月伴','2602.08794':'MOVA OpenMOSS MOSI'};
   const schoolAliases=org=>org.includes('上海交通大学')?'上海交大 上交 SJTU':/中国科学院大学|国科大/.test(org)?'国科大 中国科学院大学 UCAS':'';
   function render(){
     const terms=normalize(search.value).split(/\s+/).filter(Boolean);

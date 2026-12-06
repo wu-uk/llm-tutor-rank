@@ -66,6 +66,9 @@
 
 [定时采集结果](https://wu-uk.github.io/llm-tutor-rank/update-data.js)与计分数据分开。定时检查只发现线索，不自动改变纳入数或排名。
 
+## Luna-TTS、MOVA 与 UnityVideo 补录（2026-12-06，北京时间）
 
-
-
+- [Luna-TTS Family v1](https://arxiv.org/abs/2608.11593v1)，2026-08-12：VUI Labs [官方技术报告](https://vuilabs-ai.github.io/luna-tts/)。上海交通大学[钱彦旻](https://audiocc.sjtu.edu.cn/en/members)、[张王优](https://audiocc.sjtu.edu.cn/en/members)和[李晨达](https://www.cs.sjtu.edu.cn/jiaoshiml/lichenda.html)各有 3 位经核实的同期共同署名学生。离线与实时版共用一篇报告。
+- [MOVA v1](https://arxiv.org/abs/2602.08794v1)，2026-02-09：[模思智能](https://www.moss.cn/models/mova)与[上海创智学院 OpenMOSS](https://www.sii.edu.cn/2026/0130/c27a672/page.htm)于 2026-01-29 联合发布模型。[陈谐（上交）](https://www.cs.sjtu.edu.cn/jiaoshiml/chenxie.html)、[邱锡鹏（复旦）](https://cs.fudan.edu.cn/qxp/)、[黄增峰（复旦）](https://iipl.fudan.edu.cn/71/13/c45867a684307/page.htm)、[李晨辉（华东师大）](https://faculty.ecnu.edu.cn/_s16/lch2/main.psp)各有 6 位经核实的同期共同署名学生。扣除陈谐已有的 2 对重复，净增 22 对共同署名。
+- [UnityVideo v1](https://arxiv.org/abs/2512.07831v1)，2025-12-08：[快手可灵官方权重](https://huggingface.co/KlingTeam/UnityVideo)，香港科技大学[贾佳亚](https://researchportal.hkust.edu.hk/en/persons/jiaya-jia/)与 2 位经核实的同期学生共同署名。
+- 候选采集支持 OpenMOSS / MOVA、可灵 UnityVideo 和 inclusionAI [SingVL_S1_27B](https://huggingface.co/inclusionAI/SingVL_S1_27B) 的官方模型卡。SingVL 未核实具名计分报告，不进排名。

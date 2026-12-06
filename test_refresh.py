@@ -23,6 +23,10 @@ class DiscoveryTests(unittest.TestCase):
     def test_model_team_source_boundaries(self):
         cases = [
             ('快手','KlingTeam','kling_dub','X-Dub',['X-Dub-GGUF','X-Dubbing','KLING','OmniAvatar']),
+            ('快手','KlingTeam','kling_dub','UnityVideo',['UnityVideoGGUF','UnityVideo-GGUF','UnityVideoBench']),
+            ('模思智能','OpenMOSS-Team','mova','MOVA-720p',['MOVA-720p-GGUF','MOVA-720preview','MOVA-Bench']),
+            ('蚂蚁 inclusionAI','inclusionAI','ling_ring','SingVL_S1_27B',
+             ['SingVL_benchmark','SingVL_S1_27B-GGUF','SingVL_S1_27Bbench']),
             ('百度','PaddlePaddle','paddleocr_vl','PaddleOCR-VL-1.8',
              ['PaddleOCR-VL-1.8-GGUF','PaddleOCR-VL-1.8b','PP-OCRv6','PaddleOCR-VL']),
             ('美团','UITron-hub','uitron','MobileDreamer',
