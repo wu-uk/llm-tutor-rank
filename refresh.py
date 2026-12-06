@@ -11,6 +11,7 @@ from urllib.request import Request,urlopen
 ROOT=Path(__file__).resolve().parent
 # Versioned tokens avoid generic words such as "ring", “KAT”, and "Pangu".
 FAMILY_PATTERNS = {
+    'motus2_stage1': r'motus2[-_]stage1(?![.A-Za-z0-9_-])',
     'motubrain_base': r'motubrain2\.0[-_. ]base(?![.A-Za-z0-9_-])',
     'dots_tts': r'dots\.tts(?:\.edit)?(?![.A-Za-z0-9])',
     'mimo': r'mimo(?:[-_. ]?v?\d+(?:\.\d+)*)?',
@@ -37,6 +38,7 @@ ID=re.compile(r'\d{4}\.\d{4,5}')
 # Curated official namespaces; these are discovery sources, never rank inputs.
 ACCOUNTS = [
     ('生数科技','GensPI','motubrain_base'),
+    ('生数科技','motus-robotics','motus2_stage1'),
     ('小红书','dots-studio','dots_tts'),
     ('小米','XiaomiMiMo','mimo'), ('腾讯','tencent','hunyuan'),
     ('百度','baidu','ernie'), ('百度','PaddlePaddle','paddleocr_vl'), ('华为','openpangu','pangu'),

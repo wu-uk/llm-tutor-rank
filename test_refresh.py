@@ -22,6 +22,8 @@ class DiscoveryTests(unittest.TestCase):
 
     def test_model_team_source_boundaries(self):
         cases = [
+            ('生数科技','motus-robotics','motus2_stage1','Motus2_stage1',
+             ['Motus2_stage1-GGUF','Motus2_stage1-eval','Motus2_stage10','Motus2_stage2']),
             ('生数科技','GensPI','motubrain_base','Motubrain2.0-Base',
              ['Motubrain2.0-Base-GGUF','Motubrain2.0-Base-Eval','Motubrain2.0-Baseball','Vidu-S3']),
             ('小红书','dots-studio','dots_tts','dots.tts.edit',

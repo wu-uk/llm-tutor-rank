@@ -1,5 +1,13 @@
 # 数据更新记录
 
+## 2026-12-07：高德 ABot、GeoUG、Vidar 与 Motus2
+
+- 首次收录高德 ABot 的 [M0](https://arxiv.org/abs/2602.11236v1)、[M0.5](https://arxiv.org/abs/2607.00678v2) 和 [PhysWorld](https://arxiv.org/abs/2603.23376v1)，并补充高德与高校联合发布的 [ST-WAM](https://arxiv.org/abs/2607.28993v1)。来源：[高德 ABot](https://github.com/amap-cvlab/ABot-Manipulation#-news)、[PhysWorld 权重](https://github.com/amap-cvlab/ABot-PhysWorld#model-weights)、[ST-WAM 联合项目](https://thu-wangmx.github.io/st-wam/)。
+- 补录港大、上交与字节跳动 Seed 联合研究的 [GeoUG](https://arxiv.org/abs/2610.36022v1)，对应[项目代码与模型](https://github.com/hku-sail/GeoUG#models)，不归入豆包模型系列。
+- 补录生数科技研究目录中的 [Vidar](https://arxiv.org/abs/2507.12898v4) 与 [Motus2](https://arxiv.org/abs/2608.30237v2)。[Vidar 项目](https://github.com/thu-ml/vidar)提供权重链接；[Motus2 官方仓库](https://github.com/shengshu-ai/Motus2#updates)已发布第一阶段权重，不把后续阶段视为已发布。
+- 本轮 7 篇论文通过核对，新增 6 位高校教师和 17 对去重共同署名；同一组合跨论文只计一次。当前 102 位教师，其中上海交通大学 11 位。
+
+
 ## 腾讯混元补查（2026-12-05，北京时间）
 
 - 补录 [HunyuanOCR 技术报告 v2](https://arxiv.org/abs/2511.19575v2) 与 [Hunyuan-A13B 技术报告](https://arxiv.org/abs/2609.27284v1)。A13B 已确认是厂商模型报告，尚无已核对的师生组合。

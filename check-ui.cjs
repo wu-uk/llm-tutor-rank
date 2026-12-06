@@ -62,6 +62,10 @@ assert.ok(!rowMarks().some(m=>m.title==='学校：香港科技大学'));
 const ucas=facts.filter(t=>/中国科学院大学|国科大/.test(t.org));
 matchesSchool('UCAS',ucas);
 assert.ok(tbody.children.every(tr=>tr.children[1].children[0].children[1].children.some(m=>m.title.startsWith('学校：中国科学院大学')&&m.children.some(x=>x.src?.includes('Seal_of_the_Chinese_Academy_of_Sciences.png')))));
+for(const [query,count] of [['GeoUG',2],['ABot-M0.5',1],['ST-WAM',2],['Vidar',2],['Motus2',1]]){
+  get('clear').onclick(); search.value=query; search.oninput();
+  assert.equal(tbody.children.length,count,query);
+}
 get('clear').onclick();search.value='MiMo';search.oninput();
 assert.ok(tbody.children.every(tr=>tr.children[1].children[0].children[1].children.some(m=>m.title.startsWith('厂商代表模型：MiMo')&&m.children.some(x=>x.src?.startsWith('https://i02.appmifile.com/')))));
 get('clear').onclick();

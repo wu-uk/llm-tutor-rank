@@ -55,6 +55,7 @@
     '小红书':['dots.tts','dots',null],
     '思必驰':['ChemDFM','ChemDFM',null],
     '生数科技':['Vidu','Vidu',null],
+    '高德':['ABot','ABot',null],
     'NVIDIA':['NVIDIA','NVIDIA',null]
   };
   function mark(item,kind,description){
@@ -90,7 +91,8 @@
     };
     for(const item of affiliation)row.append(mark(item,'school-mark'+(schoolVariants[item[0]]||''),'学校：'+item[0]));
     for(const vendor of t.vendors){
-      const model=modelByVendor[vendor];
+      const geoOnly=vendor==='字节跳动'&&t.evidence.filter(e=>e.vendor===vendor).every(e=>e.id==='2610.36022');
+      const model=geoOnly?['GeoUG','GeoUG',null,'Seed 与高校联合项目']:modelByVendor[vendor];
       if(model)row.append(mark(model,'model-mark','厂商代表模型：'+model[0]+'（'+vendor+'）'));
     }
     return row;
@@ -142,7 +144,7 @@
     el('detail').showModal();
   }
   const normalize=s=>s.normalize('NFKC').toLocaleLowerCase().trim();
-  const evidenceAliases={'2405.04233':'Vidu Shengshu','2512.13030':'Motus Shengshu','2604.27792':'MotuBrain Shengshu','2606.25473':'Causal-rCM Cosmos3','2512.16093':'TurboDiffusion Vidu','2606.19271':'TurboServe Vidu','2607.03118':'Vidu S1 Shengshu','2609.11638':'Vidu S2 Shengshu','2510.08377':'UniVideo','2512.11749':'SVG-T2I','2609.38597':'PixelUMM','2401.14818':'ChemDFM AISpeech','2603.25746':'ShotStream','2605.29948':'HoliTok','2612.03383':'D²RO D2RO PaddleOCR','2512.25066':'X-Dub','2512.07831':'UnityVideo','2608.11593':'Luna-TTS 宇生月伴','2602.08794':'MOVA OpenMOSS MOSI','2603.18090':'MOSS-TTS OpenMOSS','2606.01802':'MOSS-Audio OpenMOSS','2511.15848':'Step-Audio-R1','2608.02673':'dots.tts.edit RedNote','2606.07639':'MOSS-Video-Preview OpenMOSS','2608.15045':'MOSS-VL OpenMOSS','2601.01554':'MOSS-Transcribe-Diarize OpenMOSS'};
+  const evidenceAliases={'2507.12898':'Vidar Shengshu','2608.30237':'Motus2 Shengshu','2610.36022':'GeoUG ByteDance Seed','2607.00678':'ABot-M0.5 Amap','2602.11236':'ABot-M0 Amap','2603.23376':'ABot-PhysWorld Amap','2607.28993':'ST-WAM Amap','2405.04233':'Vidu Shengshu','2512.13030':'Motus Shengshu','2604.27792':'MotuBrain Shengshu','2606.25473':'Causal-rCM Cosmos3','2512.16093':'TurboDiffusion Vidu','2606.19271':'TurboServe Vidu','2607.03118':'Vidu S1 Shengshu','2609.11638':'Vidu S2 Shengshu','2510.08377':'UniVideo','2512.11749':'SVG-T2I','2609.38597':'PixelUMM','2401.14818':'ChemDFM AISpeech','2603.25746':'ShotStream','2605.29948':'HoliTok','2612.03383':'D²RO D2RO PaddleOCR','2512.25066':'X-Dub','2512.07831':'UnityVideo','2608.11593':'Luna-TTS 宇生月伴','2602.08794':'MOVA OpenMOSS MOSI','2603.18090':'MOSS-TTS OpenMOSS','2606.01802':'MOSS-Audio OpenMOSS','2511.15848':'Step-Audio-R1','2608.02673':'dots.tts.edit RedNote','2606.07639':'MOSS-Video-Preview OpenMOSS','2608.15045':'MOSS-VL OpenMOSS','2601.01554':'MOSS-Transcribe-Diarize OpenMOSS'};
   const schoolAliases=org=>org.includes('上海交通大学')?'上海交大 上交 SJTU':/中国科学院大学|国科大/.test(org)?'国科大 中国科学院大学 UCAS':'';
   function render(){
     const terms=normalize(search.value).split(/\s+/).filter(Boolean);
