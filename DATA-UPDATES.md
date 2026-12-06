@@ -40,6 +40,13 @@
 
 - [腾讯 AuK 技术报告 v1](https://arxiv.org/abs/2609.08936v1)，2026-09-08：[俞凯](https://www.cs.sjtu.edu.cn/jiaoshiml/yukai.html)和[陈谐](https://www.cs.sjtu.edu.cn/jiaoshiml/chenxie.html)在同篇分别有 5 位同期在读学生共同署名，相关模型由[腾讯混元公开](https://github.com/Tencent-Hunyuan/AuK)。榜单可搜索「上海交大」或「SJTU」。
 
+## 蚂蚁 CodeFuse、美团海报模型和微软语音（2026-12-06，北京时间）
+
+- [CodeFuse-CGM v1](https://arxiv.org/abs/2505.16901v1)，2025-05-22：蚂蚁集团 [CodeFuse 官方模型](https://huggingface.co/codefuse-ai/CodeFuse-CGM-72B)。上海交通大学王瑞、上海科技大学张海鹏、浙江大学朱霖潮各有 2 位同期在读学生共同署名。
+- [PosterCraft v1](https://arxiv.org/abs/2506.10741v1) 和 [PosterOmni v1](https://arxiv.org/abs/2602.12127v1)，[美团官方发布说明](https://tech.meituan.com/2026/06/18/AIGC-poster.html)：香港科技大学（广州）朱磊有 8 对去重组合，其中 3 对同时出现在两篇报告中。
+- [VibeVoice-ASR v1](https://arxiv.org/abs/2601.18184v1)，2026-01-26：[微软研究院语音模型](https://github.com/microsoft/VibeVoice)。上海交通大学陈谐和南京大学王帅各有 3 位同期在读学生共同署名。
+- 线索采集增加 [CodeFuse 官方模型卡](https://huggingface.co/codefuse-ai/models)，限定 CGM 系列。模型卡的论文标签可能包含前作，只有匹配正式引用和发布内容才计入对应模型。
+
 ## 厂商官方来源
 
 [定时采集结果](https://wu-uk.github.io/llm-tutor-rank/update-data.js)与计分数据分开。定时检查只发现线索，不自动改变纳入数或排名。

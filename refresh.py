@@ -19,6 +19,7 @@ FAMILY_PATTERNS = {
     'longcat': r'(?:longcat(?:[-_. ]?v?\d+(?:\.\d+)*)?|meigen[-_. ]multitalk|opsd[-_. ]v|infinitetalk)',
     'meigen': r'(?:(?:meigen[-_.])?(?:multi[-_.]?talk|infinite[-_.]?talk|infinite[-_.]world)|opsd[-_.]v|posteromni[-_.]v?\d+(?:\.\d+)*)',
     'ling_ring': r'(?:(?:ling|ring)(?:[-_. ](?:flash|mini|linear|lite))?[-_. ]v?\d+(?:\.\d+)*|llada[-_. ]?v?\d+(?:\.\d+)*)',
+    'codefuse_cgm': r'codefuse[-_. ]cgm',
     'joyai': r'joyai[-_. ](?:image|video|llm|text|omni|math|vl|echo|ra)(?:[-_. ](?:edit|v?\d+(?:\.\d+)*))?',
 }
 TERMS=re.compile(
@@ -34,6 +35,7 @@ ACCOUNTS = [
     ('快手','Kwaipilot','kat'), ('美团','meituan-longcat','longcat'),
     ('美团','MeiGen-AI','meigen'),
     ('蚂蚁 inclusionAI','inclusionAI','ling_ring'),
+    ('蚂蚁 CodeFuse','codefuse-ai','codefuse_cgm'),
     ('京东','jdopensource','joyai'),
 ]
 # Exact, model-specific official repositories. Not an org-wide search.

@@ -52,6 +52,13 @@ ic.onerror();assert.equal(ic.hidden,true);assert.equal(fb.hidden,false);
 const sjtu=facts.filter(t=>t.org.includes('上海交通大学'));
 assert.ok(sjtu.length>=3);
 for(const q of ['上海交大','上交','上海交通大学','SJTU'])matchesSchool(q,sjtu);
+assert.ok(sjtu.some(t=>t.name==='王瑞'));
+for (const [query,size] of Object.entries({CodeFuse:3, PosterOmni:1, 'VibeVoice-ASR':2})){
+  get('clear').onclick();search.value=query;search.oninput();assert.equal(tbody.children.length,size,query);
+}
+get('clear').onclick();search.value='PosterOmni';search.oninput();
+assert.ok(rowMarks().some(m=>m.title==='学校：香港科技大学（广州）'&&m.children[0].textContent==='港科广'));
+assert.ok(!rowMarks().some(m=>m.title==='学校：香港科技大学'));
 const ucas=facts.filter(t=>/中国科学院大学|国科大/.test(t.org));
 matchesSchool('UCAS',ucas);
 assert.ok(tbody.children.every(tr=>tr.children[1].children[0].children[1].children.some(m=>m.title.startsWith('学校：中国科学院大学')&&m.children.some(x=>x.src?.includes('Seal_of_the_Chinese_Academy_of_Sciences.png')))));

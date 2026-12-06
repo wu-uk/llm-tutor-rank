@@ -10,6 +10,8 @@
     ['清华大学','清华','https://upload.wikimedia.org/wikipedia/commons/e/ec/Tsinghua_University_Logo.svg'],
     ['浙江大学','浙大','https://www.zju.edu.cn/_upload/article/images/c3/98/1fb1d281492eb477a098ef7a2901/05966b26-ab45-470d-94c1-99b1e02d12f4.png'],
     ['香港大学','港大','https://www.hku.hk/adobe/dynamicmedia/deliver/dm-aid--afc8d43c-587a-43f0-b93c-26f8bd397e0e/logo-hku.svg.webp?preferwebp=true&width=208'],
+    ['香港科技大学（广州）','港科广',null],
+    ['上海科技大学','上科大',null],
     ['香港科技大学','港科','https://hkust.edu.hk/sites/default/files/2024-03/HKUST_logo_1.svg'],
     ['香港中文大学','港中大','https://www.cpr.cuhk.edu.hk/wp-content/uploads/logoR_CUHK-1.png'],
     ['南京大学','南大','https://dawww.nju.edu.cn/__local/8/D1/36/80BA42FDEAF0EFC33128F2704AE_A8B786CF_3D81E.jpg'],
@@ -42,7 +44,8 @@
     '小米':['MiMo','MiMo','https://i02.appmifile.com/i18n/scm/favicon.png','小米标志'],
     '美团':['LongCat','LongCat',null],
     '京东':['JoyAI','JoyAI',null],
-    '蚂蚁 inclusionAI':['Ling/Ring','Ling/Ring',null]
+    '蚂蚁 inclusionAI':['Ling/Ring','Ling/Ring',null],
+    '蚂蚁 CodeFuse':['CodeFuse','CodeFuse',null]
   };
   function mark(item,kind,description){
     const [name,abbr,url,imageLabel]=item;
@@ -65,7 +68,8 @@
   }
   function brands(t){
     const row=make('span',undefined,'person-marks');
-    const affiliation=schools.filter(([n])=>t.org.includes(n)||(n==='中国科学院大学'&&t.org.includes('国科大')));
+    const affiliation=schools.filter(([n])=>t.org.includes(n)||(n==='中国科学院大学'&&t.org.includes('国科大')))
+      .filter(([n],_,matches)=>!matches.some(([other])=>other!==n&&other.startsWith(n+'（')));
     const schoolVariants={
       '中国科学院大学':' ucas-mark',
       '浙江大学':' zju-mark',
@@ -131,7 +135,7 @@
   const schoolAliases=org=>org.includes('上海交通大学')?'上海交大 上交 SJTU':/中国科学院大学|国科大/.test(org)?'国科大 中国科学院大学 UCAS':'';
   function render(){
     const terms=normalize(search.value).split(/\s+/).filter(Boolean);
-    const ts=d.teachers.filter(t=>(!vendor.value||t.vendors.includes(vendor.value))&&terms.every(q=>normalize([t.name,t.org,schoolAliases(t.org),...t.vendors.flatMap(v=>[v,modelByVendor[v]?.[0]||''])].join(' ')).includes(q)));
+    const ts=d.teachers.filter(t=>(!vendor.value||t.vendors.includes(vendor.value))&&terms.every(q=>normalize([t.name,t.org,schoolAliases(t.org),...t.evidence.flatMap(e=>e.title.match(/\b(?:PosterCraft|PosterOmni|VibeVoice-ASR)\b/gi)||[]),...t.vendors.flatMap(v=>[v,modelByVendor[v]?.[0]||''])].join(' ')).includes(q)));
     ts.sort((a,b)=>a.rank-b.rank);
     el('result').textContent='显示 '+ts.length+' / '+d.teachers.length+' 位教师'+(vendor.value?' · 人数和名次按全部论文统计':'');
     const rows=ts.map(t=>{

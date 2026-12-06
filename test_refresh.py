@@ -20,6 +20,14 @@ class DiscoveryTests(unittest.TestCase):
         self.assertEqual([x["title"] for x in out], positives + ["A Duplicate MiMo"])
         self.assertTrue(all(x["url"].startswith("https://arxiv.org/abs/") for x in out))
 
+    def test_codefuse_only_accepts_generative_cgm_cards(self):
+        self.assertIn(('蚂蚁 CodeFuse', 'codefuse-ai', 'codefuse_cgm'), crawler.ACCOUNTS)
+        ids=['codefuse-ai/CodeFuse-CGM-72B', 'codefuse-ai/CodeFuse-CGM-72B-GGUF',
+             'codefuse-ai/F2LLM-8B', 'codefuse-ai/CodeFuse-CGMish', 'mirror/CodeFuse-CGM-72B']
+        rows=[dict(id=i, createdAt='2026-12-01T00:00:00Z') for i in ids]
+        cards=crawler.select_models(rows,'蚂蚁 CodeFuse','codefuse-ai','codefuse_cgm',NOW)
+        self.assertEqual([c['url'] for c in cards], ['https://huggingface.co/'+ids[0]])
+
     def test_cards_group_artifacts_but_keep_distinct_versions(self):
         def card(name, date="2026-11-30", owner="XiaomiMiMo", **extra):
             return {"id": f"{owner}/{name}", "createdAt": date+"T00:00:00Z", **extra}
