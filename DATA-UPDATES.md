@@ -97,3 +97,10 @@
 - [快手 SVG-T2I v1](https://arxiv.org/abs/2512.11749v1) 是[可灵团队公开权重](https://huggingface.co/KlingTeam/SVG-T2I)的文生图模型。清华[鲁继文](https://ivg.au.tsinghua.edu.cn/jiwen_lu/experiences.html)和[周杰](https://www.au.tsinghua.edu.cn/info/1078/3126.htm)各有 2 位同期学生共同署名。
 - [快手 UniVideo v4](https://arxiv.org/abs/2510.08377v4)（[官方仓库](https://github.com/KlingAIResearch/UniVideo)）和 [NVIDIA PixelUMM v1](https://arxiv.org/abs/2609.38597v1)（[官方权重](https://huggingface.co/nvidia/PixelUMM)）是不同的统一视觉理解、生成与编辑工作。滑铁卢大学 Wenhu Chen 两篇合计 2 对；多伦多大学 [Sanja Fidler](https://www.cs.toronto.edu/~fidler/index.html)在 PixelUMM 有 2 对。UniVideo 也不等于已收录的 UnityVideo。
 - 可灵官方模型卡采集加入 UniVideo 与 SVG-T2I 的精确型号，不将镜像或量化版视为另一次发布。
+
+## 生数 Vidu、具身模型与 NVIDIA 蒸馏（2026-12-07，北京时间）
+
+- [Vidu S1 v2](https://arxiv.org/abs/2607.03118v2) 补录上海交大[符芳诚](https://soai.sjtu.edu.cn/cn/facultydetails/zzjs/fufangcheng)及 2 位新核实的同期学生。符芳诚、邓志杰、陈键飞、朱军在这篇报告各有 6 位核实的学生共同署名。[初代 Vidu v1](https://arxiv.org/abs/2405.04233v1) 为朱军增加 1 对去重组合。
+- 生数科技采用的 [TurboDiffusion](https://arxiv.org/abs/2512.16093v1) 和 [TurboServe](https://arxiv.org/abs/2606.19271v1) 由 [Vidu S1 报告](https://arxiv.org/html/2607.03118v2#S1)证实，分别是其推理加速和流式服务方法，不计为另两款模型。伯克利 Ion Stoica 与 Joseph E. Gonzalez 各增加 2 对；跨报告重复不加分。
+- [Motus v2](https://arxiv.org/abs/2512.13030v2) 和 [MotuBrain v1](https://arxiv.org/abs/2604.27792v1) 分别对应[开源 Motus](https://github.com/thu-ml/Motus)与[生数 MotuBrain 发布](https://www.motubrain.cn/en/news/motubrain-launch/)。清华[苏航](https://www.cs.tsinghua.edu.cn/csen/info/1313/4403.htm)在前篇有 6 位同期学生共同署名；朱军在两篇合计 7 位。两篇沿用相同身份记录去重。Motubrain 2.0 官方卡作为发现线索，不将团队署名下的个人贡献名单计入。
+- [Causal-rCM v1](https://arxiv.org/abs/2606.25473v1) 的蒸馏方法由 [NVIDIA 官方报告](https://research.nvidia.com/labs/cosmos-lab/blog/cosmos-simulation-distillation/)确认用于 Cosmos 的流式模型。陈键飞和朱军在该篇各有 3 位同期学生共同署名。跨报告去重后，新增 1 对。

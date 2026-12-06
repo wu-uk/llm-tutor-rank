@@ -22,6 +22,8 @@ class DiscoveryTests(unittest.TestCase):
 
     def test_model_team_source_boundaries(self):
         cases = [
+            ('生数科技','GensPI','motubrain_base','Motubrain2.0-Base',
+             ['Motubrain2.0-Base-GGUF','Motubrain2.0-Base-Eval','Motubrain2.0-Baseball','Vidu-S3']),
             ('小红书','dots-studio','dots_tts','dots.tts.edit',
              ['dots.tts.edit-GGUF','dots.tts.editor','dots.tts2','dots.vlm1']),
             ('快手','KlingTeam','kling_dub','X-Dub',['X-Dub-GGUF','X-Dubbing','KLING','OmniAvatar']),

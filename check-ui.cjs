@@ -53,7 +53,7 @@ const sjtu=facts.filter(t=>t.org.includes('上海交通大学'));
 assert.ok(sjtu.length>=3);
 for(const q of ['上海交大','上交','上海交通大学','SJTU'])matchesSchool(q,sjtu);
 assert.ok(sjtu.some(t=>t.name==='王瑞'));
-for (const [query,size] of Object.entries({CodeFuse:3, PosterOmni:1, 'VibeVoice-ASR':2, 'Omni-Captioner':4, MobileDreamer:1, D2RO:1, PaddleOCR:1, 'X-Dub':1, Kling:facts.filter(t=>t.vendors.includes('快手')).length, 'Luna-TTS':3, MOVA:4, OpenMOSS:4, 'MOSS-TTS':1, 'MOSS-Audio':1, 'Step-Audio-R1':1, 'dots.tts.edit':2, 'MOSS-Video-Preview':1, UnityVideo:1, UniVideo:1, 'SVG-T2I':2, Vidu:3, 'Vidu S1':3, 'Vidu S2':3, Shengshu:3, PixelUMM:2, ShotStream:1, ChemDFM:2, AISpeech:2, HoliTok:1, TCOD:1, 'Route-DMD':1})){
+for (const [query,size] of Object.entries({CodeFuse:3, PosterOmni:1, 'VibeVoice-ASR':2, 'Omni-Captioner':4, MobileDreamer:1, D2RO:1, PaddleOCR:1, 'X-Dub':1, Kling:facts.filter(t=>t.vendors.includes('快手')).length, 'Luna-TTS':3, MOVA:4, OpenMOSS:4, 'MOSS-TTS':1, 'MOSS-Audio':1, 'Step-Audio-R1':1, 'dots.tts.edit':2, 'MOSS-Video-Preview':1, UnityVideo:1, UniVideo:1, 'SVG-T2I':2, Vidu:7, 'Vidu S1':4, 'Vidu S2':3, Shengshu:5, Motus:2, MotuBrain:1, 'Causal-rCM':2, TurboDiffusion:4, TurboServe:3, PixelUMM:2, ShotStream:1, ChemDFM:2, AISpeech:2, HoliTok:1, TCOD:1, 'Route-DMD':1})){
   get('clear').onclick();search.value=query;search.oninput();assert.equal(tbody.children.length,size,query);
 }
 get('clear').onclick();search.value='PosterOmni';search.oninput();
