@@ -24,7 +24,11 @@ class DiscoveryTests(unittest.TestCase):
         cases = [
             ('快手','KlingTeam','kling_dub','X-Dub',['X-Dub-GGUF','X-Dubbing','KLING','OmniAvatar']),
             ('快手','KlingTeam','kling_dub','UnityVideo',['UnityVideoGGUF','UnityVideo-GGUF','UnityVideoBench']),
-            ('模思智能','OpenMOSS-Team','mova','MOVA-720p',['MOVA-720p-GGUF','MOVA-720preview','MOVA-Bench']),
+            ('模思智能','OpenMOSS-Team','openmoss','MOVA-720p',['MOVA-720p-GGUF','MOVA-720preview','MOVA-Bench']),
+            ('模思智能','OpenMOSS-Team','openmoss','MOSS-TTS-Local-Transformer',
+             ['MOSS-TTSD','MOSS-TTS-GGUF','MOSS-SoundEffect','MOSS-TTS-Nano-100M-ONNX']),
+            ('模思智能','OpenMOSS-Team','openmoss','MOSS-Audio-8B-Thinking',
+             ['MOSS-Audio-8B-ONNX','MOSS-Audio-Tokenizer','MOSS-Audio-8Bench']),
             ('蚂蚁 inclusionAI','inclusionAI','ling_ring','SingVL_S1_27B',
              ['SingVL_benchmark','SingVL_S1_27B-GGUF','SingVL_S1_27Bbench']),
             ('百度','PaddlePaddle','paddleocr_vl','PaddleOCR-VL-1.8',

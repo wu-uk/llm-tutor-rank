@@ -72,3 +72,10 @@
 - [MOVA v1](https://arxiv.org/abs/2602.08794v1)，2026-02-09：[模思智能](https://www.moss.cn/models/mova)与[上海创智学院 OpenMOSS](https://www.sii.edu.cn/2026/0130/c27a672/page.htm)于 2026-01-29 联合发布模型。[陈谐（上交）](https://www.cs.sjtu.edu.cn/jiaoshiml/chenxie.html)、[邱锡鹏（复旦）](https://cs.fudan.edu.cn/qxp/)、[黄增峰（复旦）](https://iipl.fudan.edu.cn/71/13/c45867a684307/page.htm)、[李晨辉（华东师大）](https://faculty.ecnu.edu.cn/_s16/lch2/main.psp)各有 6 位经核实的同期共同署名学生。扣除陈谐已有的 2 对重复，净增 22 对共同署名。
 - [UnityVideo v1](https://arxiv.org/abs/2512.07831v1)，2025-12-08：[快手可灵官方权重](https://huggingface.co/KlingTeam/UnityVideo)，香港科技大学[贾佳亚](https://researchportal.hkust.edu.hk/en/persons/jiaya-jia/)与 2 位经核实的同期学生共同署名。
 - 候选采集支持 OpenMOSS / MOVA、可灵 UnityVideo 和 inclusionAI [SingVL_S1_27B](https://huggingface.co/inclusionAI/SingVL_S1_27B) 的官方模型卡。SingVL 未核实具名计分报告，不进排名。
+
+## MOSS 音频与 Step-Audio-R1 补核（2026-12-06，北京时间）
+
+- [MOSS-TTS v2](https://arxiv.org/abs/2603.18090v2)（首版 2026-03-18）和 [MOSS-Audio v3](https://arxiv.org/abs/2606.01802v3)（首版 2026-06-01，v3 为 06-05）为模思智能与 OpenMOSS 发布的模型报告。复旦大学[邱锡鹏](https://cs.fudan.edu.cn/qxp/)在两篇报告中分别与 6 位、5 位经核实的同期学生共同署名。
+- [MOVA v1](https://arxiv.org/abs/2602.08794v1)补核 3 位同期学生的正式署名。陈谐、邱锡鹏、黄增峰、李晨辉在该报告中各有 9 位经核实的共同署名学生。跨篇重复组合只计一次。
+- [Step-Audio-R1 v2](https://arxiv.org/abs/2511.15848v2)已在收录范围内，本轮补核南洋理工大学 [Eng Siong Chng](https://www.ntu.edu.sg/computing/research-groups/institutes-centres/grail/our-people) 与 1 位同期博士生的共同署名。
+- 采集增加 OpenMOSS 官方 MOSS-TTS、MOSS-Audio 模型卡的筛选规则及测试。全榜仍为 86 位教师，共同署名去重后为 514 对。

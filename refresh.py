@@ -20,7 +20,7 @@ FAMILY_PATTERNS = {
     'meigen': r'(?:(?:meigen[-_.])?(?:multi[-_.]?talk|infinite[-_.]?talk|infinite[-_.]world)|opsd[-_.]v|posteromni[-_.]v?\d+(?:\.\d+)*)',
     'ling_ring': r'(?:(?:ling|ring)(?:[-_. ](?:flash|mini|linear|lite))?[-_. ]v?\d+(?:\.\d+)*|llada[-_. ]?v?\d+(?:\.\d+)*|singvl[-_. ]s\d+[-_. ]\d+b)',
     'kling_dub': r'(?:x[-_. ]dub|unityvideo)',
-    'mova': r'mova[-_. ](?:360|480|720|1080)p',
+    'openmoss': r'(?:mova[-_. ](?:360|480|720|1080)p|moss[-_. ](?:tts|audio[-_. ](?:4|8)b))',
     'paddleocr_vl': r'paddleocr[-_. ]vl[-_. ]\d+(?:\.\d+)*(?![.0-9])',
     'uitron': r'(?:uitron|mobiledreamer|omniactor)',
     'codefuse_cgm': r'codefuse[-_. ]cgm',
@@ -39,7 +39,7 @@ ACCOUNTS = [
     ('快手','Kwaipilot','kat'), ('快手','KlingTeam','kling_dub'), ('美团','meituan-longcat','longcat'),
     ('美团','MeiGen-AI','meigen'), ('美团','UITron-hub','uitron'),
     ('蚂蚁 inclusionAI','inclusionAI','ling_ring'),
-    ('模思智能','OpenMOSS-Team','mova'),
+    ('模思智能','OpenMOSS-Team','openmoss'),
     ('蚂蚁 CodeFuse','codefuse-ai','codefuse_cgm'),
     ('京东','jdopensource','joyai'),
 ]

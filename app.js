@@ -138,7 +138,7 @@
     el('detail').showModal();
   }
   const normalize=s=>s.normalize('NFKC').toLocaleLowerCase().trim();
-  const evidenceAliases={'2612.03383':'D²RO D2RO PaddleOCR','2512.25066':'X-Dub','2512.07831':'UnityVideo','2608.11593':'Luna-TTS 宇生月伴','2602.08794':'MOVA OpenMOSS MOSI'};
+  const evidenceAliases={'2612.03383':'D²RO D2RO PaddleOCR','2512.25066':'X-Dub','2512.07831':'UnityVideo','2608.11593':'Luna-TTS 宇生月伴','2602.08794':'MOVA OpenMOSS MOSI','2603.18090':'MOSS-TTS OpenMOSS','2606.01802':'MOSS-Audio OpenMOSS','2511.15848':'Step-Audio-R1'};
   const schoolAliases=org=>org.includes('上海交通大学')?'上海交大 上交 SJTU':/中国科学院大学|国科大/.test(org)?'国科大 中国科学院大学 UCAS':'';
   function render(){
     const terms=normalize(search.value).split(/\s+/).filter(Boolean);
