@@ -29,6 +29,13 @@
 - [InfiniteTalk v1](https://arxiv.org/abs/2508.14033v1)，2025-08-19：[美团参与的音频驱动视频生成模型](https://github.com/MeiGen-AI/InfiniteTalk)。中国科学院大学[赫然](https://people.ucas.ac.cn/~heran)与香港科技大学[罗文寒](https://ece.hkust.edu.hk/whluo)在此篇各有 3 位核实的学生共同署名者，其中罗文寒的 1 对在 MultiTalk 已计入；本篇合计增加 5 对去重组合。
 - 榜单支持按 MiMo、LongCat、JoyAI、Ling 或 Ring 找到相应厂商的记录。
 
+## 小米后训练与美团 Infinite-World（2026-12-06，北京时间）
+
+- [MOPD v1](https://arxiv.org/abs/2606.30406v1) 在 MiMo-V2-Flash 的后训练中实际使用。中国人民大学董谨豪、北京大学[穗志方](https://cs.pku.edu.cn/info/1078/1672.htm)在此篇各有 3 位核实的同期共同署名学生。
+- [CodeMidas v1](https://arxiv.org/abs/2609.22068v1) 用于后训练 MiMo-V2.5，其任务合成方法也用于 [MiMo-V2.6](https://arxiv.org/html/2610.11959v1#S4.SS2.SSS1)。董谨豪、香港大学[刘琦](https://hub.hku.hk/cris/rp/rp03040)与[孔令鹏](https://hub.hku.hk/cris/rp/rp02775)、北京大学[杨仝](https://cs.pku.edu.cn/info/1091/1752.htm)在此篇各有 4 位核实的同期共同署名学生。另补核 MiMo-V2.6 正式作者中的 1 位同期学生；跨论文重复组合只计一次。
+- [Infinite-World v1](https://arxiv.org/abs/2602.02393v1) 是[美团与高校合作公开的交互式世界模型](https://tech.meituan.com/2026/06/29/ICML-2026.html)。南开大学郭春乐、李重仪、程明明各有 2 位核实的同期共同署名学生。
+- 模型卡采集增加美团官方 [MeiGen-AI](https://huggingface.co/MeiGen-AI/models) 来源，只筛选已确认的模型系列，同厂商镜像去重，不计入排名。
+
 ## 厂商官方来源
 
 [定时采集结果](https://wu-uk.github.io/llm-tutor-rank/update-data.js)与计分数据分开。定时检查只发现线索，不自动改变纳入数或排名。

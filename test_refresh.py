@@ -69,6 +69,32 @@ class DiscoveryTests(unittest.TestCase):
         self.assertEqual([x['title'] for x in out], ['JoyAI-VL-Interaction', 'JoyAI-RA-0.1'])
         self.assertEqual(crawler.select_models(cards[2:3], '京东', 'jdopensource', 'joyai', NOW)[0]['title'], 'JoyAI-Echo')
 
+    def test_meigen_namespace_is_narrow_and_same_vendor_mirrors_collapse(self):
+        def card(name, owner, day=22):
+            return {'id': owner+'/'+name, 'createdAt': f'2026-11-{day:02d}T00:00:00Z'}
+        rows=[
+            card('InfiniteTalk', 'MeiGen-AI'),
+            card('InfiniteTalk-BF16', 'MeiGen-AI', 29),
+            card('Infinite-World', 'MeiGen-AI', 21),
+            card('Infinite-World-GGUF', 'MeiGen-AI', 30),
+            card('PosterReward_v1', 'MeiGen-AI', 28),
+            card('GenEvolve', 'MeiGen-AI', 29),
+            card('InfiniteTalk', 'not-meigen', 30),
+        ]
+        self.assertIn(('美团','MeiGen-AI','meigen'),crawler.ACCOUNTS)
+        self.assertEqual([c['title'] for c in crawler.select_models(rows,'美团','MeiGen-AI','meigen',NOW)],
+                         ['InfiniteTalk','Infinite-World'])
+        card2=card('PosterOmni_v1','MeiGen-AI')
+        self.assertEqual(crawler.select_models([card2],'美团','MeiGen-AI','meigen',NOW)[0]['title'],'PosterOmni_v1')
+        with patch.object(crawler,'load_models',side_effect=lambda account: (
+                [card('InfiniteTalk','meituan-longcat',25),card('LongCat-2.0','meituan-longcat')]
+                if account=='meituan-longcat' else rows if account=='MeiGen-AI' else [])):
+            results,failures=crawler.scan_model_cards(NOW)
+        self.assertEqual(failures,[])
+        self.assertEqual(len(results),3)
+        self.assertTrue(any(c['url']=='https://huggingface.co/MeiGen-AI/InfiniteTalk' for c in results))
+        self.assertFalse(any(c['url']=='https://huggingface.co/meituan-longcat/InfiniteTalk' for c in results))
+
     def test_releases_reject_off_repo_and_nonpublished(self):
         repo = "Tencent-Hunyuan/Hy3"
         def release(tag, name=None, **extra):

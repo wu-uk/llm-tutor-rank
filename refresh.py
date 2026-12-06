@@ -17,6 +17,7 @@ FAMILY_PATTERNS = {
     'pangu': r'(?:openpangu|pangu[-_. ]?(?:ultra|pro|lite|v?\d+(?:\.\d+)*))',
     'kat': r'kat[-_. ](?:coder|dev|v?\d+(?:\.\d+)*)',
     'longcat': r'(?:longcat(?:[-_. ]?v?\d+(?:\.\d+)*)?|meigen[-_. ]multitalk|opsd[-_. ]v|infinitetalk)',
+    'meigen': r'(?:(?:meigen[-_.])?(?:multi[-_.]?talk|infinite[-_.]?talk|infinite[-_.]world)|opsd[-_.]v|posteromni[-_.]v?\d+(?:\.\d+)*)',
     'ling_ring': r'(?:(?:ling|ring)(?:[-_. ](?:flash|mini|linear|lite))?[-_. ]v?\d+(?:\.\d+)*|llada[-_. ]?v?\d+(?:\.\d+)*)',
     'joyai': r'joyai[-_. ](?:image|video|llm|text|omni|math|vl|echo|ra)(?:[-_. ](?:edit|v?\d+(?:\.\d+)*))?',
 }
@@ -31,6 +32,7 @@ ACCOUNTS = [
     ('小米','XiaomiMiMo','mimo'), ('腾讯','tencent','hunyuan'),
     ('百度','baidu','ernie'), ('华为','openpangu','pangu'),
     ('快手','Kwaipilot','kat'), ('美团','meituan-longcat','longcat'),
+    ('美团','MeiGen-AI','meigen'),
     ('蚂蚁 inclusionAI','inclusionAI','ling_ring'),
     ('京东','jdopensource','joyai'),
 ]
@@ -148,7 +150,28 @@ def scan_sources(sources, loader, selector, now, namespace):
     return [m for rows,_ in results for m in rows],[error for _,error in results if error]
 
 def scan_model_cards(now):
-    return scan_sources(ACCOUNTS,load_models,select_models,now,'Hugging Face model card')
+    cards,failures=scan_sources(ACCOUNTS,load_models,select_models,now,'Hugging Face model card')
+    # Multiple approved namespaces may mirror the same vendor's model. Keep
+    # variants with distinct sizes/versions, and prefer the plain card.
+    unique={}
+    owners={(vendor,account.casefold()):i for i,(vendor,account,_) in enumerate(ACCOUNTS)}
+    def priority(card):
+        title=card['title']
+        account=card['url'].removeprefix('https://huggingface.co/').split('/',1)[0].casefold()
+        family=ACCOUNTS[owners[(card['vendor'],account)]][2]
+        # Prefer the family-specific original account over the broad vendor feed.
+        return (not PRECISION_SUFFIX.search(title),not CARD_SUFFIX.search(title),
+                family=='meigen',card['date'],-owners[(card['vendor'],account)])
+    for card in cards:
+        vendor,title=card['vendor'],card['title']
+        group=model_group(title)
+        if vendor=='美团':
+            base=group.removeprefix('meigen-')
+            group=re.sub(r'^(infinite|multi)-talk(?=$|-)',r'\1talk',base)
+        key=vendor,group
+        if key not in unique or priority(card)>priority(unique[key]):
+            unique[key]=card
+    return list(unique.values()),failures
 
 def scan_model_releases(now):
     return scan_sources(GITHUB_REPOS,load_releases,select_releases,now,'GitHub model release')
@@ -201,7 +224,7 @@ def main():
     releases,release_failures=([],[]) if args.fixture else scan_model_releases(now)
     update=dict(checkedAt=now.isoformat(),items=select(feeds,known),paperSourceFailures=paper_failures,
                 modelCards=cards,modelSources=len(ACCOUNTS) if not args.fixture else 0,
-                modelSourceFailures=[vendor for vendor,account,_ in ACCOUNTS if account in failures],
+                modelSourceFailures=list(dict.fromkeys(vendor for vendor,account,_ in ACCOUNTS if account in failures)),
                 modelReleases=releases,modelReleaseSources=len(GITHUB_REPOS) if not args.fixture else 0,
                 modelReleaseSourceFailures=release_failures)
     tmp=args.output.with_suffix('.tmp')
