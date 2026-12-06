@@ -23,6 +23,17 @@ const head=tbody.children[0].children[1].children[0];const t=head.children[0];as
 assert.equal(get('detail').open,true);assert.equal(get('detail-title').textContent,'唐杰');assert.ok(get('detail-list').children.length>0);
 get('clear').onclick();all();
 assert.ok(tbody.children.every(tr=>tr.children.length===5));
+for(const [query,provider] of Object.entries({mimo:'小米',longcat:'美团',joyai:'京东',ling:'蚂蚁 inclusionAI',ring:'蚂蚁 inclusionAI'})){
+  get('clear').onclick();
+  vendor.value=provider;vendor.onchange();
+  const readRows=()=>tbody.children.map(tr=>tr.children[1].children[0].children[0].textContent);
+  const byProvider=readRows();
+  assert.ok(byProvider.length>0,provider);
+  get('clear').onclick();
+  search.value=query;search.oninput();
+  assert.deepEqual(readRows(),byProvider,query);
+}
+get('clear').onclick();
 const tencent=facts.filter(t=>t.vendors.includes('腾讯')).length;
 search.value='混元';search.oninput();assert.equal(tbody.children.length,tencent);
 get('clear').onclick();

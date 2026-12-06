@@ -37,7 +37,11 @@
     '阶跃星辰':['Step','Step',lobe+'stepfun-color.svg'],
     '微软研究院':['Phi','Phi',null],
     'AI2':['OLMo','OLMo',null],
-    '腾讯':['混元','混元',lobe+'hunyuan-color.svg']
+    '腾讯':['混元','混元',lobe+'hunyuan-color.svg'],
+    '小米':['MiMo','MiMo',null],
+    '美团':['LongCat','LongCat',null],
+    '京东':['JoyAI','JoyAI',null],
+    '蚂蚁 inclusionAI':['Ling/Ring','Ling/Ring',null]
   };
   function mark(item,kind,description){
     const [name,abbr,url,imageLabel]=item;

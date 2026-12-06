@@ -23,6 +23,12 @@
 - [MultiTalk v1](https://arxiv.org/abs/2505.22647v1)，2025-05-28 UTC：美团参与的开源音视频模型，中山大学[陈冠英](https://scst.sysu.edu.cn/teacher/ChenGuanying)和香港科技大学[罗文寒](https://ece.hkust.edu.hk/whluo)各计 1 位经核实的同期共同署名学生。
 - [OPSD-V v1](https://arxiv.org/abs/2607.08766v1)，2026-07-09 UTC：美团参与的视频基础模型后训练论文，香港科技大学[陈启峰](https://ece.hkust.edu.hk/cqf)与 2 位经核实的同期学生共同署名；不把方法论文表述为新基模发布。
 
+## 小米 MiMo 与美团补查（2026-12-06，北京时间）
+
+- [MiMo-V2.6 技术报告 v1](https://arxiv.org/abs/2610.11959v1)，2026-10-08：中国人民大学[董谨豪](https://deke.ruc.edu.cn/kytd/zzry/ab852a64cdbe42468db8234b238a03ca.htm)与 5 位经核实的同期学生共同署名。Pro 与 Flash 于 [2026-09-22 发布](https://mimo.mi.com/docs/en-US/news/latest/v2-6)，共用一篇技术报告，按一篇计。
+- [InfiniteTalk v1](https://arxiv.org/abs/2508.14033v1)，2025-08-19：[美团参与的音频驱动视频生成模型](https://github.com/MeiGen-AI/InfiniteTalk)。中国科学院大学[赫然](https://people.ucas.ac.cn/~heran)与香港科技大学[罗文寒](https://ece.hkust.edu.hk/whluo)在此篇各有 3 位核实的学生共同署名者，其中罗文寒的 1 对在 MultiTalk 已计入；本篇合计增加 5 对去重组合。
+- 榜单支持按 MiMo、LongCat、JoyAI、Ling 或 Ring 找到相应厂商的记录。
+
 ## 厂商官方来源
 
 [定时采集结果](https://wu-uk.github.io/llm-tutor-rank/update-data.js)与计分数据分开。定时检查只发现线索，不自动改变纳入数或排名。

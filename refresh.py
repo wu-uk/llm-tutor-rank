@@ -16,7 +16,7 @@ FAMILY_PATTERNS = {
     'ernie': r'ernie[-_. ]?v?\d+(?:\.\d+)*',
     'pangu': r'(?:openpangu|pangu[-_. ]?(?:ultra|pro|lite|v?\d+(?:\.\d+)*))',
     'kat': r'kat[-_. ](?:coder|dev|v?\d+(?:\.\d+)*)',
-    'longcat': r'(?:longcat(?:[-_. ]?v?\d+(?:\.\d+)*)?|meigen[-_. ]multitalk|opsd[-_. ]v)',
+    'longcat': r'(?:longcat(?:[-_. ]?v?\d+(?:\.\d+)*)?|meigen[-_. ]multitalk|opsd[-_. ]v|infinitetalk)',
     'ling_ring': r'(?:(?:ling|ring)(?:[-_. ](?:flash|mini|linear|lite))?[-_. ]v?\d+(?:\.\d+)*|llada[-_. ]?v?\d+(?:\.\d+)*)',
     'joyai': r'joyai[-_. ](?:image|video|llm|text|omni|math|vl|echo|ra)(?:[-_. ](?:edit|v?\d+(?:\.\d+)*))?',
 }

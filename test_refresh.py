@@ -11,9 +11,9 @@ class DiscoveryTests(unittest.TestCase):
     def test_paper_terms_and_known_exclusion(self):
         positives = ["MiMo-V2-Flash", "Hy3 Preview", "Hunyuan-A13B", "KAT-V1", "KAT-Coder-V2.5", "Hy4-flash",
                      "LongCat-Flash", "ERNIE 4.5", "openPangu", "Ling-2.6",
-                     "Ring-V2", "Pangu Ultra", "LLaDA2.1 model", "WeMM-Video", "Hy-Nomas", "MeiGen-MultiTalk", "OPSD-V"]
+                     "Ring-V2", "Pangu Ultra", "LLaDA2.1 model", "WeMM-Video", "Hy-Nomas", "MeiGen-MultiTalk", "OPSD-V", "InfiniteTalk: Audio-driven Video Generation"]
         negatives = ["KRAS Ring binding", "yearling variation", "Pangu Festival",
-                     "KAT enzyme", "mimosa", "SHY3", "Hy3alpha", "Hyperscanning"]
+                     "KAT enzyme", "mimosa", "SHY3", "Hy3alpha", "Hyperscanning", "Infinite talking in dialogue"]
         names = positives + negatives + ["A Duplicate MiMo"] + ["MiMo already scored"]
         rows = [{"paper": {"id": f"2612.{i:05d}", "title": title}} for i, title in enumerate(names)]
         out = crawler.select([rows, rows], {f"2612.{len(names)-1:05d}"})
