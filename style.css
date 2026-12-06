@@ -100,3 +100,11 @@ body{font-size:17px}
 .intro h1 .ai-mark{display:inline-block;vertical-align:.08em;margin-inline:.13em .16em;padding:.07em .15em .08em .11em;color:var(--lime);background:var(--black);border:1px solid var(--black);box-shadow:3px 3px 0 #a3a086;font:950 .92em/.91 var(--mono);letter-spacing:-.08em;transform:rotate(-5deg)}
 @media(max-width:750px){.intro h1 .ai-mark{box-shadow:2px 2px 0 #a3a086}}
 
+
+/* Show the circular emblem only, not the wordmark below it. */
+.brand-mark-small.ucas-mark{min-width:46px;height:46px;background:#fff}
+.brand-mark-small.ucas-mark img{position:absolute;top:2px;left:50%;width:78px;height:auto;max-width:none;transform:translateX(-50%);clip-path:ellipse(26.5% 29.5% at 49.7% 30.2%)}
+@media(max-width:750px){
+  .brand-mark-small.ucas-mark{min-width:40px;height:40px}
+  .brand-mark-small.ucas-mark img{width:66px}
+}

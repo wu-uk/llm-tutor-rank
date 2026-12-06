@@ -21,7 +21,7 @@
     ['新加坡国立大学','NUS','https://www.nus.edu.sg/images/default-source/base/logo.png'],
     ['西北大学（美国）','NU','https://www.northwestern.edu/brand/images/academic-n1.png'],
     ['南开大学','南开','https://www.nankai.edu.cn/_upload/article/images/77/1f/a7852bfa49c3bdea0f4564630e66/c658ec37-5315-4c7c-b5d5-aee3e3e570d3.jpg'],
-    ['国科大','国科大','https://www.ucas.ac.cn/images/logo_01.png']
+    ['中国科学院大学','国科大','https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Seal_of_the_Chinese_Academy_of_Sciences.png/330px-Seal_of_the_Chinese_Academy_of_Sciences.png','沿用中国科学院院徽']
   ];
   // One representative model family for each provider present in the ranking.
   const lobe='https://unpkg.com/@lobehub/icons-static-svg@1.94.0/icons/';
@@ -38,7 +38,7 @@
     '微软研究院':['Phi','Phi',null],
     'AI2':['OLMo','OLMo',null],
     '腾讯':['混元','混元',lobe+'hunyuan-color.svg'],
-    '小米':['MiMo','MiMo',null],
+    '小米':['MiMo','MiMo','https://i02.appmifile.com/i18n/scm/favicon.png','小米标志'],
     '美团':['LongCat','LongCat',null],
     '京东':['JoyAI','JoyAI',null],
     '蚂蚁 inclusionAI':['Ling/Ring','Ling/Ring',null]
@@ -64,8 +64,8 @@
   }
   function brands(t){
     const row=make('span',undefined,'person-marks');
-    const affiliation=schools.filter(([n])=>t.org.includes(n));
-    for(const item of affiliation)row.append(mark(item,'school-mark','学校：'+item[0]));
+    const affiliation=schools.filter(([n])=>t.org.includes(n)||(n==='中国科学院大学'&&t.org.includes('国科大')));
+    for(const item of affiliation)row.append(mark(item,'school-mark'+(item[0]==='中国科学院大学'?' ucas-mark':''),'学校：'+item[0]));
     for(const vendor of t.vendors){
       const model=modelByVendor[vendor];
       if(model)row.append(mark(model,'model-mark','厂商代表模型：'+model[0]+'（'+vendor+'）'));
@@ -119,9 +119,10 @@
     el('detail').showModal();
   }
   const normalize=s=>s.normalize('NFKC').toLocaleLowerCase().trim();
+  const schoolAliases=org=>org.includes('上海交通大学')?'上海交大 上交 SJTU':/中国科学院大学|国科大/.test(org)?'国科大 中国科学院大学 UCAS':'';
   function render(){
     const terms=normalize(search.value).split(/\s+/).filter(Boolean);
-    const ts=d.teachers.filter(t=>(!vendor.value||t.vendors.includes(vendor.value))&&terms.every(q=>normalize([t.name,t.org,...t.vendors.flatMap(v=>[v,modelByVendor[v]?.[0]||''])].join(' ')).includes(q)));
+    const ts=d.teachers.filter(t=>(!vendor.value||t.vendors.includes(vendor.value))&&terms.every(q=>normalize([t.name,t.org,schoolAliases(t.org),...t.vendors.flatMap(v=>[v,modelByVendor[v]?.[0]||''])].join(' ')).includes(q)));
     ts.sort((a,b)=>a.rank-b.rank);
     el('result').textContent='显示 '+ts.length+' / '+d.teachers.length+' 位教师'+(vendor.value?' · 人数和名次按全部论文统计':'');
     const rows=ts.map(t=>{

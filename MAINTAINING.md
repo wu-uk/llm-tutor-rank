@@ -28,3 +28,15 @@ python3 check.py
 
 候选接口失败时，刷新运行应失败并保留当前线上版本。
 
+
+## 按高校找遗漏论文
+
+[CSRankings](https://csrankings.org/) 仅作浏览入口，不作为排名或公开数据源：
+
+1. 选院校和研究方向，打开教师的 DBLP 个人页。用学校官网确认教职，按 DBLP 人物 ID 排除同名。
+2. 从该教师的论文列表找厂商或模型相关论文。未被 DBLP 收录的近期论文，可从学校实验室、官方模型仓库或 arXiv 继续查。
+3. 对照原始论文的具体版本与正式作者、厂商和发表日期。同期学生身份另用公开资料核对；按 arXiv ID / DOI 去掉同篇的多个版本，同一教师与同一学生跨篇只计一次。只有通过核验的聚合结果才能发布。
+
+例如，上海交通大学[陈谐的 DBLP 页面](https://dblp.org/pid/86/11429-1.html)可找到 [AuK](https://arxiv.org/abs/2609.08936v1)。每两小时的维护会轮查该渠道，不复制或分发 CSRankings 的名录或排名。
+
+品牌图标仅用来辨认机构。MiMo 使用[小米官网图标](https://i02.appmifile.com/i18n/scm/favicon.png)；按[国科大章程第二条](https://hudong.moe.gov.cn/srcsite/A02/zfs_gdxxzc/201605/t20160518_245198.html)，国科大采用中国科学院院徽，榜单仅显示[徽章的圆形部分](https://commons.wikimedia.org/wiki/File:Seal_of_the_Chinese_Academy_of_Sciences.png)。

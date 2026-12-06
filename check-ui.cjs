@@ -34,6 +34,19 @@ for(const [query,provider] of Object.entries({mimo:'小米',longcat:'美团',joy
   assert.deepEqual(readRows(),byProvider,query);
 }
 get('clear').onclick();
+const matchesSchool=(query, institutions)=>{
+  get('clear').onclick(); search.value=query;search.oninput();
+  assert.equal(tbody.children.length,institutions.length);
+};
+const sjtu=facts.filter(t=>t.org.includes('上海交通大学'));
+assert.ok(sjtu.length>=3);
+for(const q of ['上海交大','上交','上海交通大学','SJTU'])matchesSchool(q,sjtu);
+const ucas=facts.filter(t=>/中国科学院大学|国科大/.test(t.org));
+matchesSchool('UCAS',ucas);
+assert.ok(tbody.children.every(tr=>tr.children[1].children[0].children[1].children.some(m=>m.title.startsWith('学校：中国科学院大学')&&m.children.some(x=>x.src?.includes('Seal_of_the_Chinese_Academy_of_Sciences.png')))));
+get('clear').onclick();search.value='MiMo';search.oninput();
+assert.ok(tbody.children.every(tr=>tr.children[1].children[0].children[1].children.some(m=>m.title.startsWith('厂商代表模型：MiMo')&&m.children.some(x=>x.src?.startsWith('https://i02.appmifile.com/')))));
+get('clear').onclick();
 const tencent=facts.filter(t=>t.vendors.includes('腾讯')).length;
 search.value='混元';search.oninput();assert.equal(tbody.children.length,tencent);
 get('clear').onclick();

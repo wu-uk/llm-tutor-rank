@@ -36,6 +36,10 @@
 - [Infinite-World v1](https://arxiv.org/abs/2602.02393v1) 是[美团与高校合作公开的交互式世界模型](https://tech.meituan.com/2026/06/29/ICML-2026.html)。南开大学郭春乐、李重仪、程明明各有 2 位核实的同期共同署名学生。
 - 模型卡采集增加美团官方 [MeiGen-AI](https://huggingface.co/MeiGen-AI/models) 来源，只筛选已确认的模型系列，同厂商镜像去重，不计入排名。
 
+## 上海交通大学补查（2026-12-06，北京时间）
+
+- [腾讯 AuK 技术报告 v1](https://arxiv.org/abs/2609.08936v1)，2026-09-08：[俞凯](https://www.cs.sjtu.edu.cn/jiaoshiml/yukai.html)和[陈谐](https://www.cs.sjtu.edu.cn/jiaoshiml/chenxie.html)在同篇分别有 5 位同期在读学生共同署名，相关模型由[腾讯混元公开](https://github.com/Tencent-Hunyuan/AuK)。榜单可搜索「上海交大」或「SJTU」。
+
 ## 厂商官方来源
 
 [定时采集结果](https://wu-uk.github.io/llm-tutor-rank/update-data.js)与计分数据分开。定时检查只发现线索，不自动改变纳入数或排名。
