@@ -19,7 +19,8 @@
     ['苏州大学','苏大','https://cdn.urongda.com/images/normal/medium/soochow-university-logo-1024px.png'],
     ['北京大学','北大','https://upload.wikimedia.org/wikipedia/commons/f/f4/Peking_University_seal.svg'],
     ['新加坡国立大学','NUS','https://www.nus.edu.sg/images/default-source/base/logo.png'],
-    ['西北大学（美国）','NU','https://www.northwestern.edu/brand/images/academic-n1.png'],
+    ['西北大学（美国）','NU',null],
+    ['上海交通大学','上交','https://vi.sjtu.edu.cn/uploads/files/caf2f5045c47308250fab3812dfe2003-6896b91594f238b24e67696224948251.png'],
     ['南开大学','南开','https://www.nankai.edu.cn/_upload/article/images/77/1f/a7852bfa49c3bdea0f4564630e66/c658ec37-5315-4c7c-b5d5-aee3e3e570d3.jpg'],
     ['中国科学院大学','国科大','https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Seal_of_the_Chinese_Academy_of_Sciences.png/330px-Seal_of_the_Chinese_Academy_of_Sciences.png','沿用中国科学院院徽']
   ];
@@ -51,13 +52,13 @@
     const short=make('span',abbr,'mark-fallback');short.setAttribute('aria-hidden','true');
     span.append(short);
     if(url){
-      const icon=make('img');icon.alt='';icon.width=36;icon.height=36;icon.referrerPolicy='no-referrer';icon.decoding='async';
+      const icon=make('img');icon.alt='';icon.width=36;icon.height=36;icon.referrerPolicy='no-referrer';icon.decoding='async';icon.hidden=true;
       icon.onload=()=>{
         if(icon.naturalWidth<12||icon.naturalHeight<12){icon.hidden=true;return;}
         if(icon.naturalWidth>icon.naturalHeight*1.7)span.className+=' mark-wide';
-        short.hidden=true;
+        icon.hidden=false;short.hidden=true;
       };
-      icon.onerror=()=>{icon.hidden=true;};
+      icon.onerror=()=>{icon.hidden=true;short.hidden=false;};
       icon.src=url;span.append(icon);
     }
     return span;
@@ -65,7 +66,15 @@
   function brands(t){
     const row=make('span',undefined,'person-marks');
     const affiliation=schools.filter(([n])=>t.org.includes(n)||(n==='中国科学院大学'&&t.org.includes('国科大')));
-    for(const item of affiliation)row.append(mark(item,'school-mark'+(item[0]==='中国科学院大学'?' ucas-mark':''),'学校：'+item[0]));
+    const schoolVariants={
+      '中国科学院大学':' ucas-mark',
+      '浙江大学':' zju-mark',
+      '香港大学':' hku-mark',
+      '香港科技大学':' hkust-mark',
+      '香港中文大学':' cuhk-mark',
+      '新加坡国立大学':' nus-mark'
+    };
+    for(const item of affiliation)row.append(mark(item,'school-mark'+(schoolVariants[item[0]]||''),'学校：'+item[0]));
     for(const vendor of t.vendors){
       const model=modelByVendor[vendor];
       if(model)row.append(mark(model,'model-mark','厂商代表模型：'+model[0]+'（'+vendor+'）'));

@@ -108,3 +108,25 @@ body{font-size:17px}
   .brand-mark-small.ucas-mark{min-width:40px;height:40px}
   .brand-mark-small.ucas-mark img{width:66px}
 }
+
+/* Keep genuine emblems readable at ranking-row scale. The wide assets below
+   contain an official emblem followed by a wordmark; show the emblem only. */
+.brand-mark-small.school-mark{background:#fff}
+.brand-mark-small.school-mark img{background:#fff}
+.brand-mark-small.zju-mark{overflow:hidden}
+.brand-mark-small.zju-mark img{transform:scale(1.25)}
+.brand-mark-small.hku-mark,.brand-mark-small.hkust-mark,
+.brand-mark-small.cuhk-mark,.brand-mark-small.nus-mark{overflow:hidden}
+.brand-mark-small.hku-mark img,.brand-mark-small.hkust-mark img,
+.brand-mark-small.cuhk-mark img,.brand-mark-small.nus-mark img{
+  position:absolute;max-width:none;width:auto;height:32px;left:6px;top:3px;padding:0;object-fit:contain
+}
+.brand-mark-small.hku-mark img{left:4px;clip-path:inset(0 82% 0 0)}
+.brand-mark-small.hkust-mark img{left:7px;clip-path:inset(0 78% 0 0)}
+.brand-mark-small.cuhk-mark img{left:2px;clip-path:inset(0 62% 0 0)}
+.brand-mark-small.nus-mark img{left:6px;clip-path:inset(0 66% 0 0)}
+@media(max-width:750px){
+  .brand-mark-small.hku-mark img,.brand-mark-small.hkust-mark img,
+  .brand-mark-small.cuhk-mark img,.brand-mark-small.nus-mark img{height:27px;top:2px}
+  .brand-mark-small.hkust-mark img,.brand-mark-small.nus-mark img{left:5px}
+}

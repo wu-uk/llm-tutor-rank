@@ -40,3 +40,5 @@ python3 check.py
 例如，上海交通大学[陈谐的 DBLP 页面](https://dblp.org/pid/86/11429-1.html)可找到 [AuK](https://arxiv.org/abs/2609.08936v1)。每两小时的维护会轮查该渠道，不复制或分发 CSRankings 的名录或排名。
 
 品牌图标仅用来辨认机构。MiMo 使用[小米官网图标](https://i02.appmifile.com/i18n/scm/favicon.png)；按[国科大章程第二条](https://hudong.moe.gov.cn/srcsite/A02/zfs_gdxxzc/201605/t20160518_245198.html)，国科大采用中国科学院院徽，榜单仅显示[徽章的圆形部分](https://commons.wikimedia.org/wiki/File:Seal_of_the_Chinese_Academy_of_Sciences.png)。
+
+校徽新增或换源时，先核对学校官网的图形和版本，再检查实际大小下的效果。浅色底只用原色或深色版本；横版图优先显示校徽，不把缩得过小的文字锁定版当图标。图片不可用或无法确认时显示学校简称，不用反白版凑数。

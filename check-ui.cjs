@@ -38,6 +38,17 @@ const matchesSchool=(query, institutions)=>{
   get('clear').onclick(); search.value=query;search.oninput();
   assert.equal(tbody.children.length,institutions.length);
 };
+const rowMarks=()=>tbody.children[0].children[1].children[0].children[1].children;
+get('clear').onclick();search.value='西北大学';search.oninput();
+const nu=rowMarks().find(m=>m.title==='学校：西北大学（美国）');
+assert.equal(nu.children.length,1);assert.equal(nu.children[0].textContent,'NU');
+get('clear').onclick();search.value='香港大学';search.oninput();
+const hd=rowMarks().find(m=>m.title==='学校：香港大学');
+assert.match(hd.className,/hku-mark/);
+const [fb,ic]=hd.children;
+assert.equal(ic.hidden,true);ic.naturalWidth=208;ic.naturalHeight=40;ic.onload();
+assert.equal(ic.hidden,false);assert.equal(fb.hidden,true);
+ic.onerror();assert.equal(ic.hidden,true);assert.equal(fb.hidden,false);
 const sjtu=facts.filter(t=>t.org.includes('上海交通大学'));
 assert.ok(sjtu.length>=3);
 for(const q of ['上海交大','上交','上海交通大学','SJTU'])matchesSchool(q,sjtu);
