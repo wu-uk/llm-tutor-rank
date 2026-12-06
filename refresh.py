@@ -20,7 +20,7 @@ FAMILY_PATTERNS = {
     'longcat': r'(?:longcat(?:[-_. ]?v?\d+(?:\.\d+)*)?|meigen[-_. ]multitalk|opsd[-_. ]v|infinitetalk)',
     'meigen': r'(?:(?:meigen[-_.])?(?:multi[-_.]?talk|infinite[-_.]?talk|infinite[-_.]world)|opsd[-_.]v|posteromni[-_.]v?\d+(?:\.\d+)*)',
     'ling_ring': r'(?:(?:ling|ring)(?:[-_. ](?:flash|mini|linear|lite))?[-_. ]v?\d+(?:\.\d+)*|llada[-_. ]?v?\d+(?:\.\d+)*|singvl[-_. ]s\d+[-_. ]\d+b)',
-    'kling_dub': r'(?:x[-_. ]dub|unityvideo|shotstream)',
+    'kling_dub': r'(?:x[-_. ]dub|unityvideo|univideo|shotstream|svg[-_. ]t2i)',
     'openmoss': r'(?:mova[-_. ](?:360|480|720|1080)p|moss[-_. ](?:tts|audio[-_. ](?:4|8)b))',
     'paddleocr_vl': r'paddleocr[-_. ]vl[-_. ]\d+(?:\.\d+)*(?![.0-9])',
     'uitron': r'(?:uitron|mobiledreamer|omniactor)',

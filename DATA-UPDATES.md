@@ -90,3 +90,10 @@
 - [ChemDFM v6](https://arxiv.org/abs/2401.14818v6)，首版 2024-01-26，v6 2025-07-02。[上海交通大学、苏州国家实验室和思必驰联合发表的化学大模型](https://news.sjtu.edu.cn/zhxw/20260203/219660.html)，首次纳入思必驰计分记录。上海交大[陈露](https://www.cs.sjtu.edu.cn/jiaoshiml/chenlu.html)和[俞凯](https://www.cs.sjtu.edu.cn/jiaoshiml/yukai.html)各有 2 位经核实的同期学生共同署名。
 - [ShotStream v1](https://arxiv.org/abs/2603.25746v1)，2026-03-26：[快手可灵团队发布权重](https://huggingface.co/KlingTeam/ShotStream)的多镜头视频生成模型，香港中文大学[薛天帆](https://www.ie.cuhk.edu.hk/faculty/xue-tianfan/)有 3 位经核实的同期学生共同署名。模型卡采集在快手官方账号中加入 ShotStream，不改变计分规则。
 - [HoliTok v1](https://arxiv.org/abs/2605.29948v1)，2026-05-28：[小红书 dots.tts 采用并调整其 AudioVAE 架构和训练方法](https://arxiv.org/html/2606.07080v2#S2.SS2)。俞凯的该篇计分组合已在 dots.tts.edit 中出现，本次补充证据不重复加分，也不把方法论文当成另一个 dots.tts 模型发布。
+
+## 生数 Vidu、快手可灵及 NVIDIA 补查（2026-12-07，北京时间）
+
+- 生数科技 [Vidu S1 v2](https://arxiv.org/abs/2607.03118v2) 与 [Vidu S2 v1](https://arxiv.org/abs/2609.11638v1)，分别对应[生数的 S1 发布](https://www.genspi.com/en/news/vidu-s1-realtime-interactive-model/)和 [S2 官方模型](https://www.genspi.com/en/vidu-s2/)。上交[邓志杰](https://www.cs.sjtu.edu.cn/jiaoshiml/dengzhijie.html)，清华[陈键飞](https://www.cs.tsinghua.edu.cn/info/1122/5622.htm)及[朱军](https://ml.cs.tsinghua.edu.cn/~jun/)各有 6 对去重共同署名。S2 的 Avatar 和 Editing 共用一篇技术报告，不重复计分。
+- [快手 SVG-T2I v1](https://arxiv.org/abs/2512.11749v1) 是[可灵团队公开权重](https://huggingface.co/KlingTeam/SVG-T2I)的文生图模型。清华[鲁继文](https://ivg.au.tsinghua.edu.cn/jiwen_lu/experiences.html)和[周杰](https://www.au.tsinghua.edu.cn/info/1078/3126.htm)各有 2 位同期学生共同署名。
+- [快手 UniVideo v4](https://arxiv.org/abs/2510.08377v4)（[官方仓库](https://github.com/KlingAIResearch/UniVideo)）和 [NVIDIA PixelUMM v1](https://arxiv.org/abs/2609.38597v1)（[官方权重](https://huggingface.co/nvidia/PixelUMM)）是不同的统一视觉理解、生成与编辑工作。滑铁卢大学 Wenhu Chen 两篇合计 2 对；多伦多大学 [Sanja Fidler](https://www.cs.toronto.edu/~fidler/index.html)在 PixelUMM 有 2 对。UniVideo 也不等于已收录的 UnityVideo。
+- 可灵官方模型卡采集加入 UniVideo 与 SVG-T2I 的精确型号，不将镜像或量化版视为另一次发布。

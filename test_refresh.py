@@ -27,6 +27,8 @@ class DiscoveryTests(unittest.TestCase):
             ('快手','KlingTeam','kling_dub','X-Dub',['X-Dub-GGUF','X-Dubbing','KLING','OmniAvatar']),
             ('快手','KlingTeam','kling_dub','UnityVideo',['UnityVideoGGUF','UnityVideo-GGUF','UnityVideoBench']),
             ('快手','KlingTeam','kling_dub','ShotStream',['ShotStream-GGUF','ShotStreamBench','TimePLE','PixelMoE']),
+            ('快手','KlingTeam','kling_dub','UniVideo',['UniVideoBench','UniVideo-GGUF']),
+            ('快手','KlingTeam','kling_dub','SVG-T2I',['SVG-T2I-GGUF','SVG-T2Ibench','Unlimited-SVG']),
             ('模思智能','OpenMOSS-Team','openmoss','MOVA-720p',['MOVA-720p-GGUF','MOVA-720preview','MOVA-Bench']),
             ('模思智能','OpenMOSS-Team','openmoss','MOSS-TTS-Local-Transformer',
              ['MOSS-TTSD','MOSS-TTS-GGUF','MOSS-SoundEffect','MOSS-TTS-Nano-100M-ONNX']),
