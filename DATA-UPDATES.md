@@ -55,6 +55,13 @@
 - [MobileDreamer v1](https://arxiv.org/abs/2601.04035v1)，2026-01-07：美团与国科大合作、[发布模型权重](https://github.com/UITron-hub/MobileDreamer)的界面状态预测模型。国科大毛文吉有 1 位经核实的同期共同署名学生。
 - 新增 [美团 UITron-hub](https://huggingface.co/UITron-hub/models)、[百度 PaddlePaddle](https://huggingface.co/PaddlePaddle/models) 官方模型卡线索。PaddleOCR-VL-1.8 未增加分数。
 
+## 百度文档视觉、快手视频和后训练方法（2026-12-06，北京时间）
+
+- [D²RO v1](https://arxiv.org/abs/2612.03383v1)，2026-12-02：复旦大学陈智能与 4 位同期在读学生共同署名。论文的阅读顺序方法用于百度 [PaddleOCR-VL-1.8 的 PP-DocLayoutV4](https://arxiv.org/html/2612.04209v1#S2.SS2.SSS3)；按 D²RO 署名计，不把致谢列为 PaddleOCR-VL 报告作者。
+- [X-Dub v1](https://arxiv.org/abs/2512.25066v1)，2025-12-31 UTC：[快手可灵团队公开的生成式视频配音模型](https://huggingface.co/KlingTeam/X-Dub)。清华大学深圳国际研究生院吴志勇与 2 位同期在读学生共同署名，官方模型卡纳入候选采集。
+- [TCOD v1](https://arxiv.org/abs/2604.24005v1)，2026-04-27：阿里通义与港中大学者的研究，港中大郑尚荣与 2 位同期在读学生共同署名。分阶段扩展生成长度的方法用于 [MiniMax M4 后训练](https://www.minimax.io/blog/forge-v2)；按 TCOD 原文署名计，不列为 M4 报告共同署名。
+- [Route-DMD v1](https://arxiv.org/abs/2611.08011v1)，2026-11-05：腾讯 [AuK-Flash](https://auk-project.github.io/) 使用的语音模型后训练方法。上海交大陈谐与 4 位同期在读学生共同署名，其中 3 对已在 AuK 计入。
+
 ## 厂商官方来源
 
 [定时采集结果](https://wu-uk.github.io/llm-tutor-rank/update-data.js)与计分数据分开。定时检查只发现线索，不自动改变纳入数或排名。

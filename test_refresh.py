@@ -22,6 +22,7 @@ class DiscoveryTests(unittest.TestCase):
 
     def test_model_team_source_boundaries(self):
         cases = [
+            ('快手','KlingTeam','kling_dub','X-Dub',['X-Dub-GGUF','X-Dubbing','KLING','OmniAvatar']),
             ('百度','PaddlePaddle','paddleocr_vl','PaddleOCR-VL-1.8',
              ['PaddleOCR-VL-1.8-GGUF','PaddleOCR-VL-1.8b','PP-OCRv6','PaddleOCR-VL']),
             ('美团','UITron-hub','uitron','MobileDreamer',

@@ -19,6 +19,7 @@ FAMILY_PATTERNS = {
     'longcat': r'(?:longcat(?:[-_. ]?v?\d+(?:\.\d+)*)?|meigen[-_. ]multitalk|opsd[-_. ]v|infinitetalk)',
     'meigen': r'(?:(?:meigen[-_.])?(?:multi[-_.]?talk|infinite[-_.]?talk|infinite[-_.]world)|opsd[-_.]v|posteromni[-_.]v?\d+(?:\.\d+)*)',
     'ling_ring': r'(?:(?:ling|ring)(?:[-_. ](?:flash|mini|linear|lite))?[-_. ]v?\d+(?:\.\d+)*|llada[-_. ]?v?\d+(?:\.\d+)*)',
+    'kling_dub': r'x[-_. ]dub',
     'paddleocr_vl': r'paddleocr[-_. ]vl[-_. ]\d+(?:\.\d+)*(?![.0-9])',
     'uitron': r'(?:uitron|mobiledreamer|omniactor)',
     'codefuse_cgm': r'codefuse[-_. ]cgm',
@@ -34,7 +35,7 @@ ID=re.compile(r'\d{4}\.\d{4,5}')
 ACCOUNTS = [
     ('小米','XiaomiMiMo','mimo'), ('腾讯','tencent','hunyuan'),
     ('百度','baidu','ernie'), ('百度','PaddlePaddle','paddleocr_vl'), ('华为','openpangu','pangu'),
-    ('快手','Kwaipilot','kat'), ('美团','meituan-longcat','longcat'),
+    ('快手','Kwaipilot','kat'), ('快手','KlingTeam','kling_dub'), ('美团','meituan-longcat','longcat'),
     ('美团','MeiGen-AI','meigen'), ('美团','UITron-hub','uitron'),
     ('蚂蚁 inclusionAI','inclusionAI','ling_ring'),
     ('蚂蚁 CodeFuse','codefuse-ai','codefuse_cgm'),
