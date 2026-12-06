@@ -84,3 +84,9 @@
 
 - [dots.tts.edit v4](https://arxiv.org/abs/2608.02673v4)（首版 2026-08-02，v4 为 10-28）是小红书 [Dots Studio](https://studio.dots.ai/) 发布的语音编辑模型。上海交通大学[俞凯](https://www.cs.sjtu.edu.cn/jiaoshiml/yukai.html)、南京大学[王帅](https://is.nju.edu.cn/ws/main.htm)在 v4 各有 4 位经核实的同期共同署名学生。原始 [dots.tts v2](https://arxiv.org/abs/2606.07080v2)是另一公开模型报告，已收录；本轮不以稍晚的身份记录给原报告加分。
 - 模思智能与 OpenMOSS 的 [MOSS-Video-Preview v1](https://arxiv.org/abs/2606.07639v1)、[MOSS-VL v1](https://arxiv.org/abs/2608.15045v1)和 [MOSS Transcribe Diarize v3](https://arxiv.org/abs/2601.01554v3)补充邱锡鹏的 3 篇原始证据；这三篇分别有 2、3、3 位核实同期学生，跨篇去重后净增 1 对。
+
+## 思必驰、快手可灵及小红书补查（2026-12-07，北京时间）
+
+- [ChemDFM v6](https://arxiv.org/abs/2401.14818v6)，首版 2024-01-26，v6 2025-07-02。[上海交通大学、苏州国家实验室和思必驰联合发表的化学大模型](https://news.sjtu.edu.cn/zhxw/20260203/219660.html)，首次纳入思必驰计分记录。上海交大[陈露](https://www.cs.sjtu.edu.cn/jiaoshiml/chenlu.html)和[俞凯](https://www.cs.sjtu.edu.cn/jiaoshiml/yukai.html)各有 2 位经核实的同期学生共同署名。
+- [ShotStream v1](https://arxiv.org/abs/2603.25746v1)，2026-03-26：[快手可灵团队发布权重](https://huggingface.co/KlingTeam/ShotStream)的多镜头视频生成模型，香港中文大学[薛天帆](https://www.ie.cuhk.edu.hk/faculty/xue-tianfan/)有 3 位经核实的同期学生共同署名。模型卡采集在快手官方账号中加入 ShotStream，不改变计分规则。
+- [HoliTok v1](https://arxiv.org/abs/2605.29948v1)，2026-05-28：[小红书 dots.tts 采用并调整其 AudioVAE 架构和训练方法](https://arxiv.org/html/2606.07080v2#S2.SS2)。俞凯的该篇计分组合已在 dots.tts.edit 中出现，本次补充证据不重复加分，也不把方法论文当成另一个 dots.tts 模型发布。

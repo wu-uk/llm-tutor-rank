@@ -52,7 +52,8 @@
     '蚂蚁 CodeFuse':['CodeFuse','CodeFuse',null],
     'VUI Labs':['Luna-TTS','Luna-TTS',null],
     '模思智能':['MOVA','MOVA',null],
-    '小红书':['dots.tts','dots',null]
+    '小红书':['dots.tts','dots',null],
+    '思必驰':['ChemDFM','ChemDFM',null]
   };
   function mark(item,kind,description){
     const [name,abbr,url,imageLabel]=item;
@@ -139,7 +140,7 @@
     el('detail').showModal();
   }
   const normalize=s=>s.normalize('NFKC').toLocaleLowerCase().trim();
-  const evidenceAliases={'2612.03383':'D²RO D2RO PaddleOCR','2512.25066':'X-Dub','2512.07831':'UnityVideo','2608.11593':'Luna-TTS 宇生月伴','2602.08794':'MOVA OpenMOSS MOSI','2603.18090':'MOSS-TTS OpenMOSS','2606.01802':'MOSS-Audio OpenMOSS','2511.15848':'Step-Audio-R1','2608.02673':'dots.tts.edit RedNote','2606.07639':'MOSS-Video-Preview OpenMOSS','2608.15045':'MOSS-VL OpenMOSS','2601.01554':'MOSS-Transcribe-Diarize OpenMOSS'};
+  const evidenceAliases={'2401.14818':'ChemDFM AISpeech','2603.25746':'ShotStream','2605.29948':'HoliTok','2612.03383':'D²RO D2RO PaddleOCR','2512.25066':'X-Dub','2512.07831':'UnityVideo','2608.11593':'Luna-TTS 宇生月伴','2602.08794':'MOVA OpenMOSS MOSI','2603.18090':'MOSS-TTS OpenMOSS','2606.01802':'MOSS-Audio OpenMOSS','2511.15848':'Step-Audio-R1','2608.02673':'dots.tts.edit RedNote','2606.07639':'MOSS-Video-Preview OpenMOSS','2608.15045':'MOSS-VL OpenMOSS','2601.01554':'MOSS-Transcribe-Diarize OpenMOSS'};
   const schoolAliases=org=>org.includes('上海交通大学')?'上海交大 上交 SJTU':/中国科学院大学|国科大/.test(org)?'国科大 中国科学院大学 UCAS':'';
   function render(){
     const terms=normalize(search.value).split(/\s+/).filter(Boolean);
