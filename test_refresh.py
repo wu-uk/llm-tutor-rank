@@ -22,6 +22,8 @@ class DiscoveryTests(unittest.TestCase):
 
     def test_model_team_source_boundaries(self):
         cases = [
+            ('小红书','dots-studio','dots_tts','dots.tts.edit',
+             ['dots.tts.edit-GGUF','dots.tts.editor','dots.tts2','dots.vlm1']),
             ('快手','KlingTeam','kling_dub','X-Dub',['X-Dub-GGUF','X-Dubbing','KLING','OmniAvatar']),
             ('快手','KlingTeam','kling_dub','UnityVideo',['UnityVideoGGUF','UnityVideo-GGUF','UnityVideoBench']),
             ('模思智能','OpenMOSS-Team','openmoss','MOVA-720p',['MOVA-720p-GGUF','MOVA-720preview','MOVA-Bench']),

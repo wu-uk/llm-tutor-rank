@@ -79,3 +79,8 @@
 - [MOVA v1](https://arxiv.org/abs/2602.08794v1)补核 3 位同期学生的正式署名。陈谐、邱锡鹏、黄增峰、李晨辉在该报告中各有 9 位经核实的共同署名学生。跨篇重复组合只计一次。
 - [Step-Audio-R1 v2](https://arxiv.org/abs/2511.15848v2)已在收录范围内，本轮补核南洋理工大学 [Eng Siong Chng](https://www.ntu.edu.sg/computing/research-groups/institutes-centres/grail/our-people) 与 1 位同期博士生的共同署名。
 - 采集增加 OpenMOSS 官方 MOSS-TTS、MOSS-Audio 模型卡的筛选规则及测试。全榜仍为 86 位教师，共同署名去重后为 514 对。
+
+## 小红书 dots 与 OpenMOSS 补录（2026-12-06，北京时间）
+
+- [dots.tts.edit v4](https://arxiv.org/abs/2608.02673v4)（首版 2026-08-02，v4 为 10-28）是小红书 [Dots Studio](https://studio.dots.ai/) 发布的语音编辑模型。上海交通大学[俞凯](https://www.cs.sjtu.edu.cn/jiaoshiml/yukai.html)、南京大学[王帅](https://is.nju.edu.cn/ws/main.htm)在 v4 各有 4 位经核实的同期共同署名学生。原始 [dots.tts v2](https://arxiv.org/abs/2606.07080v2)是另一公开模型报告，已收录；本轮不以稍晚的身份记录给原报告加分。
+- 模思智能与 OpenMOSS 的 [MOSS-Video-Preview v1](https://arxiv.org/abs/2606.07639v1)、[MOSS-VL v1](https://arxiv.org/abs/2608.15045v1)和 [MOSS Transcribe Diarize v3](https://arxiv.org/abs/2601.01554v3)补充邱锡鹏的 3 篇原始证据；这三篇分别有 2、3、3 位核实同期学生，跨篇去重后净增 1 对。
