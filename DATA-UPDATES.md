@@ -47,6 +47,14 @@
 - [VibeVoice-ASR v1](https://arxiv.org/abs/2601.18184v1)，2026-01-26：[微软研究院语音模型](https://github.com/microsoft/VibeVoice)。上海交通大学陈谐和南京大学王帅各有 3 位同期在读学生共同署名。
 - 线索采集增加 [CodeFuse 官方模型卡](https://huggingface.co/codefuse-ai/models)，限定 CGM 系列。模型卡的论文标签可能包含前作，只有匹配正式引用和发布内容才计入对应模型。
 
+## 阿里全模态与美团 MobileDreamer（2026-12-06，北京时间）
+
+- [Omni-Captioner v1](https://arxiv.org/abs/2510.12720v1)，2025-10-14：[Qwen3-Omni-Captioner 官方权重](https://huggingface.co/Qwen/Qwen3-Omni-30B-A3B-Captioner)。上海交大陈谐、俞凯，港中大 Pheng-Ann Heng，南洋理工 Eng Siong Chng 各有 3 位同期在读学生共同署名；陈谐、俞凯各有 1 对曾在 AuK 计入。
+- [OmniAgent v1](https://arxiv.org/abs/2606.19341v1)，2026-06-17 UTC：[ICML 论文](https://proceedings.mlr.press/v306/xing26g.html)，作者报告部分方法已[用于 Qwen3.8-Omni-Flash](https://github.com/HarryHsing/OmniAgent#news)。港中大 Chi-Wing Fu 和 Pheng-Ann Heng 各有 3 位同期在读共同署名学生；后者这 3 对已在 Omni-Captioner 计入。
+- 复查 [AuK v1](https://arxiv.org/abs/2609.08936v1) 正式署名，补录 Eng Siong Chng 与 5 位同期在读学生的记录，其中 1 对在 Omni-Captioner 重复。
+- [MobileDreamer v1](https://arxiv.org/abs/2601.04035v1)，2026-01-07：美团与国科大合作、[发布模型权重](https://github.com/UITron-hub/MobileDreamer)的界面状态预测模型。国科大毛文吉有 1 位经核实的同期共同署名学生。
+- 新增 [美团 UITron-hub](https://huggingface.co/UITron-hub/models)、[百度 PaddlePaddle](https://huggingface.co/PaddlePaddle/models) 官方模型卡线索。PaddleOCR-VL-1.8 未增加分数。
+
 ## 厂商官方来源
 
 [定时采集结果](https://wu-uk.github.io/llm-tutor-rank/update-data.js)与计分数据分开。定时检查只发现线索，不自动改变纳入数或排名。

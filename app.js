@@ -20,6 +20,7 @@
     ['中国人民大学','人大','https://cdn.urongda.com/images/normal/medium/renmin-university-of-china-logo-1024px.png'],
     ['苏州大学','苏大','https://cdn.urongda.com/images/normal/medium/soochow-university-logo-1024px.png'],
     ['北京大学','北大','https://upload.wikimedia.org/wikipedia/commons/f/f4/Peking_University_seal.svg'],
+    ['南洋理工大学','NTU',null],
     ['新加坡国立大学','NUS','https://www.nus.edu.sg/images/default-source/base/logo.png'],
     ['西北大学（美国）','NU',null],
     ['上海交通大学','上交','https://vi.sjtu.edu.cn/uploads/files/caf2f5045c47308250fab3812dfe2003-6896b91594f238b24e67696224948251.png'],
@@ -135,7 +136,7 @@
   const schoolAliases=org=>org.includes('上海交通大学')?'上海交大 上交 SJTU':/中国科学院大学|国科大/.test(org)?'国科大 中国科学院大学 UCAS':'';
   function render(){
     const terms=normalize(search.value).split(/\s+/).filter(Boolean);
-    const ts=d.teachers.filter(t=>(!vendor.value||t.vendors.includes(vendor.value))&&terms.every(q=>normalize([t.name,t.org,schoolAliases(t.org),...t.evidence.flatMap(e=>e.title.match(/\b(?:PosterCraft|PosterOmni|VibeVoice-ASR)\b/gi)||[]),...t.vendors.flatMap(v=>[v,modelByVendor[v]?.[0]||''])].join(' ')).includes(q)));
+    const ts=d.teachers.filter(t=>(!vendor.value||t.vendors.includes(vendor.value))&&terms.every(q=>normalize([t.name,t.org,schoolAliases(t.org),...t.evidence.flatMap(e=>e.title.match(/\b(?:PosterCraft|PosterOmni|VibeVoice-ASR|Omni-Captioner|MobileDreamer)\b/gi)||[]),...t.vendors.flatMap(v=>[v,modelByVendor[v]?.[0]||''])].join(' ')).includes(q)));
     ts.sort((a,b)=>a.rank-b.rank);
     el('result').textContent='显示 '+ts.length+' / '+d.teachers.length+' 位教师'+(vendor.value?' · 人数和名次按全部论文统计':'');
     const rows=ts.map(t=>{

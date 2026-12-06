@@ -53,7 +53,7 @@ const sjtu=facts.filter(t=>t.org.includes('上海交通大学'));
 assert.ok(sjtu.length>=3);
 for(const q of ['上海交大','上交','上海交通大学','SJTU'])matchesSchool(q,sjtu);
 assert.ok(sjtu.some(t=>t.name==='王瑞'));
-for (const [query,size] of Object.entries({CodeFuse:3, PosterOmni:1, 'VibeVoice-ASR':2})){
+for (const [query,size] of Object.entries({CodeFuse:3, PosterOmni:1, 'VibeVoice-ASR':2, 'Omni-Captioner':4, MobileDreamer:1})){
   get('clear').onclick();search.value=query;search.oninput();assert.equal(tbody.children.length,size,query);
 }
 get('clear').onclick();search.value='PosterOmni';search.oninput();

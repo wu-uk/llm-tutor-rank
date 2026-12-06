@@ -20,6 +20,19 @@ class DiscoveryTests(unittest.TestCase):
         self.assertEqual([x["title"] for x in out], positives + ["A Duplicate MiMo"])
         self.assertTrue(all(x["url"].startswith("https://arxiv.org/abs/") for x in out))
 
+    def test_model_team_source_boundaries(self):
+        cases = [
+            ('百度','PaddlePaddle','paddleocr_vl','PaddleOCR-VL-1.8',
+             ['PaddleOCR-VL-1.8-GGUF','PaddleOCR-VL-1.8b','PP-OCRv6','PaddleOCR-VL']),
+            ('美团','UITron-hub','uitron','MobileDreamer',
+             ['MobileDreamer-GGUF','MobileDreamerBench','UITars','TreeCUA']),
+        ]
+        for vendor,owner,family,valid,invalid in cases:
+            self.assertIn((vendor,owner,family),crawler.ACCOUNTS)
+            rows=[dict(id=f'{owner}/{x}', createdAt='2026-12-01T00:00:00Z') for x in [valid,*invalid]]
+            rows.append(dict(id=f'mirror/{valid}', createdAt='2026-12-02T00:00:00Z'))
+            self.assertEqual([c['title'] for c in crawler.select_models(rows,vendor,owner,family,NOW)], [valid])
+
     def test_codefuse_only_accepts_generative_cgm_cards(self):
         self.assertIn(('蚂蚁 CodeFuse', 'codefuse-ai', 'codefuse_cgm'), crawler.ACCOUNTS)
         ids=['codefuse-ai/CodeFuse-CGM-72B', 'codefuse-ai/CodeFuse-CGM-72B-GGUF',
