@@ -164,16 +164,28 @@ def select_releases(entries, vendor, repo, now):
     return [card for _,card in sorted(found.values(),key=lambda x:(x[0],x[1]['url']),reverse=True)[:2]]
 
 def scan_sources(sources, loader, selector, now, namespace):
-    def work(item):
-        vendor,source,*args=item
+    """Download each endpoint once, then apply each curated filter separately."""
+    sources=list(sources)
+    endpoints=list(dict.fromkeys(src for _,src,*_ in sources))
+    def load(source):
         try:
-            return selector(loader(source),vendor,source,*args,now),None
+            return loader(source)
         except (OSError, ValueError) as e:
             print(f'::warning::{namespace} feed unavailable for {source}: {str(e)[:150]}')
-            return [],source
+            return None
     with ThreadPoolExecutor(max_workers=4) as pool:
-        results=list(pool.map(work,sources))
-    return [m for rows,_ in results for m in rows],[error for _,error in results if error]
+        feeds=dict(zip(endpoints,pool.map(load,endpoints)))
+    failed={src for src,feed in feeds.items() if feed is None}
+    cards=[]
+    for vendor,source,*args in sources:
+        if feeds[source] is None:
+            continue
+        try:
+            cards.extend(selector(feeds[source],vendor,source,*args,now))
+        except (OSError,ValueError) as e:
+            print(f'::warning::{namespace} filter failed for {source}: {str(e)[:150]}')
+            failed.add(source)
+    return cards,[source for source in endpoints if source in failed]
 
 def scan_model_cards(now):
     cards,failures=scan_sources(ACCOUNTS,load_models,select_models,now,'Hugging Face model card')

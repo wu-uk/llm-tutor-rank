@@ -82,6 +82,8 @@ for(const [query,expectedNames] of [
   ['PanGu-π',['许超','陶大程']],
   ['华为 ToolACE-R',['刘卫文','汪灵芝']],
   ['ToolACE-DEV',['连德富']],
+  ['快手 KAT-Coder',['张煜群','刘佳恒']],
+  ['WorldSonus',['陈启峰']],
   ['米哈游 GameScaling',['李一鸣']],
   ['米哈游 Gamer',['任少卿','夏晓波']],
   ['InfiniteTalk',['赫然','罗文寒']],

@@ -1,5 +1,13 @@
 # 数据更新记录
 
+## 2026-12-07：补录KAT-Coder、WorldSonus 与 Ling/Ring 2.6
+
+- 补录 [快手 KAT-Coder v3](https://arxiv.org/abs/2510.18779v3)，对应已发布权重的 [KAT-Dev](https://huggingface.co/Kwaipilot/KAT-Dev/tree/main)。南方科技大学张煜群、南京大学刘佳恒各增加 2 对已核实的共同署名。
+- 纳入 [KAT-Coder-V2.5](https://arxiv.org/abs/2607.05471v1) 和 [Ling/Ring 2.6](https://arxiv.org/abs/2606.15079v1) 的技术报告，分别对应 [V2.5-Dev](https://huggingface.co/Kwaipilot/KAT-Coder-V2.5-Dev/tree/main) 和 [Ring-2.6-1T](https://huggingface.co/inclusionAI/Ring-2.6-1T/tree/main) 官方权重。V2.5-Dev 使用该报告的训练方法，非旗舰模型原始权重。这两篇暂不计分。
+- 补录 Noiz AI、MetaX 和高校共同发布的 [WorldSonus](https://arxiv.org/abs/2610.08760v1)。[Noiz 官方发布](https://noiz.ai/lp/blog/worldsonus)说明公开了研究权重，尚未接入 Noiz Studio。港科大陈启峰增加 1 对共同署名。
+- 全榜 124 位教师、649 对去重共同署名，上交仍为 14 位。
+
+
 ## 2026-12-07：补录华为参与的 ToolACE 系列
 
 - 补录华为参与的 [ToolACE v1](https://arxiv.org/abs/2409.00920v1)，对应[官方模型卡](https://huggingface.co/Team-ACE/ToolACE-8B)所列工具调用模型。

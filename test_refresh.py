@@ -180,6 +180,30 @@ class DiscoveryTests(unittest.TestCase):
         self.assertEqual(len(cards), len(crawler.GITHUB_REPOS)-1)
         self.assertEqual(failures,["Tencent-Hunyuan/Hy3"])
 
+    def test_shared_namespace_loaded_once_and_attribution_stays_separate(self):
+        sources=[('华为','Team-ACE','toolace'),('腾讯','Team-ACE','envace'),
+                 ('微软研究院','microsoft','mage')]
+        def load(source):
+            models={'Team-ACE':['ToolACE-2.5-Llama-3.1-8B','EnvACE-Qwen3-8B'],
+                    'microsoft':['Mage-VL']}
+            return [dict(id=f'{source}/{name}',createdAt='2026-12-01T00:00:00Z')
+                    for name in models[source]]
+        with patch.object(crawler,'ACCOUNTS',sources), patch.object(crawler,'load_models',side_effect=load) as mocked:
+            cards,failures=crawler.scan_model_cards(NOW)
+            self.assertEqual(mocked.call_count,2)
+        self.assertEqual(failures,[])
+        self.assertEqual([(c['vendor'],c['title']) for c in cards],
+                         [('华为','ToolACE-2.5-Llama-3.1-8B'),('腾讯','EnvACE-Qwen3-8B'),('微软研究院','Mage-VL')])
+        def failed(source):
+            if source=='Team-ACE':
+                raise OSError('timeout')
+            return load(source)
+        with patch.object(crawler,'ACCOUNTS',sources), patch.object(crawler,'load_models',side_effect=failed) as mocked:
+            cards,failures=crawler.scan_model_cards(NOW)
+            self.assertEqual(mocked.call_count,2)
+        self.assertEqual(failures,['Team-ACE'])
+        self.assertEqual([c['vendor'] for c in cards],['微软研究院'])
+
     def test_paper_partial_failure_and_total_failure(self):
         rows=[{"paper":{"id":"2612.12345","title":"Hy3-Preview"}}]
         with patch.object(crawler,"load_day",side_effect=[OSError("timeout"),rows,[],[],[],[],[]]):
