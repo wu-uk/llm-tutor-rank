@@ -11,7 +11,7 @@ class DiscoveryTests(unittest.TestCase):
     def test_paper_terms_and_known_exclusion(self):
         positives = ["MiMo-V2-Flash", "Hy3 Preview", "Hunyuan-A13B", "KAT-V1", "KAT-Coder-V2.5", "Hy4-flash",
                      "LongCat-Flash", "ERNIE 4.5", "openPangu", "Ling-2.6",
-                     "Ring-V2", "Pangu Ultra", "LLaDA2.1 model", "WeMM-Video", "Hy-Nomas", "MeiGen-MultiTalk", "OPSD-V", "InfiniteTalk: Audio-driven Video Generation", "ERNIE-ViLG 2.0", "Mage-VL-Cowork"]
+                     "Ring-V2", "Pangu Ultra", "LLaDA2.1 model", "WeMM-Video", "Hy-Nomas", "MeiGen-MultiTalk", "OPSD-V", "InfiniteTalk: Audio-driven Video Generation", "ERNIE-ViLG 2.0", "Mage-VL-Cowork", "PanGu-α", "EnvACE-Qwen3-1.7B"]
         negatives = ["KRAS Ring binding", "yearling variation", "Pangu Festival",
                      "KAT enzyme", "mimosa", "SHY3", "Hy3alpha", "Hyperscanning", "Infinite talking in dialogue"]
         names = positives + negatives + ["A Duplicate MiMo"] + ["MiMo already scored"]
@@ -22,6 +22,10 @@ class DiscoveryTests(unittest.TestCase):
 
     def test_model_team_source_boundaries(self):
         cases = [
+            ('腾讯','Team-ACE','envace','EnvACE-Qwen3-8B',
+             ['EnvACE-Qwen3-8B-GGUF','EnvACE-Qwen3-8B-Eval','EnvACE-Qwen3-8Bbench','ToolACE-2.5-Llama-3.1-8B']),
+            ('腾讯','Team-ACE','envace','EnvACE-Qwen3-1.7B',
+             ['EnvACE-Qwen3-1.7B-GGUF','EnvACE-Qwen3-1.7B-Instruct','EnvACE-Qwen3-1.7B-Index','EnvACE-Qwen3-1.7B0']),
             ('商汤','sensenova','sensenova_u','SenseNova-U1.5-8B-MoT',
              ['SenseNova-U1.5-8B-MoT-GGUF','SenseNova-U1.5-8B-MoT-Eval','SenseNova-U1.5-8B-MoTbench','SenseNova-U1.5']),
             ('微软研究院','microsoft','mage','Mage-VL-Cowork',

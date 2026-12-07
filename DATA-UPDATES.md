@@ -1,5 +1,13 @@
 # 数据更新记录
 
+## 2026-12-07：补录 EnvACE、华为盘古和 Mage-VL
+
+- 补录腾讯与高校联合研究的 [EnvACE v2](https://arxiv.org/abs/2608.06197v2)，新增上海交通大学[张伟楠](https://cs.sjtu.edu.cn/en/jiaoshiml/zhangweinan.html)、[刘卫文](https://www.cs.sjtu.edu.cn/jiaoshiml/liuweiwen.html)的已核实共同署名记录。[项目公开了两种训练后的权重](https://github.com/Within-yao/EnvACE)，使用 Qwen3 作为底座，不归为混元模型。
+- 补录华为参与的 [PanGu-π v1](https://arxiv.org/abs/2312.17276v1)。报告第六节说明其架构用于专用模型 YunShan，[华为云技术文章](https://www.huaweicloud.com/cloudplus/twentiethphase/detail06.html)也介绍了该架构。不将其标为开源权重。本次增加北京大学许超、悉尼大学陶大程（论文发布时）的已核实共同署名记录。
+- 纳入 [PanGu-α](https://arxiv.org/abs/2104.12369v1) 和 [Mage-VL](https://arxiv.org/abs/2607.24904v1) 两份报告。前者的[华为诺亚官方仓库](https://github.com/huawei-noah/Pretrained-Language-Model/blob/master/PanGu-%CE%B1/README.md)列出 2.6B 和 13B 检查点，后者有[微软官方权重](https://huggingface.co/microsoft/Mage-VL/tree/main)，两篇暂不计分。
+- 本轮新增 4 位教师、4 对去重共同署名。全榜 119 位教师，其中上交 14 位。
+
+
 ## 2026-12-07：补录商汤 SenseNova 与百度 ERNIE-ViLG
 
 - 补录商汤 [SenseNova-U1.5 技术报告 v1](https://arxiv.org/abs/2609.11929v1) 的正式共同署名。[官方模型卡](https://huggingface.co/sensenova/SenseNova-U1.5-8B-MoT)提供权重。香港中文大学林达华和南洋理工大学 Ziwei Liu 各新增 1 对去重共同署名。

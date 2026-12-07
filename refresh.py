@@ -11,6 +11,7 @@ from urllib.request import Request,urlopen
 ROOT=Path(__file__).resolve().parent
 # Versioned tokens avoid generic words such as "ring", “KAT”, and "Pangu".
 FAMILY_PATTERNS = {
+    'envace': r'envace[-_]qwen3[-_](?:1\.7|8)b(?![.A-Za-z0-9_-])',
     'sensenova_u': r'sensenova[-_]u\d+(?:\.\d+)?[-_]\d+b[-_]mot(?![.A-Za-z0-9_-])',
     'mage': r'mage[-_](?:vl(?:[-_]cowork)?|flow(?:[-_]edit)?(?:[-_](?:base|turbo))?)(?![.A-Za-z0-9_-])',
     'ernie_vilg': r'ernie[-_. ]vilg[-_. ]v?\d+(?:\.\d+)*',
@@ -22,7 +23,7 @@ FAMILY_PATTERNS = {
     'mimo': r'mimo(?:[-_. ]?v?\d+(?:\.\d+)*)?',
     'hunyuan': r'(?:hunyuan(?:[-_. ]?(?:t1|a13b|large|turbo|lite|ocr|video|3d|v?\d+(?:\.\d+)*))?|hy[-_. ]?(?:[34]|mt\d+|nomas)(?:\.\d+)*|wemm[-_. ]video)',
     'ernie': r'ernie[-_. ]?v?\d+(?:\.\d+)*',
-    'pangu': r'(?:openpangu|pangu[-_. ]?(?:ultra|pro|lite|v?\d+(?:\.\d+)*))',
+    'pangu': r'(?:openpangu|pangu[-_. ]?(?:ultra|pro|lite|alpha|α|v?\d+(?:\.\d+)*))',
     'kat': r'kat[-_. ](?:coder|dev|v?\d+(?:\.\d+)*)',
     'longcat': r'(?:longcat(?:[-_. ]?v?\d+(?:\.\d+)*)?|meigen[-_. ]multitalk|opsd[-_. ]v|infinitetalk)',
     'meigen': r'(?:(?:meigen[-_.])?(?:multi[-_.]?talk|infinite[-_.]?talk|infinite[-_.]world)|opsd[-_.]v|posteromni[-_.]v?\d+(?:\.\d+)*)',
@@ -42,6 +43,7 @@ TERMS=re.compile(
 ID=re.compile(r'\d{4}\.\d{4,5}')
 # Curated official namespaces; these are discovery sources, never rank inputs.
 ACCOUNTS = [
+    ('腾讯','Team-ACE','envace'),
     ('商汤','sensenova','sensenova_u'),
     ('微软研究院','microsoft','mage'),
     ('米哈游','THUSI-Lab','gamescaling'),

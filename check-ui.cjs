@@ -78,6 +78,8 @@ for(const [query,expectedNames] of [
   ['Lumine',['安波','刘利斌']],
   ['SenseNova-U1.5',['林达华','Ziwei Liu']],
   ['ERNIE-ViLG 2.0',['陈黎']],
+  ['上海交大 EnvACE',['张伟楠','刘卫文']],
+  ['PanGu-π',['许超','陶大程']],
   ['米哈游 GameScaling',['李一鸣']],
   ['米哈游 Gamer',['任少卿','夏晓波']],
   ['InfiniteTalk',['赫然','罗文寒']],
