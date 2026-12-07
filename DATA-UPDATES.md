@@ -1,5 +1,12 @@
 # 数据更新记录
 
+## 2026-12-07：补录 Vidu S3 和小米 UniTranslator
+
+- 生数科技 [Vidu S3 v1](https://arxiv.org/abs/2612.05429v1) 已提供 [Avatar 和 Editing 的官方权重](https://huggingface.co/GensPI/Vidu-S3/tree/main)和[推理代码](https://github.com/shengshu-ai/Vidu-S3)。两条产品线共用一篇报告；未将 Game 标为已发布。补录邓志杰、陈键飞、朱军在这篇报告的共同署名，跨报告去重后各增加 1 对；新增南京大学[赵敏](https://ai.nju.edu.cn/18540/listm3.htm)，有 6 对核实的共同署名。
+- 补录小米参与的 [UniTranslator v1](https://arxiv.org/abs/2606.24333v1)，对应 SeerRay [官方权重](https://huggingface.co/SeerRay-Lab/Unitranslator/tree/main/univa)。这是图像文字翻译研究模型，不归入 MiMo。南开大学周宇、中科院信工所／国科大马灿各增加 1 对核实的共同署名。
+- 全榜 125 位教师、660 对去重共同署名，上交仍为 14 位。
+
+
 ## 2026-12-07：扩大 OCR 与 LongCat 公开报告覆盖
 
 - 纳入小米研究院 SeerRay 的 [Xiaomi-OCR-0](https://arxiv.org/abs/2609.36136v1) 和高德视觉团队的 [ABot-OCR](https://arxiv.org/abs/2605.27978v1)。两者均有官方权重：[小米](https://huggingface.co/xiaomi-research/Xiaomi-OCR-0/tree/main)、[高德](https://huggingface.co/acvlab/ABot-OCR)。Xiaomi-OCR-0 不归入 MiMo 模型系列。

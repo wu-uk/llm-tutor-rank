@@ -11,6 +11,7 @@ from urllib.request import Request,urlopen
 ROOT=Path(__file__).resolve().parent
 # Versioned tokens avoid generic words such as "ring", “KAT”, and "Pangu".
 FAMILY_PATTERNS = {
+    'vidu_s3': r'vidu[-_ ]s3(?![.A-Za-z0-9_-])',
     'xiaomi_seerray': r'xiaomi[-_](?:ocr|lens)[-_]0(?![.A-Za-z0-9_-])',
     'abot_ocr': r'abot[-_]ocr(?![.A-Za-z0-9_-])',
     'longcat_avatar': r'longcat[-_]video[-_]avatar[-_]1\.6(?![.A-Za-z0-9_-])',
@@ -57,6 +58,7 @@ ACCOUNTS = [
     ('米哈游','THUSI-Lab','gamescaling'),
     ('高德','acvlab','abot_world_iris'),
     ('生数科技','GensPI','motubrain_base'),
+    ('生数科技','GensPI','vidu_s3'),
     ('生数科技','motus-robotics','motus2_stage1'),
     ('小红书','dots-studio','dots_tts'),
     ('小米','XiaomiMiMo','mimo'), ('腾讯','tencent','hunyuan'),

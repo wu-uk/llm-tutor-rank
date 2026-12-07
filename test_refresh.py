@@ -11,7 +11,7 @@ class DiscoveryTests(unittest.TestCase):
     def test_paper_terms_and_known_exclusion(self):
         positives = ["MiMo-V2-Flash", "Hy3 Preview", "Hunyuan-A13B", "KAT-V1", "KAT-Coder-V2.5", "Hy4-flash",
                      "LongCat-Flash", "ERNIE 4.5", "openPangu", "Ling-2.6",
-                     "Ring-V2", "Pangu Ultra", "LLaDA2.1 model", "WeMM-Video", "Hy-Nomas", "MeiGen-MultiTalk", "OPSD-V", "InfiniteTalk: Audio-driven Video Generation", "ERNIE-ViLG 2.0", "Mage-VL-Cowork", "PanGu-α", "EnvACE-Qwen3-1.7B"]
+                     "Ring-V2", "Pangu Ultra", "LLaDA2.1 model", "WeMM-Video", "Hy-Nomas", "MeiGen-MultiTalk", "OPSD-V", "InfiniteTalk: Audio-driven Video Generation", "ERNIE-ViLG 2.0", "Mage-VL-Cowork", "PanGu-α", "EnvACE-Qwen3-1.7B", "Vidu S3: Real-Time Interaction"]
         negatives = ["KRAS Ring binding", "yearling variation", "Pangu Festival",
                      "KAT enzyme", "mimosa", "SHY3", "Hy3alpha", "Hyperscanning", "Infinite talking in dialogue"]
         names = positives + negatives + ["A Duplicate MiMo"] + ["MiMo already scored"]
@@ -50,6 +50,8 @@ class DiscoveryTests(unittest.TestCase):
              ['ABot-World-0-5-5B-Iris-GGUF','ABot-World-0-5-5B-Iris-Eval','ABot-World-0-5-5B-IrisBench','FantasyDecoder']),
             ('生数科技','motus-robotics','motus2_stage1','Motus2_stage1',
              ['Motus2_stage1-GGUF','Motus2_stage1-eval','Motus2_stage10','Motus2_stage2']),
+            ('生数科技','GensPI','vidu_s3','Vidu-S3',
+             ['Vidu-S3-GGUF','Vidu-S3-Eval','Vidu-S3-Game','Vidu-S30','Motubrain2.0-Base']),
             ('生数科技','GensPI','motubrain_base','Motubrain2.0-Base',
              ['Motubrain2.0-Base-GGUF','Motubrain2.0-Base-Eval','Motubrain2.0-Baseball','Vidu-S3']),
             ('小红书','dots-studio','dots_tts','dots.tts.edit',
