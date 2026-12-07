@@ -22,6 +22,10 @@ class DiscoveryTests(unittest.TestCase):
 
     def test_model_team_source_boundaries(self):
         cases = [
+            ('华为','Team-ACE','toolace','ToolACE-2.5-Llama-3.1-8B',
+             ['ToolACE-2.5-Llama-3.1-8B-GGUF','ToolACE-2.5-Llama-3.1-8B-Eval','ToolACE-2.5-Llama-3.1-8B0','EnvACE-Qwen3-8B']),
+            ('华为','Team-ACE','toolace','ToolACE-8B',
+             ['ToolACE','ToolACE-8B-GGUF','ToolACE-8B-Instruct','ToolACE-8B-Benchmark']),
             ('腾讯','Team-ACE','envace','EnvACE-Qwen3-8B',
              ['EnvACE-Qwen3-8B-GGUF','EnvACE-Qwen3-8B-Eval','EnvACE-Qwen3-8Bbench','ToolACE-2.5-Llama-3.1-8B']),
             ('腾讯','Team-ACE','envace','EnvACE-Qwen3-1.7B',

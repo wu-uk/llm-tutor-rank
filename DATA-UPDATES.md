@@ -1,5 +1,12 @@
 # 数据更新记录
 
+## 2026-12-07：补录华为参与的 ToolACE 系列
+
+- 补录华为参与的 [ToolACE v1](https://arxiv.org/abs/2409.00920v1)，对应[官方模型卡](https://huggingface.co/Team-ACE/ToolACE-8B)所列工具调用模型。
+- [ToolACE 2.5 官方模型卡](https://huggingface.co/Team-ACE/ToolACE-2.5-Llama-3.1-8B)明确说明采用了 [ToolACE-R](https://arxiv.org/abs/2504.01400v3)、[ToolACE-DEV](https://arxiv.org/abs/2505.07512v1) 和 [ToolACE-MT](https://arxiv.org/abs/2508.12685v3) 的技术。三篇不另算模型发布，前两篇有核实的共同署名，MT 暂不计分。
+- 本轮增加中国科学技术大学连德富、陈恩红和哈尔滨工业大学（深圳）汪灵芝。上交刘卫文使用 R v3 的署名和同期教职；不把该教职追溯到原版报告。新增 8 对去重共同署名。全榜 122 位教师，上交仍为 14 位。
+
+
 ## 2026-12-07：补录 EnvACE、华为盘古和 Mage-VL
 
 - 补录腾讯与高校联合研究的 [EnvACE v2](https://arxiv.org/abs/2608.06197v2)，新增上海交通大学[张伟楠](https://cs.sjtu.edu.cn/en/jiaoshiml/zhangweinan.html)、[刘卫文](https://www.cs.sjtu.edu.cn/jiaoshiml/liuweiwen.html)的已核实共同署名记录。[项目公开了两种训练后的权重](https://github.com/Within-yao/EnvACE)，使用 Qwen3 作为底座，不归为混元模型。

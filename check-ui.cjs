@@ -80,6 +80,8 @@ for(const [query,expectedNames] of [
   ['ERNIE-ViLG 2.0',['陈黎']],
   ['上海交大 EnvACE',['张伟楠','刘卫文']],
   ['PanGu-π',['许超','陶大程']],
+  ['华为 ToolACE-R',['刘卫文','汪灵芝']],
+  ['ToolACE-DEV',['连德富']],
   ['米哈游 GameScaling',['李一鸣']],
   ['米哈游 Gamer',['任少卿','夏晓波']],
   ['InfiniteTalk',['赫然','罗文寒']],

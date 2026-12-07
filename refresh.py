@@ -11,6 +11,7 @@ from urllib.request import Request,urlopen
 ROOT=Path(__file__).resolve().parent
 # Versioned tokens avoid generic words such as "ring", “KAT”, and "Pangu".
 FAMILY_PATTERNS = {
+    'toolace': r'toolace[-_](?:8b|2(?:\.5)?[-_]llama[-_]3\.1[-_]8b)(?![.A-Za-z0-9_-])',
     'envace': r'envace[-_]qwen3[-_](?:1\.7|8)b(?![.A-Za-z0-9_-])',
     'sensenova_u': r'sensenova[-_]u\d+(?:\.\d+)?[-_]\d+b[-_]mot(?![.A-Za-z0-9_-])',
     'mage': r'mage[-_](?:vl(?:[-_]cowork)?|flow(?:[-_]edit)?(?:[-_](?:base|turbo))?)(?![.A-Za-z0-9_-])',
@@ -43,6 +44,7 @@ TERMS=re.compile(
 ID=re.compile(r'\d{4}\.\d{4,5}')
 # Curated official namespaces; these are discovery sources, never rank inputs.
 ACCOUNTS = [
+    ('华为','Team-ACE','toolace'),
     ('腾讯','Team-ACE','envace'),
     ('商汤','sensenova','sensenova_u'),
     ('微软研究院','microsoft','mage'),
