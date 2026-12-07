@@ -70,6 +70,7 @@ for(const [query,count] of [['GeoUG',2],['ABot-M0.5',1],['ST-WAM',2],['Vidar',2]
 const renderedNames=()=>tbody.children.filter(tr=>tr.children.length===5)
   .map(tr=>tr.children[1].children[0].children[0].textContent);
 for(const [query,expectedNames] of [
+  ['上海交大 DisCa',['张林峰']],
   ['上海交大 AuK',['陈谐','俞凯']],
   ['上海交大 UI-TARS-2',['刘鹏飞']],
   ['ALAM',['马德','潘纲','马智恒']],

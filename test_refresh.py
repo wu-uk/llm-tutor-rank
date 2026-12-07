@@ -22,6 +22,8 @@ class DiscoveryTests(unittest.TestCase):
 
     def test_model_team_source_boundaries(self):
         cases = [
+            ('腾讯','Yuanbao-Search','yuanbao_reranker','Yuanbao-Reranker-0.6B',
+             ['Yuanbao-Reranker-0.6B-v1.5','Yuanbao-Reranker-0.6B-GGUF','Yuanbao-Reranker-0.61B','Yuanbao-Embedder-0.6B']),
             ('Soul App','Soul-AILab','soulx_media','SoulX-Podcast-1.7B',
              ['SoulX-Podcast-1.7B-Index','SoulX-Podcast-1.71B','SoulX-Duplug-0.6B']),
             ('Soul App','Soul-AILab','soulx_media','SoulX-Singer',

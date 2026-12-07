@@ -1,5 +1,12 @@
 # 数据更新记录
 
+## 2026-12-08：补录腾讯 DisCa 与元宝重排模型
+
+- 补录腾讯混元与上海交通大学合作的 [DisCa v3](https://arxiv.org/abs/2602.05449v3)。[腾讯官方权重](https://huggingface.co/tencent/DisCa/tree/main)对应单独发布的 HunyuanVideo 加速变体，不代表原版已采用。新增上海交通大学张林峰的 1 对共同署名。
+- 收录腾讯元宝 [Yuanbao-Reranker v1](https://arxiv.org/abs/2611.10405v1) 与[官方权重](https://huggingface.co/Yuanbao-Search/Yuanbao-Reranker-0.6B/tree/main)。它是独立的文本重排模型，非混元基座；多个尺寸共用一份报告，暂不计分。
+- 全榜 130 位教师、680 对去重共同署名，其中上交 15 位。
+
+
 ## 2026-12-08：补录京东 EchoWM、JoyAI-VL 和 SoulX
 
 - 补录京东 [EchoWM 专项报告](https://arxiv.org/abs/2608.23189v1)，对应同一次 [Echo-WM 官方权重发布](https://huggingface.co/Echo-Team/Echo-WM/tree/main)，不把它与 Echo-1.5 总报告重复算作两次发布。新增港科大饶安逸的 4 对共同署名；[Echo-Infinity](https://arxiv.org/abs/2606.04527v1) 为港中大徐强补录 1 对。

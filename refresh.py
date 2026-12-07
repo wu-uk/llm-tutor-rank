@@ -18,6 +18,7 @@ FAMILY_PATTERNS = {
     'vidu_s3': r'vidu[-_ ]s3(?![.A-Za-z0-9_-])',
     'xiaomi_seerray': r'xiaomi[-_](?:ocr|lens)[-_]0(?![.A-Za-z0-9_-])',
     'abot_ocr': r'abot[-_]ocr(?![.A-Za-z0-9_-])',
+    'yuanbao_reranker': r'yuanbao[-_]reranker[-_](?:0\.6|4|8)b(?![.A-Za-z0-9_-])',
     'longcat_avatar': r'longcat[-_]video[-_]avatar[-_]1\.6(?![.A-Za-z0-9_-])',
     'toolace': r'toolace[-_](?:8b|2(?:\.5)?[-_]llama[-_]3\.1[-_]8b)(?![.A-Za-z0-9_-])',
     'envace': r'envace[-_]qwen3[-_](?:1\.7|8)b(?![.A-Za-z0-9_-])',
@@ -52,6 +53,7 @@ TERMS=re.compile(
 ID=re.compile(r'\d{4}\.\d{4,5}')
 # Curated official namespaces; these are discovery sources, never rank inputs.
 ACCOUNTS = [
+    ('腾讯','Yuanbao-Search','yuanbao_reranker'),
     ('Soul App','Soul-AILab','soulx_media'),
     ('京东','Echo-Team','echo_wm'),
     ('Soul App','Soul-AILab','soulx_speech'),
