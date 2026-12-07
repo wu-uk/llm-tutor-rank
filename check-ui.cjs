@@ -76,6 +76,8 @@ for(const [query,expectedNames] of [
   ['FantasyEvo',['唐浩']],
   ['Game-TARS',['梁一韬']],
   ['Lumine',['安波','刘利斌']],
+  ['SenseNova-U1.5',['林达华','Ziwei Liu']],
+  ['ERNIE-ViLG 2.0',['陈黎']],
   ['米哈游 GameScaling',['李一鸣']],
   ['米哈游 Gamer',['任少卿','夏晓波']],
   ['InfiniteTalk',['赫然','罗文寒']],

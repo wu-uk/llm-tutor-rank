@@ -1,5 +1,13 @@
 # 数据更新记录
 
+## 2026-12-07：补录商汤 SenseNova 与百度 ERNIE-ViLG
+
+- 补录商汤 [SenseNova-U1.5 技术报告 v1](https://arxiv.org/abs/2609.11929v1) 的正式共同署名。[官方模型卡](https://huggingface.co/sensenova/SenseNova-U1.5-8B-MoT)提供权重。香港中文大学林达华和南洋理工大学 Ziwei Liu 各新增 1 对去重共同署名。
+- 补录百度 [ERNIE-ViLG 2.0 v2](https://arxiv.org/abs/2210.15257v2) 的武汉科技大学陈黎共同署名记录，亦可见于 [CVPR 正式论文](https://openaccess.thecvf.com/content/CVPR2023/papers/Feng_ERNIE-ViLG_2.0_Improving_Text-to-Image_Diffusion_Model_With_Knowledge-Enhanced_Mixture-of-Denoising-Experts_CVPR_2023_paper.pdf)。v1 尚未列出该教师；[百度发布记录](https://ai.baidu.com/support/news?action=detail&id=2978)确认模型已商用。
+- 微软研究院 [Mage-Flow](https://arxiv.org/abs/2607.19064v2) 和 [Mage-VL-Cowork](https://arxiv.org/abs/2610.40747v1) 已有[官方权重](https://github.com/microsoft/Mage)，纳入论文覆盖，暂不计分。多个 Mage-Flow 权重变体对应同一篇报告。
+- 本轮新增 2 位教师、3 对去重共同署名。全榜 115 位教师，上交仍为 12 位。
+
+
 ## 2026-12-07：首次收录米哈游，补全游戏智能体论文
 
 - 收录米哈游 [Gamer](https://arxiv.org/abs/2611.18397v3) 及米哈游与高校联合发布的 [GameScaling](https://arxiv.org/abs/2610.28698v1)。[Gamer 项目](https://mihoyo-gamer.github.io/)展示了完整研究；公开的是 [GameScaling 持续预训练权重](https://huggingface.co/collections/THUSI-Lab/gamescaling-model)，不是基于《崩坏：星穹铁道》数据训练或微调的权重。按两篇正式报告记录证据，不把同一组权重计作两次发布。

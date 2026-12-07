@@ -11,7 +11,7 @@ class DiscoveryTests(unittest.TestCase):
     def test_paper_terms_and_known_exclusion(self):
         positives = ["MiMo-V2-Flash", "Hy3 Preview", "Hunyuan-A13B", "KAT-V1", "KAT-Coder-V2.5", "Hy4-flash",
                      "LongCat-Flash", "ERNIE 4.5", "openPangu", "Ling-2.6",
-                     "Ring-V2", "Pangu Ultra", "LLaDA2.1 model", "WeMM-Video", "Hy-Nomas", "MeiGen-MultiTalk", "OPSD-V", "InfiniteTalk: Audio-driven Video Generation"]
+                     "Ring-V2", "Pangu Ultra", "LLaDA2.1 model", "WeMM-Video", "Hy-Nomas", "MeiGen-MultiTalk", "OPSD-V", "InfiniteTalk: Audio-driven Video Generation", "ERNIE-ViLG 2.0", "Mage-VL-Cowork"]
         negatives = ["KRAS Ring binding", "yearling variation", "Pangu Festival",
                      "KAT enzyme", "mimosa", "SHY3", "Hy3alpha", "Hyperscanning", "Infinite talking in dialogue"]
         names = positives + negatives + ["A Duplicate MiMo"] + ["MiMo already scored"]
@@ -22,6 +22,12 @@ class DiscoveryTests(unittest.TestCase):
 
     def test_model_team_source_boundaries(self):
         cases = [
+            ('商汤','sensenova','sensenova_u','SenseNova-U1.5-8B-MoT',
+             ['SenseNova-U1.5-8B-MoT-GGUF','SenseNova-U1.5-8B-MoT-Eval','SenseNova-U1.5-8B-MoTbench','SenseNova-U1.5']),
+            ('微软研究院','microsoft','mage','Mage-VL-Cowork',
+             ['Mage-VL-Cowork-GGUF','Mage-VL-Cowork-Eval','Mage-VL-CoworkBench','Mage-ViT','Magentic-UI']),
+            ('微软研究院','microsoft','mage','Mage-Flow-Edit-Turbo',
+             ['Mage-Flow-Edit-Turbo-GGUF','Mage-Flow-Edit-Turbo-Eval','Mage-Flow-Edit-TurboBench','Mage-Flowish']),
             ('米哈游','THUSI-Lab','gamescaling','GameScaling-9B-S3',
              ['GameScaling','GameScaling-9B-S3-GGUF','GameScaling-9B-S3-Eval','GameScaling-9B-S31','GameDojo']),
             ('高德','acvlab','abot_world_iris','ABot-World-0-5-5B-Iris',

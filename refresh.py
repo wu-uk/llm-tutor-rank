@@ -11,6 +11,9 @@ from urllib.request import Request,urlopen
 ROOT=Path(__file__).resolve().parent
 # Versioned tokens avoid generic words such as "ring", “KAT”, and "Pangu".
 FAMILY_PATTERNS = {
+    'sensenova_u': r'sensenova[-_]u\d+(?:\.\d+)?[-_]\d+b[-_]mot(?![.A-Za-z0-9_-])',
+    'mage': r'mage[-_](?:vl(?:[-_]cowork)?|flow(?:[-_]edit)?(?:[-_](?:base|turbo))?)(?![.A-Za-z0-9_-])',
+    'ernie_vilg': r'ernie[-_. ]vilg[-_. ]v?\d+(?:\.\d+)*',
     'gamescaling': r'gamescaling[-_](?:0\.8|2|9|27)b[-_]s[13](?![.A-Za-z0-9_-])',
     'abot_world_iris': r'abot[-_]world[-_]0[-_]5[-_]5b[-_]iris(?![.A-Za-z0-9_-])',
     'motus2_stage1': r'motus2[-_]stage1(?![.A-Za-z0-9_-])',
@@ -39,6 +42,8 @@ TERMS=re.compile(
 ID=re.compile(r'\d{4}\.\d{4,5}')
 # Curated official namespaces; these are discovery sources, never rank inputs.
 ACCOUNTS = [
+    ('商汤','sensenova','sensenova_u'),
+    ('微软研究院','microsoft','mage'),
     ('米哈游','THUSI-Lab','gamescaling'),
     ('高德','acvlab','abot_world_iris'),
     ('生数科技','GensPI','motubrain_base'),
