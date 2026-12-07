@@ -1,5 +1,13 @@
 # 数据更新记录
 
+## 2026-12-08：补录 WavTTS、DeepDiver 和 Vidu 署名
+
+- 补录字节跳动 Seed 与高校团队联合研究的 [WavTTS v1](https://arxiv.org/abs/2606.03455v1)，对应 [6 月 3 日公开的训练权重](https://github.com/cwx-worst-one/WavTTS#-news)。上海交通大学陈谐、俞凯各增加 2 对去重共同署名。
+- 补录华为参与的 [DLLM Agent v3](https://arxiv.org/abs/2602.07451v3) 与 [DeepDiver 官方权重](https://huggingface.co/DLLM-Agent/openPangu-7B-Diffusion-DeepDiver/tree/main)，新增伦敦大学学院 Jun Wang。该报告与只列团队署名的 openPangu-2.0 报告分开处理。
+- 补齐南京大学赵敏在 [Vidu S1 v2](https://arxiv.org/abs/2607.03118v2) 和 [Vidu S2 v1](https://arxiv.org/abs/2609.11638v1) 的共同署名，和 S3 跨报告去重后新增 3 对。另补全一组 S3 的署名证据，不再重复加分。
+- 全榜 126 位教师、668 对去重共同署名，上交仍为 14 位。
+
+
 ## 2026-12-07：补录 Vidu S3 和小米 UniTranslator
 
 - 生数科技 [Vidu S3 v1](https://arxiv.org/abs/2612.05429v1) 已提供 [Avatar 和 Editing 的官方权重](https://huggingface.co/GensPI/Vidu-S3/tree/main)和[推理代码](https://github.com/shengshu-ai/Vidu-S3)。两条产品线共用一篇报告；未将 Game 标为已发布。补录邓志杰、陈键飞、朱军在这篇报告的共同署名，跨报告去重后各增加 1 对；新增南京大学[赵敏](https://ai.nju.edu.cn/18540/listm3.htm)，有 6 对核实的共同署名。
