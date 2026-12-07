@@ -11,6 +11,9 @@ from urllib.request import Request,urlopen
 ROOT=Path(__file__).resolve().parent
 # Versioned tokens avoid generic words such as "ring", “KAT”, and "Pangu".
 FAMILY_PATTERNS = {
+    'xiaomi_seerray': r'xiaomi[-_](?:ocr|lens)[-_]0(?![.A-Za-z0-9_-])',
+    'abot_ocr': r'abot[-_]ocr(?![.A-Za-z0-9_-])',
+    'longcat_avatar': r'longcat[-_]video[-_]avatar[-_]1\.6(?![.A-Za-z0-9_-])',
     'toolace': r'toolace[-_](?:8b|2(?:\.5)?[-_]llama[-_]3\.1[-_]8b)(?![.A-Za-z0-9_-])',
     'envace': r'envace[-_]qwen3[-_](?:1\.7|8)b(?![.A-Za-z0-9_-])',
     'sensenova_u': r'sensenova[-_]u\d+(?:\.\d+)?[-_]\d+b[-_]mot(?![.A-Za-z0-9_-])',
@@ -26,7 +29,7 @@ FAMILY_PATTERNS = {
     'ernie': r'ernie[-_. ]?v?\d+(?:\.\d+)*',
     'pangu': r'(?:openpangu|pangu[-_. ]?(?:ultra|pro|lite|alpha|α|v?\d+(?:\.\d+)*))',
     'kat': r'kat[-_. ](?:coder|dev|v?\d+(?:\.\d+)*)',
-    'longcat': r'(?:longcat(?:[-_. ]?v?\d+(?:\.\d+)*)?|meigen[-_. ]multitalk|opsd[-_. ]v|infinitetalk)',
+    'longcat': r'(?:longcat(?:[-_. ]?(?:next|v?\d+(?:\.\d+)*))?|meigen[-_. ]multitalk|opsd[-_. ]v|infinitetalk)',
     'meigen': r'(?:(?:meigen[-_.])?(?:multi[-_.]?talk|infinite[-_.]?talk|infinite[-_.]world)|opsd[-_.]v|posteromni[-_.]v?\d+(?:\.\d+)*)',
     'ling_ring': r'(?:(?:ling|ring)(?:[-_. ](?:flash|mini|linear|lite))?[-_. ]v?\d+(?:\.\d+)*|llada[-_. ]?v?\d+(?:\.\d+)*|singvl[-_. ]s\d+[-_. ]\d+b)',
     'kling_dub': r'(?:x[-_. ]dub|unityvideo|univideo|shotstream|svg[-_. ]t2i)',
@@ -44,6 +47,9 @@ TERMS=re.compile(
 ID=re.compile(r'\d{4}\.\d{4,5}')
 # Curated official namespaces; these are discovery sources, never rank inputs.
 ACCOUNTS = [
+    ('小米','xiaomi-research','xiaomi_seerray'),
+    ('高德','acvlab','abot_ocr'),
+    ('美团','meituan-longcat','longcat_avatar'),
     ('华为','Team-ACE','toolace'),
     ('腾讯','Team-ACE','envace'),
     ('商汤','sensenova','sensenova_u'),
@@ -192,7 +198,9 @@ def scan_model_cards(now):
     # Multiple approved namespaces may mirror the same vendor's model. Keep
     # variants with distinct sizes/versions, and prefer the plain card.
     unique={}
-    owners={(vendor,account.casefold()):i for i,(vendor,account,_) in enumerate(ACCOUNTS)}
+    owners={}
+    for i,(vendor,account,_) in enumerate(ACCOUNTS):
+        owners.setdefault((vendor,account.casefold()),i)
     def priority(card):
         title=card['title']
         account=card['url'].removeprefix('https://huggingface.co/').split('/',1)[0].casefold()

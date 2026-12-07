@@ -22,6 +22,14 @@ class DiscoveryTests(unittest.TestCase):
 
     def test_model_team_source_boundaries(self):
         cases = [
+            ('小米','xiaomi-research','xiaomi_seerray','Xiaomi-OCR-0',
+             ['Xiaomi-OCR-0-GGUF','Xiaomi-OCR-0-Eval','Xiaomi-OCR-01','MiMo-V2-Flash']),
+            ('小米','xiaomi-research','xiaomi_seerray','Xiaomi-Lens-0',
+             ['Xiaomi-Lens-0-GGUF','Xiaomi-Lens-0-Eval','Xiaomi-Lens-01','MiMo-V2-Flash']),
+            ('高德','acvlab','abot_ocr','ABot-OCR',
+             ['ABot-OCR-GGUF','ABot-OCR-Bench','ABot-OCR-Index','ABot-World-0-5-5B-Iris']),
+            ('美团','meituan-longcat','longcat_avatar','LongCat-Video-Avatar-1.6',
+             ['LongCat-Video-Avatar-1.6-GGUF','LongCat-Video-Avatar-1.61','LongCat-Video-Avatar-1.6-Index','LongCat-Next']),
             ('华为','Team-ACE','toolace','ToolACE-2.5-Llama-3.1-8B',
              ['ToolACE-2.5-Llama-3.1-8B-GGUF','ToolACE-2.5-Llama-3.1-8B-Eval','ToolACE-2.5-Llama-3.1-8B0','EnvACE-Qwen3-8B']),
             ('华为','Team-ACE','toolace','ToolACE-8B',

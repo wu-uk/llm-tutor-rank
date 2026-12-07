@@ -1,5 +1,13 @@
 # 数据更新记录
 
+## 2026-12-07：扩大 OCR 与 LongCat 公开报告覆盖
+
+- 纳入小米研究院 SeerRay 的 [Xiaomi-OCR-0](https://arxiv.org/abs/2609.36136v1) 和高德视觉团队的 [ABot-OCR](https://arxiv.org/abs/2605.27978v1)。两者均有官方权重：[小米](https://huggingface.co/xiaomi-research/Xiaomi-OCR-0/tree/main)、[高德](https://huggingface.co/acvlab/ABot-OCR)。Xiaomi-OCR-0 不归入 MiMo 模型系列。
+- 同时纳入小米 SeerRay 的 [Xiaomi-Lens-0 v2](https://arxiv.org/abs/2610.23279v2)，[官方目录](https://huggingface.co/xiaomi-research/xiaomi-lens-0/tree/main)提供权重。这是独立的视觉模型报告，不归入 MiMo。
+- 纳入美团 [LongCat-Next](https://arxiv.org/abs/2603.27538v1) 和 [LongCat-Video-Avatar 1.6](https://arxiv.org/abs/2611.18822v2)，分别对应[官方权重](https://huggingface.co/meituan-longcat/LongCat-Next/tree/main)与[官方模型卡](https://huggingface.co/meituan-longcat/LongCat-Video-Avatar-1.6)。
+- 以上 5 篇暂无已核实的同期共同署名组合，暂不计分。榜单保持 124 位教师、649 对去重共同署名。
+
+
 ## 2026-12-07：补录KAT-Coder、WorldSonus 与 Ling/Ring 2.6
 
 - 补录 [快手 KAT-Coder v3](https://arxiv.org/abs/2510.18779v3)，对应已发布权重的 [KAT-Dev](https://huggingface.co/Kwaipilot/KAT-Dev/tree/main)。南方科技大学张煜群、南京大学刘佳恒各增加 2 对已核实的共同署名。
