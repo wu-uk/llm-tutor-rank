@@ -11,6 +11,8 @@ from urllib.request import Request,urlopen
 ROOT=Path(__file__).resolve().parent
 # Versioned tokens avoid generic words such as "ring", “KAT”, and "Pangu".
 FAMILY_PATTERNS = {
+    'soulx_speech': r'soulx[-_](?:transcriber|duplug(?:[-_]0\.6b)?)(?![.A-Za-z0-9_-])',
+    'echo_infinity': r'echo[-_]infinity(?![.A-Za-z0-9_-])',
     'vidu_s3': r'vidu[-_ ]s3(?![.A-Za-z0-9_-])',
     'xiaomi_seerray': r'xiaomi[-_](?:ocr|lens)[-_]0(?![.A-Za-z0-9_-])',
     'abot_ocr': r'abot[-_]ocr(?![.A-Za-z0-9_-])',
@@ -48,6 +50,8 @@ TERMS=re.compile(
 ID=re.compile(r'\d{4}\.\d{4,5}')
 # Curated official namespaces; these are discovery sources, never rank inputs.
 ACCOUNTS = [
+    ('Soul App','Soul-AILab','soulx_speech'),
+    ('京东','Echo-Team','echo_infinity'),
     ('小米','xiaomi-research','xiaomi_seerray'),
     ('高德','acvlab','abot_ocr'),
     ('美团','meituan-longcat','longcat_avatar'),

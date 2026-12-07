@@ -1,5 +1,12 @@
 # 数据更新记录
 
+## 2026-12-08：补录 SoulX 语音模型和京东 Echo 系列
+
+- 首次纳入 Soul App 联合研发的 [SoulX-Duplug v1](https://arxiv.org/abs/2603.14877v1) 和 [SoulX-Transcriber v2](https://arxiv.org/abs/2606.02400v2)。前者是流式语音识别与对话状态预测模块，[官方训练权重](https://huggingface.co/Soul-AILab/SoulX-Duplug-0.6B/tree/main)已发布；西北工业大学谢磊新增 3 对核实的共同署名。后者[提供需同意访问条款的权重](https://huggingface.co/Soul-AILab/SoulX-Transcriber)，暂不计分。
+- 补录京东团队的 [Echo-Infinity](https://arxiv.org/abs/2606.04527v1) 与 [JoyAI-Echo-1.5](https://arxiv.org/abs/2608.23383v2)。前者有[单独发布的权重](https://huggingface.co/Echo-Team/Echo-Infinity/tree/main)，新增香港中文大学徐强的 3 对共同署名；后者对应 [Echo-LongVideo 与 Echo-WM](https://github.com/jd-opensource/JoyAI-Echo#news)，该报告只纳入一次，暂不计分。
+- 全榜 128 位教师、674 对去重共同署名，上交仍为 14 位。
+
+
 ## 2026-12-08：补录 WavTTS、DeepDiver 和 Vidu 署名
 
 - 补录字节跳动 Seed 与高校团队联合研究的 [WavTTS v1](https://arxiv.org/abs/2606.03455v1)，对应 [6 月 3 日公开的训练权重](https://github.com/cwx-worst-one/WavTTS#-news)。上海交通大学陈谐、俞凯各增加 2 对去重共同署名。

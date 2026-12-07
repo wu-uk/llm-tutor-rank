@@ -11,7 +11,7 @@ class DiscoveryTests(unittest.TestCase):
     def test_paper_terms_and_known_exclusion(self):
         positives = ["MiMo-V2-Flash", "Hy3 Preview", "Hunyuan-A13B", "KAT-V1", "KAT-Coder-V2.5", "Hy4-flash",
                      "LongCat-Flash", "ERNIE 4.5", "openPangu", "Ling-2.6",
-                     "Ring-V2", "Pangu Ultra", "LLaDA2.1 model", "WeMM-Video", "Hy-Nomas", "MeiGen-MultiTalk", "OPSD-V", "InfiniteTalk: Audio-driven Video Generation", "ERNIE-ViLG 2.0", "Mage-VL-Cowork", "PanGu-α", "EnvACE-Qwen3-1.7B", "Vidu S3: Real-Time Interaction", "WavTTS: Towards High-Quality", "DLLM Agent: See Farther"]
+                     "Ring-V2", "Pangu Ultra", "LLaDA2.1 model", "WeMM-Video", "Hy-Nomas", "MeiGen-MultiTalk", "OPSD-V", "InfiniteTalk: Audio-driven Video Generation", "ERNIE-ViLG 2.0", "Mage-VL-Cowork", "PanGu-α", "EnvACE-Qwen3-1.7B", "Vidu S3: Real-Time Interaction", "WavTTS: Towards High-Quality", "DLLM Agent: See Farther", "SoulX-Duplug: Plug-and-Play", "SoulX-Transcriber: A Robust End-to-End Framework", "Echo-Infinity: Learning Evolving Memory"]
         negatives = ["KRAS Ring binding", "yearling variation", "Pangu Festival",
                      "KAT enzyme", "mimosa", "SHY3", "Hy3alpha", "Hyperscanning", "Infinite talking in dialogue", "WavTTSBench", "DLLM Agencies"]
         names = positives + negatives + ["A Duplicate MiMo"] + ["MiMo already scored"]
@@ -22,6 +22,12 @@ class DiscoveryTests(unittest.TestCase):
 
     def test_model_team_source_boundaries(self):
         cases = [
+            ('Soul App','Soul-AILab','soulx_speech','SoulX-Duplug-0.6B',
+             ['SoulX-Duplug-0.6B-Index','SoulX-Duplug-0.61B','SoulX-Podcast','SoulX-Duplug-Bench']),
+            ('Soul App','Soul-AILab','soulx_speech','SoulX-Transcriber',
+             ['SoulX-Transcriber-GGUF','SoulX-Transcriber-Eval','SoulX-TranscriberIndex','SoulX-Podcast']),
+            ('京东','Echo-Team','echo_infinity','Echo-Infinity',
+             ['Echo-Infinity-GGUF','Echo-Infinity-Eval','Echo-InfinityBench','JoyAI-Echo']),
             ('小米','xiaomi-research','xiaomi_seerray','Xiaomi-OCR-0',
              ['Xiaomi-OCR-0-GGUF','Xiaomi-OCR-0-Eval','Xiaomi-OCR-01','MiMo-V2-Flash']),
             ('小米','xiaomi-research','xiaomi_seerray','Xiaomi-Lens-0',
