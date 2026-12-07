@@ -1,5 +1,12 @@
 # 数据更新记录
 
+## 2026-12-07：首次收录米哈游，补全游戏智能体论文
+
+- 收录米哈游 [Gamer](https://arxiv.org/abs/2611.18397v3) 及米哈游与高校联合发布的 [GameScaling](https://arxiv.org/abs/2610.28698v1)。[Gamer 项目](https://mihoyo-gamer.github.io/)展示了完整研究；公开的是 [GameScaling 持续预训练权重](https://huggingface.co/collections/THUSI-Lab/gamescaling-model)，不是基于《崩坏：星穹铁道》数据训练或微调的权重。按两篇正式报告记录证据，不把同一组权重计作两次发布。
+- 补录字节跳动 Seed 的 [Game-TARS](https://arxiv.org/abs/2510.23691v1) 和首代 [Lumine](https://arxiv.org/abs/2511.08892v1)。两者分别有[官方展示](https://seed-tars.com/game-tars/)和[项目报告及演示](https://www.lumine-ai.org/)，未标为开放权重。
+- 本轮新增 6 位教师、18 对去重共同署名，覆盖 4 篇正式报告。全榜 113 位教师，上交仍为 12 位。
+
+
 ## 2026-12-07：修复模型搜索，补录 UI-TARS-2 等 3 篇
 
 - 搜索现可匹配计分论文的完整标题。可同时输入学校和模型，如 `上海交大 AuK`；厂商筛选与全榜名次不变。

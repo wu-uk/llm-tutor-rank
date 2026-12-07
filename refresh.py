@@ -11,6 +11,7 @@ from urllib.request import Request,urlopen
 ROOT=Path(__file__).resolve().parent
 # Versioned tokens avoid generic words such as "ring", “KAT”, and "Pangu".
 FAMILY_PATTERNS = {
+    'gamescaling': r'gamescaling[-_](?:0\.8|2|9|27)b[-_]s[13](?![.A-Za-z0-9_-])',
     'abot_world_iris': r'abot[-_]world[-_]0[-_]5[-_]5b[-_]iris(?![.A-Za-z0-9_-])',
     'motus2_stage1': r'motus2[-_]stage1(?![.A-Za-z0-9_-])',
     'motubrain_base': r'motubrain2\.0[-_. ]base(?![.A-Za-z0-9_-])',
@@ -38,6 +39,7 @@ TERMS=re.compile(
 ID=re.compile(r'\d{4}\.\d{4,5}')
 # Curated official namespaces; these are discovery sources, never rank inputs.
 ACCOUNTS = [
+    ('米哈游','THUSI-Lab','gamescaling'),
     ('高德','acvlab','abot_world_iris'),
     ('生数科技','GensPI','motubrain_base'),
     ('生数科技','motus-robotics','motus2_stage1'),

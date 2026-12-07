@@ -22,6 +22,8 @@ class DiscoveryTests(unittest.TestCase):
 
     def test_model_team_source_boundaries(self):
         cases = [
+            ('米哈游','THUSI-Lab','gamescaling','GameScaling-9B-S3',
+             ['GameScaling','GameScaling-9B-S3-GGUF','GameScaling-9B-S3-Eval','GameScaling-9B-S31','GameDojo']),
             ('高德','acvlab','abot_world_iris','ABot-World-0-5-5B-Iris',
              ['ABot-World-0-5-5B-Iris-GGUF','ABot-World-0-5-5B-Iris-Eval','ABot-World-0-5-5B-IrisBench','FantasyDecoder']),
             ('生数科技','motus-robotics','motus2_stage1','Motus2_stage1',
