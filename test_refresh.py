@@ -22,6 +22,8 @@ class DiscoveryTests(unittest.TestCase):
 
     def test_model_team_source_boundaries(self):
         cases = [
+            ('高德','acvlab','abot_world_iris','ABot-World-0-5-5B-Iris',
+             ['ABot-World-0-5-5B-Iris-GGUF','ABot-World-0-5-5B-Iris-Eval','ABot-World-0-5-5B-IrisBench','FantasyDecoder']),
             ('生数科技','motus-robotics','motus2_stage1','Motus2_stage1',
              ['Motus2_stage1-GGUF','Motus2_stage1-eval','Motus2_stage10','Motus2_stage2']),
             ('生数科技','GensPI','motubrain_base','Motubrain2.0-Base',

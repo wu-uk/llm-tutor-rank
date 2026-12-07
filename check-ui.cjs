@@ -66,6 +66,28 @@ for(const [query,count] of [['GeoUG',2],['ABot-M0.5',1],['ST-WAM',2],['Vidar',2]
   get('clear').onclick(); search.value=query; search.oninput();
   assert.equal(tbody.children.length,count,query);
 }
+// Model names mentioned only in evidence titles must be searchable alongside school aliases.
+const renderedNames=()=>tbody.children.filter(tr=>tr.children.length===5)
+  .map(tr=>tr.children[1].children[0].children[0].textContent);
+for(const [query,expectedNames] of [
+  ['上海交大 AuK',['陈谐','俞凯']],
+  ['上海交大 UI-TARS-2',['刘鹏飞']],
+  ['ALAM',['马德','潘纲','马智恒']],
+  ['FantasyEvo',['唐浩']],
+  ['InfiniteTalk',['赫然','罗文寒']],
+  ['LLaDA2.1',['蓝振忠','赵俊博']],
+  ['HunyuanOCR',['马灿','周宇']],
+  ['JoyAI-Video-Edit',['齐晓娟']],
+  ['Qwen-CUA',['余涛']],
+]){
+  get('clear').onclick();search.value=query;search.oninput();
+  for(const name of expectedNames)assert.ok(renderedNames().includes(name),query+': '+name);
+}
+get('clear').onclick();search.value='上海交大 AuK';vendor.value='腾讯';vendor.onchange();
+assert.deepEqual(renderedNames().sort(),['俞凯','陈谐'].sort());
+assert.match(get('result').textContent,/人数和名次按全部论文统计/);
+vendor.value='美团';vendor.onchange();
+assert.deepEqual(renderedNames(),[]);
 get('clear').onclick();search.value='MiMo';search.oninput();
 assert.ok(tbody.children.every(tr=>tr.children[1].children[0].children[1].children.some(m=>m.title.startsWith('厂商代表模型：MiMo')&&m.children.some(x=>x.src?.startsWith('https://i02.appmifile.com/')))));
 get('clear').onclick();

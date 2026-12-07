@@ -1,5 +1,13 @@
 # 数据更新记录
 
+## 2026-12-07：修复模型搜索，补录 UI-TARS-2 等 3 篇
+
+- 搜索现可匹配计分论文的完整标题。可同时输入学校和模型，如 `上海交大 AuK`；厂商筛选与全榜名次不变。
+- 补录[字节跳动 UI-TARS-2 正式报告](https://arxiv.org/abs/2509.02544v2)，[官方发布记录](https://github.com/bytedance/UI-TARS#updates)列出 2025 年 9 月 4 日发布。报告指向第 6 节的完整作者名单。本次增加上海交通大学刘鹏飞、中国人民大学赵鑫的已核实记录。
+- 补录 [ALAM](https://arxiv.org/abs/2605.10819v1) 和 [FantasyEvo](https://arxiv.org/abs/2611.37090v1)。前者用于 [ABot-M0.5 的编码器预训练](https://arxiv.org/html/2607.00678v2#S4.SS3)，后者用于 [ABot-World-0.5 的实时提示生成](https://arxiv.org/html/2612.05986v1#S4.SS7)。两者是已采用的技术，不单列为模型发布。
+- 本轮新增 5 位教师和 9 对去重共同署名。榜单现有 107 位教师，其中上海交通大学 12 位。
+
+
 ## 2026-12-07：高德 ABot、GeoUG、Vidar 与 Motus2
 
 - 首次收录高德 ABot 的 [M0](https://arxiv.org/abs/2602.11236v1)、[M0.5](https://arxiv.org/abs/2607.00678v2) 和 [PhysWorld](https://arxiv.org/abs/2603.23376v1)，并补充高德与高校联合发布的 [ST-WAM](https://arxiv.org/abs/2607.28993v1)。来源：[高德 ABot](https://github.com/amap-cvlab/ABot-Manipulation#-news)、[PhysWorld 权重](https://github.com/amap-cvlab/ABot-PhysWorld#model-weights)、[ST-WAM 联合项目](https://thu-wangmx.github.io/st-wam/)。
