@@ -1,5 +1,13 @@
 # 数据更新记录
 
+## 2026-12-08：补录京东 EchoWM、JoyAI-VL 和 SoulX
+
+- 补录京东 [EchoWM 专项报告](https://arxiv.org/abs/2608.23189v1)，对应同一次 [Echo-WM 官方权重发布](https://huggingface.co/Echo-Team/Echo-WM/tree/main)，不把它与 Echo-1.5 总报告重复算作两次发布。新增港科大饶安逸的 4 对共同署名；[Echo-Infinity](https://arxiv.org/abs/2606.04527v1) 为港中大徐强补录 1 对。
+- 收录 [JoyAI-VL-Interaction v2](https://arxiv.org/abs/2606.14777v2) 与[官方权重](https://huggingface.co/jdopensource/JoyAI-VL-Interaction)，暂不计分。
+- 收录 Soul App 的 [SoulX-Podcast](https://arxiv.org/abs/2510.23541v2)、[SoulX-Singer](https://arxiv.org/abs/2602.07803v2) 和 [SoulX-FlashTalk](https://arxiv.org/abs/2512.23379v3)。Podcast 新增报告证据，跨报告去重后不增加总分。Singer 的 SVC 变体共用同一报告；FlashTalk 与原名 LiveTalk 不重复收录。
+- 全榜 129 位教师、679 对去重共同署名，上交仍为 14 位。
+
+
 ## 2026-12-08：补录 SoulX 语音模型和京东 Echo 系列
 
 - 首次纳入 Soul App 联合研发的 [SoulX-Duplug v1](https://arxiv.org/abs/2603.14877v1) 和 [SoulX-Transcriber v2](https://arxiv.org/abs/2606.02400v2)。前者是流式语音识别与对话状态预测模块，[官方训练权重](https://huggingface.co/Soul-AILab/SoulX-Duplug-0.6B/tree/main)已发布；西北工业大学谢磊新增 3 对核实的共同署名。后者[提供需同意访问条款的权重](https://huggingface.co/Soul-AILab/SoulX-Transcriber)，暂不计分。

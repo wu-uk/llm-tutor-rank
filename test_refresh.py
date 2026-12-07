@@ -11,7 +11,7 @@ class DiscoveryTests(unittest.TestCase):
     def test_paper_terms_and_known_exclusion(self):
         positives = ["MiMo-V2-Flash", "Hy3 Preview", "Hunyuan-A13B", "KAT-V1", "KAT-Coder-V2.5", "Hy4-flash",
                      "LongCat-Flash", "ERNIE 4.5", "openPangu", "Ling-2.6",
-                     "Ring-V2", "Pangu Ultra", "LLaDA2.1 model", "WeMM-Video", "Hy-Nomas", "MeiGen-MultiTalk", "OPSD-V", "InfiniteTalk: Audio-driven Video Generation", "ERNIE-ViLG 2.0", "Mage-VL-Cowork", "PanGu-α", "EnvACE-Qwen3-1.7B", "Vidu S3: Real-Time Interaction", "WavTTS: Towards High-Quality", "DLLM Agent: See Farther", "SoulX-Duplug: Plug-and-Play", "SoulX-Transcriber: A Robust End-to-End Framework", "Echo-Infinity: Learning Evolving Memory"]
+                     "Ring-V2", "Pangu Ultra", "LLaDA2.1 model", "WeMM-Video", "Hy-Nomas", "MeiGen-MultiTalk", "OPSD-V", "InfiniteTalk: Audio-driven Video Generation", "ERNIE-ViLG 2.0", "Mage-VL-Cowork", "PanGu-α", "EnvACE-Qwen3-1.7B", "Vidu S3: Real-Time Interaction", "WavTTS: Towards High-Quality", "DLLM Agent: See Farther", "SoulX-Duplug: Plug-and-Play", "SoulX-Transcriber: A Robust End-to-End Framework", "Echo-Infinity: Learning Evolving Memory", "EchoWM: Open and Enterable"]
         negatives = ["KRAS Ring binding", "yearling variation", "Pangu Festival",
                      "KAT enzyme", "mimosa", "SHY3", "Hy3alpha", "Hyperscanning", "Infinite talking in dialogue", "WavTTSBench", "DLLM Agencies"]
         names = positives + negatives + ["A Duplicate MiMo"] + ["MiMo already scored"]
@@ -22,6 +22,14 @@ class DiscoveryTests(unittest.TestCase):
 
     def test_model_team_source_boundaries(self):
         cases = [
+            ('Soul App','Soul-AILab','soulx_media','SoulX-Podcast-1.7B',
+             ['SoulX-Podcast-1.7B-Index','SoulX-Podcast-1.71B','SoulX-Duplug-0.6B']),
+            ('Soul App','Soul-AILab','soulx_media','SoulX-Singer',
+             ['SoulX-Singer-SVC','SoulX-Singer-Eval','SoulX-SingerBench','SoulX-Transcriber']),
+            ('Soul App','Soul-AILab','soulx_media','SoulX-FlashTalk-14B',
+             ['SoulX-FlashTalk-14B-GGUF','SoulX-FlashTalk-14B-Eval','SoulX-FlashTalk-140B']),
+            ('京东','Echo-Team','echo_wm','Echo-WM',
+             ['Echo-WM-GGUF','Echo-WM-Base','Echo-WMBench','Echo-Infinity']),
             ('Soul App','Soul-AILab','soulx_speech','SoulX-Duplug-0.6B',
              ['SoulX-Duplug-0.6B-Index','SoulX-Duplug-0.61B','SoulX-Podcast','SoulX-Duplug-Bench']),
             ('Soul App','Soul-AILab','soulx_speech','SoulX-Transcriber',
