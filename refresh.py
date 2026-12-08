@@ -11,6 +11,9 @@ from urllib.request import Request,urlopen
 ROOT=Path(__file__).resolve().parent
 # Versioned tokens avoid generic words such as "ring", “KAT”, and "Pangu".
 FAMILY_PATTERNS = {
+    'ifm_pan': r'pan[-_]?2(?![.A-Za-z0-9_-])',
+    'nvidia_longlive': r'longlive[-_](?:1\.3b|2\.0[-_]5b)(?![.A-Za-z0-9_-])',
+
     'kling_world_releases': r'(?:handsonworld|decmem|multishotmaster)(?![.A-Za-z0-9_-])',
     'voxmel': r'voxmel(?:[-_](?:0\.3|0\.6)b)?(?![.A-Za-z0-9_-])',
     'xiaomi_robotics_u': r'xiaomi[-_]robotics[-_]u[01](?![.A-Za-z0-9_-])',
@@ -68,6 +71,8 @@ TERMS=re.compile(
 ID=re.compile(r'\d{4}\.\d{4,5}')
 # Curated official namespaces; these are discovery sources, never rank inputs.
 ACCOUNTS = [
+    ('MBZUAI IFM','IFM','ifm_pan'),
+    ('NVIDIA','Efficient-Large-Model','nvidia_longlive'),
     ('快手','KlingTeam','kling_world_releases'),
     ('VoxDance Lab','VoxDance-Lab','voxmel'),
     ('小米','XiaomiRobotics','xiaomi_robotics_u'),
@@ -178,12 +183,17 @@ def select_models(entries, vendor, account, family, now):
         # through the broad LongCat prefix or let them crowd out other series.
         if family=='longcat' and re.match(r'longcat[-_](?:audiodit|flash[-_]lite)',name,re.I): continue
         if family=='ling_ring' and re.match(r'llada2\.0[-_]uni',name,re.I): continue
+        # The JD namespace also carries previews and evaluation artifacts.
+        # A preview is a valid lead only until the same model's full card exists.
+        if family=='joyai' and re.search(r'(?:^|[-_.])(?:benchmark|bench|eval|dataset)(?:$|[-_.])',name,re.I): continue
         if not re.match(FAMILY_PATTERNS[family]+r'(?=$|[-_.])',name,re.I) or ARTIFACT.search(name): continue
         stamp=recent_stamp(row.get('createdAt'),now)
         if stamp is None: continue
         group=model_group(name)
-        # Prefer the canonical card over a sibling in the same model/size/version.
-        priority=(PRECISION_SUFFIX.search(name) is None,CARD_SUFFIX.search(name) is None,stamp,k.casefold(),k)
+        is_jd_preview=family=='joyai' and group.endswith('-preview')
+        if is_jd_preview: group=group.removesuffix('-preview')
+        # Prefer the full JD card, then the canonical card over a formatting sibling.
+        priority=(not is_jd_preview,PRECISION_SUFFIX.search(name) is None,CARD_SUFFIX.search(name) is None,stamp,k.casefold(),k)
         card=dict(vendor=vendor,title=name,url='https://huggingface.co/'+k,date=stamp.date().isoformat())
         old=grouped.get(group)
         if old is None:

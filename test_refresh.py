@@ -200,6 +200,31 @@ class DiscoveryTests(unittest.TestCase):
         self.assertEqual([x['title'] for x in out], ['JoyAI-VL-Interaction', 'JoyAI-RA-0.1'])
         self.assertEqual(crawler.select_models(cards[2:3], '京东', 'jdopensource', 'joyai', NOW)[0]['title'], 'JoyAI-Echo')
 
+    def test_pan2_and_longlive_accept_only_official_learned_model_cards(self):
+        for vendor, account, family, canon, blocked in [
+            ('MBZUAI IFM', 'IFM', 'ifm_pan', ['PAN2'],
+             ['PAN2-RBench', 'PAN2-GGUF', 'Pano2']),
+            ('NVIDIA', 'Efficient-Large-Model', 'nvidia_longlive',
+             ['LongLive-1.3B', 'LongLive-2.0-5B'],
+             ['LongLive-2.0-5B-NVFP4-S4', 'LongLive-2.0-5B-Eval']),
+        ]:
+            self.assertIn((vendor, account, family), crawler.ACCOUNTS)
+            cards=[{'id': owner+'/'+name, 'createdAt': '2026-11-22T00:00:00Z'}
+                   for owner,name in [(account,n) for n in canon+blocked]+[('mirror',canon[0])]]
+            self.assertCountEqual([x['title'] for x in crawler.select_models(
+                cards, vendor, account, family, NOW)], canon)
+
+    def test_jd_preview_groups_with_full_release_without_losing_preview_only(self):
+        def card(name, day):
+            return {'id': 'jdopensource/'+name, 'createdAt': f'2026-11-{day:02d}T00:00:00Z'}
+        cards = [card('JoyAI-VL-Interaction-Preview', 22),
+                 card('JoyAI-VL-Interaction', 20), card('JoyAI-Video-Edit-Eval', 29),
+                 card('JoyAI-Image-Dataset', 28), card('JoyAI-Image-Edit-Plus', 19)]
+        titles = lambda rows: [x['title'] for x in crawler.select_models(
+            rows, '京东', 'jdopensource', 'joyai', NOW)]
+        self.assertEqual(titles(cards), ['JoyAI-VL-Interaction', 'JoyAI-Image-Edit-Plus'])
+        self.assertEqual(titles(cards[:1]), ['JoyAI-VL-Interaction-Preview'])
+
     def test_meigen_namespace_is_narrow_and_same_vendor_mirrors_collapse(self):
         def card(name, owner, day=22):
             return {'id': owner+'/'+name, 'createdAt': f'2026-11-{day:02d}T00:00:00Z'}

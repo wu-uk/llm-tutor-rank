@@ -1,5 +1,12 @@
 # 数据更新记录
 
+## 2026-12-09：补录 NVIDIA LongLive 和 MBZUAI IFM PAN 2
+
+- 补录 NVIDIA [LongLive](https://arxiv.org/abs/2509.22622v1) 和 [LongLive-2.0](https://arxiv.org/abs/2605.18739v1)，两代均有[官方发布的原始权重](https://github.com/NVlabs/LongLive#news)。跨篇、跨厂商去重后，港科大（广州）陈颖聪、MIT Song Han 各新增 8 对，香港大学齐晓娟新增 4 对。
+- 补录 MBZUAI 基础模型研究所 [PAN 2](https://arxiv.org/abs/2611.38268v1) 和[官方权重](https://huggingface.co/IFM/PAN2/tree/main/transformer)，新增 Eric P. Xing 的 3 对共同署名。
+- 补齐京东 [Echo-Infinity](https://arxiv.org/abs/2606.04527v1) 的一项学生身份核验，香港中文大学徐强新增 1 对。收录京东 [JoyAI-Image](https://arxiv.org/abs/2605.04128v2) 和[官方权重](https://huggingface.co/jdopensource/JoyAI-Image-Edit/tree/main)，暂不计分。另收录 [JoyAI-LLM Flash](https://arxiv.org/abs/2604.03044v2) 和[官方权重](https://huggingface.co/jdopensource/JoyAI-LLM-Flash/tree/main)，Base 与后训练版本不重复。
+- 发现脚本对京东模型的预览版与正式版合并去重，排除评测和数据集卡片；新增 PAN 2 与 LongLive 的官方卡片发现渠道。
+
 ## 2026-12-08：补录 LLaDA2.0-Uni 与智能体安全模型报告
 
 - 收录蚂蚁 inclusionAI [LLaDA2.0-Uni](https://arxiv.org/abs/2604.20796v1) 与[官方权重](https://huggingface.co/inclusionAI/LLaDA2.0-Uni/tree/main)，补录 12 对去重共同署名，并补齐 LLaDA-UI 的交叉署名来源。
