@@ -11,6 +11,8 @@ from urllib.request import Request,urlopen
 ROOT=Path(__file__).resolve().parent
 # Versioned tokens avoid generic words such as "ring", “KAT”, and "Pangu".
 FAMILY_PATTERNS = {
+    'xiaomi_robotics_u': r'xiaomi[-_]robotics[-_]u[01](?![.A-Za-z0-9_-])',
+    'lumina_dimoo': r'lumina[-_]dimoo(?![.A-Za-z0-9_-])',
     'llada_uni': r'llada2\.0[-_]uni(?![.A-Za-z0-9_-])',
     'agentdog_2': r'agentdog2[-_]qwen3\.5[-_]4b(?![.A-Za-z0-9_-])',
     'stepguard': r'stepguard(?![.A-Za-z0-9_-])',
@@ -64,6 +66,8 @@ TERMS=re.compile(
 ID=re.compile(r'\d{4}\.\d{4,5}')
 # Curated official namespaces; these are discovery sources, never rank inputs.
 ACCOUNTS = [
+    ('小米','XiaomiRobotics','xiaomi_robotics_u'),
+    ('上海人工智能实验室','Alpha-VLLM','lumina_dimoo'),
     ('蚂蚁 inclusionAI','inclusionAI','llada_uni'),
     ('上海人工智能实验室','AI45Research','agentdog_2'),
     ('上海人工智能实验室','ninty-seven','stepguard'),

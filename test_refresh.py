@@ -22,6 +22,12 @@ class DiscoveryTests(unittest.TestCase):
 
     def test_model_team_source_boundaries(self):
         cases = [
+            ('小米','XiaomiRobotics','xiaomi_robotics_u','Xiaomi-Robotics-U0',
+             ['Xiaomi-Robotics-U0-GGUF','Xiaomi-Robotics-U0-4B','Xiaomi-Robotics-U0-Sequence','Xiaomi-Robotics-U00','Xiaomi-Robotics-U0-Eval']),
+            ('小米','XiaomiRobotics','xiaomi_robotics_u','Xiaomi-Robotics-U1',
+             ['Xiaomi-Robotics-U1-AWQ','Xiaomi-Robotics-U11','Xiaomi-Robotics-U1-Eval']),
+            ('上海人工智能实验室','Alpha-VLLM','lumina_dimoo','Lumina-DiMOO',
+             ['Lumina-DiMOO-GGUF','Lumina-DiMOO-Diffusers','Lumina-DiMOO-Eval','Lumina-DiMOO2']),
             ('蚂蚁 inclusionAI','inclusionAI','llada_uni','LLaDA2.0-Uni',
              ['LLaDA2.0-Uni-GGUF','LLaDA2.0-Uni-Eval','LLaDA2.0-Uniform','LLaDA2.0-Mini']),
             ('上海人工智能实验室','AI45Research','agentdog_2','AgentDoG2-Qwen3.5-4B',

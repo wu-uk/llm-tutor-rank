@@ -243,3 +243,10 @@
 - 生数科技采用的 [TurboDiffusion](https://arxiv.org/abs/2512.16093v1) 和 [TurboServe](https://arxiv.org/abs/2606.19271v1) 由 [Vidu S1 报告](https://arxiv.org/html/2607.03118v2#S1)证实，分别是其推理加速和流式服务方法，不计为另两款模型。伯克利 Ion Stoica 与 Joseph E. Gonzalez 各增加 2 对；跨报告重复不加分。
 - [Motus v2](https://arxiv.org/abs/2512.13030v2) 和 [MotuBrain v1](https://arxiv.org/abs/2604.27792v1) 分别对应[开源 Motus](https://github.com/thu-ml/Motus)与[生数 MotuBrain 发布](https://www.motubrain.cn/en/news/motubrain-launch/)。清华[苏航](https://www.cs.tsinghua.edu.cn/csen/info/1313/4403.htm)在前篇有 6 位同期学生共同署名；朱军在两篇合计 7 位。两篇沿用相同身份记录去重。Motubrain 2.0 官方卡作为发现线索，不将团队署名下的个人贡献名单计入。
 - [Causal-rCM v1](https://arxiv.org/abs/2606.25473v1) 的蒸馏方法由 [NVIDIA 官方报告](https://research.nvidia.com/labs/cosmos-lab/blog/cosmos-simulation-distillation/)确认用于 Cosmos 的流式模型。陈键飞和朱军在该篇各有 3 位同期学生共同署名。跨报告去重后，新增 1 对。
+
+## 2026-12-08：补录 Lumina-DiMOO、小米 Robotics U0／U1 和 EnvACE 署名
+
+- 上海人工智能实验室：[Lumina-DiMOO](https://arxiv.org/abs/2510.06308v1) 的[项目仓库](https://github.com/Alpha-VLLM/Lumina-DiMOO)记录 2025 年 9 月 10 日开放模型，[原始权重](https://huggingface.co/Alpha-VLLM/Lumina-DiMOO/tree/main)可查。核对 32 人正式署名，补录 30 对共同署名，包括上海交大刘笑宏、翟广涛各 5 对。
+- 小米：[Robotics U0](https://arxiv.org/abs/2607.11643v2) 与 [Robotics U1](https://arxiv.org/abs/2612.01730v2) 是[小米机器人团队](https://robotics.xiaomi.com/)分别于 2026 年 7 月 15 日及 12 月 2 日发布的两个模型，均有原始权重（[U0](https://huggingface.co/XiaomiRobotics/Xiaomi-Robotics-U0/tree/main)、[U1](https://huggingface.co/XiaomiRobotics/Xiaomi-Robotics-U1/tree/main)）。清华大学刘华平在 U0 有 1 条、U1 有 2 条已核共同署名，跨两篇去重后共 2 对。未将同名人员或 4B／Sequence 等同报告权重变体另行计分。
+- 腾讯：[EnvACE](https://arxiv.org/abs/2608.06197v2) 已收录。本轮补证另一位正式署名作者的同期在读身份，上海交大张伟楠、刘卫文各增加 1 对，不重复统计此前已核署名。
+- 公开线索扫描增加上述两个第一方账户的精确型号规则；量化、转换、评测、其他系列和同报告变体不当作新增计分。
