@@ -1,5 +1,11 @@
 # 数据更新记录
 
+## 2026-12-08：补录美团 LongCat-AudioDiT 与 LongCat-Flash-Lite
+
+- 收录美团 [LongCat-AudioDiT](https://arxiv.org/abs/2603.29339v1) 与 [3.5B 官方权重](https://huggingface.co/meituan-longcat/LongCat-AudioDiT-3.5B/tree/main)。1B 和 3.5B 共用一份报告。
+- 收录 [LongCat-Flash-Lite](https://arxiv.org/abs/2601.21204v2) 与[官方权重](https://huggingface.co/meituan-longcat/LongCat-Flash-Lite/tree/main)。FP8 和稀疏推理衍生版本不另作计数。两份报告暂不计分。
+- 补齐美团 [MemOCR](https://arxiv.org/abs/2601.21468v5) 中的同期学生身份，王翔、张岸各新增 1 对去重共同署名。
+
 ## 2026-12-08：补录美团 EvoCUA、MemOCR 和阶跃星辰语音报告
 
 - 纳入美团 [EvoCUA](https://arxiv.org/abs/2601.15876v2) 与[官方权重](https://huggingface.co/meituan/EvoCUA-32B-20260105/tree/main)。8B 和 32B 共用一份报告，新增复旦大学邱锡鹏的 3 对共同署名。

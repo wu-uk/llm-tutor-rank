@@ -20,6 +20,8 @@ FAMILY_PATTERNS = {
     'abot_ocr': r'abot[-_]ocr(?![.A-Za-z0-9_-])',
     'meituan_agent': r'(?:evocua[-_](?:8|32)b[-_]20260105|memocr[-_]7b)(?![.A-Za-z0-9_-])',
     'looped_dit': r'looped[-_]dit[-_]b16(?![.A-Za-z0-9_-])',
+    'longcat_audiodit': r'longcat[-_]audiodit[-_](?:1|3\.5)b(?![.A-Za-z0-9_-])',
+    'longcat_lite': r'longcat[-_]flash[-_]lite(?![.A-Za-z0-9_-])',
     'longcat_prover': r'longcat[-_]flash[-_]prover(?![.A-Za-z0-9_-])',
     'xing_teleocr': r'(?:xing4\.1[-_]preview|teleocr)(?![.A-Za-z0-9_-])',
     'yuanbao_reranker': r'yuanbao[-_]reranker[-_](?:0\.6|4|8)b(?![.A-Za-z0-9_-])',
@@ -60,6 +62,8 @@ ACCOUNTS = [
     ('美团','meituan','meituan_agent'),
     ('商汤','sensenova','looped_dit'),
     ('美团','meituan-longcat','longcat_prover'),
+    ('美团','meituan-longcat','longcat_audiodit'),
+    ('美团','meituan-longcat','longcat_lite'),
     ('中国电信','XingChen-AGI','xing_teleocr'),
     ('腾讯','Yuanbao-Search','yuanbao_reranker'),
     ('Soul App','Soul-AILab','soulx_media'),
@@ -152,6 +156,9 @@ def select_models(entries, vendor, account, family, now):
         if not isinstance(k,str) or not MODEL_ID.fullmatch(k): continue
         owner,name=k.split('/',1)
         if owner.casefold()!=account.casefold() or row.get('private') or row.get('disabled'): continue
+        # Dedicated routes verify these model cards; do not re-admit derivatives
+        # through the broad LongCat prefix or let them crowd out other series.
+        if family=='longcat' and re.match(r'longcat[-_](?:audiodit|flash[-_]lite)',name,re.I): continue
         if not re.match(FAMILY_PATTERNS[family]+r'(?=$|[-_.])',name,re.I) or ARTIFACT.search(name): continue
         stamp=recent_stamp(row.get('createdAt'),now)
         if stamp is None: continue

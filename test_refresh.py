@@ -22,6 +22,12 @@ class DiscoveryTests(unittest.TestCase):
 
     def test_model_team_source_boundaries(self):
         cases = [
+            ('美团','meituan-longcat','longcat_audiodit','LongCat-AudioDiT-1B',
+             ['LongCat-AudioDiT-1B-GGUF','LongCat-AudioDiT-10B','LongCat-Audio-Codec','LongCat-AudioDiT-Eval']),
+            ('美团','meituan-longcat','longcat_audiodit','LongCat-AudioDiT-3.5B',
+             ['LongCat-AudioDiT-3.5B-Eval','LongCat-AudioDiT-3.51B','LongCat-AudioDiT-3.5B-AWQ']),
+            ('美团','meituan-longcat','longcat_lite','LongCat-Flash-Lite',
+             ['LongCat-Flash-Lite-FP8','LongCat-Flash-Lite-Sparse','LongCat-Flash-Lite2','LongCat-Flash-Prover']),
             ('美团','meituan','meituan_agent','EvoCUA-8B-20260105',
              ['EvoCUA-8B-20260105-GGUF','EvoCUA-8B-20260105-AWQ','EvoCUA-8B-202601051','EvoCUA-Eval']),
             ('美团','meituan','meituan_agent','EvoCUA-32B-20260105',
@@ -191,6 +197,15 @@ class DiscoveryTests(unittest.TestCase):
         self.assertEqual(len(results),3)
         self.assertTrue(any(c['url']=='https://huggingface.co/MeiGen-AI/InfiniteTalk' for c in results))
         self.assertFalse(any(c['url']=='https://huggingface.co/meituan-longcat/InfiniteTalk' for c in results))
+
+    def test_narrow_longcat_routes_do_not_leak_derivatives_through_broad_feed(self):
+        names=['LongCat-2.0','LongCat-AudioDiT-1B','LongCat-AudioDiT-3.5B',
+               'LongCat-AudioDiT-3.5B-Eval','LongCat-Flash-Lite','LongCat-Flash-Lite-Sparse']
+        rows=[dict(id='meituan-longcat/'+n,createdAt='2026-12-01T00:00:00Z') for n in names]
+        with patch.object(crawler,'load_models',side_effect=lambda a:rows if a=='meituan-longcat' else []):
+            cards,failures=crawler.scan_model_cards(NOW)
+        self.assertEqual(failures,[])
+        self.assertEqual({c['title'] for c in cards},{names[i] for i in (0,1,2,4)})
 
     def test_releases_reject_off_repo_and_nonpublished(self):
         repo = "Tencent-Hunyuan/Hy3"
