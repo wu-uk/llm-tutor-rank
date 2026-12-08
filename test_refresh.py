@@ -214,6 +214,23 @@ class DiscoveryTests(unittest.TestCase):
             self.assertCountEqual([x['title'] for x in crawler.select_models(
                 cards, vendor, account, family, NOW)], canon)
 
+    def test_horizon_smallthinker_and_longlive_new_original_cards(self):
+        for vendor, account, family, originals, excluded in [
+            ('MBZUAI IFM', 'IFM', 'ifm_k2_horizon', ['K2-Horizon-375B-A23B'],
+             ['K2-Horizon-375B-A23B-NVFP4', 'K2-Horizon-375B-A23B-Eval']),
+            ('本智激活（Tiiny AI）', 'Tiiny', 'tiiny_smallthinker',
+             ['SmallThinker-4BA0.6B-Instruct', 'SmallThinker-21BA3B-Instruct'],
+             ['SmallThinker-4BA0.6B-Instruct-GGUF', 'SmallThinker-21BA3B-Instruct-Eval']),
+            ('NVIDIA', 'Efficient-Large-Model', 'nvidia_longlive',
+             ['Long-WAM-LIBERO-IDM', 'Agentic-LongLive-Planner-Qwen3-8B'],
+             ['Long-WAM-LIBERO-IDM-Eval', 'Agentic-LongLive-Planner-Qwen3-8B-GGUF']),
+        ]:
+            self.assertIn((vendor, account, family), crawler.ACCOUNTS)
+            cards=[{'id': owner+'/'+name, 'createdAt': '2026-11-22T00:00:00Z'}
+                   for owner,name in [(account,n) for n in originals+excluded]+[('mirror',originals[0])]]
+            self.assertCountEqual([x['title'] for x in crawler.select_models(
+                cards, vendor, account, family, NOW)], originals)
+
     def test_jd_preview_groups_with_full_release_without_losing_preview_only(self):
         def card(name, day):
             return {'id': 'jdopensource/'+name, 'createdAt': f'2026-11-{day:02d}T00:00:00Z'}

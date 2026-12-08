@@ -1,5 +1,13 @@
 # 数据更新记录
 
+## 2026-12-09：补录上海交大 SmallThinker、K2-Horizon 与 NVIDIA 新模型
+
+- 收录上海交通大学 IPADS、人工智能学院与本智激活（Tiiny AI）联合研发的 [SmallThinker](https://arxiv.org/abs/2507.20984v1)；[官方发布](https://github.com/SJTU-IPADS/SmallThinker)中的两个尺寸共用一份报告。上海交通大学糜泽羽、陈海波各新增 6 对共同署名。
+- 补录 Sand.ai 与上海创智学院 GAIR 联合研发的 [daVinci-MagiHuman](https://arxiv.org/abs/2603.21986v1) 和[原始权重](https://huggingface.co/GAIR/daVinci-MagiHuman/tree/main/base)，上海交通大学刘鹏飞新增 4 对共同署名。
+- 补录 MBZUAI IFM [K2-Horizon](https://arxiv.org/abs/2611.21003v1) 和[官方权重](https://huggingface.co/IFM/K2-Horizon-375B-A23B/tree/main)，核实 15 对。同步补齐 [PAN 2](https://arxiv.org/abs/2611.38268v1) 的 2 对。
+- 补录 NVIDIA [Long-WAM](https://arxiv.org/abs/2610.10528v1) 及其[原始权重](https://huggingface.co/Efficient-Large-Model/Long-WAM-LIBERO-IDM/tree/main)，跨篇去重后新增 2 对。[Agentic LongLive](https://arxiv.org/abs/2611.34907v1) 新发布的[记忆模型权重](https://huggingface.co/Efficient-Large-Model/Agentic-LongLive-Planner-Qwen3-8B)提供新论文证据，未增加已计分组合。
+- 新增 K2-Horizon、SmallThinker 和 NVIDIA 两项新模型的官方卡片发现入口，排除同名镜像、量化或评测卡片。
+
 ## 2026-12-09：补录 NVIDIA LongLive 和 MBZUAI IFM PAN 2
 
 - 补录 NVIDIA [LongLive](https://arxiv.org/abs/2509.22622v1) 和 [LongLive-2.0](https://arxiv.org/abs/2605.18739v1)，两代均有[官方发布的原始权重](https://github.com/NVlabs/LongLive#news)。跨篇、跨厂商去重后，港科大（广州）陈颖聪、MIT Song Han 各新增 8 对，香港大学齐晓娟新增 4 对。

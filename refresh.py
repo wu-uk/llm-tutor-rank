@@ -12,7 +12,10 @@ ROOT=Path(__file__).resolve().parent
 # Versioned tokens avoid generic words such as "ring", “KAT”, and "Pangu".
 FAMILY_PATTERNS = {
     'ifm_pan': r'pan[-_]?2(?![.A-Za-z0-9_-])',
-    'nvidia_longlive': r'longlive[-_](?:1\.3b|2\.0[-_]5b)(?![.A-Za-z0-9_-])',
+    'ifm_k2_horizon': r'k2[-_]horizon[-_]375b[-_]a23b(?![.A-Za-z0-9_-])',
+    'tiiny_smallthinker': r'smallthinker[-_](?:4ba0\.6b|21ba3b)[-_]instruct(?![.A-Za-z0-9_-])',
+
+    'nvidia_longlive': r'(?:longlive[-_](?:1\.3b|2\.0[-_]5b)|long[-_]wam[-_]libero[-_]idm|agentic[-_]longlive[-_]planner[-_]qwen3[-_]8b)(?![.A-Za-z0-9_-])',
 
     'kling_world_releases': r'(?:handsonworld|decmem|multishotmaster)(?![.A-Za-z0-9_-])',
     'voxmel': r'voxmel(?:[-_](?:0\.3|0\.6)b)?(?![.A-Za-z0-9_-])',
@@ -72,6 +75,8 @@ ID=re.compile(r'\d{4}\.\d{4,5}')
 # Curated official namespaces; these are discovery sources, never rank inputs.
 ACCOUNTS = [
     ('MBZUAI IFM','IFM','ifm_pan'),
+    ('MBZUAI IFM','IFM','ifm_k2_horizon'),
+    ('本智激活（Tiiny AI）','Tiiny','tiiny_smallthinker'),
     ('NVIDIA','Efficient-Large-Model','nvidia_longlive'),
     ('快手','KlingTeam','kling_world_releases'),
     ('VoxDance Lab','VoxDance-Lab','voxmel'),
