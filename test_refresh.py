@@ -231,6 +231,26 @@ class DiscoveryTests(unittest.TestCase):
             self.assertCountEqual([x['title'] for x in crawler.select_models(
                 cards, vendor, account, family, NOW)], originals)
 
+    def test_gair_ncp_atria_and_sand_canonical_cards(self):
+        for vendor, owner, family, original, rejected in [
+            ('上海创智学院 GAIR','SII-GAIR-NLP','sii_gair_base','davinci-llm-model',
+             ['davinci-llm-data','davinci-llm-model-Eval']),
+            ('上海创智学院 GAIR','GAIR','sii_gair_dev','daVinci-Dev-32B',
+             ['daVinci-Dev-32B-MT','daVinci-Dev-32B-GGUF']),
+            ('上海人工智能实验室','ArchSpace-Collection','ncp_archpreview',
+             'NCP_ArchPreview_dolma3_8.9B_Stage2_v3',
+             ['NCP_ArchPreview_dolma3_8.9B_Stage2_v2']),
+            ('上海人工智能实验室','internlm','atria_dawn_preview','Atria-Dawn-Preview',
+             ['Atria-Dawn-Preview-FP8','Atria-Dawn']),
+            ('Sand.ai','sand-ai','sand_magi','MAGI-2-preview',
+             ['MAGI-2-preview-GGUF','MAGI-2-preview-eval']),
+        ]:
+            self.assertIn((vendor,owner,family), crawler.ACCOUNTS)
+            cards=[{'id':org+'/'+name,'createdAt':'2026-11-22T00:00:00Z'}
+                   for org,name in [(owner,n) for n in [original,*rejected]]+[(owner+'-mirror',original)]]
+            self.assertEqual([x['title'] for x in crawler.select_models(
+                cards,vendor,owner,family,NOW)],[original])
+
     def test_jd_preview_groups_with_full_release_without_losing_preview_only(self):
         def card(name, day):
             return {'id': 'jdopensource/'+name, 'createdAt': f'2026-11-{day:02d}T00:00:00Z'}

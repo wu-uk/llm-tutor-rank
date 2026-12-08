@@ -1,5 +1,13 @@
 # 数据更新记录
 
+## 2026-12-09：补录 NCP-ArchPreview、Atria Dawn 和 daVinci 系列
+
+- 收录上海人工智能实验室与上海交通大学 LUMIA 联合发布的 [NCP-ArchPreview](https://arxiv.org/abs/2609.10715v1) 和[原始权重](https://huggingface.co/ArchSpace-Collection/NCP_ArchPreview_dolma3_8.9B_Stage2_v3/tree/main)，上海交通大学林洲汉、清华大学周伯文、香港中文大学林达华各新增 5 对共同署名。同篇的训练阶段与版本不重复计入。
+- 收录上海人工智能实验室 [Atria Dawn Preview](https://arxiv.org/abs/2609.15818v2) 和[原始预览权重](https://huggingface.co/internlm/Atria-Dawn-Preview/tree/main)，复旦大学桂韬新增 4 对；同名署名未作推断。
+- 收录上海创智学院 GAIR 的 [daVinci-LLM](https://arxiv.org/abs/2603.27164v1) 和 [daVinci-Dev](https://arxiv.org/abs/2601.18418v1)，对应[基座模型](https://huggingface.co/SII-GAIR-NLP/davinci-llm-model)及[编程模型](https://huggingface.co/GAIR/daVinci-Dev-32B)官方权重。两篇合计新增 8 对去重共同署名。
+- 补齐 [daVinci-MagiHuman](https://arxiv.org/abs/2603.21986v1) 2 对已有报告的共同署名。另独立收录该模型[实际采用](https://arxiv.org/html/2603.21986v1#S2)的 [Turbo-VAED 方法论文](https://arxiv.org/abs/2508.09136v1)，新增 2 对；这些署名属于方法论文，不是 MagiHuman 原始署名。
+- 收录 Sand.ai [MAGI-1](https://arxiv.org/abs/2505.13211v1) 和[官方权重](https://github.com/SandAI-org/MAGI-1#latest-news)，暂未核实符合口径的共同署名。发现脚本新增上述官方发布渠道，排除镜像、量化和评测卡片。
+
 ## 2026-12-09：补录上海交大 SmallThinker、K2-Horizon 与 NVIDIA 新模型
 
 - 收录上海交通大学 IPADS、人工智能学院与本智激活（Tiiny AI）联合研发的 [SmallThinker](https://arxiv.org/abs/2507.20984v1)；[官方发布](https://github.com/SJTU-IPADS/SmallThinker)中的两个尺寸共用一份报告。上海交通大学糜泽羽、陈海波各新增 6 对共同署名。

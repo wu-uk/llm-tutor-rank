@@ -11,6 +11,11 @@ from urllib.request import Request,urlopen
 ROOT=Path(__file__).resolve().parent
 # Versioned tokens avoid generic words such as "ring", “KAT”, and "Pangu".
 FAMILY_PATTERNS = {
+    'sii_gair_base': r'davinci[-_]llm[-_]model(?![.A-Za-z0-9_-])',
+    'sii_gair_dev': r'davinci[-_]dev[-_](?:32|72)b(?![.A-Za-z0-9_-])',
+    'ncp_archpreview': r'ncp[-_]archpreview[-_]dolma3[-_]8\.9b[-_]stage2[-_]v3(?![.A-Za-z0-9_-])',
+    'atria_dawn_preview': r'atria[-_]dawn[-_]preview(?![.A-Za-z0-9_-])',
+    'sand_magi': r'magi[-_](?:1|2[-_]preview)(?![.A-Za-z0-9_-])',
     'ifm_pan': r'pan[-_]?2(?![.A-Za-z0-9_-])',
     'ifm_k2_horizon': r'k2[-_]horizon[-_]375b[-_]a23b(?![.A-Za-z0-9_-])',
     'tiiny_smallthinker': r'smallthinker[-_](?:4ba0\.6b|21ba3b)[-_]instruct(?![.A-Za-z0-9_-])',
@@ -74,6 +79,11 @@ TERMS=re.compile(
 ID=re.compile(r'\d{4}\.\d{4,5}')
 # Curated official namespaces; these are discovery sources, never rank inputs.
 ACCOUNTS = [
+    ('上海创智学院 GAIR','SII-GAIR-NLP','sii_gair_base'),
+    ('上海创智学院 GAIR','GAIR','sii_gair_dev'),
+    ('上海人工智能实验室','ArchSpace-Collection','ncp_archpreview'),
+    ('上海人工智能实验室','internlm','atria_dawn_preview'),
+    ('Sand.ai','sand-ai','sand_magi'),
     ('MBZUAI IFM','IFM','ifm_pan'),
     ('MBZUAI IFM','IFM','ifm_k2_horizon'),
     ('本智激活（Tiiny AI）','Tiiny','tiiny_smallthinker'),
