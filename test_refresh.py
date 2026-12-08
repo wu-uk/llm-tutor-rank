@@ -11,9 +11,9 @@ class DiscoveryTests(unittest.TestCase):
     def test_paper_terms_and_known_exclusion(self):
         positives = ["MiMo-V2-Flash", "Hy3 Preview", "Hunyuan-A13B", "KAT-V1", "KAT-Coder-V2.5", "Hy4-flash",
                      "LongCat-Flash", "ERNIE 4.5", "openPangu", "Ling-2.6",
-                     "Ring-V2", "Pangu Ultra", "LLaDA2.1 model", "WeMM-Video", "Hy-Nomas", "MeiGen-MultiTalk", "OPSD-V", "InfiniteTalk: Audio-driven Video Generation", "ERNIE-ViLG 2.0", "Mage-VL-Cowork", "PanGu-α", "EnvACE-Qwen3-1.7B", "Vidu S3: Real-Time Interaction", "WavTTS: Towards High-Quality", "DLLM Agent: See Farther", "SoulX-Duplug: Plug-and-Play", "SoulX-Transcriber: A Robust End-to-End Framework", "Echo-Infinity: Learning Evolving Memory", "EchoWM: Open and Enterable"]
+                     "Ring-V2", "Pangu Ultra", "LLaDA2.1 model", "WeMM-Video", "Hy-Nomas", "MeiGen-MultiTalk", "OPSD-V", "InfiniteTalk: Audio-driven Video Generation", "ERNIE-ViLG 2.0", "Mage-VL-Cowork", "PanGu-α", "EnvACE-Qwen3-1.7B", "Vidu S3: Real-Time Interaction", "WavTTS: Towards High-Quality", "DLLM Agent: See Farther", "SoulX-Duplug: Plug-and-Play", "SoulX-Transcriber: A Robust End-to-End Framework", "Echo-Infinity: Learning Evolving Memory", "EchoWM: Open and Enterable", "EvoCUA: Evolving Computer Use Agents", "MemOCR: Layout-Aware Visual Memory"]
         negatives = ["KRAS Ring binding", "yearling variation", "Pangu Festival",
-                     "KAT enzyme", "mimosa", "SHY3", "Hy3alpha", "Hyperscanning", "Infinite talking in dialogue", "WavTTSBench", "DLLM Agencies"]
+                     "KAT enzyme", "mimosa", "SHY3", "Hy3alpha", "Hyperscanning", "Infinite talking in dialogue", "WavTTSBench", "DLLM Agencies", "MyMemOCRStudy", "EvoCUAX"]
         names = positives + negatives + ["A Duplicate MiMo"] + ["MiMo already scored"]
         rows = [{"paper": {"id": f"2612.{i:05d}", "title": title}} for i, title in enumerate(names)]
         out = crawler.select([rows, rows], {f"2612.{len(names)-1:05d}"})
@@ -22,6 +22,12 @@ class DiscoveryTests(unittest.TestCase):
 
     def test_model_team_source_boundaries(self):
         cases = [
+            ('美团','meituan','meituan_agent','EvoCUA-8B-20260105',
+             ['EvoCUA-8B-20260105-GGUF','EvoCUA-8B-20260105-AWQ','EvoCUA-8B-202601051','EvoCUA-Eval']),
+            ('美团','meituan','meituan_agent','EvoCUA-32B-20260105',
+             ['EvoCUA-32B-20260105-GGUF','EvoCUA-32B-20260105-Eval','EvoCUA-32B-202601051','EvoCUA-Benchmark']),
+            ('美团','meituan','meituan_agent','MemOCR-7B',
+             ['MemOCR-7B-GGUF','MemOCR-7B-Eval','MemOCR-70B','MemOCR-7B-Index']),
             ('商汤','sensenova','looped_dit','Looped-DiT-B16',
              ['Looped-DiT-B16-GGUF','Looped-DiT-B160','Looped-DiT-B16-Eval','SenseNova-U1.5-8B-MoT']),
             ('美团','meituan-longcat','longcat_prover','LongCat-Flash-Prover',

@@ -18,6 +18,7 @@ FAMILY_PATTERNS = {
     'vidu_s3': r'vidu[-_ ]s3(?![.A-Za-z0-9_-])',
     'xiaomi_seerray': r'xiaomi[-_](?:ocr|lens)[-_]0(?![.A-Za-z0-9_-])',
     'abot_ocr': r'abot[-_]ocr(?![.A-Za-z0-9_-])',
+    'meituan_agent': r'(?:evocua[-_](?:8|32)b[-_]20260105|memocr[-_]7b)(?![.A-Za-z0-9_-])',
     'looped_dit': r'looped[-_]dit[-_]b16(?![.A-Za-z0-9_-])',
     'longcat_prover': r'longcat[-_]flash[-_]prover(?![.A-Za-z0-9_-])',
     'xing_teleocr': r'(?:xing4\.1[-_]preview|teleocr)(?![.A-Za-z0-9_-])',
@@ -51,11 +52,12 @@ FAMILY_PATTERNS = {
 TERMS=re.compile(
     r'(?<![A-Za-z0-9])(?:large language models?|llms?|vision[- ]language models?|'
     r'foundation models?|language model training|(?:technical|system) report|'
-    r'wavtts|dllm[- ]agent|qwen|deepseek|nemotron|gemini|llama|mistral|minicpm|olmo|glm|kimi|seed[-. ]oss|gpt[-. ]oss|'
+    r'wavtts|evocua|memocr|dllm[- ]agent|qwen|deepseek|nemotron|gemini|llama|mistral|minicpm|olmo|glm|kimi|seed[-. ]oss|gpt[-. ]oss|'
     + '|'.join(FAMILY_PATTERNS.values()) + r')(?![A-Za-z0-9])', re.I)
 ID=re.compile(r'\d{4}\.\d{4,5}')
 # Curated official namespaces; these are discovery sources, never rank inputs.
 ACCOUNTS = [
+    ('美团','meituan','meituan_agent'),
     ('商汤','sensenova','looped_dit'),
     ('美团','meituan-longcat','longcat_prover'),
     ('中国电信','XingChen-AGI','xing_teleocr'),

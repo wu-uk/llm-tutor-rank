@@ -1,5 +1,11 @@
 # 数据更新记录
 
+## 2026-12-08：补录美团 EvoCUA、MemOCR 和阶跃星辰语音报告
+
+- 纳入美团 [EvoCUA](https://arxiv.org/abs/2601.15876v2) 与[官方权重](https://huggingface.co/meituan/EvoCUA-32B-20260105/tree/main)。8B 和 32B 共用一份报告，新增复旦大学邱锡鹏的 3 对共同署名。
+- 纳入美团 [MemOCR](https://arxiv.org/abs/2601.21468v5) 与[官方权重](https://huggingface.co/meituan/MemOCR-7B/tree/main)，新增中国科学技术大学王翔、张岸各 2 对共同署名。
+- 纳入阶跃星辰 [StepAudio 3 Gen](https://arxiv.org/abs/2609.12945v1) 和 [StepAudio 3 Realtime](https://arxiv.org/abs/2609.14005v3)，是同一次[平台发布](https://www.stepfun.com/news/stepaudio-3)中的两款 API，分别对应独立报告，暂不计分。
+
 ## 2026-12-08：补录商汤、美团和阶跃星辰报告
 
 - 纳入商汤参与研发的 [Looped Diffusion Transformer](https://arxiv.org/abs/2609.40305v1) 和[官方 Looped-DiT-B16 权重](https://huggingface.co/sensenova/Looped-DiT-B16/tree/main)。
