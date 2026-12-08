@@ -162,7 +162,7 @@
       return matching.length?[[t,matching]]:[];
     });
     ts.sort(([a],[b])=>a.rank-b.rank);
-    el('result').textContent='显示 '+ts.length+' / '+d.teachers.length+' 位教师'+(vendor.value?' · 人数和名次按全部论文统计':'');
+    el('result').textContent='显示 '+ts.length+' / '+d.teachers.length+' 位教师'+((terms.length||selectedVendor)?' · 名次、学生数、论文数为全站统计':'');
     const rows=ts.map(([t,matching])=>{
       const tr=make('tr'),r=make('td'),n=make('td'),pub=make('td'),b=make('button',t.name,'teacher'),tags=make('div',undefined,'tags');
       r.append(make('span',String(t.rank),'badge'+(t.rank<=3?' lead':'')));

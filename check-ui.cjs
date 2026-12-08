@@ -96,11 +96,29 @@ for(const [query,expectedNames] of [
   get('clear').onclick();search.value=query;search.oninput();
   for(const name of expectedNames)assert.ok(renderedNames().includes(name),query+': '+name);
 }
-get('clear').onclick();search.value='上海交大 AuK';vendor.value='腾讯';vendor.onchange();
+const fullScope=/名次、学生数、论文数为全站统计/;
+get('clear').onclick();
+assert.doesNotMatch(get('result').textContent,fullScope);
+search.value='上海交大 AuK';search.oninput();
+assert.equal(vendor.value,'');
 assert.deepEqual(renderedNames().sort(),['俞凯','陈谐'].sort());
-assert.match(get('result').textContent,/人数和名次按全部论文统计/);
+assert.match(get('result').textContent,fullScope);
+for(const tr of tbody.children){
+  const name=tr.children[1].children[0].children[0].textContent;
+  const teacher=facts.find(t=>t.name===name);
+  assert.equal(rankOf(tr),teacher.rank);
+  assert.equal(Number(tr.children[2].textContent),teacher.students);
+  assert.equal(Number(tr.children[3].textContent),teacher.papers);
+}
+get('clear').onclick();vendor.value='腾讯';vendor.onchange();
+assert.match(get('result').textContent,fullScope);
+search.value='上海交大 AuK';search.oninput();
+assert.deepEqual(renderedNames().sort(),['俞凯','陈谐'].sort());
+assert.match(get('result').textContent,fullScope);
 vendor.value='美团';vendor.onchange();
 assert.deepEqual(renderedNames(),[]);
+get('clear').onclick();
+assert.doesNotMatch(get('result').textContent,fullScope);
 // A selected provider and model terms must match the same evidence record.
 for(const [query,provider,names,firstPaper] of [
   ['上海交大 AuK','字节跳动',[]],
