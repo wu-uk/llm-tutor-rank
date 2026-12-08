@@ -1,5 +1,12 @@
 # 数据更新记录
 
+## 2026-12-08：补录商汤、美团和阶跃星辰报告
+
+- 纳入商汤参与研发的 [Looped Diffusion Transformer](https://arxiv.org/abs/2609.40305v1) 和[官方 Looped-DiT-B16 权重](https://huggingface.co/sensenova/Looped-DiT-B16/tree/main)。
+- 纳入美团 [LongCat-Flash-Prover](https://arxiv.org/abs/2603.21065v1) 与[官方权重](https://huggingface.co/meituan-longcat/LongCat-Flash-Prover/tree/main)，对应独立发布的形式化推理模型。
+- 纳入阶跃星辰 [StepAudio 3 Music](https://arxiv.org/abs/2609.16034v1) 与[官方上线公告](https://www.stepfun.com/news/stepaudio-3)，核实的是平台 API 发布，不是开源权重。三份报告暂不计分。
+
+
 ## 2026-12-08：补录中国电信报告，修正厂商筛选
 
 - 纳入中国电信主导的 [Xing4 系列报告](https://arxiv.org/abs/2611.22115v3)，对应 [Xing4.1-Preview 官方权重](https://huggingface.co/XingChen-AGI/Xing4.1-Preview/tree/main)。同一报告不按量化版本或镜像重复收录。

@@ -22,6 +22,10 @@ class DiscoveryTests(unittest.TestCase):
 
     def test_model_team_source_boundaries(self):
         cases = [
+            ('商汤','sensenova','looped_dit','Looped-DiT-B16',
+             ['Looped-DiT-B16-GGUF','Looped-DiT-B160','Looped-DiT-B16-Eval','SenseNova-U1.5-8B-MoT']),
+            ('美团','meituan-longcat','longcat_prover','LongCat-Flash-Prover',
+             ['LongCat-Flash-Prover-Eval','LongCat-Flash-Prover-GGUF','LongCat-Flash-Prover2','LongCat-Flash']),
             ('中国电信','XingChen-AGI','xing_teleocr','Xing4.1-Preview',
              ['Xing4.1-Preview-FP8','Xing4.1-Preview-MindSpore','Xing4.0-29B-A4B','Xing4.1-Preview-Eval']),
             ('中国电信','XingChen-AGI','xing_teleocr','TeleOCR',

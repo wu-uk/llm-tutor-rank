@@ -18,6 +18,8 @@ FAMILY_PATTERNS = {
     'vidu_s3': r'vidu[-_ ]s3(?![.A-Za-z0-9_-])',
     'xiaomi_seerray': r'xiaomi[-_](?:ocr|lens)[-_]0(?![.A-Za-z0-9_-])',
     'abot_ocr': r'abot[-_]ocr(?![.A-Za-z0-9_-])',
+    'looped_dit': r'looped[-_]dit[-_]b16(?![.A-Za-z0-9_-])',
+    'longcat_prover': r'longcat[-_]flash[-_]prover(?![.A-Za-z0-9_-])',
     'xing_teleocr': r'(?:xing4\.1[-_]preview|teleocr)(?![.A-Za-z0-9_-])',
     'yuanbao_reranker': r'yuanbao[-_]reranker[-_](?:0\.6|4|8)b(?![.A-Za-z0-9_-])',
     'longcat_avatar': r'longcat[-_]video[-_]avatar[-_]1\.6(?![.A-Za-z0-9_-])',
@@ -54,6 +56,8 @@ TERMS=re.compile(
 ID=re.compile(r'\d{4}\.\d{4,5}')
 # Curated official namespaces; these are discovery sources, never rank inputs.
 ACCOUNTS = [
+    ('商汤','sensenova','looped_dit'),
+    ('美团','meituan-longcat','longcat_prover'),
     ('中国电信','XingChen-AGI','xing_teleocr'),
     ('腾讯','Yuanbao-Search','yuanbao_reranker'),
     ('Soul App','Soul-AILab','soulx_media'),
