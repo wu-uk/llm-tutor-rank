@@ -135,11 +135,13 @@
   for(const v of [...new Set(d.teachers.flatMap(t=>t.vendors))].sort((a,b)=>a.localeCompare(b,'zh-CN'))){
     const o=make('option',v);o.value=v;vendor.append(o);
   }
-  function detail(t){
+  function detail(t,matching){
+    const selected=new Set(matching);
+    const ordered=[...matching,...t.evidence.filter(e=>!selected.has(e))];
     el('detail-title').textContent=t.name;
     el('detail-meta').textContent=t.org+' · '+t.students+' 位共同署名学生 · '+t.papers+' 篇相关论文';
     el('detail-source').replaceChildren(ext('查看教职来源 ↗',t.source));
-    el('detail-list').replaceChildren(...t.evidence.map(e=>{
+    el('detail-list').replaceChildren(...ordered.map(e=>{
       const li=make('li');li.append(ext(e.title,e.url),make('small',[e.vendor,e.date,e.count+' 位共同署名学生'].filter(Boolean).join(' · ')));return li;
     }));
     el('detail').showModal();
@@ -149,13 +151,22 @@
   const schoolAliases=org=>org.includes('上海交通大学')?'上海交大 上交 SJTU':/中国科学院大学|国科大/.test(org)?'国科大 中国科学院大学 UCAS':'';
   function render(){
     const terms=normalize(search.value).split(/\s+/).filter(Boolean);
-    const ts=d.teachers.filter(t=>(!vendor.value||t.vendors.includes(vendor.value))&&terms.every(q=>q==='kling'?t.vendors.includes('快手'):q==='ling'||q==='ring'?t.vendors.includes('蚂蚁 inclusionAI'):normalize([t.name,t.org,schoolAliases(t.org),...t.evidence.flatMap(e=>[e.title,evidenceAliases[e.id]||'']),...t.vendors.flatMap(v=>[v,modelByVendor[v]?.[0]||''])].join(' ')).includes(q)));
-    ts.sort((a,b)=>a.rank-b.rank);
+    const selectedVendor=vendor.value;
+    const ts=d.teachers.flatMap(t=>{
+      const identity=normalize([t.name,t.org,schoolAliases(t.org)].join(' '));
+      const matching=t.evidence.filter(e=>{
+        if(selectedVendor&&e.vendor!==selectedVendor)return false;
+        const paper=normalize([e.title,evidenceAliases[e.id]||'',e.vendor,modelByVendor[e.vendor]?.[0]||''].join(' '));
+        return terms.every(q=>q==='kling'?e.vendor==='快手':q==='ling'||q==='ring'?e.vendor==='蚂蚁 inclusionAI':identity.includes(q)||paper.includes(q));
+      });
+      return matching.length?[[t,matching]]:[];
+    });
+    ts.sort(([a],[b])=>a.rank-b.rank);
     el('result').textContent='显示 '+ts.length+' / '+d.teachers.length+' 位教师'+(vendor.value?' · 人数和名次按全部论文统计':'');
-    const rows=ts.map(t=>{
+    const rows=ts.map(([t,matching])=>{
       const tr=make('tr'),r=make('td'),n=make('td'),pub=make('td'),b=make('button',t.name,'teacher'),tags=make('div',undefined,'tags');
       r.append(make('span',String(t.rank),'badge'+(t.rank<=3?' lead':'')));
-      b.type='button';b.onclick=()=>detail(t);const nameLine=make('span',undefined,'identity-head');nameLine.append(b,brands(t));n.append(nameLine,make('span',t.org,'org'));
+      b.type='button';b.onclick=()=>detail(t,matching);const nameLine=make('span',undefined,'identity-head');nameLine.append(b,brands(t));n.append(nameLine,make('span',t.org,'org'));
       tags.append(...t.vendors.map(v=>make('span',v,'tag')));pub.append(tags);
       tr.append(r,n,make('td',String(t.students),'num score'),make('td',String(t.papers),'num papers'),pub);return tr;
     });

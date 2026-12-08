@@ -1,5 +1,12 @@
 # 数据更新记录
 
+## 2026-12-08：补录中国电信报告，修正厂商筛选
+
+- 纳入中国电信主导的 [Xing4 系列报告](https://arxiv.org/abs/2611.22115v3)，对应 [Xing4.1-Preview 官方权重](https://huggingface.co/XingChen-AGI/Xing4.1-Preview/tree/main)。同一报告不按量化版本或镜像重复收录。
+- 纳入 [TeleOCR](https://arxiv.org/abs/2608.12898v3) 和[官方权重](https://huggingface.co/XingChen-AGI/TeleOCR)，不与原名 NaviDC-OCR 重复收录。
+- 同时选择厂商、搜索模型时，现在只匹配来自该厂商的对应论文。教师详情会把匹配论文放前面，原有名次和计数口径不变。
+
+
 ## 2026-12-08：补录腾讯 DisCa 与元宝重排模型
 
 - 补录腾讯混元与上海交通大学合作的 [DisCa v3](https://arxiv.org/abs/2602.05449v3)。[腾讯官方权重](https://huggingface.co/tencent/DisCa/tree/main)对应单独发布的 HunyuanVideo 加速变体，不代表原版已采用。新增上海交通大学张林峰的 1 对共同署名。

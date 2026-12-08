@@ -22,6 +22,10 @@ class DiscoveryTests(unittest.TestCase):
 
     def test_model_team_source_boundaries(self):
         cases = [
+            ('中国电信','XingChen-AGI','xing_teleocr','Xing4.1-Preview',
+             ['Xing4.1-Preview-FP8','Xing4.1-Preview-MindSpore','Xing4.0-29B-A4B','Xing4.1-Preview-Eval']),
+            ('中国电信','XingChen-AGI','xing_teleocr','TeleOCR',
+             ['TeleOCR-Bench','TeleOCR-GGUF','TeleOCR2','NaviDC-OCR']),
             ('腾讯','Yuanbao-Search','yuanbao_reranker','Yuanbao-Reranker-0.6B',
              ['Yuanbao-Reranker-0.6B-v1.5','Yuanbao-Reranker-0.6B-GGUF','Yuanbao-Reranker-0.61B','Yuanbao-Embedder-0.6B']),
             ('Soul App','Soul-AILab','soulx_media','SoulX-Podcast-1.7B',

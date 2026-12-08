@@ -101,6 +101,28 @@ assert.deepEqual(renderedNames().sort(),['俞凯','陈谐'].sort());
 assert.match(get('result').textContent,/人数和名次按全部论文统计/);
 vendor.value='美团';vendor.onchange();
 assert.deepEqual(renderedNames(),[]);
+// A selected provider and model terms must match the same evidence record.
+for(const [query,provider,names,firstPaper] of [
+  ['上海交大 AuK','字节跳动',[]],
+  ['上海交大 WavTTS','腾讯',[]],
+  ['Vidu S3','NVIDIA',[]],
+  ['AuK WavTTS','',[]],
+  ['上海交大 AuK','腾讯',['陈谐','俞凯'],'AuK'],
+  ['上海交大 WavTTS','字节跳动',['陈谐','俞凯'],'WavTTS'],
+  ['Vidu S3','生数科技',['朱军','陈键飞','邓志杰','赵敏'],'Vidu S3'],
+]){
+  get('clear').onclick();search.value=query;vendor.value=provider;vendor.onchange();
+  assert.deepEqual(renderedNames().sort(),names.sort(),provider+' + '+query);
+  if(firstPaper){
+    const tr=tbody.children[0],name=tr.children[1].children[0].children[0];
+    const teacher=facts.find(t=>t.name===name.textContent);
+    assert.equal(rankOf(tr),teacher.rank);
+    assert.equal(Number(tr.children[2].textContent),teacher.students);
+    name.onclick();
+    assert.ok(get('detail-list').children[0].children[0].textContent.includes(firstPaper),query);
+    assert.equal(get('detail-list').children.length,teacher.evidence.length);
+  }
+}
 get('clear').onclick();search.value='MiMo';search.oninput();
 assert.ok(tbody.children.every(tr=>tr.children[1].children[0].children[1].children.some(m=>m.title.startsWith('厂商代表模型：MiMo')&&m.children.some(x=>x.src?.startsWith('https://i02.appmifile.com/')))));
 get('clear').onclick();
