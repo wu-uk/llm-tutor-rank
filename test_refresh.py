@@ -22,6 +22,14 @@ class DiscoveryTests(unittest.TestCase):
 
     def test_model_team_source_boundaries(self):
         cases = [
+            ('快手','KlingTeam','kling_world_releases','DecMem',
+             ['DecMem-GGUF','DecMem-LoRA','DecMemory','DecMem-Bench']),
+            ('快手','KlingTeam','kling_world_releases','HandsOnWorld',
+             ['HandsOnWorld-Eval','HandsOnWorld-LoRA','HandsOnWorld2']),
+            ('快手','KlingTeam','kling_world_releases','MultiShotMaster',
+             ['MultiShotMaster-14B-GGUF','MultiShotMaster2','MultiShotMaster-Bench']),
+            ('VoxDance Lab','VoxDance-Lab','voxmel','VoxMel-0.6B',
+             ['VoxMel-0.6B-GGUF','VoxMel-0.6B-Eval','VoxMel-1.6B','VoxMelody']),
             ('小米','XiaomiRobotics','xiaomi_robotics_u','Xiaomi-Robotics-U0',
              ['Xiaomi-Robotics-U0-GGUF','Xiaomi-Robotics-U0-4B','Xiaomi-Robotics-U0-Sequence','Xiaomi-Robotics-U00','Xiaomi-Robotics-U0-Eval']),
             ('小米','XiaomiRobotics','xiaomi_robotics_u','Xiaomi-Robotics-U1',

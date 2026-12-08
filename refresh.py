@@ -11,6 +11,8 @@ from urllib.request import Request,urlopen
 ROOT=Path(__file__).resolve().parent
 # Versioned tokens avoid generic words such as "ring", “KAT”, and "Pangu".
 FAMILY_PATTERNS = {
+    'kling_world_releases': r'(?:handsonworld|decmem|multishotmaster)(?![.A-Za-z0-9_-])',
+    'voxmel': r'voxmel(?:[-_](?:0\.3|0\.6)b)?(?![.A-Za-z0-9_-])',
     'xiaomi_robotics_u': r'xiaomi[-_]robotics[-_]u[01](?![.A-Za-z0-9_-])',
     'lumina_dimoo': r'lumina[-_]dimoo(?![.A-Za-z0-9_-])',
     'llada_uni': r'llada2\.0[-_]uni(?![.A-Za-z0-9_-])',
@@ -66,6 +68,8 @@ TERMS=re.compile(
 ID=re.compile(r'\d{4}\.\d{4,5}')
 # Curated official namespaces; these are discovery sources, never rank inputs.
 ACCOUNTS = [
+    ('快手','KlingTeam','kling_world_releases'),
+    ('VoxDance Lab','VoxDance-Lab','voxmel'),
     ('小米','XiaomiRobotics','xiaomi_robotics_u'),
     ('上海人工智能实验室','Alpha-VLLM','lumina_dimoo'),
     ('蚂蚁 inclusionAI','inclusionAI','llada_uni'),

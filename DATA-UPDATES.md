@@ -250,3 +250,9 @@
 - 小米：[Robotics U0](https://arxiv.org/abs/2607.11643v2) 与 [Robotics U1](https://arxiv.org/abs/2612.01730v2) 是[小米机器人团队](https://robotics.xiaomi.com/)分别于 2026 年 7 月 15 日及 12 月 2 日发布的两个模型，均有原始权重（[U0](https://huggingface.co/XiaomiRobotics/Xiaomi-Robotics-U0/tree/main)、[U1](https://huggingface.co/XiaomiRobotics/Xiaomi-Robotics-U1/tree/main)）。清华大学刘华平在 U0 有 1 条、U1 有 2 条已核共同署名，跨两篇去重后共 2 对。未将同名人员或 4B／Sequence 等同报告权重变体另行计分。
 - 腾讯：[EnvACE](https://arxiv.org/abs/2608.06197v2) 已收录。本轮补证另一位正式署名作者的同期在读身份，上海交大张伟楠、刘卫文各增加 1 对，不重复统计此前已核署名。
 - 公开线索扫描增加上述两个第一方账户的精确型号规则；量化、转换、评测、其他系列和同报告变体不当作新增计分。
+
+## 2026-12-08：补录快手可灵和 VoxDance Lab 四篇报告
+
+- 快手可灵：[DecMem](https://arxiv.org/abs/2605.31336v1)（[官方权重](https://huggingface.co/KlingTeam/DecMem/tree/main)）计 2 对、[HandsOnWorld](https://arxiv.org/abs/2607.02075v3)（[官方权重](https://huggingface.co/KlingTeam/HandsOnWorld/tree/main)）计 1 对、[MultiShotMaster](https://arxiv.org/abs/2512.03041v1)（[官方权重](https://huggingface.co/KlingTeam/MultiShotMaster/tree/main)）计 6 对。相同报告的不同模型尺寸、底座适配和发布版本不重复计分。
+- 独立模型研发团队 VoxDance Lab：[VoxMel](https://arxiv.org/abs/2611.20254v1)（[官方仓库](https://github.com/VoxDance-Lab/VoxMel)、[权重](https://huggingface.co/VoxDance-Lab/VoxMel-0.6B/tree/main)）为 0.3B 和 0.6B 共用的一篇报告。厦门大学李琳、洪青阳及上海交通大学陈谐各补录 2 对共同署名。
+- 扫描增加两团队的精确官方型号匹配；转换、量化和评测衍生条目继续排除。
