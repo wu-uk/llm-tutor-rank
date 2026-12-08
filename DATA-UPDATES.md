@@ -1,5 +1,12 @@
 # 数据更新记录
 
+## 2026-12-08：补录 LLaDA2.0-Uni 与智能体安全模型报告
+
+- 收录蚂蚁 inclusionAI [LLaDA2.0-Uni](https://arxiv.org/abs/2604.20796v1) 与[官方权重](https://huggingface.co/inclusionAI/LLaDA2.0-Uni/tree/main)，补录 12 对去重共同署名，并补齐 LLaDA-UI 的交叉署名来源。
+- 补录 [TwinFlow](https://arxiv.org/abs/2512.05150v2) 和 [TBSM](https://arxiv.org/abs/2607.18198v1)。[LLaDA-Image Turbo 报告 §4.5.1](https://arxiv.org/html/2609.03796v1) 确认采用两项方法；跨论文去重后新增 1 对。
+- 收录上海人工智能实验室参与的 [StepGuard](https://arxiv.org/abs/2608.24777v1) 与[权重](https://huggingface.co/ninty-seven/StepGuard/tree/main)，复旦大学付彦伟与北京航空航天大学盛律各新增 2 对。
+- 收录上海人工智能实验室 [AgentDoG2](https://arxiv.org/abs/2611.41434v1) 与 [4B 官方权重](https://huggingface.co/AI45Research/AgentDoG2-Qwen3.5-4B/tree/main)，暂不计分。
+
 ## 2026-12-08：补录蚂蚁 LLaDA 系列与上海人工智能实验室 AgentDoG
 
 - 收录蚂蚁 inclusionAI [LLaDA-UI](https://arxiv.org/abs/2609.13287v1) 与[官方权重](https://huggingface.co/inclusionAI/LLaDA-UI/tree/main)，新增西湖大学蓝振忠的 1 对共同署名。

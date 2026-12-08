@@ -22,6 +22,12 @@ class DiscoveryTests(unittest.TestCase):
 
     def test_model_team_source_boundaries(self):
         cases = [
+            ('蚂蚁 inclusionAI','inclusionAI','llada_uni','LLaDA2.0-Uni',
+             ['LLaDA2.0-Uni-GGUF','LLaDA2.0-Uni-Eval','LLaDA2.0-Uniform','LLaDA2.0-Mini']),
+            ('上海人工智能实验室','AI45Research','agentdog_2','AgentDoG2-Qwen3.5-4B',
+             ['AgentDoG2-Qwen3.5-4B-GGUF','AgentDoG2-Qwen3.5-40B','AgentDoG2-Qwen3.5-4B-Eval']),
+            ('上海人工智能实验室','ninty-seven','stepguard','StepGuard',
+             ['StepGuard-GGUF','StepGuard-Eval','StepGuard2','StepGuardian']),
             ('蚂蚁 inclusionAI','inclusionAI','ant_llada_ui_image_venus','LLaDA-UI',
              ['LLaDA-UI-GGUF','LLaDA-UI-Eval','LLaDA-UI2','LLaDA2.0-mini']),
             ('蚂蚁 inclusionAI','inclusionAI','ant_llada_ui_image_venus','LLaDA-Image',
@@ -214,6 +220,14 @@ class DiscoveryTests(unittest.TestCase):
             cards,failures=crawler.scan_model_cards(NOW)
         self.assertEqual(failures,[])
         self.assertEqual({c['title'] for c in cards},{names[i] for i in (0,1,2,4)})
+
+    def test_uni_variants_do_not_leak_from_broad_ant_feed(self):
+        names=['LLaDA2.0-Uni','LLaDA2.0-Uni-Eval','LLaDA2.0-Mini']
+        rows=[dict(id='inclusionAI/'+n,createdAt='2026-12-01T00:00:00Z') for n in names]
+        with patch.object(crawler,'load_models',side_effect=lambda a:rows if a=='inclusionAI' else []):
+            cards,failures=crawler.scan_model_cards(NOW)
+        self.assertEqual(failures,[])
+        self.assertEqual({c['title'] for c in cards},{names[0],names[2]})
 
     def test_releases_reject_off_repo_and_nonpublished(self):
         repo = "Tencent-Hunyuan/Hy3"
