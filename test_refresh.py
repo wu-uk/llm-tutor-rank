@@ -242,6 +242,12 @@ class DiscoveryTests(unittest.TestCase):
              ['NCP_ArchPreview_dolma3_8.9B_Stage2_v2']),
             ('上海人工智能实验室','internlm','atria_dawn_preview','Atria-Dawn-Preview',
              ['Atria-Dawn-Preview-FP8','Atria-Dawn']),
+            ('上海人工智能实验室','internlm','sage_flash','Sage-S2.1-Flash',
+             ['Sage-S2.1-Flash-FP8','Sage-S2.1','Sage-Med-Preview']),
+            ('上海创智学院 GAIR','OctoThinker','octothinker_short','OctoThinker-8B-Short-Base',
+             ['OctoThinker-8B-Short-Base-GGUF','OctoThinker-8B-Long-Base']),
+            ('上海创智学院 GAIR','davinci-prover','davinci_prover','davinci-prover-8B-midtrain',
+             ['davinci-prover-8B-midtrain-SFT','davinci-prover-9B-midtrain']),
             ('Sand.ai','sand-ai','sand_magi','MAGI-2-preview',
              ['MAGI-2-preview-GGUF','MAGI-2-preview-eval']),
         ]:

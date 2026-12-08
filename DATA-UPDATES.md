@@ -1,5 +1,13 @@
 # 数据更新记录
 
+## 2026-12-09：补录 Sage S2.1 Flash、ToolSpace 和 OctoThinker
+
+- 上海人工智能实验室的 [Sage S2.1 Flash v3](https://arxiv.org/abs/2611.21072v3) 已发布[模型权重](https://huggingface.co/internlm/Sage-S2.1-Flash/tree/main)；前一款 [Atria Dawn Preview](https://arxiv.org/abs/2609.15818v2) 有独立权重和报告，本轮补核署名。两篇加上 Sage 训练中[明确采用](https://arxiv.org/html/2611.21072v3#S3.SS1.SSS1)的 [ToolSpace](https://arxiv.org/abs/2611.05036v1)，合计新增 89 对去重共同署名。ToolSpace 按方法论文核对署名，不当作另一款模型。
+- 上海创智学院 GAIR [OctoThinker](https://arxiv.org/abs/2506.20512v1)（[项目仓库](https://github.com/GAIR-NLP/OctoThinker)、[原始权重](https://huggingface.co/OctoThinker/OctoThinker-8B-Short-Base/tree/main)）为上海交大刘鹏飞新增 1 对。另收录已发布[原始权重](https://huggingface.co/davinci-prover/davinci-prover-8B-midtrain/tree/main)的 [daVinci-Prover](https://arxiv.org/abs/2611.16433v1)，再新增 1 对；与此前报告重复的组合不再计分。
+- 收录 [DMD-2](https://arxiv.org/abs/2405.14867v1)；Sand.ai 与上海创智学院 GAIR 的 [MagiHuman 报告](https://arxiv.org/html/2603.21986v1#S2.SS2)确认采用其蒸馏方法。麻省理工学院 Fredo Durand、William T. Freeman 各新增 1 对，这两对署名属于方法论文。
+- 官方卡片采集为上述新模型增加精确识别规则，排除镜像、量化及同一报告的其他权重变体。
+
+
 ## 2026-12-09：补录 NCP-ArchPreview、Atria Dawn 和 daVinci 系列
 
 - 收录上海人工智能实验室与上海交通大学 LUMIA 联合发布的 [NCP-ArchPreview](https://arxiv.org/abs/2609.10715v1) 和[原始权重](https://huggingface.co/ArchSpace-Collection/NCP_ArchPreview_dolma3_8.9B_Stage2_v3/tree/main)，上海交通大学林洲汉、清华大学周伯文、香港中文大学林达华各新增 5 对共同署名。同篇的训练阶段与版本不重复计入。
