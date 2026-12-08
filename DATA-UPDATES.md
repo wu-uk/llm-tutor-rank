@@ -1,5 +1,12 @@
 # 数据更新记录
 
+## 2026-12-08：补录蚂蚁 LLaDA 系列与上海人工智能实验室 AgentDoG
+
+- 收录蚂蚁 inclusionAI [LLaDA-UI](https://arxiv.org/abs/2609.13287v1) 与[官方权重](https://huggingface.co/inclusionAI/LLaDA-UI/tree/main)，新增西湖大学蓝振忠的 1 对共同署名。
+- 收录 [LLaDA-Image](https://arxiv.org/abs/2609.03796v1) 与[官方权重](https://huggingface.co/inclusionAI/LLaDA-Image/tree/main)，新增西湖大学蓝振忠、林涛各 4 对共同署名。Base 和 Turbo 不重复收录。
+- 收录 [UI-Venus-2](https://arxiv.org/abs/2609.00028v1) 与 [9B 官方权重](https://huggingface.co/inclusionAI/UI-Venus-2-9B/tree/main)，暂不计分。
+- 收录上海人工智能实验室 [AgentDoG 1.5](https://arxiv.org/abs/2605.29801v1) 与 [4B 官方权重](https://huggingface.co/AI45Research/AgentDoG1.5-Unified-Qwen3.5-4B/tree/main)，新增上海交通大学张林峰的 5 对共同署名。感谢名单不计分。
+
 ## 2026-12-08：补录美团 LongCat-AudioDiT 与 LongCat-Flash-Lite
 
 - 收录美团 [LongCat-AudioDiT](https://arxiv.org/abs/2603.29339v1) 与 [3.5B 官方权重](https://huggingface.co/meituan-longcat/LongCat-AudioDiT-3.5B/tree/main)。1B 和 3.5B 共用一份报告。

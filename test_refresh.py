@@ -11,7 +11,7 @@ class DiscoveryTests(unittest.TestCase):
     def test_paper_terms_and_known_exclusion(self):
         positives = ["MiMo-V2-Flash", "Hy3 Preview", "Hunyuan-A13B", "KAT-V1", "KAT-Coder-V2.5", "Hy4-flash",
                      "LongCat-Flash", "ERNIE 4.5", "openPangu", "Ling-2.6",
-                     "Ring-V2", "Pangu Ultra", "LLaDA2.1 model", "WeMM-Video", "Hy-Nomas", "MeiGen-MultiTalk", "OPSD-V", "InfiniteTalk: Audio-driven Video Generation", "ERNIE-ViLG 2.0", "Mage-VL-Cowork", "PanGu-α", "EnvACE-Qwen3-1.7B", "Vidu S3: Real-Time Interaction", "WavTTS: Towards High-Quality", "DLLM Agent: See Farther", "SoulX-Duplug: Plug-and-Play", "SoulX-Transcriber: A Robust End-to-End Framework", "Echo-Infinity: Learning Evolving Memory", "EchoWM: Open and Enterable", "EvoCUA: Evolving Computer Use Agents", "MemOCR: Layout-Aware Visual Memory"]
+                     "Ring-V2", "Pangu Ultra", "LLaDA2.1 model", "WeMM-Video", "Hy-Nomas", "MeiGen-MultiTalk", "OPSD-V", "InfiniteTalk: Audio-driven Video Generation", "ERNIE-ViLG 2.0", "Mage-VL-Cowork", "PanGu-α", "EnvACE-Qwen3-1.7B", "Vidu S3: Real-Time Interaction", "WavTTS: Towards High-Quality", "DLLM Agent: See Farther", "SoulX-Duplug: Plug-and-Play", "SoulX-Transcriber: A Robust End-to-End Framework", "Echo-Infinity: Learning Evolving Memory", "EchoWM: Open and Enterable", "EvoCUA: Evolving Computer Use Agents", "MemOCR: Layout-Aware Visual Memory", "LLaDA-UI: Bringing Block-wise Diffusion", "UI-Venus-2 Technical Report", "AgentDoG 1.5: A Lightweight Framework"]
         negatives = ["KRAS Ring binding", "yearling variation", "Pangu Festival",
                      "KAT enzyme", "mimosa", "SHY3", "Hy3alpha", "Hyperscanning", "Infinite talking in dialogue", "WavTTSBench", "DLLM Agencies", "MyMemOCRStudy", "EvoCUAX"]
         names = positives + negatives + ["A Duplicate MiMo"] + ["MiMo already scored"]
@@ -22,6 +22,14 @@ class DiscoveryTests(unittest.TestCase):
 
     def test_model_team_source_boundaries(self):
         cases = [
+            ('蚂蚁 inclusionAI','inclusionAI','ant_llada_ui_image_venus','LLaDA-UI',
+             ['LLaDA-UI-GGUF','LLaDA-UI-Eval','LLaDA-UI2','LLaDA2.0-mini']),
+            ('蚂蚁 inclusionAI','inclusionAI','ant_llada_ui_image_venus','LLaDA-Image',
+             ['LLaDA-Image-GGUF','LLaDA-Image-Turbo','LLaDA-Image-Eval']),
+            ('蚂蚁 inclusionAI','inclusionAI','ant_llada_ui_image_venus','UI-Venus-2-9B',
+             ['UI-Venus-2-9B-GGUF','UI-Venus-2-90B','UI-Venus-2-27B','UI-Venus-1.5-Navi']),
+            ('上海人工智能实验室','AI45Research','agentdog_15','AgentDoG1.5-Unified-Qwen3.5-4B',
+             ['AgentDoG1.5-Unified-Qwen3.5-4B-GGUF','AgentDoG1.5-Unified-Qwen3.5-40B','AgentDoG2-Unified-Qwen3.5-4B']),
             ('美团','meituan-longcat','longcat_audiodit','LongCat-AudioDiT-1B',
              ['LongCat-AudioDiT-1B-GGUF','LongCat-AudioDiT-10B','LongCat-Audio-Codec','LongCat-AudioDiT-Eval']),
             ('美团','meituan-longcat','longcat_audiodit','LongCat-AudioDiT-3.5B',

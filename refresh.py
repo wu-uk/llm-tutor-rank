@@ -11,6 +11,8 @@ from urllib.request import Request,urlopen
 ROOT=Path(__file__).resolve().parent
 # Versioned tokens avoid generic words such as "ring", “KAT”, and "Pangu".
 FAMILY_PATTERNS = {
+    'ant_llada_ui_image_venus': r'(?:llada[-_](?:ui|image)|ui[-_]venus[-_]2[-_]9b)(?![.A-Za-z0-9_-])',
+    'agentdog_15': r'agentdog1\.5[-_]unified[-_]qwen3\.5[-_]4b(?![.A-Za-z0-9_-])',
     'soulx_media': r'soulx[-_](?:podcast[-_]1\.7b|singer|flashtalk[-_]14b)(?![.A-Za-z0-9_-])',
     'echo_wm': r'echo[-_]?wm(?![.A-Za-z0-9_-])',
     'soulx_speech': r'soulx[-_](?:transcriber|duplug(?:[-_]0\.6b)?)(?![.A-Za-z0-9_-])',
@@ -54,11 +56,13 @@ FAMILY_PATTERNS = {
 TERMS=re.compile(
     r'(?<![A-Za-z0-9])(?:large language models?|llms?|vision[- ]language models?|'
     r'foundation models?|language model training|(?:technical|system) report|'
-    r'wavtts|evocua|memocr|dllm[- ]agent|qwen|deepseek|nemotron|gemini|llama|mistral|minicpm|olmo|glm|kimi|seed[-. ]oss|gpt[-. ]oss|'
+    r'wavtts|agentdog[ -]1\.5|ui[- ]venus[- ]2|evocua|memocr|dllm[- ]agent|qwen|deepseek|nemotron|gemini|llama|mistral|minicpm|olmo|glm|kimi|seed[-. ]oss|gpt[-. ]oss|'
     + '|'.join(FAMILY_PATTERNS.values()) + r')(?![A-Za-z0-9])', re.I)
 ID=re.compile(r'\d{4}\.\d{4,5}')
 # Curated official namespaces; these are discovery sources, never rank inputs.
 ACCOUNTS = [
+    ('蚂蚁 inclusionAI','inclusionAI','ant_llada_ui_image_venus'),
+    ('上海人工智能实验室','AI45Research','agentdog_15'),
     ('美团','meituan','meituan_agent'),
     ('商汤','sensenova','looped_dit'),
     ('美团','meituan-longcat','longcat_prover'),
