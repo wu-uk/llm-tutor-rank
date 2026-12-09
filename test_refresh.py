@@ -232,6 +232,7 @@ class DiscoveryTests(unittest.TestCase):
                 cards, vendor, account, family, NOW)], originals)
 
     def test_webworld_pe_and_medbrain_originals(self):
+        self.assertIsNone(crawler.TERMS.search('SAT in combinatorial optimization'))
         for vendor, owner, family, originals, rejected in [
             ('阿里 Qwen','Qwen','qwen_web_pe',['WebWorld-32B','Qwen-Image-2.1-PE-T2I'],
              ['WebWorld-14B','WebWorld-32B-AWQ','Qwen-Image-2.1-PE-T2I-GGUF','Qwen-Image-2.1']),
@@ -239,8 +240,14 @@ class DiscoveryTests(unittest.TestCase):
              ['PMC_LLaMA_13B-GGUF','PMC_LLaMA_13B-Eval']),
             ('上海人工智能实验室','chaoyi-wu','radfm',['RadFM'],['RadFM-Data','RadFM-GGUF']),
             ('上海人工智能实验室','xmcmic','medvint_td',['MedVInT-TD'],['MedVInT-TE','MedVInT-TD-GGUF']),
-            ('上海人工智能实验室','Henrychur','mmed_original',['MMedLM2','MMedS-Llama-3-8B'],
-             ['MMedLM2-AWQ','MMedS-Llama-3-8B-Eval']),
+            ('上海人工智能实验室','Henrychur','mmed_original',['MMedLM2'],
+             ['MMedLM2-AWQ','MMedS-Llama-3-8B']),
+            ('中国移动（与上海交大联合）','Henrychur','mmed_ins_original',['MMedS-Llama-3-8B'],
+             ['MMedLM2','MMedS-Llama-3-8B-Eval']),
+            ('上海人工智能实验室','zzh99','sjtu_sat_original',['SAT'],['SAT-Pro','SAT-Nano','SAT-Eval']),
+            ('上海人工智能实验室','haoningwu','sjtu_mrgen_original',['MRGen'],['MRGen-Eval','MRGen-GGUF']),
+            ('东风汽车（与华中科技大学联合）','H-EmbodVis','simwam_original',['SimWAM'],
+             ['SimWAM-RL','SimWAM-Waymo-IL','SimWAM-Eval']),
         ]:
             self.assertIn((vendor,owner,family),crawler.ACCOUNTS)
             cards=[{'id':o+'/'+n,'createdAt':'2026-11-22T00:00:00Z'}

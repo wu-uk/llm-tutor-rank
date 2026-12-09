@@ -15,7 +15,11 @@ FAMILY_PATTERNS = {
     'pmc_llama': r'pmc[-_]llama[-_]13b(?![.A-Za-z0-9_-])',
     'radfm': r'radfm(?![.A-Za-z0-9_-])',
     'medvint_td': r'medvint[-_]td(?![.A-Za-z0-9_-])',
-    'mmed_original': r'(?:mmedlm2|mmeds[-_]llama[-_]3[-_]8b)(?![.A-Za-z0-9_-])',
+    'simwam_original': r'simwam(?![.A-Za-z0-9_-])',
+    'sjtu_sat_original': r'sat(?![.A-Za-z0-9_-])',
+    'sjtu_mrgen_original': r'mrgen(?![.A-Za-z0-9_-])',
+    'mmed_ins_original': r'mmeds[-_]llama[-_]3[-_]8b(?![.A-Za-z0-9_-])',
+    'mmed_original': r'mmedlm2(?![.A-Za-z0-9_-])',
     'qwen_omni_original': r'qwen3[-_]omni[-_]30b[-_]a3b[-_]instruct(?![.A-Za-z0-9_-])',
     'qwen_speech_original': r'(?:qwen3[-_]tts[-_]12hz[-_]1\.7b[-_]base|qwen3[-_]asr[-_]1\.7b)(?![.A-Za-z0-9_-])',
     'qwen_world_original': r'(?:qwen[-_]drive[-_]1\.0[-_]4b|qwen[-_]agentworld[-_]35b[-_]a3b)(?![.A-Za-z0-9_-])',
@@ -90,7 +94,7 @@ TERMS=re.compile(
     r'(?<![A-Za-z0-9])(?:large language models?|llms?|vision[- ]language models?|'
     r'foundation models?|language model training|(?:technical|system) report|'
     r'wavtts|agentdog2|agentdog[ -]1\.5|ui[- ]venus[- ]2|evocua|memocr|dllm[- ]agent|qwen|deepseek|nemotron|gemini|llama|mistral|minicpm|olmo|glm|kimi|seed[-. ]oss|gpt[-. ]oss|'
-    + '|'.join(FAMILY_PATTERNS.values()) + r')(?![A-Za-z0-9])', re.I)
+    + '|'.join(pattern for family,pattern in FAMILY_PATTERNS.items() if family!='sjtu_sat_original') + r')(?![A-Za-z0-9])', re.I)
 ID=re.compile(r'\d{4}\.\d{4,5}')
 # Curated official namespaces; these are discovery sources, never rank inputs.
 ACCOUNTS = [
@@ -99,6 +103,10 @@ ACCOUNTS = [
     ('上海人工智能实验室','chaoyi-wu','radfm'),
     ('上海人工智能实验室','xmcmic','medvint_td'),
     ('上海人工智能实验室','Henrychur','mmed_original'),
+    ('中国移动（与上海交大联合）','Henrychur','mmed_ins_original'),
+    ('上海人工智能实验室','zzh99','sjtu_sat_original'),
+    ('上海人工智能实验室','haoningwu','sjtu_mrgen_original'),
+    ('东风汽车（与华中科技大学联合）','H-EmbodVis','simwam_original'),
     ('阿里 Qwen','Qwen','qwen_omni_original'),
     ('阿里 Qwen','Qwen','qwen_speech_original'),
     ('阿里 Qwen','Qwen','qwen_world_original'),

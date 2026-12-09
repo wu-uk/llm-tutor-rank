@@ -1,8 +1,16 @@
 # 数据更新记录
 
+## 2026-12-09：补录东风 SimWAM 并核正医学模型证据
+
+- 东风汽车与华中科技大学联合研究的 [SimWAM](https://arxiv.org/abs/2608.07468v5) 有[原始权重](https://huggingface.co/H-EmbodVis/SimWAM/tree/main/weights)。白翔、梁定康各有 3 对核实的共同署名，跨报告去重后合计新增 2 对；不同训练阶段与评测场景的权重不重复收录。
+- 上海交大与上海人工智能实验室的 [MRGen](https://arxiv.org/abs/2412.04106v3)、[SAT](https://arxiv.org/abs/2312.17183v2) 与 [PMC-CLIP](https://arxiv.org/abs/2303.07240v1) 均有独立发布的原始权重，补齐论文证据；加上 [MMedLM](https://arxiv.org/abs/2402.13963v4) 中补核的署名，上海交大王延峰、张娅、谢伟迪各新增 2 对。
+- [MedS-Ins](https://pmc.ncbi.nlm.nih.gov/articles/PMC11770143/) 改引正式期刊，按[上海交大公告](https://news.sjtu.edu.cn/jdzh/20250304/207662.html)标注与中国移动联合研发，并按正式发表时间核对同期署名。不额外计分。
+- [Qwen-Image-PE](https://arxiv.org/abs/2610.33472v1) 补核 4 对共同署名。自动发现仅在原发布者的模型卡里识别 SAT，避免用通用缩写抓取无关论文。
+
+
 ## 2026-12-09：补录上交医学模型、Qwen WebWorld 和 Image-PE
 
-- 上海交大与上海人工智能实验室的 [PMC-LLaMA](https://arxiv.org/abs/2304.14454v3)、[RadFM](https://arxiv.org/abs/2308.02463v1)、[MMedLM](https://arxiv.org/abs/2402.13963v4) 、[MedS-Ins](https://arxiv.org/abs/2408.12547v2) 和 [PMC-VQA / MedVInT](https://arxiv.org/abs/2305.10415v1) 均有独立发布的原始权重。上交王延峰、张娅、谢伟迪各新增 5 对去重共同署名。
+- 上海交大与上海人工智能实验室的 [PMC-LLaMA](https://arxiv.org/abs/2304.14454v3)、[RadFM](https://arxiv.org/abs/2308.02463v1)、[MMedLM](https://arxiv.org/abs/2402.13963v4) 和 [PMC-VQA / MedVInT](https://arxiv.org/abs/2305.10415v1) 均有独立发布的原始权重。上交王延峰、张娅、谢伟迪各新增 5 对去重共同署名。
 - 阿里 Qwen [WebWorld](https://arxiv.org/abs/2602.14721v1) 的[原始权重](https://huggingface.co/Qwen/WebWorld-32B/tree/main)与 Qwen-AgentWorld 属于不同报告。浙大刘佐珠新增 1 对；[Qwen-AgentWorld](https://arxiv.org/abs/2606.24597v1) 另为清华丁宁补录 1 对。
 - 阿里 Qwen [Qwen-Image-PE](https://arxiv.org/abs/2610.33472v1) 是独立发布[权重](https://huggingface.co/Qwen/Qwen-Image-2.1-PE-T2I/tree/main)的提示词改写模型，并非图像生成主模型。北大赵东岩、张辉帅各新增 4 对。另补核 [SWAM](https://arxiv.org/abs/2611.12870v1) 2 对现有报告的共同署名。
 - 模型卡发现新增上述对应发布者的原始型号，排除转换、量化、评测及同报告变体。
