@@ -232,8 +232,12 @@ class DiscoveryTests(unittest.TestCase):
                 cards, vendor, account, family, NOW)], originals)
 
     def test_webworld_pe_and_medbrain_originals(self):
+        self.assertIsNone(crawler.TERMS.search('orion observations'))
         self.assertIsNone(crawler.TERMS.search('SAT in combinatorial optimization'))
         for vendor, owner, family, originals, rejected in [
+            ('小米','poleyzdk','xiaomi_ev_original',['Orion','Minddrive'],
+             ['Orion-GGUF','Minddrive-3B','Minddrive-Eval']),
+            ('美团','zhihefang','meituan_luve_original',['LUVE'],['LUVE-4K','LUVE-Eval']),
             ('阿里 Qwen','Qwen','qwen_web_pe',['WebWorld-32B','Qwen-Image-2.1-PE-T2I'],
              ['WebWorld-14B','WebWorld-32B-AWQ','Qwen-Image-2.1-PE-T2I-GGUF','Qwen-Image-2.1']),
             ('上海人工智能实验室','axiong','pmc_llama',['PMC_LLaMA_13B'],

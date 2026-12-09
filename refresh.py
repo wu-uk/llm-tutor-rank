@@ -11,6 +11,8 @@ from urllib.request import Request,urlopen
 ROOT=Path(__file__).resolve().parent
 # Versioned tokens avoid generic words such as "ring", “KAT”, and "Pangu".
 FAMILY_PATTERNS = {
+    'xiaomi_ev_original': r'(?:orion|minddrive)(?![.A-Za-z0-9_-])',
+    'meituan_luve_original': r'luve(?![.A-Za-z0-9_-])',
     'qwen_web_pe': r'(?:webworld[-_]32b|qwen[-_]image[-_]2\.1[-_]pe[-_]t2i)(?![.A-Za-z0-9_-])',
     'pmc_llama': r'pmc[-_]llama[-_]13b(?![.A-Za-z0-9_-])',
     'radfm': r'radfm(?![.A-Za-z0-9_-])',
@@ -94,10 +96,12 @@ TERMS=re.compile(
     r'(?<![A-Za-z0-9])(?:large language models?|llms?|vision[- ]language models?|'
     r'foundation models?|language model training|(?:technical|system) report|'
     r'wavtts|agentdog2|agentdog[ -]1\.5|ui[- ]venus[- ]2|evocua|memocr|dllm[- ]agent|qwen|deepseek|nemotron|gemini|llama|mistral|minicpm|olmo|glm|kimi|seed[-. ]oss|gpt[-. ]oss|'
-    + '|'.join(pattern for family,pattern in FAMILY_PATTERNS.items() if family!='sjtu_sat_original') + r')(?![A-Za-z0-9])', re.I)
+    + '|'.join(pattern for family,pattern in FAMILY_PATTERNS.items() if family not in {'sjtu_sat_original','xiaomi_ev_original'}) + r')(?![A-Za-z0-9])', re.I)
 ID=re.compile(r'\d{4}\.\d{4,5}')
 # Curated official namespaces; these are discovery sources, never rank inputs.
 ACCOUNTS = [
+    ('小米','poleyzdk','xiaomi_ev_original'),
+    ('美团','zhihefang','meituan_luve_original'),
     ('阿里 Qwen','Qwen','qwen_web_pe'),
     ('上海人工智能实验室','axiong','pmc_llama'),
     ('上海人工智能实验室','chaoyi-wu','radfm'),

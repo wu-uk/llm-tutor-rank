@@ -1,5 +1,13 @@
 # 数据更新记录
 
+## 2026-12-09：补录小米汽车、美团 LUVE 和上交 LoRKD
+
+- 小米汽车与华中科技大学的 [ORION](https://arxiv.org/abs/2503.19755v1) 和 [MindDrive](https://arxiv.org/abs/2512.13636v1) 分别发布了[原始权重](https://github.com/xiaomi-mlab/Orion#results-and-checkpoints)和[模型权重](https://github.com/xiaomi-mlab/MindDrive#results-and-checkpoints)。两者不是 MiMo 技术报告；按论文发表时的身份核对署名，白翔跨报告去重后净增 3 对。
+- 收录南京大学与美团合作的 [LUVE](https://proceedings.mlr.press/v306/zhao26d.html) 和[原始视频超分权重](https://huggingface.co/zhihefang/LUVE/tree/main)。南京大学张凯、杨健、邰颖各新增 2 对。
+- 上海交大和上海人工智能实验室的 [LoRKD](https://arxiv.org/abs/2409.19540v1) 与 [KAD](https://arxiv.org/abs/2302.14042v3) 均有官方权重。姚江超、王延峰、张娅、谢伟迪合计新增 13 对；LoRKD 的早期会议版不另计，KAD 只增加论文证据。
+- [SimWAM](https://arxiv.org/abs/2608.07468v5) 补核 2 对。自动发现新增小米汽车、美团的对应原始模型卡，排除镜像、量化和同报告衍生卡片。
+
+
 ## 2026-12-09：补录东风 SimWAM 并核正医学模型证据
 
 - 东风汽车与华中科技大学联合研究的 [SimWAM](https://arxiv.org/abs/2608.07468v5) 有[原始权重](https://huggingface.co/H-EmbodVis/SimWAM/tree/main/weights)。白翔、梁定康各有 3 对核实的共同署名，跨报告去重后合计新增 2 对；不同训练阶段与评测场景的权重不重复收录。

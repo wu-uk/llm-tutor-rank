@@ -174,3 +174,13 @@ search.value='no-match-1367';search.oninput();assert.match(tbody.children[0].chi
 console.log('Render, ties, search (including model), vendor, reset, empty results, and evidence dialog passed');
 
 
+
+// Automotive and joint-release title tokens return only the teachers with matching paper evidence.
+for(const [query,names] of [
+  ['ORION',['白翔']],['MindDrive',['白翔']],['LoRKD',['姚江超','王延峰','张娅','谢伟迪']],
+  ['LUVE',['张凯','杨健','邰颖']]
+]){
+  get('clear').onclick();search.value=query;search.oninput();
+  assert.deepEqual(tbody.children.map(tr=>tr.children[1].children[0].children[0].textContent).sort(),names.sort(),query);
+}
+get('clear').onclick();all();
