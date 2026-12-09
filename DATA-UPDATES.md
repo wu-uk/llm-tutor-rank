@@ -1,5 +1,12 @@
 # 数据更新记录
 
+## 2026-12-09：补录 UniMedVL，扩充 Sage-Med 和 Nex 署名
+
+- 上海人工智能实验室 GMAI 团队 [UniMedVL](https://arxiv.org/abs/2510.15710v3) 的 27 人署名与 [ICML 正式论文](https://proceedings.mlr.press/v306/ning26d.html)一致，并有[官方发布权重](https://huggingface.co/General-Medical-AI/UniMedVL/tree/main)。帝国理工学院 Guang Yang 新增 7 对经核实的共同署名。
+- [Sage-Med-Preview](https://arxiv.org/abs/2611.34575v1) 补核 6 位同期在读的具名作者，并补录同济大学冯春梅，合计新增 54 对；[Nex N3-266B-Base](https://github.com/sii-nex/Nex-N3-266B-Base/blob/7523cb9be0e6ecd8f5832b366c1633dbcad5caf7/report.pdf) 补核 1 位同期在读具名作者，新增 2 对。跨报告重复组合未重新加分。
+- 同一团队的 [GMAI-VL](https://arxiv.org/abs/2411.14522v2) 有独立的[官方权重](https://huggingface.co/General-Medical-AI/GMAI_VL_Weight/tree/main/model_weight)。乔宇有 2 位经核实的共同署名学生，跨报告去重后净增 1 对。自动发现加入 GMAI 的两个正式模型卡，排除量化与评测卡片。
+
+
 ## 2026-12-09：补录 Nex N3-266B-Base 和 Sage-Med-Preview
 
 - 上海创智学院 [Nex N3-266B-Base 官方报告](https://github.com/sii-nex/Nex-N3-266B-Base/blob/7523cb9be0e6ecd8f5832b366c1633dbcad5caf7/report.pdf)与[正式作者引用](https://github.com/sii-nex/Nex-N3-266B-Base#citation)一致，59 位具名作者。[Base](https://huggingface.co/nex-agi/Nex-N3-266B-Base) 与 [Phase3](https://huggingface.co/nex-agi/Nex-N3-266B-Phase3) 是同一报告的两个训练阶段，合计只收录一篇。乔宇、刘鹏飞各核实 11 位共同署名学生；结合 [daVinci-Dev](https://arxiv.org/abs/2601.18418v1) 的补核，跨报告净增 18 对。

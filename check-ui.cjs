@@ -148,6 +148,10 @@ assert.equal(get('detail-list').children[0].children[0].href,
   'https://github.com/sii-nex/Nex-N3-266B-Base/blob/7523cb9be0e6ecd8f5832b366c1633dbcad5caf7/report.pdf');
 get('clear').onclick();search.value='上海交大 Sage-Med-Preview';search.oninput();
 assert.deepEqual(renderedNames(),['顾运']);
+get('clear').onclick();search.value='帝国理工 UniMedVL';search.oninput();
+assert.deepEqual(renderedNames(),['Guang Yang']);
+tbody.children[0].children[1].children[0].children[0].onclick();
+assert.equal(get('detail-list').children[0].children[0].href,'https://arxiv.org/abs/2510.15710v3');
 get('clear').onclick();search.value='MiMo';search.oninput();
 assert.ok(tbody.children.every(tr=>tr.children[1].children[0].children[1].children.some(m=>m.title.startsWith('厂商代表模型：MiMo')&&m.children.some(x=>x.src?.startsWith('https://i02.appmifile.com/')))));
 get('clear').onclick();
