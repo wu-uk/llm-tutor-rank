@@ -1,5 +1,13 @@
 # 数据更新记录
 
+## 2026-12-09：补录上交医学模型、Qwen WebWorld 和 Image-PE
+
+- 上海交大与上海人工智能实验室的 [PMC-LLaMA](https://arxiv.org/abs/2304.14454v3)、[RadFM](https://arxiv.org/abs/2308.02463v1)、[MMedLM](https://arxiv.org/abs/2402.13963v4) 、[MedS-Ins](https://arxiv.org/abs/2408.12547v2) 和 [PMC-VQA / MedVInT](https://arxiv.org/abs/2305.10415v1) 均有独立发布的原始权重。上交王延峰、张娅、谢伟迪各新增 5 对去重共同署名。
+- 阿里 Qwen [WebWorld](https://arxiv.org/abs/2602.14721v1) 的[原始权重](https://huggingface.co/Qwen/WebWorld-32B/tree/main)与 Qwen-AgentWorld 属于不同报告。浙大刘佐珠新增 1 对；[Qwen-AgentWorld](https://arxiv.org/abs/2606.24597v1) 另为清华丁宁补录 1 对。
+- 阿里 Qwen [Qwen-Image-PE](https://arxiv.org/abs/2610.33472v1) 是独立发布[权重](https://huggingface.co/Qwen/Qwen-Image-2.1-PE-T2I/tree/main)的提示词改写模型，并非图像生成主模型。北大赵东岩、张辉帅各新增 4 对。另补核 [SWAM](https://arxiv.org/abs/2611.12870v1) 2 对现有报告的共同署名。
+- 模型卡发现新增上述对应发布者的原始型号，排除转换、量化、评测及同报告变体。
+
+
 ## 2026-12-09：补录 Qwen-Drive 和上海交大 SWAM
 
 - 阿里 Qwen [Qwen-Drive-1.0](https://arxiv.org/abs/2609.00111v1) 有[正式模型权重](https://huggingface.co/Qwen/Qwen-Drive-1.0-4B/tree/main)。华中科技大学白翔与梁定康各新增 2 对共同署名。[Qwen-AgentWorld](https://arxiv.org/abs/2606.24597v1) 补核清华大学丁宁的 4 对同期共同署名。

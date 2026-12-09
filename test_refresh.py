@@ -231,6 +231,23 @@ class DiscoveryTests(unittest.TestCase):
             self.assertCountEqual([x['title'] for x in crawler.select_models(
                 cards, vendor, account, family, NOW)], originals)
 
+    def test_webworld_pe_and_medbrain_originals(self):
+        for vendor, owner, family, originals, rejected in [
+            ('阿里 Qwen','Qwen','qwen_web_pe',['WebWorld-32B','Qwen-Image-2.1-PE-T2I'],
+             ['WebWorld-14B','WebWorld-32B-AWQ','Qwen-Image-2.1-PE-T2I-GGUF','Qwen-Image-2.1']),
+            ('上海人工智能实验室','axiong','pmc_llama',['PMC_LLaMA_13B'],
+             ['PMC_LLaMA_13B-GGUF','PMC_LLaMA_13B-Eval']),
+            ('上海人工智能实验室','chaoyi-wu','radfm',['RadFM'],['RadFM-Data','RadFM-GGUF']),
+            ('上海人工智能实验室','xmcmic','medvint_td',['MedVInT-TD'],['MedVInT-TE','MedVInT-TD-GGUF']),
+            ('上海人工智能实验室','Henrychur','mmed_original',['MMedLM2','MMedS-Llama-3-8B'],
+             ['MMedLM2-AWQ','MMedS-Llama-3-8B-Eval']),
+        ]:
+            self.assertIn((vendor,owner,family),crawler.ACCOUNTS)
+            cards=[{'id':o+'/'+n,'createdAt':'2026-11-22T00:00:00Z'}
+                   for o,n in [(owner,k) for k in originals+rejected]+[('mirror',originals[0])]]
+            self.assertCountEqual([x['title'] for x in crawler.select_models(cards,vendor,owner,family,NOW)],
+                                  originals)
+
     def test_exact_qwen_and_swam_releases(self):
         for vendor, owner, family, originals, rejected in [
             ('阿里 Qwen','Qwen','qwen_omni_original',['Qwen3-Omni-30B-A3B-Instruct'],

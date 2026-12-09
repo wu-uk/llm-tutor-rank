@@ -11,6 +11,11 @@ from urllib.request import Request,urlopen
 ROOT=Path(__file__).resolve().parent
 # Versioned tokens avoid generic words such as "ring", “KAT”, and "Pangu".
 FAMILY_PATTERNS = {
+    'qwen_web_pe': r'(?:webworld[-_]32b|qwen[-_]image[-_]2\.1[-_]pe[-_]t2i)(?![.A-Za-z0-9_-])',
+    'pmc_llama': r'pmc[-_]llama[-_]13b(?![.A-Za-z0-9_-])',
+    'radfm': r'radfm(?![.A-Za-z0-9_-])',
+    'medvint_td': r'medvint[-_]td(?![.A-Za-z0-9_-])',
+    'mmed_original': r'(?:mmedlm2|mmeds[-_]llama[-_]3[-_]8b)(?![.A-Za-z0-9_-])',
     'qwen_omni_original': r'qwen3[-_]omni[-_]30b[-_]a3b[-_]instruct(?![.A-Za-z0-9_-])',
     'qwen_speech_original': r'(?:qwen3[-_]tts[-_]12hz[-_]1\.7b[-_]base|qwen3[-_]asr[-_]1\.7b)(?![.A-Za-z0-9_-])',
     'qwen_world_original': r'(?:qwen[-_]drive[-_]1\.0[-_]4b|qwen[-_]agentworld[-_]35b[-_]a3b)(?![.A-Za-z0-9_-])',
@@ -89,6 +94,11 @@ TERMS=re.compile(
 ID=re.compile(r'\d{4}\.\d{4,5}')
 # Curated official namespaces; these are discovery sources, never rank inputs.
 ACCOUNTS = [
+    ('阿里 Qwen','Qwen','qwen_web_pe'),
+    ('上海人工智能实验室','axiong','pmc_llama'),
+    ('上海人工智能实验室','chaoyi-wu','radfm'),
+    ('上海人工智能实验室','xmcmic','medvint_td'),
+    ('上海人工智能实验室','Henrychur','mmed_original'),
     ('阿里 Qwen','Qwen','qwen_omni_original'),
     ('阿里 Qwen','Qwen','qwen_speech_original'),
     ('阿里 Qwen','Qwen','qwen_world_original'),
