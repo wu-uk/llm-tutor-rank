@@ -11,6 +11,8 @@ from urllib.request import Request,urlopen
 ROOT=Path(__file__).resolve().parent
 # Versioned tokens avoid generic words such as "ring", “KAT”, and "Pangu".
 FAMILY_PATTERNS = {
+    'nex_n3_base': r'nex[-_]n3[-_]266b[-_]base(?![.A-Za-z0-9_-])',
+    'sage_med_preview': r'sage[-_]med[-_]preview(?![.A-Za-z0-9_-])',
     'sage_flash': r'sage[-_]s2\.1[-_]flash(?![.A-Za-z0-9_-])',
     'octothinker_short': r'octothinker[-_]8b[-_]short[-_]base(?![.A-Za-z0-9_-])',
     'davinci_prover': r'davinci[-_]prover[-_]8b[-_]midtrain(?![.A-Za-z0-9_-])',
@@ -82,6 +84,8 @@ TERMS=re.compile(
 ID=re.compile(r'\d{4}\.\d{4,5}')
 # Curated official namespaces; these are discovery sources, never rank inputs.
 ACCOUNTS = [
+    ('上海创智学院 GAIR','nex-agi','nex_n3_base'),
+    ('上海人工智能实验室','internlm','sage_med_preview'),
     ('上海人工智能实验室','internlm','sage_flash'),
     ('上海创智学院 GAIR','OctoThinker','octothinker_short'),
     ('上海创智学院 GAIR','davinci-prover','davinci_prover'),

@@ -1,5 +1,12 @@
 # 数据更新记录
 
+## 2026-12-09：补录 Nex N3-266B-Base 和 Sage-Med-Preview
+
+- 上海创智学院 [Nex N3-266B-Base 官方报告](https://github.com/sii-nex/Nex-N3-266B-Base/blob/7523cb9be0e6ecd8f5832b366c1633dbcad5caf7/report.pdf)与[正式作者引用](https://github.com/sii-nex/Nex-N3-266B-Base#citation)一致，59 位具名作者。[Base](https://huggingface.co/nex-agi/Nex-N3-266B-Base) 与 [Phase3](https://huggingface.co/nex-agi/Nex-N3-266B-Phase3) 是同一报告的两个训练阶段，合计只收录一篇。乔宇、刘鹏飞各核实 11 位共同署名学生；结合 [daVinci-Dev](https://arxiv.org/abs/2601.18418v1) 的补核，跨报告净增 18 对。
+- 上海人工智能实验室 [Sage-Med-Preview](https://arxiv.org/abs/2611.34575v1) 对应[原始模型权重](https://huggingface.co/internlm/Sage-Med-Preview/tree/main)。上海交大顾运等 7 位教师各有 6 位经核实的同期共同署名学生，共新增 42 对；旧模型卡位置不重复收录。
+- 已核实的厂商技术报告可直接链接正式版本；自动发现列表仍按 arXiv ID 去重。模型卡扫描排除同报告的 Phase3、旧命名空间与量化版。
+
+
 ## 2026-12-09：补录 Sage S2.1 Flash、ToolSpace 和 OctoThinker
 
 - 上海人工智能实验室的 [Sage S2.1 Flash v3](https://arxiv.org/abs/2611.21072v3) 已发布[模型权重](https://huggingface.co/internlm/Sage-S2.1-Flash/tree/main)；前一款 [Atria Dawn Preview](https://arxiv.org/abs/2609.15818v2) 有独立权重和报告，本轮补核署名。两篇加上 Sage 训练中[明确采用](https://arxiv.org/html/2611.21072v3#S3.SS1.SSS1)的 [ToolSpace](https://arxiv.org/abs/2611.05036v1)，合计新增 89 对去重共同署名。ToolSpace 按方法论文核对署名，不当作另一款模型。
