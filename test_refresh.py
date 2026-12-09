@@ -237,6 +237,8 @@ class DiscoveryTests(unittest.TestCase):
         self.assertIsNone(crawler.TERMS.search('foresimulated evaluation'))
         self.assertIsNone(crawler.TERMS.search('universe observations with hermes'))
         for vendor, owner, family, originals, rejected in [
+            ('OpenDriveLab','unknownuser6666','r2se_original',['R2SE_weights'],['R2SE_model','R2SE_weights-GGUF']),
+            ('小米','ZhengYinan2001','hdp_original',['DP-VLA'],['DP-VLA-Eval','DP-VLA-AWQ']),
             ('AnyScale AI','rethinklab','drive_moe_original',['DriveMoE'],
              ['DriveMoE-GGUF','DriveMoE-Eval','DrivePi0']),
             ('小米','owl10','xiaomi_vla_original',['ReCogDrive-2B-RL','UniDriveVLA_Nusc_Base_Stage3'],

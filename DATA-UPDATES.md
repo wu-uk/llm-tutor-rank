@@ -1,5 +1,12 @@
 # 数据更新记录
 
+## 2026-12-10：补录 R2SE 和 HDP，补核三篇报告的共同署名
+
+- 收录港大 OpenDriveLab、南洋理工等合作的 [R2SE](https://arxiv.org/abs/2506.09800v1) 和[原始训练权重](https://huggingface.co/unknownuser6666/R2SE_weights/tree/main)。论文版本对应两个训练阶段，合计只收录一篇。李弘扬与吕辰跨篇去重新增 11 对。
+- 收录小米汽车与清华 AIR 合作的 [Hyper Diffusion Planner](https://arxiv.org/abs/2602.22801v1) 及[公开的原始监督训练权重](https://huggingface.co/ZhengYinan2001/DP-VLA/tree/main)，不将其等同于论文中的实车版本。张亚勤、刘菁菁和詹仙园合计新增 9 对。搜索支持 HDP 和 R2SE 简称。
+- 按 [ReSim 正式预印本](https://arxiv.org/abs/2506.09981v2) 补核同期在读身份，李弘扬、岳翔宇、Andreas Geiger、贾萧松各新增 1 对。
+- 按 [MeanFuser](https://arxiv.org/abs/2602.20060v2) 与 [BeyondDrive](https://arxiv.org/abs/2605.19771v1) 的具名署名交叉核验，国科大张启超再新增 3 对。两篇各有 5 对论文证据，跨篇去重后为 7 对。
+
 ## 2026-12-09：补录 SimScale、ReSim、DriveMoE 等五篇报告
 
 - 收录中科院自动化所、港大 OpenDriveLab 与小米汽车合作的 [SimScale](https://arxiv.org/abs/2511.23369v3) 及其[原始训练权重](https://huggingface.co/datasets/OpenDriveLab/SimScale/tree/main/SimScale_ckpts)；另收录上海人工智能实验室 OpenDriveLab 等机构合作的 [ReSim](https://arxiv.org/abs/2506.09981v2) 和[原始权重](https://github.com/OpenDriveLab/ReSim)。两篇去重后新增 35 对。

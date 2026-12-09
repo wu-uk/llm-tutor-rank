@@ -214,3 +214,13 @@ for(const [q,expected] of [
   assert.deepEqual(renderedNames().sort(),expected.sort(),q);
 }
 get('clear').onclick();all();
+
+for(const [q,expected] of [
+  ['清华 HDP',['刘菁菁','张亚勤','詹仙园']],
+  ['南洋理工 R2SE',['吕辰']],
+  ['香港大学 R2SE',['李弘扬']],
+]){
+  get('clear').onclick();search.value=q;search.oninput();
+  assert.deepEqual(renderedNames().sort(),expected.sort(),q);
+}
+get('clear').onclick();all();
