@@ -1,5 +1,12 @@
 # 数据更新记录
 
+## 2026-12-09：补录 Qwen-Drive 和上海交大 SWAM
+
+- 阿里 Qwen [Qwen-Drive-1.0](https://arxiv.org/abs/2609.00111v1) 有[正式模型权重](https://huggingface.co/Qwen/Qwen-Drive-1.0-4B/tree/main)。华中科技大学白翔与梁定康各新增 2 对共同署名。[Qwen-AgentWorld](https://arxiv.org/abs/2606.24597v1) 补核清华大学丁宁的 4 对同期共同署名。
+- [SWAM](https://arxiv.org/abs/2611.12870v1) 由上海交大等机构与穹彻智能参与研发；[项目发布](https://github.com/shaaaaron/SWAM#models)中的预训练和后训练权重共用一篇报告。上海交大卢策吾、李彦玮各新增 2 对。
+- 补收阿里 [Qwen3-Omni](https://arxiv.org/abs/2509.17765v1)、[Qwen3-TTS](https://arxiv.org/abs/2601.15621v1)、[Qwen3-ASR](https://arxiv.org/abs/2601.21337v1) 原始报告与官方权重来源，本轮不为这三篇计分。发现脚本区分原始模型卡、量化版本、评测和同报告变体。
+
+
 ## 2026-12-09：补录 UniMedVL，扩充 Sage-Med 和 Nex 署名
 
 - 上海人工智能实验室 GMAI 团队 [UniMedVL](https://arxiv.org/abs/2510.15710v3) 的 27 人署名与 [ICML 正式论文](https://proceedings.mlr.press/v306/ning26d.html)一致，并有[官方发布权重](https://huggingface.co/General-Medical-AI/UniMedVL/tree/main)。帝国理工学院 Guang Yang 新增 7 对经核实的共同署名。

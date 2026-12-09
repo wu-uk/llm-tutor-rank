@@ -11,6 +11,10 @@ from urllib.request import Request,urlopen
 ROOT=Path(__file__).resolve().parent
 # Versioned tokens avoid generic words such as "ring", “KAT”, and "Pangu".
 FAMILY_PATTERNS = {
+    'qwen_omni_original': r'qwen3[-_]omni[-_]30b[-_]a3b[-_]instruct(?![.A-Za-z0-9_-])',
+    'qwen_speech_original': r'(?:qwen3[-_]tts[-_]12hz[-_]1\.7b[-_]base|qwen3[-_]asr[-_]1\.7b)(?![.A-Za-z0-9_-])',
+    'qwen_world_original': r'(?:qwen[-_]drive[-_]1\.0[-_]4b|qwen[-_]agentworld[-_]35b[-_]a3b)(?![.A-Za-z0-9_-])',
+    'swam_release': r'swam(?![.A-Za-z0-9_-])',
     'unimedvl': r'(?:unimedvl|gmai[-_]vl[-_]weight)(?![.A-Za-z0-9_-])',
     'nex_n3_base': r'nex[-_]n3[-_]266b[-_]base(?![.A-Za-z0-9_-])',
     'sage_med_preview': r'sage[-_]med[-_]preview(?![.A-Za-z0-9_-])',
@@ -85,6 +89,10 @@ TERMS=re.compile(
 ID=re.compile(r'\d{4}\.\d{4,5}')
 # Curated official namespaces; these are discovery sources, never rank inputs.
 ACCOUNTS = [
+    ('阿里 Qwen','Qwen','qwen_omni_original'),
+    ('阿里 Qwen','Qwen','qwen_speech_original'),
+    ('阿里 Qwen','Qwen','qwen_world_original'),
+    ('穹彻智能（Noematrix）','FreDERicia','swam_release'),
     ('上海人工智能实验室','General-Medical-AI','unimedvl'),
     ('上海创智学院 GAIR','nex-agi','nex_n3_base'),
     ('上海人工智能实验室','internlm','sage_med_preview'),

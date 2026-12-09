@@ -231,6 +231,25 @@ class DiscoveryTests(unittest.TestCase):
             self.assertCountEqual([x['title'] for x in crawler.select_models(
                 cards, vendor, account, family, NOW)], originals)
 
+    def test_exact_qwen_and_swam_releases(self):
+        for vendor, owner, family, originals, rejected in [
+            ('阿里 Qwen','Qwen','qwen_omni_original',['Qwen3-Omni-30B-A3B-Instruct'],
+             ['Qwen3-Omni-30B-A3B-Thinking','Qwen3-Omni-30B-A3B-Instruct-AWQ']),
+            ('阿里 Qwen','Qwen','qwen_speech_original',
+             ['Qwen3-TTS-12Hz-1.7B-Base','Qwen3-ASR-1.7B'],
+             ['Qwen3-TTS-Tokenizer-12Hz','Qwen3-ASR-0.6B']),
+            ('阿里 Qwen','Qwen','qwen_world_original',
+             ['Qwen-Drive-1.0-4B','Qwen-AgentWorld-35B-A3B'],
+             ['Qwen-Drive-1.0-4B-GGUF','Qwen-AgentWorld-35B-A3B-Eval']),
+            ('穹彻智能（Noematrix）','FreDERicia','swam_release',['SWAM'],
+             ['SWAM-Pretrain','SWAM-Posttrain','SWAM-Eval']),
+        ]:
+            self.assertIn((vendor,owner,family), crawler.ACCOUNTS)
+            cards=[{'id':o+'/'+n,'createdAt':'2026-11-22T00:00:00Z'}
+                   for o,n in [(owner,k) for k in originals+rejected]+[('mirror',originals[0])]]
+            self.assertCountEqual([x['title'] for x in crawler.select_models(cards,vendor,owner,family,NOW)],
+                                  originals)
+
     def test_gair_ncp_atria_and_sand_canonical_cards(self):
         for vendor, owner, family, original, rejected in [
             ('上海创智学院 GAIR','SII-GAIR-NLP','sii_gair_base','davinci-llm-model',
