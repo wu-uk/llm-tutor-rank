@@ -11,6 +11,11 @@ from urllib.request import Request,urlopen
 ROOT=Path(__file__).resolve().parent
 # Versioned tokens avoid generic words such as "ring", “KAT”, and "Pangu".
 FAMILY_PATTERNS = {
+    'ace_original': r'(?:ace[-_]brain[-_]0\.5[-_]8b|kairos3\.2[-_]wam[-_]14b[-_]base)(?![.A-Za-z0-9_-])',
+    'puffin_original': r'puffin[-_]world(?![.A-Za-z0-9_-])',
+    'nexus_original': r'nexus(?![.A-Za-z0-9_-])',
+    'fvq_original': r'fvq(?![.A-Za-z0-9_-])',
+    'gstar_original': r'g[-_]star(?![.A-Za-z0-9_-])',
     'r2se_original': r'r2se[-_]weights(?![.A-Za-z0-9_-])',
     'hdp_original': r'dp[-_]vla(?![.A-Za-z0-9_-])',
     'drive_moe_original': r'drivemoe(?![.A-Za-z0-9_-])',
@@ -102,7 +107,7 @@ FAMILY_PATTERNS = {
     'joyai': r'joyai[-_. ](?:image|video|llm|text|omni|math|vl|echo|ra)(?:[-_. ](?:edit|v?\d+(?:\.\d+)*))?',
 }
 # These generic/ambiguous terms are meaningful only in the curated model-card accounts.
-MODEL_CARD_ONLY={'sjtu_sat_original','xiaomi_ev_original','xiaomi_world_original',
+MODEL_CARD_ONLY={'nexus_original','fvq_original','gstar_original','sjtu_sat_original','xiaomi_ev_original','xiaomi_world_original',
                  'xiaomi_driveva_original','hermes_original','hermes_plus_original'}
 TERMS=re.compile(
     r'(?<![A-Za-z0-9])(?:large language models?|llms?|vision[- ]language models?|'
@@ -112,6 +117,11 @@ TERMS=re.compile(
 ID=re.compile(r'\d{4}\.\d{4,5}')
 # Curated official namespaces; these are discovery sources, never rank inputs.
 ACCOUNTS = [
+    ('ACE Robotics','ACERobotics','ace_original'),
+    ('ACE Robotics','ACERobotics','puffin_original'),
+    ('OpenDriveLab','OpenDriveLab-org','nexus_original'),
+    ('美团','hustvl','fvq_original'),
+    ('美团','DAGroup-PKU','gstar_original'),
     ('OpenDriveLab','unknownuser6666','r2se_original'),
     ('小米','ZhengYinan2001','hdp_original'),
     ('AnyScale AI','rethinklab','drive_moe_original'),

@@ -1,5 +1,12 @@
 # 数据更新记录
 
+## 2026-12-10：补录 ACE Robotics、美团联合研究和 Nexus
+
+- ACE Robotics：[Kairos3.2 v1](https://arxiv.org/abs/2612.00978v1) 对应 [11 月 27 日发布的原始模型](https://github.com/kairos-agi/kairos32#models)，Base 和 Generalist 共用一篇报告；[ACE-Brain-0.5 v1](https://arxiv.org/abs/2607.04426v1) 另有独立的 [8B 权重](https://huggingface.co/ACERobotics/ACE-Brain-0.5-8B/tree/main)。两篇合计新增 25 对共同署名，包括上海交大黄涛、杨学和严骏驰。陶大程使用当前南洋理工大学教职显示，较早的盘古报告证据不变。另收录 ACE Robotics 与南洋理工合作的 [Puffin-World v1](https://arxiv.org/abs/2609.04196v1) 和[原始权重](https://huggingface.co/ACERobotics/Puffin-World/tree/main)，北京交大林春雨、赵耀及南洋理工 Chen Change Loy 各新增 2 对。
+- 美团 LongCat 与高校合作的 [FVQ v1](https://arxiv.org/abs/2610.37662v1)（[华中科大项目及权重](https://github.com/hustvl/FVQ#-models)）和 [G-STAR v1](https://arxiv.org/abs/2611.13004v1)（[北大项目](https://dagroup-pku.github.io/G-STAR/)、[原始权重](https://huggingface.co/DAGroup-PKU/G-star/tree/main)）合计新增 10 对。它们是联合研究发布，并非 LongCat 基座的新版本。
+- [Nexus v1](https://arxiv.org/abs/2504.10485v1) 是 [OpenDriveLab 联合项目](https://opendrivelab.com/Nexus/)，同篇报告的 [nuPlan 与 Waymo 权重](https://huggingface.co/OpenDriveLab-org/Nexus/tree/main) 不拆分计分。上海交大朱弘恣和港大李弘扬合计新增 8 对，已与其他报告去重。Nexus 不是 Nex N3。
+- 候选扫描新增上述模型的原始模型卡，保持账号和型号精确匹配；公告、量化和评测变体不改变排名。
+
 ## 2026-12-10：补录 R2SE 和 HDP，补核三篇报告的共同署名
 
 - 收录港大 OpenDriveLab、南洋理工等合作的 [R2SE](https://arxiv.org/abs/2506.09800v1) 和[原始训练权重](https://huggingface.co/unknownuser6666/R2SE_weights/tree/main)。论文版本对应两个训练阶段，合计只收录一篇。李弘扬与吕辰跨篇去重新增 11 对。

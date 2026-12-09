@@ -224,3 +224,16 @@ for(const [q,expected] of [
   assert.deepEqual(renderedNames().sort(),expected.sort(),q);
 }
 get('clear').onclick();all();
+
+for(const [q,expected] of [
+  ['上海交大 Nexus',['朱弘恣']],
+  ['上海交大 Kairos3.2',['黄涛']],
+  ['上海交大 ACE-Brain-0.5',['严骏驰','杨学']],
+  ['华中科技 FVQ',['刘文予','王兴刚']],
+  ['北京大学 G-STAR',['周大权']],
+  ['北京交通 Puffin-World',['林春雨','赵耀']],
+]){
+  get('clear').onclick();search.value=q;search.oninput();
+  assert.deepEqual(renderedNames().sort(),expected.sort(),q);
+}
+get('clear').onclick();all();

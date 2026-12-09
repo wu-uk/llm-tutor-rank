@@ -236,7 +236,14 @@ class DiscoveryTests(unittest.TestCase):
             self.assertIsNotNone(crawler.TERMS.search(phrase + ': system'), phrase)
         self.assertIsNone(crawler.TERMS.search('foresimulated evaluation'))
         self.assertIsNone(crawler.TERMS.search('universe observations with hermes'))
+        self.assertIsNone(crawler.TERMS.search('Nexus and FVQ observations'))
         for vendor, owner, family, originals, rejected in [
+            ('ACE Robotics','ACERobotics','ace_original',['Kairos3.2-WAM-14B-Base','ACE-Brain-0.5-8B'],
+             ['Kairos3.2-WAM-14B-Generalist','Kairos3.2-WAM-14B-Base-BF16','ACE-Brain-0.5-8B-GGUF','ACE-Brain-0.7']),
+            ('ACE Robotics','ACERobotics','puffin_original',['Puffin-World'],['Puffin-World-Pro','Puffin-World-GGUF']),
+            ('OpenDriveLab','OpenDriveLab-org','nexus_original',['Nexus'],['Nexus-v2','Nexus-Eval','Nex-N3']),
+            ('美团','hustvl','fvq_original',['FVQ'],['FVQ-Eval','FVQ-8B']),
+            ('美团','DAGroup-PKU','gstar_original',['G-star'],['G-star-Edit','G-star-GGUF']),
             ('OpenDriveLab','unknownuser6666','r2se_original',['R2SE_weights'],['R2SE_model','R2SE_weights-GGUF']),
             ('小米','ZhengYinan2001','hdp_original',['DP-VLA'],['DP-VLA-Eval','DP-VLA-AWQ']),
             ('AnyScale AI','rethinklab','drive_moe_original',['DriveMoE'],
