@@ -1,5 +1,12 @@
 # 数据更新记录
 
+## 2026-12-10：补录腾讯联合研究、Mundo 和 tokenizer 报告
+
+- 腾讯 Robotics X 与高校合作的 [ImageWAM v1](https://arxiv.org/abs/2606.19531v1)（[原始训练权重](https://huggingface.co/yuyangalin/ImageWAM-FLUX.2-4B-LIBERO/tree/main)）和 [PoseVLA v1](https://arxiv.org/abs/2602.19710v1)（[公开的第一阶段原始权重](https://huggingface.co/hetolin/PoseVLA-stage1/tree/main)）各为独立报告，不算作混元基座版本。
+- [X-Tokenizer v1](https://arxiv.org/abs/2606.14752v1) 有[原始权重](https://huggingface.co/x-square-robot/X-Tokenizer/tree/main)；[X Square Robot 的 WALL-OSS-1.0 发布文章](https://x2robot.com/blogs/wall-oss-1-en/)确认采用改进版方法，不将它当成另一个 WALL-OSS 基座。清华詹仙园与苏航合计新增 3 对。
+- ACE Robotics 联合发布的 [Mundo v1](https://arxiv.org/abs/2611.37932v1) 提供了[在 MiniMax H3 上另行训练的原始 LoRA 权重](https://huggingface.co/Luo-Yihang/Mundo/tree/main)，是世界模型渲染组件，不是独立基座，也不记作 MiniMax 的发布。南洋理工潘新钢、Chen Change Loy 和香港中文大学王晓刚合计新增 7 对去重共同署名。
+- 美团 LongCat-Next 使用的 [dNaViT v1](https://arxiv.org/abs/2611.12426v1) 有[单独发布的原始视觉 tokenizer 权重](https://huggingface.co/meituan-longcat/LongCat-Next/tree/main/dNaViT)。同篇报告的四份权重不重复收录；本次仅补充来源覆盖，未增加排名分数。
+
 ## 2026-12-10：补录 ACE Robotics、美团联合研究和 Nexus
 
 - ACE Robotics：[Kairos3.2 v1](https://arxiv.org/abs/2612.00978v1) 对应 [11 月 27 日发布的原始模型](https://github.com/kairos-agi/kairos32#models)，Base 和 Generalist 共用一篇报告；[ACE-Brain-0.5 v1](https://arxiv.org/abs/2607.04426v1) 另有独立的 [8B 权重](https://huggingface.co/ACERobotics/ACE-Brain-0.5-8B/tree/main)。两篇合计新增 25 对共同署名，包括上海交大黄涛、杨学和严骏驰。陶大程使用当前南洋理工大学教职显示，较早的盘古报告证据不变。另收录 ACE Robotics 与南洋理工合作的 [Puffin-World v1](https://arxiv.org/abs/2609.04196v1) 和[原始权重](https://huggingface.co/ACERobotics/Puffin-World/tree/main)，北京交大林春雨、赵耀及南洋理工 Chen Change Loy 各新增 2 对。
@@ -10,7 +17,7 @@
 ## 2026-12-10：补录 R2SE 和 HDP，补核三篇报告的共同署名
 
 - 收录港大 OpenDriveLab、南洋理工等合作的 [R2SE](https://arxiv.org/abs/2506.09800v1) 和[原始训练权重](https://huggingface.co/unknownuser6666/R2SE_weights/tree/main)。论文版本对应两个训练阶段，合计只收录一篇。李弘扬与吕辰跨篇去重新增 11 对。
-- 收录小米汽车与清华 AIR 合作的 [Hyper Diffusion Planner](https://arxiv.org/abs/2602.22801v1) 及[公开的原始监督训练权重](https://huggingface.co/ZhengYinan2001/DP-VLA/tree/main)，不将其等同于论文中的实车版本。张亚勤、刘菁菁和詹仙园合计新增 9 对。搜索支持 HDP 和 R2SE 简称。
+- 收录小米汽车与清华 AIR 合作的 [Hyper Diffusion Planner](https://arxiv.org/abs/2602.22801v1) 及[公开的原始训练权重](https://huggingface.co/ZhengYinan2001/DP-VLA/tree/main)，不将其等同于论文中的实车版本。张亚勤、刘菁菁和詹仙园合计新增 9 对。搜索支持 HDP 和 R2SE 简称。
 - 按 [ReSim 正式预印本](https://arxiv.org/abs/2506.09981v2) 补核同期在读身份，李弘扬、岳翔宇、Andreas Geiger、贾萧松各新增 1 对。
 - 按 [MeanFuser](https://arxiv.org/abs/2602.20060v2) 与 [BeyondDrive](https://arxiv.org/abs/2605.19771v1) 的具名署名交叉核验，国科大张启超再新增 3 对。两篇各有 5 对论文证据，跨篇去重后为 7 对。
 

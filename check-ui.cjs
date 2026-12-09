@@ -237,3 +237,15 @@ for(const [q,expected] of [
   assert.deepEqual(renderedNames().sort(),expected.sort(),q);
 }
 get('clear').onclick();all();
+
+for(const [q,expected] of [
+  ['上海交大 ImageWAM',['穆尧','杨小康']],
+  ['复旦 PoseVLA',['薛向阳','付彦伟']],
+  ['清华 X-Tokenizer',['詹仙园','苏航']],
+  ['南洋理工 Mundo',['Chen Change Loy','潘新钢']],
+  ['香港中文 Mundo',['王晓刚']],
+]){
+  get('clear').onclick();search.value=q;search.oninput();
+  assert.deepEqual(renderedNames().sort(),expected.sort(),q);
+}
+get('clear').onclick();all();

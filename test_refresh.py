@@ -236,8 +236,14 @@ class DiscoveryTests(unittest.TestCase):
             self.assertIsNotNone(crawler.TERMS.search(phrase + ': system'), phrase)
         self.assertIsNone(crawler.TERMS.search('foresimulated evaluation'))
         self.assertIsNone(crawler.TERMS.search('universe observations with hermes'))
-        self.assertIsNone(crawler.TERMS.search('Nexus and FVQ observations'))
+        self.assertIsNone(crawler.TERMS.search('Nexus, FVQ and Mundo observations'))
+        self.assertIsNotNone(crawler.TERMS.search('dNaViT: Discrete Codes'))
         for vendor, owner, family, originals, rejected in [
+            ('腾讯','yuyangalin','imagewam_original',['ImageWAM-FLUX.2-4B-LIBERO'],
+             ['ImageWAM-FLUX.2-4B-LIBERO-GGUF','ImageWAM-FLUX.2-4B-RoboTwin']),
+            ('腾讯','hetolin','posevla_original',['PoseVLA-stage1'],['PoseVLA-stage1-Eval','PoseVLA-stage2']),
+            ('X Square Robot','x-square-robot','xtokenizer_original',['X-Tokenizer'],['X-Tokenizer-GGUF','X-Tokenizer-V2']),
+            ('ACE Robotics','Luo-Yihang','mundo_original',['Mundo'],['Mundo-GGUF','Mundo-Eval']),
             ('ACE Robotics','ACERobotics','ace_original',['Kairos3.2-WAM-14B-Base','ACE-Brain-0.5-8B'],
              ['Kairos3.2-WAM-14B-Generalist','Kairos3.2-WAM-14B-Base-BF16','ACE-Brain-0.5-8B-GGUF','ACE-Brain-0.7']),
             ('ACE Robotics','ACERobotics','puffin_original',['Puffin-World'],['Puffin-World-Pro','Puffin-World-GGUF']),
