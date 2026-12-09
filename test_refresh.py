@@ -231,6 +231,21 @@ class DiscoveryTests(unittest.TestCase):
             self.assertCountEqual([x['title'] for x in crawler.select_models(
                 cards, vendor, account, family, NOW)], originals)
 
+    def test_automotive_original_model_cards(self):
+        self.assertIsNone(crawler.TERMS.search('universe observations with hermes'))
+        for vendor, owner, family, originals, rejected in [
+            ('小米','owl10','xiaomi_vla_original',['ReCogDrive-2B-RL','UniDriveVLA_Nusc_Base_Stage3'],
+             ['ReCogDrive-VLM-2B','ReCogDrive-2B-RL-GGUF','UniDriveVLA_Nusc_Base_Stage3-Eval']),
+            ('小米','tz2026','xiaomi_world_original',['DriveLaW','ReWorld'],['DriveLaW-Video','ReWorld-Act']),
+            ('小米','mengmengliu1998','xiaomi_driveva_original',['DriveVA','UNIVERSE'],['DriveVA-GGUF','UNIVERSE-Eval']),
+            ('Mach Drive','LMD0311','hermes_original',['HERMES'],['HERMES-AWQ','HERMESV2']),
+            ('Afari Intelligent Drive','H-EmbodVis','hermes_plus_original',['HERMESV2'],['HERMESV2-GGUF','HERMES','SimWAM']),
+        ]:
+            self.assertIn((vendor,owner,family),crawler.ACCOUNTS)
+            cards=[{'id':o+'/'+n,'createdAt':'2026-11-22T00:00:00Z'}
+                   for o,n in [(owner,n) for n in originals+rejected]+[('mirror',originals[0])]]
+            self.assertCountEqual([r['title'] for r in crawler.select_models(cards,vendor,owner,family,NOW)],originals)
+
     def test_webworld_pe_and_medbrain_originals(self):
         self.assertIsNone(crawler.TERMS.search('orion observations'))
         self.assertIsNone(crawler.TERMS.search('SAT in combinatorial optimization'))

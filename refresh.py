@@ -11,6 +11,11 @@ from urllib.request import Request,urlopen
 ROOT=Path(__file__).resolve().parent
 # Versioned tokens avoid generic words such as "ring", “KAT”, and "Pangu".
 FAMILY_PATTERNS = {
+    'xiaomi_vla_original': r'(?:recogdrive[-_]2b[-_]rl|unidrivevla[-_]nusc[-_]base[-_]stage3)(?![.A-Za-z0-9_-])',
+    'xiaomi_world_original': r'(?:drivelaw|reworld)(?![.A-Za-z0-9_-])',
+    'xiaomi_driveva_original': r'(?:driveva|universe)(?![.A-Za-z0-9_-])',
+    'hermes_original': r'hermes(?![.A-Za-z0-9_-])',
+    'hermes_plus_original': r'hermesv2(?![.A-Za-z0-9_-])',
     'xiaomi_ev_original': r'(?:orion|minddrive)(?![.A-Za-z0-9_-])',
     'meituan_luve_original': r'luve(?![.A-Za-z0-9_-])',
     'qwen_web_pe': r'(?:webworld[-_]32b|qwen[-_]image[-_]2\.1[-_]pe[-_]t2i)(?![.A-Za-z0-9_-])',
@@ -92,15 +97,23 @@ FAMILY_PATTERNS = {
     'codefuse_cgm': r'codefuse[-_. ]cgm',
     'joyai': r'joyai[-_. ](?:image|video|llm|text|omni|math|vl|echo|ra)(?:[-_. ](?:edit|v?\d+(?:\.\d+)*))?',
 }
+# These generic/ambiguous terms are meaningful only in the curated model-card accounts.
+MODEL_CARD_ONLY={'sjtu_sat_original','xiaomi_ev_original','xiaomi_world_original',
+                 'xiaomi_driveva_original','hermes_original','hermes_plus_original'}
 TERMS=re.compile(
     r'(?<![A-Za-z0-9])(?:large language models?|llms?|vision[- ]language models?|'
     r'foundation models?|language model training|(?:technical|system) report|'
     r'wavtts|agentdog2|agentdog[ -]1\.5|ui[- ]venus[- ]2|evocua|memocr|dllm[- ]agent|qwen|deepseek|nemotron|gemini|llama|mistral|minicpm|olmo|glm|kimi|seed[-. ]oss|gpt[-. ]oss|'
-    + '|'.join(pattern for family,pattern in FAMILY_PATTERNS.items() if family not in {'sjtu_sat_original','xiaomi_ev_original'}) + r')(?![A-Za-z0-9])', re.I)
+    + '|'.join(pattern for family,pattern in FAMILY_PATTERNS.items() if family not in MODEL_CARD_ONLY) + r')(?![A-Za-z0-9])', re.I)
 ID=re.compile(r'\d{4}\.\d{4,5}')
 # Curated official namespaces; these are discovery sources, never rank inputs.
 ACCOUNTS = [
     ('小米','poleyzdk','xiaomi_ev_original'),
+    ('小米','owl10','xiaomi_vla_original'),
+    ('小米','tz2026','xiaomi_world_original'),
+    ('小米','mengmengliu1998','xiaomi_driveva_original'),
+    ('Mach Drive','LMD0311','hermes_original'),
+    ('Afari Intelligent Drive','H-EmbodVis','hermes_plus_original'),
     ('美团','zhihefang','meituan_luve_original'),
     ('阿里 Qwen','Qwen','qwen_web_pe'),
     ('上海人工智能实验室','axiong','pmc_llama'),

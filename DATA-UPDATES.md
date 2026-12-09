@@ -1,5 +1,13 @@
 # 数据更新记录
 
+## 2026-12-09：补录自动驾驶模型并修复模型搜索
+
+- 小米汽车与华中科技大学合作的 [ReCogDrive](https://arxiv.org/abs/2506.08052v2)、[UniDriveVLA](https://arxiv.org/abs/2604.02190v1)、[DriveLaW](https://arxiv.org/abs/2512.23421v2) 和 [ReWorld](https://arxiv.org/abs/2606.27504v2) 均有原始权重。四篇合计为王兴刚、刘文予各新增 6 对去重共同署名。
+- 另收录小米汽车合作的 [DriveVA](https://arxiv.org/abs/2604.04198v1) 与 [UNIVERSE](https://arxiv.org/abs/2607.05133v1)，两篇各有[独立发布的权重](https://github.com/xiaomi-mlab/DriveVA#news)，跨篇去重后新增 6 对。
+- 补录 [HERMES](https://arxiv.org/abs/2501.14729v1) 与 [HERMES++](https://arxiv.org/abs/2604.28196v2) 的原始权重和署名，合计新增 5 对。前者署名含 Mach Drive、旷视；后者按正式论文标注 Afari Intelligent Drive，未将两家归为同一机构。
+- 模型搜索不再把小米汽车的论文当作 MiMo，也不再把 VibeVoice 当作 Phi；新增 KAD 简称匹配。厂商筛选、标志与排名口径不变。采集新增上述原始模型卡，排除镜像、量化和同报告组件。
+
+
 ## 2026-12-09：补录小米汽车、美团 LUVE 和上交 LoRKD
 
 - 小米汽车与华中科技大学的 [ORION](https://arxiv.org/abs/2503.19755v1) 和 [MindDrive](https://arxiv.org/abs/2512.13636v1) 分别发布了[原始权重](https://github.com/xiaomi-mlab/Orion#results-and-checkpoints)和[模型权重](https://github.com/xiaomi-mlab/MindDrive#results-and-checkpoints)。两者不是 MiMo 技术报告；按论文发表时的身份核对署名，白翔跨报告去重后净增 3 对。

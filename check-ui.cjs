@@ -23,7 +23,7 @@ const head=tbody.children[0].children[1].children[0];const t=head.children[0];as
 assert.equal(get('detail').open,true);assert.equal(get('detail-title').textContent,'唐杰');assert.ok(get('detail-list').children.length>0);
 get('clear').onclick();all();
 assert.ok(tbody.children.every(tr=>tr.children.length===5));
-for(const [query,provider] of Object.entries({mimo:'小米',longcat:'美团',joyai:'京东',ling:'蚂蚁 inclusionAI',ring:'蚂蚁 inclusionAI'})){
+for(const [query,provider] of Object.entries({longcat:'美团',joyai:'京东',ling:'蚂蚁 inclusionAI',ring:'蚂蚁 inclusionAI'})){
   get('clear').onclick();
   vendor.value=provider;vendor.onchange();
   const readRows=()=>tbody.children.map(tr=>tr.children[1].children[0].children[0].textContent);
@@ -182,5 +182,25 @@ for(const [query,names] of [
 ]){
   get('clear').onclick();search.value=query;search.oninput();
   assert.deepEqual(tbody.children.map(tr=>tr.children[1].children[0].children[0].textContent).sort(),names.sort(),query);
+}
+get('clear').onclick();all();
+
+// Provider labels are not substitutes for Xiaomi/Microsoft evidence names.
+for(const [q, expected, firstTitle] of [
+  ['MiMo',['董谨豪','孔令鹏','刘琦','杨仝','穗志方']],
+  ['华中科技大学 MiMo',[]],
+  ['华中科技大学 小米',Array.from(facts.filter(t=>t.org==='华中科技大学'&&t.vendors.includes('小米')),t=>t.name)],
+  ['华中科技大学 MindDrive',['白翔'],/MindDrive/],
+  ['上海交大 Phi',[]],
+  ['南京大学 Phi',[]],
+  ['上海交大 VibeVoice-ASR',['陈谐'],/VibeVoice-ASR/i],
+  ['上海交大 KAD',['王延峰','张娅','谢伟迪'],/Knowledge-enhanced visual-language pre-training/i],
+]){
+  get('clear').onclick();search.value=q;search.oninput();
+  assert.deepEqual(renderedNames().sort(),expected.sort(),q);
+  if(firstTitle){
+    tbody.children[0].children[1].children[0].children[0].onclick();
+    assert.match(get('detail-list').children[0].children[0].textContent,firstTitle,q);
+  }
 }
 get('clear').onclick();all();
