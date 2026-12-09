@@ -1,5 +1,11 @@
 # 数据更新记录
 
+## 2026-12-10：补录 MaskWAM、TimePLE 和 WALL-OSS-0.5
+
+- 腾讯 Robotics X 联合研究 [MaskWAM v1](https://arxiv.org/abs/2606.13515v1) 原始实机与 LIBERO 权重共用一篇报告（[发布仓库](https://github.com/hanyangyu1021/maskwam)）；香港科大谭平净增 2 对。结合原论文及同期院校记录，[ImageWAM](https://arxiv.org/abs/2606.19531v1) 和 [PoseVLA](https://arxiv.org/abs/2602.19710v1) 另补 11 对。不把这些联合项目当成混元基座版本。
+- [TimePLE v1](https://arxiv.org/abs/2607.23951v1) 有[快手可灵团队发布的原创后训练权重](https://huggingface.co/KlingTeam/TimePLE/tree/main)。它是单独发布的时序定位模型，不是可灵基座新版本，也不据此推断生产采用。
+- [WALL-OSS-0.5 v1](https://arxiv.org/abs/2605.30877v1) 有 [X Square Robot 原始权重](https://huggingface.co/x-square-robot/wall-oss-0.5/tree/main)。与 [X-Tokenizer](https://arxiv.org/abs/2606.14752v1) 的重复共同署名跨篇去重，清华詹仙园与苏航合计净增 2 对。
+
 ## 2026-12-10：补录腾讯联合研究、Mundo 和 tokenizer 报告
 
 - 腾讯 Robotics X 与高校合作的 [ImageWAM v1](https://arxiv.org/abs/2606.19531v1)（[原始训练权重](https://huggingface.co/yuyangalin/ImageWAM-FLUX.2-4B-LIBERO/tree/main)）和 [PoseVLA v1](https://arxiv.org/abs/2602.19710v1)（[公开的第一阶段原始权重](https://huggingface.co/hetolin/PoseVLA-stage1/tree/main)）各为独立报告，不算作混元基座版本。

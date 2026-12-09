@@ -249,3 +249,13 @@ for(const [q,expected] of [
   assert.deepEqual(renderedNames().sort(),expected.sort(),q);
 }
 get('clear').onclick();all();
+
+for(const [q,expected] of [
+  ['厦门大学 TimePLE',['纪家沂','郑侠武']],
+  ['港科 MaskWAM',['谭平']],
+  ['清华 Wall-OSS-0.5',['苏航']],
+]){
+  get('clear').onclick();search.value=q;search.oninput();
+  assert.deepEqual(renderedNames().sort(),expected.sort(),q);
+}
+get('clear').onclick();all();
