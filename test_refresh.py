@@ -232,8 +232,13 @@ class DiscoveryTests(unittest.TestCase):
                 cards, vendor, account, family, NOW)], originals)
 
     def test_automotive_original_model_cards(self):
+        for phrase in ('SimScale', 'ReSim', 'BeyondDrive', 'MeanFuser', 'DriveMoE'):
+            self.assertIsNotNone(crawler.TERMS.search(phrase + ': system'), phrase)
+        self.assertIsNone(crawler.TERMS.search('foresimulated evaluation'))
         self.assertIsNone(crawler.TERMS.search('universe observations with hermes'))
         for vendor, owner, family, originals, rejected in [
+            ('AnyScale AI','rethinklab','drive_moe_original',['DriveMoE'],
+             ['DriveMoE-GGUF','DriveMoE-Eval','DrivePi0']),
             ('小米','owl10','xiaomi_vla_original',['ReCogDrive-2B-RL','UniDriveVLA_Nusc_Base_Stage3'],
              ['ReCogDrive-VLM-2B','ReCogDrive-2B-RL-GGUF','UniDriveVLA_Nusc_Base_Stage3-Eval']),
             ('小米','tz2026','xiaomi_world_original',['DriveLaW','ReWorld'],['DriveLaW-Video','ReWorld-Act']),

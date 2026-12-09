@@ -1,5 +1,13 @@
 # 数据更新记录
 
+## 2026-12-09：补录 SimScale、ReSim、DriveMoE 等五篇报告
+
+- 收录中科院自动化所、港大 OpenDriveLab 与小米汽车合作的 [SimScale](https://arxiv.org/abs/2511.23369v3) 及其[原始训练权重](https://huggingface.co/datasets/OpenDriveLab/SimScale/tree/main/SimScale_ckpts)；另收录上海人工智能实验室 OpenDriveLab 等机构合作的 [ReSim](https://arxiv.org/abs/2506.09981v2) 和[原始权重](https://github.com/OpenDriveLab/ReSim)。两篇去重后新增 35 对。
+- 收录上海交大、复旦等与 AnyScale AI 合作的 [DriveMoE](https://arxiv.org/abs/2505.16278v2) 及[原始权重](https://huggingface.co/rethinklab/DriveMoE/tree/main)；严骏驰、贾萧松跨报告去重后合计新增 9 对。
+- 收录小米汽车与中科院自动化所联合研究的 [MeanFuser](https://arxiv.org/abs/2602.20060v2) 和 [BeyondDrive](https://arxiv.org/abs/2605.19771v1)。两篇报告分别对应[公开的原始和后训练权重](https://drive.google.com/drive/folders/1VGzTzvoJkd65aGLn5bp64r86QLrcPxI3?usp=sharing)，国科大张启超新增 4 对。
+- 采集加入上述论文名与原始 DriveMoE 模型卡的识别，排除同报告的权重变体。
+
+
 ## 2026-12-09：补录自动驾驶模型并修复模型搜索
 
 - 小米汽车与华中科技大学合作的 [ReCogDrive](https://arxiv.org/abs/2506.08052v2)、[UniDriveVLA](https://arxiv.org/abs/2604.02190v1)、[DriveLaW](https://arxiv.org/abs/2512.23421v2) 和 [ReWorld](https://arxiv.org/abs/2606.27504v2) 均有原始权重。四篇合计为王兴刚、刘文予各新增 6 对去重共同署名。

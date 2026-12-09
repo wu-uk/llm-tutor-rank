@@ -11,6 +11,8 @@ from urllib.request import Request,urlopen
 ROOT=Path(__file__).resolve().parent
 # Versioned tokens avoid generic words such as "ring", “KAT”, and "Pangu".
 FAMILY_PATTERNS = {
+    'drive_moe_original': r'drivemoe(?![.A-Za-z0-9_-])',
+    'open_drive_papers': r'(?:simscale|resim|beyonddrive|meanfuser)(?![.A-Za-z0-9_-])',
     'xiaomi_vla_original': r'(?:recogdrive[-_]2b[-_]rl|unidrivevla[-_]nusc[-_]base[-_]stage3)(?![.A-Za-z0-9_-])',
     'xiaomi_world_original': r'(?:drivelaw|reworld)(?![.A-Za-z0-9_-])',
     'xiaomi_driveva_original': r'(?:driveva|universe)(?![.A-Za-z0-9_-])',
@@ -108,6 +110,7 @@ TERMS=re.compile(
 ID=re.compile(r'\d{4}\.\d{4,5}')
 # Curated official namespaces; these are discovery sources, never rank inputs.
 ACCOUNTS = [
+    ('AnyScale AI','rethinklab','drive_moe_original'),
     ('小米','poleyzdk','xiaomi_ev_original'),
     ('小米','owl10','xiaomi_vla_original'),
     ('小米','tz2026','xiaomi_world_original'),

@@ -204,3 +204,13 @@ for(const [q, expected, firstTitle] of [
   }
 }
 get('clear').onclick();all();
+
+for(const [q,expected] of [
+  ['上海交大 DriveMoE',['严骏驰']],
+  ['国科大 MeanFuser',['张启超']],
+  ['国科大 SimScale',['张彰','王亮','谭铁牛']],
+]){
+  get('clear').onclick();search.value=q;search.oninput();
+  assert.deepEqual(renderedNames().sort(),expected.sort(),q);
+}
+get('clear').onclick();all();
