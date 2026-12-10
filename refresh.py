@@ -12,6 +12,7 @@ ROOT=Path(__file__).resolve().parent
 # Versioned tokens avoid generic words such as "ring", “KAT”, and "Pangu".
 FAMILY_PATTERNS = {
     'grow_wavcube_original': r'(?:grow|wavcube)(?![.A-Za-z0-9_-])',
+    'clf5_v1_original': r'cross[-_]lingual[-_]f5[-_]tts(?![.A-Za-z0-9_-])',
     'clf5_v2_original': r'cross[-_]lingual[-_]f5[-_]tts[-_]2(?![.A-Za-z0-9_-])',
     'chemdfm_r_original': r'chemdfm[-_]r[-_]14b(?![.A-Za-z0-9_-])',
     'matverse_original': r'matverse[-_]1\.0(?![.A-Za-z0-9_-])',
@@ -145,6 +146,7 @@ ACCOUNTS = [
     ('上海人工智能实验室','OpenDFM','matverse_original'),
     ('X-LANCE','XRXRX','xvoice_original'),
     ('X-LANCE','QingyuLiu1','clf5_v2_original'),
+    ('X-LANCE','QingyuLiu1','clf5_v1_original'),
     ('OpenDFM','OpenDFM','chemdfm_r_original'),
     ('腾讯','yhaha','grow_wavcube_original'),
     ('快手','KlingTeam','memflow_original'),

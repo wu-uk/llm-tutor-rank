@@ -273,6 +273,8 @@ for(const [q,expected] of [
   ['上海交大 ChemDFM-R',['俞凯','陈露']],
   ['上海交大 Cross-Lingual F5-TTS 2',['俞凯','陈谐']],
   ['上海交大 WavCube',['陈谐']],
+  ['清华 Xiaomi-Robotics-U0',['刘华平']],
+  ['清华 Xiaomi-Robotics-U1',['刘华平']],
   ['上海交大 GROW',['陈谐']],
 ]){
   get('clear').onclick();search.value=q;search.oninput();

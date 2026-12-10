@@ -241,6 +241,8 @@ class DiscoveryTests(unittest.TestCase):
         for vendor, owner, family, originals, rejected in [
             ('腾讯','yhaha','grow_wavcube_original',['GROW','WavCube'],
              ['GROW-GGUF','GROW-Code','WavCube-Eval','WavCube2']),
+            ('X-LANCE','QingyuLiu1','clf5_v1_original',['Cross-Lingual_F5-TTS'],
+             ['Cross-Lingual_F5-TTS_2','Cross-Lingual_F5-TTS-GGUF','Cross-Lingual_F5-TTS-Eval','F5-TTS']),
             ('X-LANCE','QingyuLiu1','clf5_v2_original',['Cross-Lingual_F5-TTS_2'],
              ['Cross-Lingual_F5-TTS_2-Eval','Cross-Lingual_F5-TTS_2-GGUF','Cross-Lingual_F5-TTS','X-Voice']),
             ('OpenDFM','OpenDFM','chemdfm_r_original',['ChemDFM-R-14B'],

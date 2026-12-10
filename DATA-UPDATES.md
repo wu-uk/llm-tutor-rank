@@ -1,5 +1,11 @@
 # 数据更新记录
 
+## 2026-12-10：复核小米 U0/U1，补录初代跨语种 F5-TTS 与百度采用方法
+
+- 按 [小米 U0 v2](https://arxiv.org/abs/2607.11643v2) 和 [U1 v2](https://arxiv.org/abs/2612.01730v2) 核对正式署名及同期学校资料，修正一位同名作者的在读学校。清华刘华平两篇各有 6 条共同署名，跨篇去重后共 7 对，本轮净增 5 对。U1 的 ScanAR 等权重不另计报告。
+- [初代 Cross-Lingual F5-TTS v1](https://arxiv.org/abs/2509.14579v1) 与 [ICASSP 正式记录](https://www.cmsworkshops.com/ICASSP2026/view_paper.php?PaperNum=11173)确认吉利汽车研究院参与，研究团队[权重](https://huggingface.co/QingyuLiu1/Cross-Lingual_F5-TTS/tree/main)与 2 代新训练权重不同。俞凯与陈谐各补 2 条证据，已计共同署名不重复加分。
+- 百度 [ERNIE 5.5 Flash Base 官方说明](https://ernie.baidu.com/release/ernie-5-5-flash-base/)确认采用 [ECHO](https://arxiv.org/abs/2610.24766v1) 与 [Virtual Head Attention](https://arxiv.org/abs/2610.17959v1)。两项作为方法报告收录，暂未核实符合条件的共同署名，不计分。
+
 ## 2026-12-10：补录 ChemDFM-R、联合语音研究及百度采用方法
 
 - [ChemDFM-R v1](https://arxiv.org/abs/2507.21990v1) 是上交与苏州国家实验室等团队的联合研究，核验了 [OpenDFM 发布的原始权重](https://huggingface.co/OpenDFM/ChemDFM-R-14B/tree/d428014430af2a303687b1cd33c073d84bd20f0b)。俞凯、陈露各有 5 条同期在读共同署名。该研究不与上游基座、初代 ChemDFM 或同报告版本重复计数。
