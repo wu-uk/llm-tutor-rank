@@ -1,5 +1,11 @@
 # 数据更新记录
 
+## 2026-12-10：补录材料模型 MatVerse 和语音模型 X-Voice
+
+- [MatVerse v1](https://arxiv.org/abs/2611.25651v1) 由[上海人工智能实验室、苏州国家实验室、上海交通大学等联合发布](https://www.shlab.org.cn/news/5444312)，有[独立训练的原始权重](https://huggingface.co/OpenDFM/MatVerse-1.0/tree/deb7dce8754ab5678252a09b0e148182b0da9f82)。它是材料领域模型，不与上游 Intern-S2-Preview 或镜像重复计数。上交俞凯、陈露及南大符天凡各有 6 对经核共同署名。
+- [X-Voice v1](https://arxiv.org/abs/2605.05611v1) 由上交 X-LANCE 等研究团队[发布原始权重](https://huggingface.co/XRXRX/X-Voice/tree/main)，海天瑞声与吉利汽车研究院有正式署名参与。未核实两家公司独立发布或生产采用。俞凯、陈谐、邱锡鹏、Berrak Sisman 在该报告各有 4 条同期共同署名。
+- 两份报告合计新增 30 对去重组合。采集限定 OpenDFM 与原作者账户的精确型号，剔除镜像、转换及评测变体。
+
 ## 2026-12-10：补录 Habibi、SAC 署名与华为具身模型
 
 - [Habibi v2](https://arxiv.org/abs/2601.13802v2) 是上交、上海创智学院、国科大与快手研究人员的联合语音合成研究。核验[作者发布的原始权重](https://huggingface.co/SWivid/Habibi-TTS/tree/main/Unified)，不把这一研究列为可灵基座或快手产品上线。陈谐和俞凯各有 5 条同期共同署名记录。
