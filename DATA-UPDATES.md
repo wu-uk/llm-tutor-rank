@@ -1,5 +1,10 @@
 # 数据更新记录
 
+## 2026-12-11：补录 X-WAM、CrossWAM 与两代 AURA
+
+- [X-WAM](https://arxiv.org/abs/2604.26694v1) 与 [CrossWAM](https://arxiv.org/abs/2612.05268v1) 均有小米机器人与高校正式署名合作及作者的原始权重（[X-WAM](https://huggingface.co/sharinka0715/X-WAM-checkpoints/tree/main/pretrained)、[CrossWAM](https://huggingface.co/QiweiLi/CrossWAM/tree/main)）。两份模型报告独立，配对跨篇去重后，刘华平新增 2 对，周嘉欢、穆亚东各新增 1 对。
+- [AURA](https://arxiv.org/abs/2604.04184v1) 和 [AURA 2.0](https://arxiv.org/abs/2611.17048v2) 是华为研究院分别与港中大、以及港中大和港科大开展的联合研究，核验各自的原始权重（[初代](https://huggingface.co/aurateam/AURA/tree/main)、[第二代](https://huggingface.co/aurateam/AURA_2/tree/main)）。李鸿升两篇合计新增 5 对，陈隆在第二代新增 3 对。不把原始训练基座或辅助组件另计。
+
 ## 2026-12-10：补录 RotVLA、WaDi 视频扩展和微信多模态嵌入
 
 - [RotVLA v1](https://arxiv.org/abs/2605.13403v1) 由北大、小米机器人与中科院自动化所研究人员共同署名，有[作者发布的原始预训练权重](https://huggingface.co/QiweiLi/RotVLA/tree/main/VLA-Pretrain)。周嘉欢和穆亚东各新增 2 对，不列为小米独立商用发布。

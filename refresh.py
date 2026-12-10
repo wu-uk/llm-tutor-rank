@@ -11,6 +11,9 @@ from urllib.request import Request,urlopen
 ROOT=Path(__file__).resolve().parent
 # Versioned tokens avoid generic words such as "ring", “KAT”, and "Pangu".
 FAMILY_PATTERNS = {
+    'xwam_original': r'x[-_]wam[-_]checkpoints(?![.A-Za-z0-9_-])',
+    'crosswam_original': r'crosswam(?![.A-Za-z0-9_-])',
+    'aura_original': r'aura(?:[-_]2)?(?![.A-Za-z0-9_-])',
     'rotvla_original': r'rotvla(?![.A-Za-z0-9_-])',
     'wadi_original': r'wadi(?![.A-Za-z0-9_-])',
     'wemm_omni_original': r'wemm[-_]embedding[-_]omni[-_](?:0\.9|3|5|9)b(?![.A-Za-z0-9_-])|wemm[-_]embedding[-_]omni[-_]35b[-_]a3b(?![.A-Za-z0-9_-])',
@@ -135,7 +138,7 @@ FAMILY_PATTERNS = {
     'joyai': r'joyai[-_. ](?:image|video|llm|text|omni|math|vl|echo|ra)(?:[-_. ](?:edit|v?\d+(?:\.\d+)*))?',
 }
 # These generic/ambiguous terms are meaningful only in the curated model-card accounts.
-MODEL_CARD_ONLY={'wadi_original','meanvc_original','msvae_original','grow_wavcube_original','mundo_original','nexus_original','fvq_original','gstar_original','sjtu_sat_original','xiaomi_ev_original','xiaomi_world_original',
+MODEL_CARD_ONLY={'aura_original','wadi_original','meanvc_original','msvae_original','grow_wavcube_original','mundo_original','nexus_original','fvq_original','gstar_original','sjtu_sat_original','xiaomi_ev_original','xiaomi_world_original',
                  'xiaomi_driveva_original','hermes_original','hermes_plus_original'}
 TERMS=re.compile(
     r'(?<![A-Za-z0-9])(?:large language models?|llms?|vision[- ]language models?|'
@@ -145,6 +148,9 @@ TERMS=re.compile(
 ID=re.compile(r'\d{4}\.\d{4,5}')
 # Curated official namespaces; these are discovery sources, never rank inputs.
 ACCOUNTS = [
+    ('小米','sharinka0715','xwam_original'),
+    ('小米','QiweiLi','crosswam_original'),
+    ('华为','aurateam','aura_original'),
     ('小米','QiweiLi','rotvla_original'),
     ('百度','gudaochangsheng','wadi_original'),
     ('腾讯','tencent','wemm_omni_original'),

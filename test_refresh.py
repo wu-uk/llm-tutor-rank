@@ -240,6 +240,17 @@ class DiscoveryTests(unittest.TestCase):
         self.assertIsNotNone(crawler.TERMS.search('dNaViT: Discrete Codes'))
         self.assertIsNone(crawler.TERMS.search('evaluate an MSVAE or MeanVC baseline'))
         self.assertIsNone(crawler.TERMS.search('wadi erosion satellite record'))
+        self.assertIsNone(crawler.TERMS.search('the visual aura of the recording'))
+        for vendor, owner, family, originals, rejected in [
+            ('小米','sharinka0715','xwam_original',['X-WAM-checkpoints'],['X-WAM','X-WAM-checkpoints-FP8','X-WAM-checkpoints-Eval']),
+            ('小米','QiweiLi','crosswam_original',['CrossWAM'],['CrossWAM-Finetune','CrossWAM-Eval','CrossWAM2']),
+            ('华为','aurateam','aura_original',['AURA','AURA_2'],['AURA_2-AWQ','AURA_2-Eval','AURA-Pro','AURA_20']),
+        ]:
+            self.assertIn((vendor,owner,family),crawler.ACCOUNTS)
+            cards=[{'id':o+'/'+n,'createdAt':'2026-11-22T00:00:00Z'}
+                   for o,n in [(owner,n) for n in originals+rejected]+[('mirror',originals[0])]]
+            self.assertCountEqual([r['title'] for r in crawler.select_models(cards,vendor,owner,family,NOW)],originals)
+
         self.assertIsNotNone(crawler.TERMS.search('RotVLA: Rotational Latent Action'))
         for vendor, owner, family, originals, rejected in [
             ('小米','QiweiLi','rotvla_original',['RotVLA'],['RotVLA-Finetune','RotVLA-INT8','RotVLA2']),
