@@ -1,5 +1,11 @@
 # 数据更新记录
 
+## 2026-12-11：补录两代 BridgeVLA、ERVLA 与有道语音报告
+
+- [BridgeVLA](https://arxiv.org/abs/2506.07961v1) 和 [BridgeVLA++](https://arxiv.org/abs/2608.05042v1) 均由中科院自动化所、字节 Seed 等团队共同署名：[初代原始权重](https://huggingface.co/datasets/LPY/BridgeVLA/tree/main/checkpoints/pretrain)，[增强版独立任务训练权重](https://huggingface.co/datasets/LPY/BridgeVLA/commit/293afe8c9a1d8bb13e57b670158d172a091ebc3c)。增强版共享原预训练权重，不视为新的预训练模型。两篇正式署名跨篇去重后，王亮、谭铁牛和黄岩各新增 4 对。
+- [ERVLA v3](https://arxiv.org/abs/2606.03784v3) 是小米机器人与高校的联合研究，有[作者发布的原始训练权重](https://huggingface.co/ERVLA/pretrain/tree/main)。清华刘华平新增 2 对；同篇任务版和上游权重不另计。
+- 网易有道 [Confucius4-R2T2](https://arxiv.org/abs/2611.06043v1) 有[官方实时语音识别权重](https://huggingface.co/netease-youdao/Confucius4-R2T2/tree/main)；仅补来源覆盖，未计入榜单分数。
+
 ## 2026-12-11：补录 X-WAM、CrossWAM 与两代 AURA
 
 - [X-WAM](https://arxiv.org/abs/2604.26694v1) 与 [CrossWAM](https://arxiv.org/abs/2612.05268v1) 均有小米机器人与高校正式署名合作及作者的原始权重（[X-WAM](https://huggingface.co/sharinka0715/X-WAM-checkpoints/tree/main/pretrained)、[CrossWAM](https://huggingface.co/QiweiLi/CrossWAM/tree/main)）。两份模型报告独立，配对跨篇去重后，刘华平新增 2 对，周嘉欢、穆亚东各新增 1 对。

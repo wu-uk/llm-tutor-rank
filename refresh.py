@@ -11,6 +11,9 @@ from urllib.request import Request,urlopen
 ROOT=Path(__file__).resolve().parent
 # Versioned tokens avoid generic words such as "ring", “KAT”, and "Pangu".
 FAMILY_PATTERNS = {
+    'bridgevla_paper': r'bridgevla(?:\+\+)?(?![.+A-Za-z0-9_-])',
+    'confucius_r2t2_original': r'confucius4[-_]r2t2(?![.A-Za-z0-9_-])',
+    'ervla_original': r'pretrain(?![.A-Za-z0-9_-])',
     'xwam_original': r'x[-_]wam[-_]checkpoints(?![.A-Za-z0-9_-])',
     'crosswam_original': r'crosswam(?![.A-Za-z0-9_-])',
     'aura_original': r'aura(?:[-_]2)?(?![.A-Za-z0-9_-])',
@@ -138,16 +141,18 @@ FAMILY_PATTERNS = {
     'joyai': r'joyai[-_. ](?:image|video|llm|text|omni|math|vl|echo|ra)(?:[-_. ](?:edit|v?\d+(?:\.\d+)*))?',
 }
 # These generic/ambiguous terms are meaningful only in the curated model-card accounts.
-MODEL_CARD_ONLY={'aura_original','wadi_original','meanvc_original','msvae_original','grow_wavcube_original','mundo_original','nexus_original','fvq_original','gstar_original','sjtu_sat_original','xiaomi_ev_original','xiaomi_world_original',
+MODEL_CARD_ONLY={'ervla_original','aura_original','wadi_original','meanvc_original','msvae_original','grow_wavcube_original','mundo_original','nexus_original','fvq_original','gstar_original','sjtu_sat_original','xiaomi_ev_original','xiaomi_world_original',
                  'xiaomi_driveva_original','hermes_original','hermes_plus_original'}
 TERMS=re.compile(
     r'(?<![A-Za-z0-9])(?:large language models?|llms?|vision[- ]language models?|'
     r'foundation models?|language model training|(?:technical|system) report|'
-    r'wavtts|agentdog2|agentdog[ -]1\.5|ui[- ]venus[- ]2|evocua|memocr|dllm[- ]agent|qwen|deepseek|nemotron|gemini|llama|mistral|minicpm|olmo|glm|kimi|seed[-. ]oss|gpt[-. ]oss|'
+    r'ervla(?![.A-Za-z0-9_-])|wavtts|agentdog2|agentdog[ -]1\.5|ui[- ]venus[- ]2|evocua|memocr|dllm[- ]agent|qwen|deepseek|nemotron|gemini|llama|mistral|minicpm|olmo|glm|kimi|seed[-. ]oss|gpt[-. ]oss|'
     + '|'.join(pattern for family,pattern in FAMILY_PATTERNS.items() if family not in MODEL_CARD_ONLY) + r')(?![A-Za-z0-9])', re.I)
 ID=re.compile(r'\d{4}\.\d{4,5}')
 # Curated official namespaces; these are discovery sources, never rank inputs.
 ACCOUNTS = [
+    ('网易有道','netease-youdao','confucius_r2t2_original'),
+    ('小米','ERVLA','ervla_original'),
     ('小米','sharinka0715','xwam_original'),
     ('小米','QiweiLi','crosswam_original'),
     ('华为','aurateam','aura_original'),

@@ -299,3 +299,14 @@ for(const [q,expected] of [
   assert.deepEqual(renderedNames().sort(),expected.sort(),q);
 }
 get('clear').onclick();all();
+
+for(const [q,expected] of [
+  ['国科大 BridgeVLA',['王亮','谭铁牛','黄岩']],
+  ['清华 ERVLA',['刘华平']],
+  ['上海交大 BridgeVLA',[]],
+  ['Confucius4-R2T2',[]],
+]){
+  get('clear').onclick();search.value=q;search.oninput();
+  assert.deepEqual(renderedNames().sort(),expected.sort(),q);
+}
+get('clear').onclick(); all();

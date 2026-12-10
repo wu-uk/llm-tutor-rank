@@ -231,6 +231,20 @@ class DiscoveryTests(unittest.TestCase):
             self.assertCountEqual([x['title'] for x in crawler.select_models(
                 cards, vendor, account, family, NOW)], originals)
 
+    def test_bridge_ervla_and_confucius_original_sources(self):
+        for title in ('BridgeVLA: Input-Output Alignment', 'BridgeVLA++: 3D Manipulation', 'ERVLA: Embodied Reasoning', 'Confucius4-R2T2: ASR'):
+            self.assertIsNotNone(crawler.TERMS.search(title), title)
+        for title in ('superbridgevla snapshot', 'BridgeVLA++-GGUF archive', 'evaluate BridgeVLA-v3', 'a pretrain recipe'):
+            self.assertIsNone(crawler.TERMS.search(title), title)
+        for vendor, owner, family, original, rejected in [
+            ('网易有道','netease-youdao','confucius_r2t2_original','Confucius4-R2T2',['Confucius4-R2T2-GGUF','Confucius4-R2T2-Test','Confucius4']),
+            ('小米','ERVLA','ervla_original','pretrain',['liberoplus','vlabench','pretrain-GGUF','pretrainv2']),
+        ]:
+            self.assertIn((vendor,owner,family),crawler.ACCOUNTS)
+            cards=[{'id':o+'/'+n,'createdAt':'2026-11-22T00:00:00Z'}
+                   for o,n in [(owner,n) for n in [original]+rejected]+[('mirror',original)]]
+            self.assertEqual([r['title'] for r in crawler.select_models(cards,vendor,owner,family,NOW)], [original])
+
     def test_automotive_original_model_cards(self):
         for phrase in ('SimScale', 'ReSim', 'BeyondDrive', 'MeanFuser', 'DriveMoE'):
             self.assertIsNotNone(crawler.TERMS.search(phrase + ': system'), phrase)
