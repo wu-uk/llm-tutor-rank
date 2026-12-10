@@ -239,6 +239,8 @@ class DiscoveryTests(unittest.TestCase):
         self.assertIsNone(crawler.TERMS.search('Nexus, FVQ and Mundo observations'))
         self.assertIsNotNone(crawler.TERMS.search('dNaViT: Discrete Codes'))
         for vendor, owner, family, originals, rejected in [
+            ('快手','SWivid','habibi_original',['Habibi-TTS'],
+             ['Habibi-TTS-GGUF','Habibi-TTS-Eval','Habibi-TTS-AR','Habibi-ASR']),
             ('Soul App','Soul-AILab','soul_sac_original',['SAC-16k-37_5Hz'],
              ['SAC-16k-62_5Hz','SAC-16k-37_5Hz-INT8','GLM-4-Voice-Tokenizer','SAC-Eval']),
             ('腾讯','tencent','hy_embodied_original',['HY-Embodied-0.5','Hy-Embodied-0.5-VLA-UMI'],

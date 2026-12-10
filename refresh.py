@@ -11,6 +11,7 @@ from urllib.request import Request,urlopen
 ROOT=Path(__file__).resolve().parent
 # Versioned tokens avoid generic words such as "ring", “KAT”, and "Pangu".
 FAMILY_PATTERNS = {
+    'habibi_original': r'habibi[-_]tts(?![.A-Za-z0-9_-])',
     'soul_sac_original': r'sac[-_]16k[-_]37_5hz(?![.A-Za-z0-9_-])',
     'hy_embodied_original': r'hy[-_]embodied[-_](?:0\.5(?:[-_]vla[-_]umi)?|vlm[-_]1\.0)(?![.A-Za-z0-9_-])',
     'apexio_original': r'hy[-_]embodied[-_]apexio[-_]1\.0[-_]m[-_]hy05(?![.A-Za-z0-9_-])',
@@ -135,6 +136,7 @@ ACCOUNTS = [
     ('腾讯','tencent','hy_embodied_original'),
     ('ObjectEye','JettZhou','physvlm_original'),
     ('快手','KlingTeam','timeple_original'),
+    ('快手','SWivid','habibi_original'),
     ('快手','KlingTeam','memflow_original'),
     ('X Square Robot','x-square-robot','wall_oss_05'),
     ('腾讯','yuyangalin','imagewam_original'),

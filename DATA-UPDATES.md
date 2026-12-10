@@ -1,5 +1,11 @@
 # 数据更新记录
 
+## 2026-12-10：补录 Habibi、SAC 署名与华为具身模型
+
+- [Habibi v2](https://arxiv.org/abs/2601.13802v2) 是上交、上海创智学院、国科大与快手研究人员的联合语音合成研究。核验[作者发布的原始权重](https://huggingface.co/SWivid/Habibi-TTS/tree/main/Unified)，不把这一研究列为可灵基座或快手产品上线。陈谐和俞凯各有 5 条同期共同署名记录。
+- [SAC v2](https://arxiv.org/abs/2510.16841v2) 补核 3 条同期共同署名，陈谐在该篇共 6 条。两篇合计净增 7 对去重组合。采集仅匹配原作者账户的 Habibi-TTS，不把评测、转换或镜像另计。
+- 华为云 [CloudRobo-WM1.2](https://www.huaweicloud.com/news/2026/20261116171910882.html) 于 11 月 16 日公布，11 月 30 日的[代码版本包含正式技术报告](https://gitcode.com/cloudrobo-lab/CloudRobo-WM/blob/5f3020b7242e7cebe5ca797ba0b53653dba184af/papers/Cloudrobo_WM_20261113.pdf)，并核验了[原始初始化权重](https://ai.gitcode.com/cloudrobo-lab/CloudRobo-WM-Assets)。报告仅署名 CloudRobo Team，收录来源但不计分。不同后训练权重不另计报告。
+
 ## 2026-12-10：补录腾讯 Hy-Embodied 与 Soul App 语音编码器
 
 - 核验 [HY-Embodied-0.5](https://arxiv.org/abs/2604.07430v1)、[Hy-Embodied-0.5-VLA](https://arxiv.org/abs/2606.14409v1) 和 [Hy-Embodied-VLM-1.0](https://arxiv.org/abs/2607.12894v1) 三份独立报告及腾讯原始权重（[0.5](https://huggingface.co/tencent/HY-Embodied-0.5/tree/main)、[0.5-VLA](https://huggingface.co/tencent/Hy-Embodied-0.5-VLA-UMI/tree/main)、[VLM-1.0](https://huggingface.co/tencent/Hy-Embodied-VLM-1.0/tree/main)）。UMI 与 RoboTwin 权重共用一份 VLA 报告。
