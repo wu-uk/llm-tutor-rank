@@ -239,6 +239,11 @@ class DiscoveryTests(unittest.TestCase):
         self.assertIsNone(crawler.TERMS.search('Nexus, FVQ and Mundo observations'))
         self.assertIsNotNone(crawler.TERMS.search('dNaViT: Discrete Codes'))
         for vendor, owner, family, originals, rejected in [
+            ('腾讯','tencent','apexio_original',['Hy-Embodied-Apexio-1.0-m-hy05'],
+             ['Hy-Embodied-Apexio-1.0-m-hy05-RoboTwin','Hy-Embodied-Apexio-1.0-s-hy05','Hy-Embodied-Apexio-1.0-m-hy05-GGUF']),
+            ('ObjectEye','JettZhou','physvlm_original',['PhysVLM-Qwen2.5-3B'],
+             ['PhysVLM-AVR','PhysVLM-Qwen2.5-3B-Eval','PhysVLM-Qwen2.5-3B-GGUF']),
+            ('快手','KlingTeam','memflow_original',['MemFlow'],['MemFlow-LoRA','MemFlow-GGUF','Self-Forcing']),
             ('快手','KlingTeam','timeple_original',['TimePLE'],['TimePLE-GGUF','TimePLE-Eval']),
             ('X Square Robot','x-square-robot','wall_oss_05',['wall-oss-0.5'],
              ['wall-oss-0.5-quantized','wall-oss-0.51','wall-oss-1.0']),

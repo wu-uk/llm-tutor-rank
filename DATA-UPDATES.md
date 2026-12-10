@@ -1,5 +1,11 @@
 # 数据更新记录
 
+## 2026-12-10：补录 PhysVLM、MemFlow 和腾讯 Apexio 报告
+
+- [PhysVLM v1](https://arxiv.org/abs/2503.08481v1) 署名涉及北京交大、中科院自动化所和 ObjectEye，[原始训练权重](https://huggingface.co/JettZhou/PhysVLM-Qwen2.5-3B/tree/main)由项目作者发布。董宏辉、王金桥、郭海云、唐明各有 1 对经核验的共同署名。原始 PhysVLM 与稍后的 PhysVLM-AVR 是不同报告，不归为腾讯发布。
+- [MemFlow v1](https://arxiv.org/abs/2512.14699v1) 是[快手可灵团队公开权重](https://huggingface.co/KlingTeam/MemFlow/tree/main)的视频生成研究。港大赵恒爽新增 3 对。该项目与上游 Self-Forcing 是不同报告，不把训练权重组件或上游模型重复计分。
+- 腾讯 [Hy-Embodied-Apexio-1.0 官方技术报告](https://github.com/Tencent-Hunyuan/Hy-Embodied-Apexio-1.0/blob/d05a5a02dbdcd081b67ca5fdc86e0dcae6e9e2eb/docs/Hy-Embodied-Apexio-1.0.pdf) 已核验 [原始 PerAction 权重](https://huggingface.co/tencent/Hy-Embodied-Apexio-1.0-m-hy05/tree/main)。同篇报告只收录一次。暂未核实符合口径的高校教师共同署名，仅补来源覆盖，不计分。
+
 ## 2026-12-10：补录 MaskWAM、TimePLE 和 WALL-OSS-0.5
 
 - 腾讯 Robotics X 联合研究 [MaskWAM v1](https://arxiv.org/abs/2606.13515v1) 原始实机与 LIBERO 权重共用一篇报告（[发布仓库](https://github.com/hanyangyu1021/maskwam)）；香港科大谭平净增 2 对。结合原论文及同期院校记录，[ImageWAM](https://arxiv.org/abs/2606.19531v1) 和 [PoseVLA](https://arxiv.org/abs/2602.19710v1) 另补 11 对。不把这些联合项目当成混元基座版本。

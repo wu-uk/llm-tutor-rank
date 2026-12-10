@@ -11,6 +11,9 @@ from urllib.request import Request,urlopen
 ROOT=Path(__file__).resolve().parent
 # Versioned tokens avoid generic words such as "ring", “KAT”, and "Pangu".
 FAMILY_PATTERNS = {
+    'apexio_original': r'hy[-_]embodied[-_]apexio[-_]1\.0[-_]m[-_]hy05(?![.A-Za-z0-9_-])',
+    'physvlm_original': r'physvlm[-_]qwen2\.5[-_]3b(?![.A-Za-z0-9_-])',
+    'memflow_original': r'memflow(?![.A-Za-z0-9_-])',
     'timeple_original': r'timeple(?![.A-Za-z0-9_-])',
     'wall_oss_05': r'wall[-_]oss[-_]0\.5(?![.A-Za-z0-9_-])',
     'maskwam': r'maskwam(?![.A-Za-z0-9_-])',
@@ -126,7 +129,10 @@ ID=re.compile(r'\d{4}\.\d{4,5}')
 # Curated official namespaces; these are discovery sources, never rank inputs.
 ACCOUNTS = [
     ('ACE Robotics','ACERobotics','ace_original'),
+    ('腾讯','tencent','apexio_original'),
+    ('ObjectEye','JettZhou','physvlm_original'),
     ('快手','KlingTeam','timeple_original'),
+    ('快手','KlingTeam','memflow_original'),
     ('X Square Robot','x-square-robot','wall_oss_05'),
     ('腾讯','yuyangalin','imagewam_original'),
     ('腾讯','hetolin','posevla_original'),

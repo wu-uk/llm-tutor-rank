@@ -259,3 +259,14 @@ for(const [q,expected] of [
   assert.deepEqual(renderedNames().sort(),expected.sort(),q);
 }
 get('clear').onclick();all();
+
+for(const [q,expected] of [
+  ['国科大 PhysVLM',['王金桥','郭海云','唐明']],
+  ['北京交通 PhysVLM',['董宏辉']],
+  ['香港大学 MemFlow',['赵恒爽']],
+  ['Apexio',[]],
+]){
+  get('clear').onclick();search.value=q;search.oninput();
+  assert.deepEqual(renderedNames().sort(),expected.sort(),q);
+}
+get('clear').onclick();all();
