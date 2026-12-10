@@ -1,5 +1,13 @@
 # 数据更新记录
 
+## 2026-12-10：补录 ChemDFM-R、联合语音研究及百度采用方法
+
+- [ChemDFM-R v1](https://arxiv.org/abs/2507.21990v1) 是上交与苏州国家实验室等团队的联合研究，核验了 [OpenDFM 发布的原始权重](https://huggingface.co/OpenDFM/ChemDFM-R-14B/tree/d428014430af2a303687b1cd33c073d84bd20f0b)。俞凯、陈露各有 5 条同期在读共同署名。该研究不与上游基座、初代 ChemDFM 或同报告版本重复计数。
+- [Cross-Lingual F5-TTS 2 v1](https://arxiv.org/abs/2609.15184v1) 是 X-LANCE 等团队的新报告，有[独立训练并公开的权重](https://huggingface.co/QingyuLiu1/Cross-Lingual_F5-TTS_2/tree/main)。吉利汽车研究院有正式署名参与，未核实独立发布或生产采用。该篇补录 12 条署名证据，跨篇已计的共同署名不加分。
+- [GROW v1](https://arxiv.org/abs/2608.03215v1) 和 [WavCube v1](https://arxiv.org/abs/2605.06407v1) 是上交等团队与腾讯研究人员的联合研究，分别有[原始训练权重](https://huggingface.co/yhaha/GROW/tree/main/03_grow_nfe10)和[原始编码器项目权重](https://huggingface.co/yhaha/WavCube/tree/main/WavCube/checkpoints)。陈谐在两篇分别有 4 条和 5 条同期共同署名。不将两项研究列为混元基座或产品上线。
+- [百度 ERNIE 5.5 Flash Base 官方模型卡](https://huggingface.co/baidu/ERNIE-5.5-Flash-Base)确认采用 [Multi-View MoE 论文](https://arxiv.org/abs/2610.40577v1)所述 Multi-Router 方法。仅补录方法报告，不把它当作一个独立基座，也不据厂商署名推断师生身份。
+- 本轮净增 5 对去重组合。采集新增精确原始型号，继续排除镜像、评测和转换版本。
+
 ## 2026-12-10：补录材料模型 MatVerse 和语音模型 X-Voice
 
 - [MatVerse v1](https://arxiv.org/abs/2611.25651v1) 由[上海人工智能实验室、苏州国家实验室、上海交通大学等联合发布](https://www.shlab.org.cn/news/5444312)，有[独立训练的原始权重](https://huggingface.co/OpenDFM/MatVerse-1.0/tree/deb7dce8754ab5678252a09b0e148182b0da9f82)。它是材料领域模型，不与上游 Intern-S2-Preview 或镜像重复计数。上交俞凯、陈露及南大符天凡各有 6 对经核共同署名。

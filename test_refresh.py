@@ -239,6 +239,12 @@ class DiscoveryTests(unittest.TestCase):
         self.assertIsNone(crawler.TERMS.search('Nexus, FVQ and Mundo observations'))
         self.assertIsNotNone(crawler.TERMS.search('dNaViT: Discrete Codes'))
         for vendor, owner, family, originals, rejected in [
+            ('腾讯','yhaha','grow_wavcube_original',['GROW','WavCube'],
+             ['GROW-GGUF','GROW-Code','WavCube-Eval','WavCube2']),
+            ('X-LANCE','QingyuLiu1','clf5_v2_original',['Cross-Lingual_F5-TTS_2'],
+             ['Cross-Lingual_F5-TTS_2-Eval','Cross-Lingual_F5-TTS_2-GGUF','Cross-Lingual_F5-TTS','X-Voice']),
+            ('OpenDFM','OpenDFM','chemdfm_r_original',['ChemDFM-R-14B'],
+             ['ChemDFM-R-14B-GGUF','ChemDFM-v2.0-14B','ChemDFM-R-Eval','MatVerse-1.0']),
             ('上海人工智能实验室','OpenDFM','matverse_original',['MatVerse-1.0'],
              ['MatVerse-1.0-GGUF','MatVerse-1.0-Eval','MatVerse-1.01','Intern-S2-Preview']),
             ('X-LANCE','XRXRX','xvoice_original',['X-Voice'],

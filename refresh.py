@@ -11,6 +11,9 @@ from urllib.request import Request,urlopen
 ROOT=Path(__file__).resolve().parent
 # Versioned tokens avoid generic words such as "ring", “KAT”, and "Pangu".
 FAMILY_PATTERNS = {
+    'grow_wavcube_original': r'(?:grow|wavcube)(?![.A-Za-z0-9_-])',
+    'clf5_v2_original': r'cross[-_]lingual[-_]f5[-_]tts[-_]2(?![.A-Za-z0-9_-])',
+    'chemdfm_r_original': r'chemdfm[-_]r[-_]14b(?![.A-Za-z0-9_-])',
     'matverse_original': r'matverse[-_]1\.0(?![.A-Za-z0-9_-])',
     'xvoice_original': r'x[-_]voice(?![.A-Za-z0-9_-])',
     'habibi_original': r'habibi[-_]tts(?![.A-Za-z0-9_-])',
@@ -123,7 +126,7 @@ FAMILY_PATTERNS = {
     'joyai': r'joyai[-_. ](?:image|video|llm|text|omni|math|vl|echo|ra)(?:[-_. ](?:edit|v?\d+(?:\.\d+)*))?',
 }
 # These generic/ambiguous terms are meaningful only in the curated model-card accounts.
-MODEL_CARD_ONLY={'mundo_original','nexus_original','fvq_original','gstar_original','sjtu_sat_original','xiaomi_ev_original','xiaomi_world_original',
+MODEL_CARD_ONLY={'grow_wavcube_original','mundo_original','nexus_original','fvq_original','gstar_original','sjtu_sat_original','xiaomi_ev_original','xiaomi_world_original',
                  'xiaomi_driveva_original','hermes_original','hermes_plus_original'}
 TERMS=re.compile(
     r'(?<![A-Za-z0-9])(?:large language models?|llms?|vision[- ]language models?|'
@@ -141,6 +144,9 @@ ACCOUNTS = [
     ('快手','SWivid','habibi_original'),
     ('上海人工智能实验室','OpenDFM','matverse_original'),
     ('X-LANCE','XRXRX','xvoice_original'),
+    ('X-LANCE','QingyuLiu1','clf5_v2_original'),
+    ('OpenDFM','OpenDFM','chemdfm_r_original'),
+    ('腾讯','yhaha','grow_wavcube_original'),
     ('快手','KlingTeam','memflow_original'),
     ('X Square Robot','x-square-robot','wall_oss_05'),
     ('腾讯','yuyangalin','imagewam_original'),

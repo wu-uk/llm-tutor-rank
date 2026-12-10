@@ -270,6 +270,10 @@ for(const [q,expected] of [
   ['上海交大 MatVerse',['俞凯','陈露']],
   ['南京大学 MatVerse',['符天凡']],
   ['上海交大 X-Voice',['俞凯','陈谐']],
+  ['上海交大 ChemDFM-R',['俞凯','陈露']],
+  ['上海交大 Cross-Lingual F5-TTS 2',['俞凯','陈谐']],
+  ['上海交大 WavCube',['陈谐']],
+  ['上海交大 GROW',['陈谐']],
 ]){
   get('clear').onclick();search.value=q;search.oninput();
   assert.deepEqual(renderedNames().sort(),expected.sort(),q);
