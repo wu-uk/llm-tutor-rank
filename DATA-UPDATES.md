@@ -1,5 +1,10 @@
 # 数据更新记录
 
+## 2026-12-11：补录上交与百度的世界动作模型
+
+- [AHA-WAM](https://arxiv.org/abs/2606.09811v1) 和 [WAVE-0](https://arxiv.org/abs/2610.18568v1) 均有百度智能云与上海交大等团队正式署名，并公开各自训练的权重（[AHA-WAM](https://huggingface.co/SereneC/AHA-WAM-RoboTwin2.0/tree/main)、[WAVE-0](https://huggingface.co/KiyotakaWang/WAVE-0-LIBERO/tree/main)）。张伟楠、杨小康、穆尧和张志鹏各新增 1 对去重共同署名。WAVE-0 在既有 π₀.₅ 策略上训练并接入新的潜空间世界模型，不视为从零预训练。
+- [小米 XR-1](https://arxiv.org/abs/2607.15330v2) 和快手可灵参与的 [VInO](https://arxiv.org/abs/2601.02358v2) 均核到作者公开的权重（[XR-1](https://huggingface.co/XiaomiRobotics/Xiaomi-Robotics-1-5B/tree/main)、[VInO](https://huggingface.co/SOTAMak1r/VINO-weight/tree/main)）。暂未核实符合口径的同期教师共同署名，仅补来源覆盖。
+
 ## 2026-12-11：补录两代 BridgeVLA、ERVLA 与有道语音报告
 
 - [BridgeVLA](https://arxiv.org/abs/2506.07961v1) 和 [BridgeVLA++](https://arxiv.org/abs/2608.05042v1) 均由中科院自动化所、字节 Seed 等团队共同署名：[初代原始权重](https://huggingface.co/datasets/LPY/BridgeVLA/tree/main/checkpoints/pretrain)，[增强版独立任务训练权重](https://huggingface.co/datasets/LPY/BridgeVLA/commit/293afe8c9a1d8bb13e57b670158d172a091ebc3c)。增强版共享原预训练权重，不视为新的预训练模型。两篇正式署名跨篇去重后，王亮、谭铁牛和黄岩各新增 4 对。

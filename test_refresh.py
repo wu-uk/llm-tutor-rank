@@ -231,6 +231,22 @@ class DiscoveryTests(unittest.TestCase):
             self.assertCountEqual([x['title'] for x in crawler.select_models(
                 cards, vendor, account, family, NOW)], originals)
 
+    def test_sjtu_world_actions_and_xiaomi_xr1_sources(self):
+        for title in ('AHA-WAM:Asynchronous Horizon', 'WAVE-0: Bridging VLA Policies', 'Xiaomi-Robotics-1: Scaling'):
+            self.assertIsNotNone(crawler.TERMS.search(title), title)
+        for title in ('vino regions', 'Tropical wave', 'WAVE-0-GGUF', 'Xiaomi-Robotics-11'):
+            self.assertIsNone(crawler.TERMS.search(title), title)
+        for vendor, owner, family, exact, rejected in [
+            ('百度','SereneC','aha_wam_original','AHA-WAM-RoboTwin2.0',['AHA-WAM-RoboTwin2.0-Eval','Fast-WAM-RoboTwin2.0']),
+            ('百度','KiyotakaWang','wave0_original','WAVE-0-LIBERO',['WAVE-0-LIBERO-GGUF','WAVE-0-LIBERO2']),
+            ('小米','XiaomiRobotics','xiaomi_xr1_original','Xiaomi-Robotics-1-5B',['Xiaomi-Robotics-1-5B-INT8','Xiaomi-Robotics-1-5B2','Xiaomi-Robotics-U1']),
+            ('快手','SOTAMak1r','vino_original','VINO-weight',['VINO-weight-Bench','VINO-weights','VINO']),
+        ]:
+            self.assertIn((vendor,owner,family),crawler.ACCOUNTS)
+            cards=[{'id':o+'/'+n,'createdAt':'2026-11-22T00:00:00Z'}
+                   for o,n in [(owner,n) for n in [exact]+rejected]+[('mirror',exact)]]
+            self.assertEqual([r['title'] for r in crawler.select_models(cards,vendor,owner,family,NOW)],[exact])
+
     def test_bridge_ervla_and_confucius_original_sources(self):
         for title in ('BridgeVLA: Input-Output Alignment', 'BridgeVLA++: 3D Manipulation', 'ERVLA: Embodied Reasoning', 'Confucius4-R2T2: ASR'):
             self.assertIsNotNone(crawler.TERMS.search(title), title)

@@ -310,3 +310,14 @@ for(const [q,expected] of [
   assert.deepEqual(renderedNames().sort(),expected.sort(),q);
 }
 get('clear').onclick(); all();
+
+for(const [q,expected] of [
+  ['上海交大 AHA-WAM',['张伟楠','杨小康','穆尧']],
+  ['上海交大 WAVE-0',['张志鹏']],
+  ['上海交大 VInO',[]],
+  ['小米 Xiaomi-Robotics-1',[]],
+]){
+  get('clear').onclick();search.value=q;search.oninput();
+  assert.deepEqual(renderedNames().sort(),expected.sort(),q);
+}
+get('clear').onclick(); all();
