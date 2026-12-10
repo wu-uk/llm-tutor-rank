@@ -11,6 +11,8 @@ from urllib.request import Request,urlopen
 ROOT=Path(__file__).resolve().parent
 # Versioned tokens avoid generic words such as "ring", “KAT”, and "Pangu".
 FAMILY_PATTERNS = {
+    'lewam_original': r'lewam(?![.A-Za-z0-9_-])',
+    'vgr_searcher_original': r'vgr[-_]searcher[-_]9b(?![.A-Za-z0-9_-])',
     'aha_wam_original': r'aha[-_]wam[-_]robotwin2\.0(?![.A-Za-z0-9_-])',
     'wave0_original': r'wave[-_]0[-_]libero(?![.A-Za-z0-9_-])',
     'xiaomi_xr1_original': r'xiaomi[-_]robotics[-_]1[-_]5b(?![.A-Za-z0-9_-])',
@@ -145,16 +147,18 @@ FAMILY_PATTERNS = {
     'joyai': r'joyai[-_. ](?:image|video|llm|text|omni|math|vl|echo|ra)(?:[-_. ](?:edit|v?\d+(?:\.\d+)*))?',
 }
 # These generic/ambiguous terms are meaningful only in the curated model-card accounts.
-MODEL_CARD_ONLY={'aha_wam_original','wave0_original','xiaomi_xr1_original','vino_original','ervla_original','aura_original','wadi_original','meanvc_original','msvae_original','grow_wavcube_original','mundo_original','nexus_original','fvq_original','gstar_original','sjtu_sat_original','xiaomi_ev_original','xiaomi_world_original',
+MODEL_CARD_ONLY={'vgr_searcher_original','aha_wam_original','wave0_original','xiaomi_xr1_original','vino_original','ervla_original','aura_original','wadi_original','meanvc_original','msvae_original','grow_wavcube_original','mundo_original','nexus_original','fvq_original','gstar_original','sjtu_sat_original','xiaomi_ev_original','xiaomi_world_original',
                  'xiaomi_driveva_original','hermes_original','hermes_plus_original'}
 TERMS=re.compile(
     r'(?<![A-Za-z0-9])(?:large language models?|llms?|vision[- ]language models?|'
     r'foundation models?|language model training|(?:technical|system) report|'
-    r'aha[-_]wam(?![.A-Za-z0-9_-])|wave[-_]0(?![.A-Za-z0-9_-])|xiaomi[-_]robotics[-_]1(?![.A-Za-z0-9_-])|ervla(?![.A-Za-z0-9_-])|wavtts|agentdog2|agentdog[ -]1\.5|ui[- ]venus[- ]2|evocua|memocr|dllm[- ]agent|qwen|deepseek|nemotron|gemini|llama|mistral|minicpm|olmo|glm|kimi|seed[-. ]oss|gpt[-. ]oss|'
+    r'hyff(?![.A-Za-z0-9_-])|vgr[-_]searcher(?![.A-Za-z0-9_-])|aha[-_]wam(?![.A-Za-z0-9_-])|wave[-_]0(?![.A-Za-z0-9_-])|xiaomi[-_]robotics[-_]1(?![.A-Za-z0-9_-])|ervla(?![.A-Za-z0-9_-])|wavtts|agentdog2|agentdog[ -]1\.5|ui[- ]venus[- ]2|evocua|memocr|dllm[- ]agent|qwen|deepseek|nemotron|gemini|llama|mistral|minicpm|olmo|glm|kimi|seed[-. ]oss|gpt[-. ]oss|'
     + '|'.join(pattern for family,pattern in FAMILY_PATTERNS.items() if family not in MODEL_CARD_ONLY) + r')(?![A-Za-z0-9])', re.I)
 ID=re.compile(r'\d{4}\.\d{4,5}')
 # Curated official namespaces; these are discovery sources, never rank inputs.
 ACCOUNTS = [
+    ('百度','XuejiFang','lewam_original'),
+    ('美团','meituan-longcat','vgr_searcher_original'),
     ('百度','SereneC','aha_wam_original'),
     ('百度','KiyotakaWang','wave0_original'),
     ('小米','XiaomiRobotics','xiaomi_xr1_original'),
@@ -277,6 +281,7 @@ ACCOUNTS = [
 ]
 # Exact, model-specific official repositories. Not an org-wide search.
 GITHUB_REPOS = [
+    ('腾讯','Tencent-Hunyuan/Hyra-results'),
     ('腾讯','Tencent-Hunyuan/Hy3'),
     ('小米','XiaomiMiMo/MiMo-V2-Flash'),
     ('美团','meituan-longcat/LongCat-2.0'),
@@ -377,7 +382,19 @@ def select_releases(entries, vendor, repo, now):
         if not isinstance(label,str): continue
         label=' '.join(label.split())[:180]
         if not label or RELEASE_MAINTENANCE.search(label) or ARTIFACT.search('-'+tag): continue
-        stamp=recent_stamp(row.get('published_at'),now)
+        if repo=='Tencent-Hunyuan/Hyra-results':
+            # HyFF's weights can be added to an existing release tag. Use only
+            # recognized, successfully uploaded original weights as the date signal.
+            if not re.fullmatch(r'hyff-v\d+\.\d+\.\d+',tag,re.I): continue
+            assets=row.get('assets')
+            if not isinstance(assets,list): continue
+            stamps=[recent_stamp(a.get('created_at'),now) for a in assets
+                    if isinstance(a,dict) and a.get('state')=='uploaded'
+                    and isinstance(a.get('size'),int) and a['size']>0
+                    and re.fullmatch(r'hyff-(?:mat|mol)-(?:pro|flash)-weights\.safetensors',str(a.get('name')),re.I)]
+            stamp=max((dt for dt in stamps if dt is not None),default=None)
+        else:
+            stamp=recent_stamp(row.get('published_at'),now)
         if stamp is None: continue
         title=label if model.casefold() in label.casefold() else f'{model} · {label}'
         card=dict(vendor=vendor,title=title,url=url,date=stamp.date().isoformat())

@@ -1,5 +1,11 @@
 # 数据更新记录
 
+## 2026-12-11：补录 LeWAM、VGR-Searcher 和混元 HyFF
+
+- [LeWAM](https://arxiv.org/abs/2609.27455v3) 是百度与浙江大学、西湖大学的联合研究，有[单独训练的动作预测权重](https://huggingface.co/XuejiFang/LeWAM/tree/main/predictor)，不把复用的视觉编码器另计。齐国君新增 1 对共同署名。
+- [VGR-Searcher](https://arxiv.org/abs/2611.35691v2) 是美团与哈工大、香港理工大学等参与的视觉搜索模型；[美团 12 月 8 日上传原始强化学习权重](https://huggingface.co/meituan-longcat/VGR-Searcher-9B/commits/main)。左旺孟、张磊各新增 1 对，同报告的监督微调版本不另计。
+- 腾讯混元的 [HyFF](https://arxiv.org/abs/2612.07616v1) 是原子模拟的力场模型，12 月 1 日在[官方发布页](https://github.com/Tencent-Hunyuan/Hyra-results/releases/expanded_assets/hyff-v0.2.0)补传 V1.5 权重。仅补来源覆盖，不计分；同一报告不同尺寸不拆分。
+
 ## 2026-12-11：补录上交与百度的世界动作模型
 
 - [AHA-WAM](https://arxiv.org/abs/2606.09811v1) 和 [WAVE-0](https://arxiv.org/abs/2610.18568v1) 均有百度智能云与上海交大等团队正式署名，并公开各自训练的权重（[AHA-WAM](https://huggingface.co/SereneC/AHA-WAM-RoboTwin2.0/tree/main)、[WAVE-0](https://huggingface.co/KiyotakaWang/WAVE-0-LIBERO/tree/main)）。张伟楠、杨小康、穆尧和张志鹏各新增 1 对去重共同署名。WAVE-0 在既有 π₀.₅ 策略上训练并接入新的潜空间世界模型，不视为从零预训练。

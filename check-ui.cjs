@@ -321,3 +321,14 @@ for(const [q,expected] of [
   assert.deepEqual(renderedNames().sort(),expected.sort(),q);
 }
 get('clear').onclick(); all();
+
+for(const [q,expected] of [
+  ['西湖大学 latent evolving',['齐国君']],
+  ['VGR-Searcher',['左旺孟','张磊']],
+  ['上海交大 VGR-Searcher',[]],
+  ['HyFF',[]],
+]){
+  get('clear').onclick();search.value=q;search.oninput();
+  assert.deepEqual(renderedNames().sort(),expected.sort(),q);
+}
+get('clear').onclick(); all();

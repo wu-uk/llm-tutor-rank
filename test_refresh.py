@@ -231,6 +231,33 @@ class DiscoveryTests(unittest.TestCase):
             self.assertCountEqual([x['title'] for x in crawler.select_models(
                 cards, vendor, account, family, NOW)], originals)
 
+    def test_lewam_vgr_and_hyff_discovery_are_source_scoped(self):
+        for title in ('LeWAM: Latent evolving World Action Model','VGR-Searcher: Enhancing Visually Grounded Reasoning','HyFF: Atomic Foundation Models'):
+            self.assertIsNotNone(crawler.TERMS.search(title),title)
+        for title in ('VGR-Searcher-GGUF','LeWAM-Finetuned','myhyff experiment'):
+            self.assertIsNone(crawler.TERMS.search(title),title)
+        for vendor, owner, family, exact, rejected in [
+            ('百度','XuejiFang','lewam_original','LeWAM',['LeWAM-Eval','LeWAM-GGUF','LeWAM2']),
+            ('美团','meituan-longcat','vgr_searcher_original','VGR-Searcher-9B',['VGR-Searcher-9B-SFT','VGR-Searcher-9B-GGUF','VGR-Searcher-8B']),
+        ]:
+            self.assertIn((vendor,owner,family),crawler.ACCOUNTS)
+            cards=[{'id':o+'/'+n,'createdAt':'2026-11-22T00:00:00Z'}
+                   for o,n in [(owner,n) for n in [exact]+rejected]+[('mirror',exact)]]
+            self.assertEqual([r['title'] for r in crawler.select_models(cards,vendor,owner,family,NOW)],[exact])
+        repo='Tencent-Hunyuan/Hyra-results'
+        self.assertIn(('腾讯',repo),crawler.GITHUB_REPOS)
+        url='https://github.com/'+repo+'/releases/tag/'
+        original=dict(name='hyff-mat-pro-weights.safetensors',size=97495524,state='uploaded',created_at='2026-11-22T06:37:07Z')
+        entry=dict(tag_name='hyff-v0.2.0',html_url=url+'hyff-v0.2.0',name='HyFF weights',published_at='2026-01-02T14:30:56Z',assets=[original])
+        self.assertEqual([r['date'] for r in crawler.select_releases([entry],'腾讯',repo,NOW)],['2026-11-22'])
+        excluded=[
+            {**entry,'tag_name':'hyproof-v0.2.0','html_url':url+'hyproof-v0.2.0'},
+            {**entry,'assets':[{**original,'name':'hyff-mat-pro-gguf.safetensors'}]},
+            {**entry,'assets':[{**original,'size':0}]},
+            {**entry,'assets':[{**original,'state':'new'}]},
+        ]
+        self.assertEqual(crawler.select_releases(excluded,'腾讯',repo,NOW),[])
+
     def test_sjtu_world_actions_and_xiaomi_xr1_sources(self):
         for title in ('AHA-WAM:Asynchronous Horizon', 'WAVE-0: Bridging VLA Policies', 'Xiaomi-Robotics-1: Scaling'):
             self.assertIsNotNone(crawler.TERMS.search(title), title)
@@ -521,6 +548,11 @@ class DiscoveryTests(unittest.TestCase):
         def loader(repo):
             if repo.endswith("Hy3"):
                 raise OSError("timeout")
+            if repo.endswith("Hyra-results"):
+                tag="hyff-v0.2.0"
+                return [{"tag_name":tag,"html_url":f"https://github.com/{repo}/releases/tag/{tag}",
+                         "assets":[{"name":"hyff-mat-pro-weights.safetensors","size":97495524,
+                                    "state":"uploaded","created_at":"2026-12-01T00:00:00Z"}]}]
             return [{"tag_name": "v1", "html_url": f"https://github.com/{repo}/releases/tag/v1",
                      "published_at": "2026-12-01T00:00:00Z"}]
         with patch.object(crawler,"load_releases",side_effect=loader):
