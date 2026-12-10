@@ -1,5 +1,12 @@
 # 数据更新记录
 
+## 2026-12-10：补录西工大语音研究与蚂蚁模型报告
+
+- 西工大 ASLP 原始发布的 [MeanVC](https://arxiv.org/abs/2510.08392v1) 和 [MeanVC 2](https://arxiv.org/abs/2606.09050v1) 各有独立训练权重（[初代](https://huggingface.co/ASLP-lab/MeanVC/tree/main)、[第二代](https://huggingface.co/ASLP-lab/MeanVC2/tree/main)）。初代有吉利汽车研究院正式署名，第二代为西工大、UNSW 与 WeNet 合作，不列为吉利发布。
+- [MSVAE](https://arxiv.org/abs/2610.17187v1) 有吉利汽车研究院正式署名，公开的是[音频重建 VAE 第二阶段权重](https://huggingface.co/ASLP-lab/MSVAE/tree/main)，不是完整音乐生成系统。[SemBridge](https://arxiv.org/abs/2608.07462v2) 是西工大和 Soul AI Lab 的联合研究，公开了[原始语音生成权重](https://huggingface.co/ASLP-lab/SemBridge/tree/main)。
+- 同时复核已有 SoulX 报告同期署名，跨报告去重后，谢磊净增 3 对，俞凯、陈谐各净增 1 对。
+- 蚂蚁 inclusionAI [Code World Model 2.0 / Invoker-Render](https://arxiv.org/abs/2611.22925v2)、[Duo](https://arxiv.org/abs/2611.15131v1) 和 [ZoomGain](https://arxiv.org/abs/2611.14076v2) 均有原始发布。Duo 的 1.0 / 1.2 共用一份报告，蒸馏和量化不另计；ZoomGain 是基于 Qwen3.5 另行训练的研究模型，不是 Qwen 原始版本。三份合计新增 9 对经核共同署名。
+
 ## 2026-12-10：复核小米 U0/U1，补录初代跨语种 F5-TTS 与百度采用方法
 
 - 按 [小米 U0 v2](https://arxiv.org/abs/2607.11643v2) 和 [U1 v2](https://arxiv.org/abs/2612.01730v2) 核对正式署名及同期学校资料，修正一位同名作者的在读学校。清华刘华平两篇各有 6 条共同署名，跨篇去重后共 7 对，本轮净增 5 对。U1 的 ScanAR 等权重不另计报告。

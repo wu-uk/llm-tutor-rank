@@ -11,6 +11,11 @@ from urllib.request import Request,urlopen
 ROOT=Path(__file__).resolve().parent
 # Versioned tokens avoid generic words such as "ring", “KAT”, and "Pangu".
 FAMILY_PATTERNS = {
+    'meanvc_original': r'meanvc2?(?![.A-Za-z0-9_-])',
+    'sembridge_original': r'sembridge(?![.A-Za-z0-9_-])',
+    'msvae_original': r'msvae(?![.A-Za-z0-9_-])',
+    'ant_duo_original': r'duo[-_](?:1\.0|1\.2)[-_]causal[-_]base(?![.A-Za-z0-9_-])',
+    'ant_video_original': r'(?:invoker[-_]render[-_]1\.0|zoomgain[-_]9b)(?![.A-Za-z0-9_-])',
     'grow_wavcube_original': r'(?:grow|wavcube)(?![.A-Za-z0-9_-])',
     'clf5_v1_original': r'cross[-_]lingual[-_]f5[-_]tts(?![.A-Za-z0-9_-])',
     'clf5_v2_original': r'cross[-_]lingual[-_]f5[-_]tts[-_]2(?![.A-Za-z0-9_-])',
@@ -127,7 +132,7 @@ FAMILY_PATTERNS = {
     'joyai': r'joyai[-_. ](?:image|video|llm|text|omni|math|vl|echo|ra)(?:[-_. ](?:edit|v?\d+(?:\.\d+)*))?',
 }
 # These generic/ambiguous terms are meaningful only in the curated model-card accounts.
-MODEL_CARD_ONLY={'grow_wavcube_original','mundo_original','nexus_original','fvq_original','gstar_original','sjtu_sat_original','xiaomi_ev_original','xiaomi_world_original',
+MODEL_CARD_ONLY={'meanvc_original','msvae_original','grow_wavcube_original','mundo_original','nexus_original','fvq_original','gstar_original','sjtu_sat_original','xiaomi_ev_original','xiaomi_world_original',
                  'xiaomi_driveva_original','hermes_original','hermes_plus_original'}
 TERMS=re.compile(
     r'(?<![A-Za-z0-9])(?:large language models?|llms?|vision[- ]language models?|'
@@ -137,6 +142,11 @@ TERMS=re.compile(
 ID=re.compile(r'\d{4}\.\d{4,5}')
 # Curated official namespaces; these are discovery sources, never rank inputs.
 ACCOUNTS = [
+    ('ASLP','ASLP-lab','meanvc_original'),
+    ('Soul App','ASLP-lab','sembridge_original'),
+    ('ASLP','ASLP-lab','msvae_original'),
+    ('蚂蚁 inclusionAI','inclusionAI','ant_video_original'),
+    ('蚂蚁 inclusionAI','inclusionAI','ant_duo_original'),
     ('ACE Robotics','ACERobotics','ace_original'),
     ('腾讯','tencent','apexio_original'),
     ('腾讯','tencent','hy_embodied_original'),

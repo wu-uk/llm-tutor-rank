@@ -238,7 +238,18 @@ class DiscoveryTests(unittest.TestCase):
         self.assertIsNone(crawler.TERMS.search('universe observations with hermes'))
         self.assertIsNone(crawler.TERMS.search('Nexus, FVQ and Mundo observations'))
         self.assertIsNotNone(crawler.TERMS.search('dNaViT: Discrete Codes'))
+        self.assertIsNone(crawler.TERMS.search('evaluate an MSVAE or MeanVC baseline'))
         for vendor, owner, family, originals, rejected in [
+            ('ASLP','ASLP-lab','meanvc_original',['MeanVC','MeanVC2'],
+             ['MeanVC2-GGUF','MeanVC-Eval','MeanVC3','MeanVC2.0']),
+            ('ASLP','ASLP-lab','msvae_original',['MSVAE'],
+             ['MSVAE-GGUF','MSVAE-Stage1','MSVAE-Eval','MSVAE2']),
+            ('Soul App','ASLP-lab','sembridge_original',['SemBridge'],
+             ['SemBridge-GGUF','SemBridge2','SemBridge-AudioVAE','SemBridge-Eval']),
+            ('蚂蚁 inclusionAI','inclusionAI','ant_duo_original',['Duo-1.0-causal-base','Duo-1.2-causal-base'],
+             ['Duo-1.0-distill','Duo-1.0-distill-quant','Duo-2.0-causal-base']),
+            ('蚂蚁 inclusionAI','inclusionAI','ant_video_original',['invoker-render-1.0','ZoomGain-9B'],
+             ['Invoker-Render-1.0-GGUF','ZoomGain-9B-Eval','Duo-1.0-causal-base']),
             ('腾讯','yhaha','grow_wavcube_original',['GROW','WavCube'],
              ['GROW-GGUF','GROW-Code','WavCube-Eval','WavCube2']),
             ('X-LANCE','QingyuLiu1','clf5_v1_original',['Cross-Lingual_F5-TTS'],
