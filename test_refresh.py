@@ -239,6 +239,24 @@ class DiscoveryTests(unittest.TestCase):
         self.assertIsNone(crawler.TERMS.search('Nexus, FVQ and Mundo observations'))
         self.assertIsNotNone(crawler.TERMS.search('dNaViT: Discrete Codes'))
         self.assertIsNone(crawler.TERMS.search('evaluate an MSVAE or MeanVC baseline'))
+        self.assertIsNone(crawler.TERMS.search('wadi erosion satellite record'))
+        self.assertIsNotNone(crawler.TERMS.search('RotVLA: Rotational Latent Action'))
+        for vendor, owner, family, originals, rejected in [
+            ('小米','QiweiLi','rotvla_original',['RotVLA'],['RotVLA-Finetune','RotVLA-INT8','RotVLA2']),
+            ('百度','gudaochangsheng','wadi_original',['WaDi'],['WaDi-Image','WaDi-Video','WaDi-GGUF']),
+            ('腾讯','tencent','wemm_omni_original',['WeMM-Embedding-Omni-0.9B','WeMM-Embedding-Omni-35B-A3B'],
+             ['WeMM-Embedding-2B','WeMM-Video-2B','WeMM-Embedding-Omni-9B-GGUF','WeMM-Embedding-Omni-3B-Eval','WeMM-Embedding-Omni-35B-A3B-Preview']),
+        ]:
+            self.assertIn((vendor,owner,family),crawler.ACCOUNTS)
+            cards=[{'id':o+'/'+n,'createdAt':'2026-11-22T00:00:00Z'}
+                   for o,n in [(owner,n) for n in originals+rejected]+[('mirror',originals[0])]]
+            self.assertCountEqual([r['title'] for r in crawler.select_models(cards,vendor,owner,family,NOW)],originals)
+        for n in ('3B','5B','9B'):
+            name='WeMM-Embedding-Omni-'+n
+            self.assertEqual([r['title'] for r in crawler.select_models(
+                [{'id':'tencent/'+name,'createdAt':'2026-11-22T00:00:00Z'}],
+                '腾讯','tencent','wemm_omni_original',NOW)], [name])
+
         for vendor, owner, family, originals, rejected in [
             ('ASLP','ASLP-lab','meanvc_original',['MeanVC','MeanVC2'],
              ['MeanVC2-GGUF','MeanVC-Eval','MeanVC3','MeanVC2.0']),

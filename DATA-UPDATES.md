@@ -1,5 +1,11 @@
 # 数据更新记录
 
+## 2026-12-10：补录 RotVLA、WaDi 视频扩展和微信多模态嵌入
+
+- [RotVLA v1](https://arxiv.org/abs/2605.13403v1) 由北大、小米机器人与中科院自动化所研究人员共同署名，有[作者发布的原始预训练权重](https://huggingface.co/QiweiLi/RotVLA/tree/main/VLA-Pretrain)。周嘉欢和穆亚东各新增 2 对，不列为小米独立商用发布。
+- [WaDi v1 视频扩展](https://arxiv.org/abs/2612.12549v1) 有百度与高校正式署名合作，核验[公开的少步视频训练权重](https://huggingface.co/gudaochangsheng/WaDi#few-step-video-distillation-weights-journal-extension)。杨健、程明明和王亚星各新增 2 对。不将改训练权重当作上游 Wan2.1 或 MiniMax-H3，也不重复计入同仓较早的单步图像权重。
+- 腾讯微信视觉团队[官方发布 WeMM-Embedding-Omni](https://github.com/Tencent/WeMM-Embedding#news)，五种大小对应同一份[技术报告](https://arxiv.org/abs/2612.15097v1)。这是多模态嵌入模型，区别于 WeMM-Video 上游和早期视觉语言嵌入版；未核实符合口径的教师共同署名，仅补来源覆盖。
+
 ## 2026-12-10：补录西工大语音研究与蚂蚁模型报告
 
 - 西工大 ASLP 原始发布的 [MeanVC](https://arxiv.org/abs/2510.08392v1) 和 [MeanVC 2](https://arxiv.org/abs/2606.09050v1) 各有独立训练权重（[初代](https://huggingface.co/ASLP-lab/MeanVC/tree/main)、[第二代](https://huggingface.co/ASLP-lab/MeanVC2/tree/main)）。初代有吉利汽车研究院正式署名，第二代为西工大、UNSW 与 WeNet 合作，不列为吉利发布。
