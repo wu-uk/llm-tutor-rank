@@ -11,6 +11,8 @@ from urllib.request import Request,urlopen
 ROOT=Path(__file__).resolve().parent
 # Versioned tokens avoid generic words such as "ring", “KAT”, and "Pangu".
 FAMILY_PATTERNS = {
+    'soul_sac_original': r'sac[-_]16k[-_]37_5hz(?![.A-Za-z0-9_-])',
+    'hy_embodied_original': r'hy[-_]embodied[-_](?:0\.5(?:[-_]vla[-_]umi)?|vlm[-_]1\.0)(?![.A-Za-z0-9_-])',
     'apexio_original': r'hy[-_]embodied[-_]apexio[-_]1\.0[-_]m[-_]hy05(?![.A-Za-z0-9_-])',
     'physvlm_original': r'physvlm[-_]qwen2\.5[-_]3b(?![.A-Za-z0-9_-])',
     'memflow_original': r'memflow(?![.A-Za-z0-9_-])',
@@ -130,6 +132,7 @@ ID=re.compile(r'\d{4}\.\d{4,5}')
 ACCOUNTS = [
     ('ACE Robotics','ACERobotics','ace_original'),
     ('腾讯','tencent','apexio_original'),
+    ('腾讯','tencent','hy_embodied_original'),
     ('ObjectEye','JettZhou','physvlm_original'),
     ('快手','KlingTeam','timeple_original'),
     ('快手','KlingTeam','memflow_original'),
@@ -197,6 +200,7 @@ ACCOUNTS = [
     ('中国电信','XingChen-AGI','xing_teleocr'),
     ('腾讯','Yuanbao-Search','yuanbao_reranker'),
     ('Soul App','Soul-AILab','soulx_media'),
+    ('Soul App','Soul-AILab','soul_sac_original'),
     ('京东','Echo-Team','echo_wm'),
     ('Soul App','Soul-AILab','soulx_speech'),
     ('京东','Echo-Team','echo_infinity'),

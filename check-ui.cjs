@@ -265,6 +265,7 @@ for(const [q,expected] of [
   ['北京交通 PhysVLM',['董宏辉']],
   ['香港大学 MemFlow',['赵恒爽']],
   ['Apexio',[]],
+  ['上海交大 SAC',['陈谐']],
 ]){
   get('clear').onclick();search.value=q;search.oninput();
   assert.deepEqual(renderedNames().sort(),expected.sort(),q);

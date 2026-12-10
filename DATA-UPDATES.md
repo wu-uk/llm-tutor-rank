@@ -1,5 +1,13 @@
 # 数据更新记录
 
+## 2026-12-10：补录腾讯 Hy-Embodied 与 Soul App 语音编码器
+
+- 核验 [HY-Embodied-0.5](https://arxiv.org/abs/2604.07430v1)、[Hy-Embodied-0.5-VLA](https://arxiv.org/abs/2606.14409v1) 和 [Hy-Embodied-VLM-1.0](https://arxiv.org/abs/2607.12894v1) 三份独立报告及腾讯原始权重（[0.5](https://huggingface.co/tencent/HY-Embodied-0.5/tree/main)、[0.5-VLA](https://huggingface.co/tencent/Hy-Embodied-0.5-VLA-UMI/tree/main)、[VLM-1.0](https://huggingface.co/tencent/Hy-Embodied-VLM-1.0/tree/main)）。UMI 与 RoboTwin 权重共用一份 VLA 报告。
+- 腾讯 [Tairos 官方模型页](https://tairos.tencent.com/openSourceModels/hy-embodied-0.5-vla)和 [0.5-VLA 报告第 4 节](https://arxiv.org/html/2606.14409v1#S4)确认采用 [FlowPRO](https://arxiv.org/abs/2606.05468v1) 做真机强化学习后训练。它是采用的方法，不是另一个基座，也未核实公开 UMI 权重单独包含该策略。
+- 腾讯四份报告仅补来源覆盖，暂不计分。
+- Soul App 与上交联合的 [SAC v2](https://arxiv.org/abs/2510.16841v2)（[ACL 论文](https://aclanthology.org/2026.acl-long.138/)）公开了[两份原始语音编码器权重](https://github.com/Soul-AILab/SAC#model-checkpoints)。上海交大陈谐在该篇补入 3 条已核共同署名，跨篇去重后不重复加分。它是单独训练的语音编码器，不是 GLM-4-Voice 上游权重。
+- 采集限定两家官方账号的原始型号，不把量化、评测或同报告权重另计。
+
 ## 2026-12-10：补录 PhysVLM、MemFlow 和腾讯 Apexio 报告
 
 - [PhysVLM v1](https://arxiv.org/abs/2503.08481v1) 署名涉及北京交大、中科院自动化所和 ObjectEye，[原始训练权重](https://huggingface.co/JettZhou/PhysVLM-Qwen2.5-3B/tree/main)由项目作者发布。董宏辉、王金桥、郭海云、唐明各有 1 对经核验的共同署名。原始 PhysVLM 与稍后的 PhysVLM-AVR 是不同报告，不归为腾讯发布。
