@@ -1,5 +1,11 @@
 # 数据更新记录
 
+## 2026-12-11：补录 Amphion 双工语音、蚂蚁视觉与电信机器人模型
+
+- [AmphionLive](https://arxiv.org/abs/2612.13684v1) 是 Amphion Technology 与香港中文大学（深圳）联合发布的双工语音模型，团队公布了 [9B 原始权重](https://huggingface.co/AmphionLive/AmphionLive-1.0-9B/tree/main)。新增 6 对。
+- 蚂蚁 [Zooming without Zooming v2](https://arxiv.org/abs/2610.37037v1) 公开了多个尺寸，按同一份报告归并，新增 9 对。中国电信 TeleAI 与复旦 [AssemLM-V1](https://arxiv.org/abs/2604.08983v1) 提供[完整视觉语言与空间组件](https://huggingface.co/TeleEmbodied/AssemLM-V1/tree/main)，新增 1 对。
+- 蚂蚁 [LingSante-3.1-flash](https://arxiv.org/abs/2612.16318v1) 与 [Realtime-Venus](https://arxiv.org/abs/2609.13814v3) 只补发布来源，不把贡献名单当作个人署名计分。Realtime-Venus 的 Audio 和 Omni 按同一份报告归并。
+
 ## 2026-12-11：补录中国电信具身模型与快手联合研究
 
 - 中国电信 TeleAI 或其合作团队公开了 [SMART-VLA](https://huggingface.co/TeleEmbodied/SMART-VLA/tree/main/checkpoint-final-278972)、[PRTS-4B](https://huggingface.co/TeleEmbodied/PRTS-4B/tree/main) 和 [ALMI](https://huggingface.co/TeleEmbodied/ALMI-trans/tree/main/almi-x-export) 的原始权重。按三份独立报告核对署名，新增 5 对。

@@ -11,6 +11,8 @@ from urllib.request import Request,urlopen
 ROOT=Path(__file__).resolve().parent
 # Versioned tokens avoid generic words such as "ring", “KAT”, and "Pangu".
 FAMILY_PATTERNS = {
+    'amphionlive_original': r'amphionlive[-_]1\.0[-_]9b$',
+    'ant_zwz_sante_original': r'(?:zwz2[-_](?:4b|27b)|lingsante[-_]3\.1[-_]flash)$',
     'tele_robotics_original': r'(?:smart[-_]vla|prts[-_]4b|almi[-_]trans|assemlm[-_]v1)$',
     'keye_video_reasoning_original': r'(?:videotemp[-_]o3|thyme[-_]rl)$',
     'keye_vl2_original': r'keye[-_]vl[-_]2\.0[-_]30b[-_]a3b$',
@@ -163,10 +165,11 @@ FAMILY_PATTERNS = {
     'joyai': r'joyai[-_. ](?:image|video|llm|text|omni|math|vl|echo|ra)(?:[-_. ](?:edit|v?\d+(?:\.\d+)*))?',
 }
 # These generic/ambiguous terms are meaningful only in the curated model-card accounts.
-MODEL_CARD_ONLY={'tele_robotics_original','keye_video_reasoning_original','keye_vl2_original','spark_tts_original','meituan_robotics0_original','kelix_aedit_original','onereason_original','ksa_original','ksa_v2_original','dasheng_audiogen_original','dreamx_creator_original','xing_audio_tools_original','kat_v1_original','kat_hipo_original','xing_audio_asr_original','longcat_audiodit2_original','vgr_searcher_original','aha_wam_original','wave0_original','xiaomi_xr1_original','vino_original','ervla_original','aura_original','wadi_original','meanvc_original','msvae_original','grow_wavcube_original','mundo_original','nexus_original','fvq_original','gstar_original','sjtu_sat_original','xiaomi_ev_original','xiaomi_world_original',
+MODEL_CARD_ONLY={'amphionlive_original','ant_zwz_sante_original','tele_robotics_original','keye_video_reasoning_original','keye_vl2_original','spark_tts_original','meituan_robotics0_original','kelix_aedit_original','onereason_original','ksa_original','ksa_v2_original','dasheng_audiogen_original','dreamx_creator_original','xing_audio_tools_original','kat_v1_original','kat_hipo_original','xing_audio_asr_original','longcat_audiodit2_original','vgr_searcher_original','aha_wam_original','wave0_original','xiaomi_xr1_original','vino_original','ervla_original','aura_original','wadi_original','meanvc_original','msvae_original','grow_wavcube_original','mundo_original','nexus_original','fvq_original','gstar_original','sjtu_sat_original','xiaomi_ev_original','xiaomi_world_original',
                  'xiaomi_driveva_original','hermes_original','hermes_plus_original'}
 TERMS=re.compile(
     r'(?<![A-Za-z0-9])(?:large language models?|llms?|vision[- ]language models?|'
+    r'amphionlive(?![.A-Za-z0-9_-])|zooming without zooming v2(?![.0-9])|lingsante[-_ ]3\.1[-_ ]flash(?![.A-Za-z0-9_-])|realtime[-_ ]venus(?=:|$)|'
     r'smart:\s+zero-shot\s+sim-to-real|prts:\s+a\s+primitive|adversarial locomotion and motion imitation|timechat[-_ ]online(?![.A-Za-z0-9_-])|r1[-_ ]reward(?![.A-Za-z0-9_-])|assemlm:(?=\s+spatial)|'
     r'videotemp[-_ ]o3(?![.A-Za-z0-9_-])|thyme:\s+think\s+beyond\s+images|lightgts(?![.A-Za-z0-9_-])|rose:\s+register\s+assisted|spark[-_ ]audio[-_ ]1\.0(?![.0-9])|keye[-_ ]vl[-_ ]2\.0(?![.0-9])|spark[-_ ]tts(?![.A-Za-z0-9_-])|xiaomi[-_ ]tabldm(?![.A-Za-z0-9_-])|onelatent(?![.A-Za-z0-9_-])|c2t:\s+a\s+classifier[- ]based\s+tree|meituan[-_ ]robotics[-_ ]0(?![.A-Za-z0-9_-])|foley[-_ ]omni(?![.A-Za-z0-9_-])|anytalker(?![.A-Za-z0-9_-])|dasheng[-_ ]audiogen|omni[-_ ]?shot[-_ ]?cut|dreamx[-_ ]creator|foundation models?|language model training|(?:technical|system) report|'
     r'(?-i:HiPO)(?![.A-Za-z0-9_-])|xing[-_]audio(?:4\.0[-_]asr)?(?![.A-Za-z0-9_-])|kling[-_]motioncontrol(?![.A-Za-z0-9_-])|domino:\s+decoupling causal modeling|longcat[-_]audiodit2(?![.A-Za-z0-9_-])|hyff(?![.A-Za-z0-9_-])|vgr[-_]searcher(?![.A-Za-z0-9_-])|aha[-_]wam(?![.A-Za-z0-9_-])|wave[-_]0(?![.A-Za-z0-9_-])|xiaomi[-_]robotics[-_]1(?![.A-Za-z0-9_-])|ervla(?![.A-Za-z0-9_-])|wavtts|agentdog2|agentdog[ -]1\.5|ui[- ]venus[- ]2|evocua|memocr|dllm[- ]agent|qwen|deepseek|nemotron|gemini|llama|mistral|minicpm|olmo|glm|kimi|seed[-. ]oss|gpt[-. ]oss|'
@@ -174,6 +177,8 @@ TERMS=re.compile(
 ID=re.compile(r'\d{4}\.\d{4,5}')
 # Curated official namespaces; these are discovery sources, never rank inputs.
 ACCOUNTS = [
+    ('Amphion','AmphionLive','amphionlive_original'),
+    ('蚂蚁 inclusionAI','inclusionAI','ant_zwz_sante_original'),
     ('中国电信','TeleEmbodied','tele_robotics_original'),
     ('快手','Kling-Keye-Official','keye_video_reasoning_original'),
     ('快手','Kling-Keye-Official','keye_vl2_original'),

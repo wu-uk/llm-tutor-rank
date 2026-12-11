@@ -231,6 +231,22 @@ class DiscoveryTests(unittest.TestCase):
             self.assertCountEqual([x['title'] for x in crawler.select_models(
                 cards, vendor, account, family, NOW)], originals)
 
+    def test_amphion_and_ant_exact_card_routes(self):
+        for vendor,owner,family,names in [
+            ('Amphion','AmphionLive','amphionlive_original',['AmphionLive-1.0-9B']),
+            ('蚂蚁 inclusionAI','inclusionAI','ant_zwz_sante_original',['ZwZ2-4B','LingSante-3.1-flash']),
+        ]:
+            self.assertIn((vendor,owner,family),crawler.ACCOUNTS)
+            self.assertIn(family,crawler.MODEL_CARD_ONLY)
+            entries=[{'id': acct+'/'+n,'createdAt':'2026-11-20T00:00:00Z'}
+                     for name in names for acct,n in [(owner,name),(owner,name+'-GGUF'),(owner,name+'2'),('mirror',name)]]
+            self.assertCountEqual([r['title'] for r in crawler.select_models(entries,vendor,owner,family,NOW)],names)
+        for title in ('AmphionLive: An Open-Source', 'Zooming without Zooming v2: From Seeing',
+                      'LingSante-3.1-flash: Pushing', 'Realtime-Venus: A full-duplex'):
+            self.assertIsNotNone(crawler.TERMS.search(title),title)
+        for title in ('AmphionLive2 rumor', 'Zooming without Zooming v20', 'LingSante-3.1-flash2', 'Realtime-Venus-Harness only'):
+            self.assertIsNone(crawler.TERMS.search(title),title)
+
     def test_tele_robotics_routes_and_title_boundaries(self):
         route=('中国电信','TeleEmbodied','tele_robotics_original')
         self.assertIn(route,crawler.ACCOUNTS)

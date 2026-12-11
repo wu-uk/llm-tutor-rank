@@ -431,3 +431,15 @@ for(const [q,expected] of [
   assert.deepEqual(renderedNames().sort(),expected.sort(),q);
 }
 get('clear').onclick(); all();
+
+for(const [q,expected] of [
+  ['AmphionLive',['武执政']],
+  ['上交 Zooming without Zooming v2',['黄维然','张倬胜','孔令和']],
+  ['复旦 AssemLM',['姜育刚']],
+  ['LingSante-3.1-flash',[]],
+  ['Realtime-Venus',[]],
+]){
+  get('clear').onclick();search.value=q;search.oninput();
+  assert.deepEqual(renderedNames().sort(),expected.sort(),q);
+}
+get('clear').onclick(); all();
