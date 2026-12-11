@@ -1,5 +1,12 @@
 # 数据更新记录
 
+## 2026-12-11：补录 Spark-TTS 和生数 Vidu S3 署名证据
+
+- [Spark-TTS](https://arxiv.org/abs/2503.01710v1) 是 SparkAudio、出门问问与高校作者联合署名的语音模型，团队[公开原始权重](https://huggingface.co/SparkAudio/Spark-TTS-0.5B/tree/main)。它不是科大讯飞的星火语音模型。按原报告核对四位教师和同期学生；跨报告去重后新增 18 对。
+- [Vidu S3](https://arxiv.org/abs/2612.05429v3) 已有[官方产品文档](https://www.vidu.com/vidu-stream/docs)。在已收录报告上补核同期署名，新增 4 对；不同可用版本不重复收录。
+- 补录快手 [Keye-VL 2.0](https://arxiv.org/abs/2606.10651v1)、[OneLatent](https://arxiv.org/abs/2610.30675v2) 和小米 [TabLDM](https://arxiv.org/abs/2609.03880v2)，暂不计分。OneLatent 有[实际业务部署记录](https://arxiv.org/html/2610.30675v2#S4.SS6)，与前身 WhisperRec 合并记录。
+- [美团 LongCat-Flash 报告](https://arxiv.org/html/2509.01322v1#S6.SS1.SSS2) 明确采用原 [C2T](https://arxiv.org/abs/2502.13652v1) 方法，本轮只补来源，不把原方法作者转记为基模报告署名。
+
 ## 2026-12-11：补录美团机器人与 Video Rebirth 联合模型
 
 - [Meituan-Robotics-0](https://arxiv.org/abs/2611.08577v1) 有[美团团队发布的完整模型权重](https://huggingface.co/MeituanRobotics/Meituan-Robotics-0/tree/main/checkpoints)。按首版具名报告核对北航教师与同期学生的共同署名。

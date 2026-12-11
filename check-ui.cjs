@@ -395,3 +395,14 @@ for(const [q,expected] of [
   assert.deepEqual(renderedNames().sort(),expected.sort(),q);
 }
 get('clear').onclick(); all();
+
+
+for(const [q,expected] of [
+  ['Spark-TTS',['陈谐','谢磊','郭毅可','雪巍']],
+  ['上交 Spark-TTS',['陈谐']],
+  ['Keye-VL-2.0',[]],
+]){
+  get('clear').onclick();search.value=q;search.oninput();
+  assert.deepEqual(renderedNames().sort(),expected.sort(),q);
+}
+get('clear').onclick(); all();

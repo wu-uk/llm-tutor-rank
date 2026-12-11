@@ -231,6 +231,21 @@ class DiscoveryTests(unittest.TestCase):
             self.assertCountEqual([x['title'] for x in crawler.select_models(
                 cards, vendor, account, family, NOW)], originals)
 
+    def test_keye_canonical_and_sparkaudio_routes(self):
+        for title in ('Keye-VL-2.0 system', 'Spark-TTS: Text-to-Speech', 'Xiaomi-TabLDM: Table', 'OneLatent: Foundation Recommendation', 'C2T: A Classifier-Based Tree Construction'):
+            self.assertIsNotNone(crawler.TERMS.search(title), title)
+        for title in ('Keye-VL-2.01 notes', 'SparkAudio notes', 'generic C2T factors'):
+            self.assertIsNone(crawler.TERMS.search(title), title)
+        for vendor,owner,family,exact,other in [
+            ('快手','Kling-Keye-Official','keye_vl2_original','Keye-VL-2.0-30B-A3B','KeyeOmni'),
+            ('出门问问','SparkAudio','spark_tts_original','Spark-TTS-0.5B','Spark-Audio-1.0'),
+        ]:
+            route=(vendor,owner,family)
+            self.assertIn(route,crawler.ACCOUNTS)
+            entries=[{'id':a+'/'+name,'createdAt':'2026-11-22T00:00:00Z'} for a,name in
+                     [(owner,exact),(owner,exact+'-GGUF'),(owner,exact+'-Eval'),(owner,other),('mirror',exact)]]
+            self.assertEqual([row['title'] for row in crawler.select_models(entries,*route,NOW)],[exact])
+
     def test_robotics_and_video_joint_discovery(self):
         for title in ('Meituan-Robotics-0: A Vision-Language-Action Foundation Model', 'Foley-Omni: Audio', 'AnyTalker: Talking Videos'):
             self.assertIsNotNone(crawler.TERMS.search(title), title)
