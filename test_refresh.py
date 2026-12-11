@@ -231,6 +231,23 @@ class DiscoveryTests(unittest.TestCase):
             self.assertCountEqual([x['title'] for x in crawler.select_models(
                 cards, vendor, account, family, NOW)], originals)
 
+    def test_sgf_and_edenlive_report_titles(self):
+        for title in ('SGF+: Decoupling Gradient Flows for Autoregressive Video Generation',
+                      'Self Gradient Forcing: Native Long Video Extrapolation',
+                      'EdenLive: Real-Time Generative Rendering from Any Visual Reference'):
+            self.assertIsNotNone(crawler.TERMS.search(title),title)
+        for title in ('SGF++: Decoupling Gradient Flows', 'SGF: Decoupling Gradient Flows',
+                      'Self Gradient Forcing benchmark', 'EdenLive-Quant: Real-Time Generative Rendering'):
+            self.assertIsNone(crawler.TERMS.search(title),title)
+
+    def test_edenlive_only_in_vast_official_namespace(self):
+        family='vast_edenlive_original'
+        self.assertIn(('VAST','VAST-AI',family),crawler.ACCOUNTS)
+        ids=['VAST-AI/EdenLive','mirror/EdenLive','VAST-AI/EdenLive-GGUF','VAST-AI/EdenLive2']
+        cards=[{'id': n,'createdAt':'2026-11-20T00:00:00Z'} for n in ids]
+        self.assertEqual([x['title'] for x in crawler.select_models(
+            cards, 'VAST', 'VAST-AI', family, NOW)],['EdenLive'])
+
     def test_telechat_videoar_and_jd_report_boundaries(self):
         for title in ('TeleChat Technical Report', 'VideoAR: Autoregressive Video Generation',
                       'JoyAI-Retail-VL: E-Commerce Native'):

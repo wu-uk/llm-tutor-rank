@@ -91,6 +91,7 @@ for(const [query,expectedNames] of [
   ['LLaDA2.1',['蓝振忠','赵俊博']],
   ['HunyuanOCR',['马灿','周宇']],
   ['JoyAI-Video-Edit',['齐晓娟']],
+  ['清华 SGF+',['袁春']],
   ['Qwen-CUA',['余涛']],
 ]){
   get('clear').onclick();search.value=query;search.oninput();

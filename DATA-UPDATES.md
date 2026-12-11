@@ -1,5 +1,10 @@
 # 数据更新记录
 
+## 2026-12-12：补录京东 SGF 系列与 VAST EdenLive
+
+- 京东和清华参与的 [SGF+](https://arxiv.org/abs/2610.10429v3) 发布了两种生成设置的完整权重（[逐帧](https://huggingface.co/ZihanSu/Self_Gradient_Forcing_Plus/tree/main/framewise)、[分块](https://huggingface.co/ZihanSu/Self_Gradient_Forcing_Plus/tree/main/chunkwise)），按一篇报告核对。清华大学[袁春](https://openfiesta.sigs.tsinghua.edu.cn/pi/2/22)新增 6 对去重共同署名。
+- 京东 [SGF 原报告](https://arxiv.org/abs/2607.20368v2) 对应[独立发布的研究权重](https://huggingface.co/JunhaoZhuang/Self_Gradient_Forcing/tree/main)，与后续 SGF+ 分开核对，不回填新增作者。VAST [EdenLive](https://arxiv.org/abs/2612.11880v1) [公司研究目录](https://www.tripo3d.ai/research/publications)列于 10 月 18 日，[完整权重](https://huggingface.co/VAST-AI/EdenLive/tree/main/dit-14b)可查；报告明确采用原 SGF，但不合并两篇署名。这两篇只补来源，不计分。
+
 ## 2026-12-12：补录初代 TeleChat、百度与京东的发布来源
 
 - 中国电信早期 [TeleChat](https://arxiv.org/abs/2401.03804v2) 的 7B、12B 同属一份报告，[12B 原始模型已发布](https://huggingface.co/Tele-AI/TeleChat-12B/tree/main)，与后续 Xing4 报告区分。
