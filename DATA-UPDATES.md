@@ -1,5 +1,11 @@
 # 数据更新记录
 
+## 2026-12-12：补录初代 TeleChat、百度与京东的发布来源
+
+- 中国电信早期 [TeleChat](https://arxiv.org/abs/2401.03804v2) 的 7B、12B 同属一份报告，[12B 原始模型已发布](https://huggingface.co/Tele-AI/TeleChat-12B/tree/main)，与后续 Xing4 报告区分。
+- 百度 [HPD-Parsing](https://arxiv.org/abs/2607.18839v1) 已[发布原始权重](https://huggingface.co/PaddlePaddle/HPD-Parsing/tree/main)，与此前收录的 P-MTP 方法报告分开。[VideoAR](https://arxiv.org/abs/2601.05966v1) 的生成方法用于 [ERNIE 5.0](https://arxiv.org/html/2602.04705v1#S2.SS2.SSS3)，不将其作者名单转记到基模报告。
+- [JoyAI-Retail-VL](https://arxiv.org/html/2612.16321v1#S6) 报告确认模型用于京东主站的视觉搜索等业务。这四份报告暂只补来源，不改变排名。
+
 ## 2026-12-12：补录百度语音模型与小鹏联合视觉研究
 
 - 百度、内蒙古大学与清华相关团队共同署名的 [Eureka-Audio](https://arxiv.org/abs/2602.13954v1) 发布了[完整权重](https://huggingface.co/cslys1999/Eureka-Audio-Instruct/tree/main)，并明确采用 [MoE Adapter](https://arxiv.org/abs/2601.02967v1)。两个报告中的相同共同署名只计一次，新增 1 对。

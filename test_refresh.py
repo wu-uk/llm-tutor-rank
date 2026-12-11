@@ -231,6 +231,13 @@ class DiscoveryTests(unittest.TestCase):
             self.assertCountEqual([x['title'] for x in crawler.select_models(
                 cards, vendor, account, family, NOW)], originals)
 
+    def test_telechat_videoar_and_jd_report_boundaries(self):
+        for title in ('TeleChat Technical Report', 'VideoAR: Autoregressive Video Generation',
+                      'JoyAI-Retail-VL: E-Commerce Native'):
+            self.assertIsNotNone(crawler.TERMS.search(title),title)
+        for title in ('TeleChat notes', 'VideoAR-Mirror', 'JoyAI-Retail-VL2 rumour'):
+            self.assertIsNone(crawler.TERMS.search(title),title)
+
     def test_joint_xpeng_and_baidu_titles_are_exact(self):
         for title in ('Eureka-Audio: Triggering', 'MoE Adapter for Large Audio Language Models',
                       'GroundingPI: A Grounding', 'GroundAnything: Reconciling',
