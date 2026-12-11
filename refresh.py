@@ -11,6 +11,11 @@ from urllib.request import Request,urlopen
 ROOT=Path(__file__).resolve().parent
 # Versioned tokens avoid generic words such as "ring", “KAT”, and "Pangu".
 FAMILY_PATTERNS = {
+    'onereason_original': r'onereason[-_]8b[-_]pretrain[-_]competition$',
+    'ksa_original': r'ksa[-_](?:1\.9b|4b)[-_]base$',
+    'ksa_v2_original': r'ksa[-_]v2[-_](?:1\.9b|4b)[-_]base$',
+    'dasheng_audiogen_original': r'dasheng[-_]audiogen$',
+    'dreamx_creator_original': r'dreamx[-_]creator$',
     'xing_audio_tools_original': r'xing[-_]audio[-_](?:realjudge|unife)(?![.A-Za-z0-9_-])',
     'kat_v1_original': r'kat[-_]v1[-_]40b(?![.A-Za-z0-9_-])',
     'kat_hipo_original': r'hipo[-_]8b(?![.A-Za-z0-9_-])',
@@ -152,16 +157,21 @@ FAMILY_PATTERNS = {
     'joyai': r'joyai[-_. ](?:image|video|llm|text|omni|math|vl|echo|ra)(?:[-_. ](?:edit|v?\d+(?:\.\d+)*))?',
 }
 # These generic/ambiguous terms are meaningful only in the curated model-card accounts.
-MODEL_CARD_ONLY={'xing_audio_tools_original','kat_v1_original','kat_hipo_original','xing_audio_asr_original','longcat_audiodit2_original','vgr_searcher_original','aha_wam_original','wave0_original','xiaomi_xr1_original','vino_original','ervla_original','aura_original','wadi_original','meanvc_original','msvae_original','grow_wavcube_original','mundo_original','nexus_original','fvq_original','gstar_original','sjtu_sat_original','xiaomi_ev_original','xiaomi_world_original',
+MODEL_CARD_ONLY={'onereason_original','ksa_original','ksa_v2_original','dasheng_audiogen_original','dreamx_creator_original','xing_audio_tools_original','kat_v1_original','kat_hipo_original','xing_audio_asr_original','longcat_audiodit2_original','vgr_searcher_original','aha_wam_original','wave0_original','xiaomi_xr1_original','vino_original','ervla_original','aura_original','wadi_original','meanvc_original','msvae_original','grow_wavcube_original','mundo_original','nexus_original','fvq_original','gstar_original','sjtu_sat_original','xiaomi_ev_original','xiaomi_world_original',
                  'xiaomi_driveva_original','hermes_original','hermes_plus_original'}
 TERMS=re.compile(
     r'(?<![A-Za-z0-9])(?:large language models?|llms?|vision[- ]language models?|'
-    r'foundation models?|language model training|(?:technical|system) report|'
+    r'dasheng[-_ ]audiogen|omni[-_ ]?shot[-_ ]?cut|dreamx[-_ ]creator|foundation models?|language model training|(?:technical|system) report|'
     r'(?-i:HiPO)(?![.A-Za-z0-9_-])|xing[-_]audio(?:4\.0[-_]asr)?(?![.A-Za-z0-9_-])|kling[-_]motioncontrol(?![.A-Za-z0-9_-])|domino:\s+decoupling causal modeling|longcat[-_]audiodit2(?![.A-Za-z0-9_-])|hyff(?![.A-Za-z0-9_-])|vgr[-_]searcher(?![.A-Za-z0-9_-])|aha[-_]wam(?![.A-Za-z0-9_-])|wave[-_]0(?![.A-Za-z0-9_-])|xiaomi[-_]robotics[-_]1(?![.A-Za-z0-9_-])|ervla(?![.A-Za-z0-9_-])|wavtts|agentdog2|agentdog[ -]1\.5|ui[- ]venus[- ]2|evocua|memocr|dllm[- ]agent|qwen|deepseek|nemotron|gemini|llama|mistral|minicpm|olmo|glm|kimi|seed[-. ]oss|gpt[-. ]oss|'
     + '|'.join(pattern for family,pattern in FAMILY_PATTERNS.items() if family not in MODEL_CARD_ONLY) + r')(?![A-Za-z0-9])', re.I)
 ID=re.compile(r'\d{4}\.\d{4,5}')
 # Curated official namespaces; these are discovery sources, never rank inputs.
 ACCOUNTS = [
+    ('快手','OpenOneRec','onereason_original'),
+    ('快手','OpenOneRec','ksa_original'),
+    ('快手','OpenOneRec','ksa_v2_original'),
+    ('小米','mispeech','dasheng_audiogen_original'),
+    ('高德','GD-ML','dreamx_creator_original'),
     ('中国电信','XingChen-AGI','xing_audio_tools_original'),
     ('快手','Kwaipilot','kat_v1_original'),
     ('快手','Kwaipilot','kat_hipo_original'),

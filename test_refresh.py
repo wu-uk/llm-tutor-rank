@@ -231,6 +231,24 @@ class DiscoveryTests(unittest.TestCase):
             self.assertCountEqual([x['title'] for x in crawler.select_models(
                 cards, vendor, account, family, NOW)], originals)
 
+    def test_recommendation_audio_and_video_exact_official_routes(self):
+        for title in ('Dasheng AudioGen: A Unified Model', 'OmniShotCut: Holistic', 'DreamX-Creator 1.0'):
+            self.assertIsNotNone(crawler.TERMS.search(title), title)
+        self.assertIsNone(crawler.TERMS.search('KSA in a case study'))
+        for vendor, owner, family, originals in [
+            ('快手', 'OpenOneRec', 'onereason_original', ['OneReason-8B-pretrain-competition']),
+            ('快手', 'OpenOneRec', 'ksa_original', ['KSA-1.9B-base', 'KSA-4B-base']),
+            ('快手', 'OpenOneRec', 'ksa_v2_original', ['KSA-V2-1.9B-base', 'KSA-V2-4B-base']),
+            ('小米', 'mispeech', 'dasheng_audiogen_original', ['Dasheng-AudioGen']),
+            ('高德', 'GD-ML', 'dreamx_creator_original', ['DreamX-Creator']),
+        ]:
+            route=(vendor,owner,family)
+            self.assertIn(route,crawler.ACCOUNTS)
+            names=originals + [n + s for n in originals for s in ('-GGUF','-Eval','2')]
+            cards=[{'id':account+'/'+n,'createdAt':'2026-11-22T00:00:00Z'}
+                   for account,n in [(owner,n) for n in names]+[('mirror',n) for n in originals]]
+            self.assertCountEqual([row['title'] for row in crawler.select_models(cards,*route,NOW)],originals)
+
     def test_telco_speech_models_and_adopted_method_discovery(self):
         for title in ('Xing-Audio4.0-ASR Technical Report', 'Kling-MotionControl: video', 'Domino: Decoupling Causal Modeling'):
             self.assertIsNotNone(crawler.TERMS.search(title),title)

@@ -1,5 +1,11 @@
 # 数据更新记录
 
+## 2026-12-11：补录快手推荐模型、小米音频与视频模型
+
+- 快手 [OneReason](https://arxiv.org/abs/2606.06260v1) 提供[独立预训练权重](https://huggingface.co/OpenOneRec/OneReason-8B-pretrain-competition/tree/main)。核对公开署名和同期身份后新增 20 对；[KSA](https://arxiv.org/abs/2604.24432v1) 两个尺寸共享一份报告，本轮只补来源。
+- 小米与上海交大联合发布 [Dasheng AudioGen](https://arxiv.org/abs/2605.27838v1) 和[模型权重](https://huggingface.co/mispeech/Dasheng-AudioGen/tree/main)，吴梦玥新增 1 对。
+- [腾讯 Hy-Nomas](https://arxiv.org/html/2610.36729v1#S2.SS1) 与[高德 DreamX-Creator](https://arxiv.org/html/2608.31106v2#S3.SS3) 均明确在训练数据流程中采用 [OmniShotCut](https://arxiv.org/abs/2604.24762v1)。只按原方法报告核对一次，新增 2 对；原报告署名不转记为采用方报告署名。[DreamX-Creator 的模型报告](https://arxiv.org/abs/2608.31106v2) 另补来源覆盖。
+
 ## 2026-12-11：补录电信语音模型及快手可灵动作控制
 
 - [Xing-Audio4.0-ASR](https://arxiv.org/html/2612.01575v1#S3.SS4) 明确采用 [Domino](https://aclanthology.org/2026.emnlp-main.1015/) 解码方法。原论文有上海交大等机构和华为研究人员署名；按原方法报告核验，张林峰新增 3 对。该署名不转记为电信产品报告作者。

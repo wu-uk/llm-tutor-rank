@@ -369,3 +369,15 @@ for(const [q,expected] of [
   assert.deepEqual(renderedNames().sort(),expected.sort(),q);
 }
 get('clear').onclick(); all();
+
+
+for(const [q,expected] of [
+  ['上海交大 Dasheng AudioGen',['吴梦玥']],
+  ['OneReason',['徐君','张岸','王翔','连德富','赵翔宇']],
+  ['OmniShotCut',['Zezhou Cheng']],
+  ['DreamX-Creator',[]],
+]){
+  get('clear').onclick();search.value=q;search.oninput();
+  assert.deepEqual(renderedNames().sort(),expected.sort(),q);
+}
+get('clear').onclick(); all();
