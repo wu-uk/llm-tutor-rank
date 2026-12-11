@@ -359,3 +359,13 @@ for(const [q,expected] of [
   assert.deepEqual(renderedNames().sort(),expected.sort(),q);
 }
 get('clear').onclick(); all();
+
+for(const [q,expected] of [
+  ['上海交大 Domino',['张林峰']],
+  ['MotionControl',['吴志勇']],
+  ['Xing-Audio4.0-ASR',[]],
+]){
+  get('clear').onclick();search.value=q;search.oninput();
+  assert.deepEqual(renderedNames().sort(),expected.sort(),q);
+}
+get('clear').onclick(); all();

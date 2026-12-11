@@ -231,6 +231,18 @@ class DiscoveryTests(unittest.TestCase):
             self.assertCountEqual([x['title'] for x in crawler.select_models(
                 cards, vendor, account, family, NOW)], originals)
 
+    def test_telco_speech_models_and_adopted_method_discovery(self):
+        for title in ('Xing-Audio4.0-ASR Technical Report', 'Kling-MotionControl: video', 'Domino: Decoupling Causal Modeling'):
+            self.assertIsNotNone(crawler.TERMS.search(title),title)
+        self.assertIsNone(crawler.TERMS.search('A domino graph'))
+        route=('中国电信','XingChen-AGI','xing_audio_tools_original')
+        self.assertIn(route,crawler.ACCOUNTS)
+        originals=['Xing-Audio-RealJudge','Xing-Audio-UniFE']
+        cards=[{'id':owner+'/'+name,'createdAt':'2026-11-22T00:00:00Z'}
+               for owner,name in [('XingChen-AGI',name) for name in originals+
+               ['Xing-Audio-RealJudge-GGUF','Xing-Audio-UniFE2','Xing-Audio-UniFE-Eval']]+[('mirror',originals[0])]]
+        self.assertCountEqual([r['title'] for r in crawler.select_models(cards,*route,NOW)],originals)
+
     def test_xing_kat_and_audiodit2_official_model_cards(self):
         for title in ('KAT-V1: Kwai', 'HiPO: Hybrid Policy Optimization','Xing-Audio: Telecom','LongCat-AudioDiT2: Audio generation'):
             self.assertIsNotNone(crawler.TERMS.search(title),title)

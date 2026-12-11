@@ -1,5 +1,11 @@
 # 数据更新记录
 
+## 2026-12-11：补录电信语音模型及快手可灵动作控制
+
+- [Xing-Audio4.0-ASR](https://arxiv.org/html/2612.01575v1#S3.SS4) 明确采用 [Domino](https://aclanthology.org/2026.emnlp-main.1015/) 解码方法。原论文有上海交大等机构和华为研究人员署名；按原方法报告核验，张林峰新增 3 对。该署名不转记为电信产品报告作者。
+- 中国电信 [REAL-Judge](https://arxiv.org/abs/2611.12406v1) 公开[自行训练的适配权重](https://huggingface.co/XingChen-AGI/Xing-Audio-RealJudge/tree/main/REAL-Judge)，[UniFE](https://arxiv.org/abs/2610.29164v2) 公开[自训的语音前端权重](https://huggingface.co/XingChen-AGI/Xing-Audio-UniFE/tree/main/weights)。两份独立报告和 4.0-ASR 产品报告暂只补来源覆盖。
+- [Kling-MotionControl](https://arxiv.org/abs/2603.03160v1) 有[快手可灵官方功能指南](https://kling.ai/quickstart/motion-control-user-guide)和公开服务，按已发布产品收录，不标为开放权重。吴志勇新增 1 对共同署名。
+
 ## 2026-12-11：补录快手 KAT-V1、HiPO 和中国电信语音报告
 
 - [KAT-V1](https://arxiv.org/abs/2507.08297v1) 发布了[扩展架构并继续预训练的 40B 权重](https://huggingface.co/Kwaipilot/KAT-V1-40B/tree/main)；[HiPO](https://arxiv.org/abs/2509.23967v1) 则补充自适应推理的后训练方法并公开[独立后训练权重](https://huggingface.co/Kwaipilot/HiPO-8B/tree/main)，不算从零训练的新基座。两份报告补充刘佳恒和张煜群的署名证据，跨论文去重后张兆翔新增 1 对。
