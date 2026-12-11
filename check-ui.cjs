@@ -406,3 +406,16 @@ for(const [q,expected] of [
   assert.deepEqual(renderedNames().sort(),expected.sort(),q);
 }
 get('clear').onclick(); all();
+
+
+for(const [q,expected] of [
+  ['VideoTemp-o3',['刘萌','尉寅玮','宋雪萌']],
+  ['Thyme',['傅朝友','王亮','张彰']],
+  ['华东师范大学 LightGTS',['郭晨娟','杨彬','树扬']],
+  ['哈尔滨工业大学 Xing4',['白雪峰','陈科海','户保田','李东方','覃立波','张民']],
+  ['Spark-Audio 1.0',[]],
+]){
+  get('clear').onclick();search.value=q;search.oninput();
+  assert.deepEqual(renderedNames().sort(),expected.sort(),q);
+}
+get('clear').onclick(); all();

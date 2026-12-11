@@ -231,6 +231,18 @@ class DiscoveryTests(unittest.TestCase):
             self.assertCountEqual([x['title'] for x in crawler.select_models(
                 cards, vendor, account, family, NOW)], originals)
 
+    def test_canonical_keye_research_releases_and_title_boundaries(self):
+        for title in ('VideoTemp-o3: Harmonizing', 'Thyme: Think Beyond Images', 'LightGTS: A Forecasting Model', 'ROSE: Register Assisted General Time Series Forecasting', 'Spark-Audio 1.0'):
+            self.assertIsNotNone(crawler.TERMS.search(title), title)
+        for title in ('VideoTemp-o30', 'Thyme grows here', 'A rose in bloom', 'LightGTS-Cov', 'Spark-Audio 1.01'):
+            self.assertIsNone(crawler.TERMS.search(title), title)
+        route=('快手','Kling-Keye-Official','keye_video_reasoning_original')
+        self.assertIn(route,crawler.ACCOUNTS)
+        names=[(route[1],n) for n in ('VideoTemp-o3','Thyme-RL','Thyme-SFT','Thyme-RL-GGUF','VideoTemp-o30','VideoRover')]
+        names.append(('mirror','VideoTemp-o3'))
+        entries=[{'id':owner+'/'+name,'createdAt':'2026-11-20T00:00:00Z'} for owner,name in names]
+        self.assertCountEqual([r['title'] for r in crawler.select_models(entries,*route,NOW)],['VideoTemp-o3','Thyme-RL'])
+
     def test_keye_canonical_and_sparkaudio_routes(self):
         for title in ('Keye-VL-2.0 system', 'Spark-TTS: Text-to-Speech', 'Xiaomi-TabLDM: Table', 'OneLatent: Foundation Recommendation', 'C2T: A Classifier-Based Tree Construction'):
             self.assertIsNotNone(crawler.TERMS.search(title), title)

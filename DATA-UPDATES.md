@@ -1,5 +1,11 @@
 # 数据更新记录
 
+## 2026-12-11：补录快手视觉模型、华为联合时序模型与星辰署名
+
+- 快手 [VideoTemp-o3](https://arxiv.org/abs/2602.07801v4) 和 [Thyme](https://arxiv.org/abs/2508.11630v1) 分别发布[视频模型权重](https://huggingface.co/Kling-Keye-Official/VideoTemp-o3/tree/main)和[视觉推理模型权重](https://huggingface.co/Kling-Keye-Official/Thyme-RL/tree/main)。按各自的具名报告核对同期身份，新增 15 对。
+- 华东师大与华为诺亚方舟联合发表 [LightGTS](https://arxiv.org/abs/2506.06005v1) 和 [ROSE](https://arxiv.org/abs/2405.17478v1)，原始权重均已公开。按两份报告保留署名证据，重复组合只计一次，新增 3 对。
+- 给已收录的中国电信 [TeleChat to Xing4](https://arxiv.org/abs/2611.22115v3) 补入 6 对哈工大（深圳）教师共同署名，不重复收录报告。科大讯飞 [Spark-Audio 1.0](https://arxiv.org/abs/2610.31292v1) 已有[官方 API](https://www.xfyun.cn/doc/spark/spark_audio.html)，本轮只补报告来源。
+
 ## 2026-12-11：补录 Spark-TTS 和生数 Vidu S3 署名证据
 
 - [Spark-TTS](https://arxiv.org/abs/2503.01710v1) 是 SparkAudio、出门问问与高校作者联合署名的语音模型，团队[公开原始权重](https://huggingface.co/SparkAudio/Spark-TTS-0.5B/tree/main)。它不是科大讯飞的星火语音模型。按原报告核对四位教师和同期学生；跨报告去重后新增 18 对。
