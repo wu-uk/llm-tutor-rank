@@ -231,6 +231,25 @@ class DiscoveryTests(unittest.TestCase):
             self.assertCountEqual([x['title'] for x in crawler.select_models(
                 cards, vendor, account, family, NOW)], originals)
 
+    def test_xing_kat_and_audiodit2_official_model_cards(self):
+        for title in ('KAT-V1: Kwai', 'HiPO: Hybrid Policy Optimization','Xing-Audio: Telecom','LongCat-AudioDiT2: Audio generation'):
+            self.assertIsNotNone(crawler.TERMS.search(title),title)
+        self.assertIsNone(crawler.TERMS.search('hipo inventory'))
+        for vendor, owner, family, exact, rejected in [
+            ('快手','Kwaipilot','kat_v1_original',['KAT-V1-40B'],['KAT-V1-40B-GGUF','KAT-V1-40B-Eval','KAT-V1-400B']),
+            ('快手','Kwaipilot','kat_hipo_original',['HiPO-8B'],['HiPO-8B-AWQ','HiPO-1.7B','HiPO-8B-Rerun']),
+            ('中国电信','XingChen-AGI','xing_audio_asr_original',['Xing-Audio-DialectASR','Xing-Audio-NVVASR'],
+             ['Xing-Audio-NVVASR-Eval','Xing-Audio-DialectLID','Xing-Audio-NVVASR-GGUF']),
+            ('美团','meituan-longcat','longcat_audiodit2_original',['LongCat-AudioDiT2-AR-2.5B','LongCat-AudioDiT2-NAR-3.5B'],
+             ['LongCat-AudioDiT2-AR-2.5B-GGUF','LongCat-AudioDiT2-NAR-2.5B','LongCat-AudioDiT2-AR-2.5B-Eval']),
+        ]:
+            self.assertIn((vendor,owner,family),crawler.ACCOUNTS)
+            cards=[{'id':o+'/'+n,'createdAt':'2026-11-22T00:00:00Z'}
+                   for o,n in [(owner,n) for n in exact+rejected]+[('mirror',exact[0])]]
+            self.assertCountEqual([r['title'] for r in crawler.select_models(cards,vendor,owner,family,NOW)],exact)
+        cards=[{'id':'Kwaipilot/KAT-V1-40B'+suffix,'createdAt':'2026-11-22T00:00:00Z'} for suffix in ('','-Eval')]
+        self.assertEqual(crawler.select_models(cards,'快手','Kwaipilot','kat',NOW),[])
+
     def test_lewam_vgr_and_hyff_discovery_are_source_scoped(self):
         for title in ('LeWAM: Latent evolving World Action Model','VGR-Searcher: Enhancing Visually Grounded Reasoning','HyFF: Atomic Foundation Models'):
             self.assertIsNotNone(crawler.TERMS.search(title),title)

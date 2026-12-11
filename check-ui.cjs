@@ -332,3 +332,30 @@ for(const [q,expected] of [
   assert.deepEqual(renderedNames().sort(),expected.sort(),q);
 }
 get('clear').onclick(); all();
+
+// A lab badge is for display, not evidence that every report is about InternLM.
+get('clear').onclick();
+search.value='上海交大 InternLM MatVerse'; search.oninput();
+assert.deepEqual(renderedNames(), [], 'MatVerse must not match InternLM by its publisher badge');
+get('clear').onclick();
+search.value='上海交大 MatVerse'; search.oninput();
+assert.deepEqual(renderedNames().sort(), ['俞凯','陈露'].sort());
+assert.ok(tbody.children[0].children[1].children[0].children[1].children
+  .some(n=>n.title.startsWith('厂商代表模型：InternLM')), 'the displayed representative badge is still available');
+get('clear').onclick();
+search.value='上海交大';
+vendor.value='上海人工智能实验室'; vendor.onchange();
+assert.deepEqual(renderedNames().sort(), Array.from(facts).filter(t=>t.org==='上海交通大学'
+  && t.evidence.some(e=>e.vendor==='上海人工智能实验室')).map(t=>t.name).sort(),
+  'the Shanghai AI Lab vendor filter remains a distinct operation');
+get('clear').onclick(); all();
+
+for(const [q,expected] of [
+  ['南京大学 KAT-V1',['刘佳恒']],
+  ['HiPO',['刘佳恒','张煜群','张兆翔']],
+  ['Xing-Audio DialectASR',[]],
+]){
+  get('clear').onclick();search.value=q;search.oninput();
+  assert.deepEqual(renderedNames().sort(),expected.sort(),q);
+}
+get('clear').onclick(); all();

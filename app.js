@@ -157,7 +157,7 @@
       const matching=t.evidence.filter(e=>{
         if(selectedVendor&&e.vendor!==selectedVendor)return false;
         // These providers cover distinct families; their badge labels are not paper aliases.
-        const badgeAlias=e.vendor==='小米'||e.vendor==='微软研究院'?'':(modelByVendor[e.vendor]?.[0]||'');
+        const badgeAlias=['小米','微软研究院','上海人工智能实验室'].includes(e.vendor)?'':(modelByVendor[e.vendor]?.[0]||'');
         const paper=normalize([e.title,evidenceAliases[e.id]||'',e.vendor,badgeAlias].join(' '));
         return terms.every(q=>q==='kling'?e.vendor==='快手':q==='ling'||q==='ring'?e.vendor==='蚂蚁 inclusionAI':identity.includes(q)||paper.includes(q));
       });

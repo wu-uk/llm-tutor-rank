@@ -1,5 +1,11 @@
 # 数据更新记录
 
+## 2026-12-11：补录快手 KAT-V1、HiPO 和中国电信语音报告
+
+- [KAT-V1](https://arxiv.org/abs/2507.08297v1) 发布了[扩展架构并继续预训练的 40B 权重](https://huggingface.co/Kwaipilot/KAT-V1-40B/tree/main)；[HiPO](https://arxiv.org/abs/2509.23967v1) 则补充自适应推理的后训练方法并公开[独立后训练权重](https://huggingface.co/Kwaipilot/HiPO-8B/tree/main)，不算从零训练的新基座。两份报告补充刘佳恒和张煜群的署名证据，跨论文去重后张兆翔新增 1 对。
+- 中国电信 [Xing-Audio](https://arxiv.org/abs/2612.14389v1) 总报告核对了[方言识别权重](https://huggingface.co/XingChen-AGI/Xing-Audio-DialectASR/tree/main/Xing-Audio-DialectASR)；[NVVASR](https://arxiv.org/abs/2611.26000v1) 是有[不同原始权重](https://huggingface.co/XingChen-AGI/Xing-Audio-NVVASR/tree/main)的独立报告，不在总报告中重复计入。两份暂仅补来源覆盖。
+- 修复模型搜索误把上海人工智能实验室的 InternLM 展示标识当成每篇论文的别名。现在搜 MatVerse 仍可找到相应论文，也可按实验室筛选。
+
 ## 2026-12-11：补录 LeWAM、VGR-Searcher 和混元 HyFF
 
 - [LeWAM](https://arxiv.org/abs/2609.27455v3) 是百度与浙江大学、西湖大学的联合研究，有[单独训练的动作预测权重](https://huggingface.co/XuejiFang/LeWAM/tree/main/predictor)，不把复用的视觉编码器另计。齐国君新增 1 对共同署名。
