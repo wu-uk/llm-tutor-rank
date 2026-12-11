@@ -443,3 +443,15 @@ for(const [q,expected] of [
   assert.deepEqual(renderedNames().sort(),expected.sort(),q);
 }
 get('clear').onclick(); all();
+
+for(const [q,expected] of [
+  ['AssemLM',['姜育刚','邱爽','许华哲']],
+  ['清华 AssemLM',['许华哲']],
+  ['香港城市大学 AssemLM',['邱爽']],
+  ['Qwen-Audio-3.1-Captioner',[]],
+  ['Unlimited OCR Works 2',[]],
+]){
+  get('clear').onclick();search.value=q;search.oninput();
+  assert.deepEqual(renderedNames().sort(),expected.sort(),q);
+}
+get('clear').onclick(); all();

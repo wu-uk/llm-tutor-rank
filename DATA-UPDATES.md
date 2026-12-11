@@ -1,5 +1,11 @@
 # 数据更新记录
 
+## 2026-12-12：补核 AssemLM 署名和三份模型来源
+
+- 在已收录的 [AssemLM](https://arxiv.org/abs/2604.08983v2) 中补核两位教师的共同署名，新增 2 对。其中一位已见于 [4 月初版](https://arxiv.org/abs/2604.08983v1)，另一位到 6 月修订版才列名。两个版本不重复收录。
+- 阿里 [Qwen-Audio-3.1-Captioner](https://arxiv.org/abs/2612.14740v1) 提供[商用 API](https://help.aliyun.com/en/model-studio/qwen-audio-3-1-captioner)，仅补发布来源。
+- 百度 [Unlimited OCR 2](https://arxiv.org/abs/2610.39308v2) 已[发布原始权重](https://huggingface.co/baidu/Unlimited-OCR-2/tree/main)；[P-MTP](https://arxiv.org/abs/2606.24447v1) 被正式发布的 [HPD-Parsing §3.4](https://arxiv.org/html/2607.18839v1#S3.SS4) 采用。两份报告暂不计分。
+
 ## 2026-12-11：补录 Amphion 双工语音、蚂蚁视觉与电信机器人模型
 
 - [AmphionLive](https://arxiv.org/abs/2612.13684v1) 是 Amphion Technology 与香港中文大学（深圳）联合发布的双工语音模型，团队公布了 [9B 原始权重](https://huggingface.co/AmphionLive/AmphionLive-1.0-9B/tree/main)。新增 6 对。

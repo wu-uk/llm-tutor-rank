@@ -231,6 +231,19 @@ class DiscoveryTests(unittest.TestCase):
             self.assertCountEqual([x['title'] for x in crawler.select_models(
                 cards, vendor, account, family, NOW)], originals)
 
+    def test_baidu_document_parser_exact_routes(self):
+        family='baidu_docparse_original'
+        self.assertIn(family,crawler.MODEL_CARD_ONLY)
+        for account,name in [('baidu','Unlimited-OCR-2'),('PaddlePaddle','HPD-Parsing')]:
+            self.assertIn(('百度',account,family),crawler.ACCOUNTS)
+            cards=[{'id':owner+'/'+n,'createdAt':'2026-11-20T00:00:00Z'}
+                   for owner,n in [(account,name),(account,name+'-GGUF'),(account,name+'2'),('mirror',name)]]
+            self.assertEqual([x['title'] for x in crawler.select_models(cards,'百度',account,family,NOW)],[name])
+        for title in ('Unlimited OCR Works 2', 'HPD-Parsing: Hierarchical', 'P-MTP: Efficient Document Parsing'):
+            self.assertIsNotNone(crawler.TERMS.search(title),title)
+        for title in ('Unlimited OCR Works 20', 'HPD-Parsing-Eval', 'P-MTP: Unrelated'):
+            self.assertIsNone(crawler.TERMS.search(title),title)
+
     def test_amphion_and_ant_exact_card_routes(self):
         for vendor,owner,family,names in [
             ('Amphion','AmphionLive','amphionlive_original',['AmphionLive-1.0-9B']),
