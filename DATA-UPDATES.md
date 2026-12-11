@@ -1,5 +1,11 @@
 # 数据更新记录
 
+## 2026-12-11：补录中国电信具身模型与快手联合研究
+
+- 中国电信 TeleAI 或其合作团队公开了 [SMART-VLA](https://huggingface.co/TeleEmbodied/SMART-VLA/tree/main/checkpoint-final-278972)、[PRTS-4B](https://huggingface.co/TeleEmbodied/PRTS-4B/tree/main) 和 [ALMI](https://huggingface.co/TeleEmbodied/ALMI-trans/tree/main/almi-x-export) 的原始权重。按三份独立报告核对署名，新增 5 对。
+- [TimeChat-Online](https://arxiv.org/abs/2504.17343v1) 是高校与快手联合署名的研究模型，[团队发布了完整权重](https://github.com/yaolinli/TimeChat-Online)。跨篇去重后新增 16 对。
+- 补录快手联合署名的 [R1-Reward](https://arxiv.org/abs/2505.02835v2)，并在已有 [Thyme](https://arxiv.org/abs/2508.11630v1) 报告上补核署名。两篇之间相同的组合只计一次，新增 3 对。[Keye-VL-1.5 技术报告](https://arxiv.org/html/2509.01563v1#S4.SS2) 说明它使用的是 R1-Reward 的偏好数据，不是 R1-Reward 模型权重。
+
 ## 2026-12-11：补录快手视觉模型、华为联合时序模型与星辰署名
 
 - 快手 [VideoTemp-o3](https://arxiv.org/abs/2602.07801v4) 和 [Thyme](https://arxiv.org/abs/2508.11630v1) 分别发布[视频模型权重](https://huggingface.co/Kling-Keye-Official/VideoTemp-o3/tree/main)和[视觉推理模型权重](https://huggingface.co/Kling-Keye-Official/Thyme-RL/tree/main)。按各自的具名报告核对同期身份，新增 15 对。

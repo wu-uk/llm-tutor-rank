@@ -231,6 +231,22 @@ class DiscoveryTests(unittest.TestCase):
             self.assertCountEqual([x['title'] for x in crawler.select_models(
                 cards, vendor, account, family, NOW)], originals)
 
+    def test_tele_robotics_routes_and_title_boundaries(self):
+        route=('中国电信','TeleEmbodied','tele_robotics_original')
+        self.assertIn(route,crawler.ACCOUNTS)
+        self.assertIn(route[2],crawler.MODEL_CARD_ONLY)
+        for name in ('SMART-VLA','PRTS-4B','ALMI-trans','AssemLM-V1'):
+            rows=[{'id': owner+'/'+n, 'createdAt': '2026-11-20T00:00:00Z'}
+                  for owner,n in [(route[1],name),(route[1],name+'-GGUF'),
+                                  (route[1],name+'2'),('mirror',name)]]
+            self.assertEqual([r['title'] for r in crawler.select_models(rows,*route,NOW)],[name])
+        for title in ('SMART: Zero-Shot Sim-to-Real', 'PRTS: A Primitive Reasoning',
+                      'Adversarial Locomotion and Motion Imitation',
+                      'TimeChat-Online: 80%', 'R1-Reward: Training', 'AssemLM: Spatial Reasoning'):
+            self.assertIsNotNone(crawler.TERMS.search(title),title)
+        for title in ('Smart robotics', 'PRTS notes', 'TimeChat-Online-Mirror', 'R1-Reward2', 'AssemLM: Diary'):
+            self.assertIsNone(crawler.TERMS.search(title),title)
+
     def test_canonical_keye_research_releases_and_title_boundaries(self):
         for title in ('VideoTemp-o3: Harmonizing', 'Thyme: Think Beyond Images', 'LightGTS: A Forecasting Model', 'ROSE: Register Assisted General Time Series Forecasting', 'Spark-Audio 1.0'):
             self.assertIsNotNone(crawler.TERMS.search(title), title)

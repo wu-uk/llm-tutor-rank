@@ -419,3 +419,15 @@ for(const [q,expected] of [
   assert.deepEqual(renderedNames().sort(),expected.sort(),q);
 }
 get('clear').onclick(); all();
+
+for(const [q,expected] of [
+  ['上海交大 PRTS',['张伟楠']],
+  ['浙江大学 SMART',['朱世强']],
+  ['TimeChat-Online',['孙栩','孔令鹏','刘琦']],
+  ['R1-Reward',['傅朝友','王亮','张彰']],
+  ['北大 R1-Reward',[]],
+]){
+  get('clear').onclick();search.value=q;search.oninput();
+  assert.deepEqual(renderedNames().sort(),expected.sort(),q);
+}
+get('clear').onclick(); all();
