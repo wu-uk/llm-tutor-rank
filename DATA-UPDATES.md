@@ -1,5 +1,10 @@
 # 数据更新记录
 
+## 2026-12-12：补录百度语音模型与小鹏联合视觉研究
+
+- 百度、内蒙古大学与清华相关团队共同署名的 [Eureka-Audio](https://arxiv.org/abs/2602.13954v1) 发布了[完整权重](https://huggingface.co/cslys1999/Eureka-Audio-Instruct/tree/main)，并明确采用 [MoE Adapter](https://arxiv.org/abs/2601.02967v1)。两个报告中的相同共同署名只计一次，新增 1 对。
+- 补录有小鹏参与的四份联合学术研究：[GroundingPI](https://arxiv.org/abs/2609.39601v3)、[GroundAnything](https://arxiv.org/abs/2609.39600v3)、[ZoomLynx](https://arxiv.org/abs/2611.40816v2) 和 [CodingDINO](https://arxiv.org/abs/2611.40817v2)。它们公开了各自训练的权重，并非小鹏商业产品；ZoomLynx 公开的是 M2。跨篇去重后新增 21 对。
+
 ## 2026-12-12：补核 AssemLM 署名和三份模型来源
 
 - 在已收录的 [AssemLM](https://arxiv.org/abs/2604.08983v2) 中补核两位教师的共同署名，新增 2 对。其中一位已见于 [4 月初版](https://arxiv.org/abs/2604.08983v1)，另一位到 6 月修订版才列名。两个版本不重复收录。

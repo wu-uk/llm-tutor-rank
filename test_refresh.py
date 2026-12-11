@@ -231,6 +231,15 @@ class DiscoveryTests(unittest.TestCase):
             self.assertCountEqual([x['title'] for x in crawler.select_models(
                 cards, vendor, account, family, NOW)], originals)
 
+    def test_joint_xpeng_and_baidu_titles_are_exact(self):
+        for title in ('Eureka-Audio: Triggering', 'MoE Adapter for Large Audio Language Models',
+                      'GroundingPI: A Grounding', 'GroundAnything: Reconciling',
+                      'ZoomLynx: Learning', 'CodingDINO: Learning'):
+            self.assertIsNotNone(crawler.TERMS.search(title),title)
+        for title in ('Eureka-Audio2', 'MoE Adapter for chemical modeling',
+                      'GroundingPI2', 'GroundAnything-Eval', 'ZoomLynx2', 'CodingDino-Mirror'):
+            self.assertIsNone(crawler.TERMS.search(title),title)
+
     def test_baidu_document_parser_exact_routes(self):
         family='baidu_docparse_original'
         self.assertIn(family,crawler.MODEL_CARD_ONLY)

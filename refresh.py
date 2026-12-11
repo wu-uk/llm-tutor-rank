@@ -170,6 +170,7 @@ MODEL_CARD_ONLY={'baidu_docparse_original','amphionlive_original','ant_zwz_sante
                  'xiaomi_driveva_original','hermes_original','hermes_plus_original'}
 TERMS=re.compile(
     r'(?<![A-Za-z0-9])(?:large language models?|llms?|vision[- ]language models?|'
+    r'eureka[-_ ]audio(?![.A-Za-z0-9_-])|moe adapter for large audio language models|groundingpi(?![.A-Za-z0-9_-])|groundanything(?![.A-Za-z0-9_-])|zoomlynx(?![.A-Za-z0-9_-])|codingdino(?![.A-Za-z0-9_-])|'
     r'unlimited ocr works 2(?![.0-9])|hpd[-_ ]parsing(?![.A-Za-z0-9_-])|p[-_ ]mtp:\s+efficient document parsing|'
     r'amphionlive(?![.A-Za-z0-9_-])|zooming without zooming v2(?![.0-9])|lingsante[-_ ]3\.1[-_ ]flash(?![.A-Za-z0-9_-])|realtime[-_ ]venus(?=:|$)|'
     r'smart:\s+zero-shot\s+sim-to-real|prts:\s+a\s+primitive|adversarial locomotion and motion imitation|timechat[-_ ]online(?![.A-Za-z0-9_-])|r1[-_ ]reward(?![.A-Za-z0-9_-])|assemlm:(?=\s+spatial)|'

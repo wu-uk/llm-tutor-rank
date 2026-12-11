@@ -455,3 +455,15 @@ for(const [q,expected] of [
   assert.deepEqual(renderedNames().sort(),expected.sort(),q);
 }
 get('clear').onclick(); all();
+
+for(const [q,expected] of [
+  ['小鹏 GroundingPI',['罗平']],
+  ['小鹏 CodingDINO',['罗平','李昊昂']],
+  ['ZoomLynx',['罗平','李昊昂']],
+  ['内蒙古大学 Eureka-Audio',['刘瑞']],
+  ['小鹏 Eureka-Audio',[]],
+]){
+  get('clear').onclick();search.value=q;search.oninput();
+  assert.deepEqual(renderedNames().sort(),expected.sort(),q);
+}
+get('clear').onclick(); all();
