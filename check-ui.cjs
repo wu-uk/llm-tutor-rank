@@ -381,3 +381,17 @@ for(const [q,expected] of [
   assert.deepEqual(renderedNames().sort(),expected.sort(),q);
 }
 get('clear').onclick(); all();
+
+
+for(const [q,expected] of [
+  ['北航 Meituan-Robotics-0',['刘偲','黄林江']],
+  ['BUAA Meituan-Robotics-0',['刘偲','黄林江']],
+  ['北京交通大学 Meituan-Robotics-0',[]],
+  ['Foley-Omni',['王帅','秦颖']],
+  ['AnyTalker',['秦颖','李环','罗文寒']],
+  ['LongCat-AudioDiT2',[]],
+]){
+  get('clear').onclick();search.value=q;search.oninput();
+  assert.deepEqual(renderedNames().sort(),expected.sort(),q);
+}
+get('clear').onclick(); all();

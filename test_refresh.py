@@ -231,6 +231,21 @@ class DiscoveryTests(unittest.TestCase):
             self.assertCountEqual([x['title'] for x in crawler.select_models(
                 cards, vendor, account, family, NOW)], originals)
 
+    def test_robotics_and_video_joint_discovery(self):
+        for title in ('Meituan-Robotics-0: A Vision-Language-Action Foundation Model', 'Foley-Omni: Audio', 'AnyTalker: Talking Videos'):
+            self.assertIsNotNone(crawler.TERMS.search(title), title)
+        for title in ('Meituan-Robotics-01', 'AnyTalker2', 'Omni Foley'):
+            self.assertIsNone(crawler.TERMS.search(title), title)
+        for vendor,owner,family,name in [
+            ('美团','MeituanRobotics','meituan_robotics0_original','Meituan-Robotics-0'),
+            ('快手','OpenOneRec','kelix_aedit_original','Kelix-AEDIT'),
+        ]:
+            route=(vendor,owner,family)
+            self.assertIn(route,crawler.ACCOUNTS)
+            candidates=[(owner,name),(owner,name+'-gguf'),(owner,name+'1'),(owner,name+'-eval'),('mirror',name)]
+            cards=[{'id':a+'/'+n,'createdAt':'2026-11-22T00:00:00Z'} for a,n in candidates]
+            self.assertEqual([row['title'] for row in crawler.select_models(cards,*route,NOW)],[name])
+
     def test_recommendation_audio_and_video_exact_official_routes(self):
         for title in ('Dasheng AudioGen: A Unified Model', 'OmniShotCut: Holistic', 'DreamX-Creator 1.0'):
             self.assertIsNotNone(crawler.TERMS.search(title), title)

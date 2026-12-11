@@ -1,5 +1,11 @@
 # 数据更新记录
 
+## 2026-12-11：补录美团机器人与 Video Rebirth 联合模型
+
+- [Meituan-Robotics-0](https://arxiv.org/abs/2611.08577v1) 有[美团团队发布的完整模型权重](https://huggingface.co/MeituanRobotics/Meituan-Robotics-0/tree/main/checkpoints)。按首版具名报告核对北航教师与同期学生的共同署名。
+- [Foley-Omni](https://arxiv.org/abs/2606.03672v1) 和 [AnyTalker](https://arxiv.org/abs/2511.23475v1) 均有 Video Rebirth 和高校作者具名，作者团队分别公开[原始音轨生成权重](https://huggingface.co/CocoBro/Foley-Omni/tree/main/ckpts/Foley-Omni)和[多角色视频生成权重](https://github.com/HKUST-C4G/AnyTalker#-latest-news)。AnyTalker 基于 Wan2.1 进行训练，不标为从零预训练基座；两篇报告间的重复共同署名只计一次。
+- 快手 [KSA V2](https://arxiv.org/abs/2610.18654v3) 和 [Kelix](https://arxiv.org/abs/2602.09843v4)、美团 [LongCat-AudioDiT2](https://arxiv.org/abs/2612.16022v1) 仅补报告来源。同一报告的不同尺寸、训练版本不重复收录。
+
 ## 2026-12-11：补录快手推荐模型、小米音频与视频模型
 
 - 快手 [OneReason](https://arxiv.org/abs/2606.06260v1) 提供[独立预训练权重](https://huggingface.co/OpenOneRec/OneReason-8B-pretrain-competition/tree/main)。核对公开署名和同期身份后新增 20 对；[KSA](https://arxiv.org/abs/2604.24432v1) 两个尺寸共享一份报告，本轮只补来源。
