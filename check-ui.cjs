@@ -92,11 +92,15 @@ for(const [query,expectedNames] of [
   ['HunyuanOCR',['马灿','周宇']],
   ['JoyAI-Video-Edit',['齐晓娟']],
   ['清华 SGF+',['袁春']],
+  ['港中大 CubeComposer',['窦琪','薛天帆']],
+  ['北大 GenCompositor',['张健']],
   ['Qwen-CUA',['余涛']],
 ]){
   get('clear').onclick();search.value=query;search.oninput();
   for(const name of expectedNames)assert.ok(renderedNames().includes(name),query+': '+name);
 }
+matchesSchool('港中文',facts.filter(t=>t.org.includes('香港中文大学')));
+matchesSchool('PKU',facts.filter(t=>t.org==='北京大学'));
 const fullScope=/名次、学生数、论文数为全站统计/;
 get('clear').onclick();
 assert.doesNotMatch(get('result').textContent,fullScope);

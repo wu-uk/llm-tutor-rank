@@ -1,5 +1,10 @@
 # 数据更新记录
 
+## 2026-12-12：补录腾讯 ARC 联合发布的三个视频模型
+
+- [CubeComposer](https://arxiv.org/abs/2603.04291v1) 开放 [3K 和 4K 权重](https://huggingface.co/TencentARC/CubeComposer/tree/main)，两种分辨率按一篇报告归并；[NVComposer](https://arxiv.org/abs/2412.03517v2) 则有独立的[完整发布](https://huggingface.co/TencentARC/NVComposer/tree/main)。港中大窦琪、薛天帆分别新增 1 对和 2 对，相同共同署名跨篇只计一次。
+- [GenCompositor](https://arxiv.org/abs/2509.02460v2) 开放[完整的扩散 Transformer 与背景分支](https://huggingface.co/TencentARC/GenCompositor/tree/main)。北大张健和大湾区大学寸晓东各新增 2 对。三个模型均为研究团队联合发布，本轮共新增 7 对去重共同署名。
+
 ## 2026-12-12：补录京东 SGF 系列与 VAST EdenLive
 
 - 京东和清华参与的 [SGF+](https://arxiv.org/abs/2610.10429v3) 发布了两种生成设置的完整权重（[逐帧](https://huggingface.co/ZihanSu/Self_Gradient_Forcing_Plus/tree/main/framewise)、[分块](https://huggingface.co/ZihanSu/Self_Gradient_Forcing_Plus/tree/main/chunkwise)），按一篇报告核对。清华大学[袁春](https://openfiesta.sigs.tsinghua.edu.cn/pi/2/22)新增 6 对去重共同署名。

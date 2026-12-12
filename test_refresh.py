@@ -231,6 +231,26 @@ class DiscoveryTests(unittest.TestCase):
             self.assertCountEqual([x['title'] for x in crawler.select_models(
                 cards, vendor, account, family, NOW)], originals)
 
+    def test_tencent_arc_full_composer_family(self):
+        names=['CubeComposer','NVComposer','GenCompositor']
+        cards=[{'id': owner+'/'+name, 'createdAt':'2026-11-20T00:00:00Z'}
+               for owner,name in [('TencentARC',n) for n in names+[
+                   'CubeComposer-GGUF','GenCompositor-v2','ToonComposer','NVComposer-mirror']]
+               +[('other','CubeComposer')]]
+        for name in names:
+            family=name.lower()+'_original'
+            self.assertIn(('腾讯','TencentARC',family),crawler.ACCOUNTS)
+            self.assertEqual([x['title'] for x in crawler.select_models(
+                cards,'腾讯','TencentARC',family,NOW)],[name])
+        for title in ('CubeComposer: Spatio-Temporal Autoregressive 4K',
+                      'NVComposer: Boosting Generative Novel View Synthesis',
+                      'GenCompositor: Generative Video Compositing'):
+            self.assertIsNotNone(crawler.TERMS.search(title),title)
+        for title in ('CubeComposer-GGUF: Spatio-Temporal Autoregressive 4K',
+                      'NVComposerV2: Boosting Generative Novel View Synthesis',
+                      'GenCompositor2: Generative Video Compositing'):
+            self.assertIsNone(crawler.TERMS.search(title),title)
+
     def test_sgf_and_edenlive_report_titles(self):
         for title in ('SGF+: Decoupling Gradient Flows for Autoregressive Video Generation',
                       'Self Gradient Forcing: Native Long Video Extrapolation',
