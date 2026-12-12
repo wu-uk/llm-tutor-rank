@@ -231,6 +231,20 @@ class DiscoveryTests(unittest.TestCase):
             self.assertCountEqual([x['title'] for x in crawler.select_models(
                 cards, vendor, account, family, NOW)], originals)
 
+    def test_mt_forcing_and_step3_vl_canonical_sources(self):
+        for vendor, owner, family, name, extras in [
+            ('商汤','sensenova','mt_forcing_original','MT-Forcing',['MT-Forcing-Prompt-Enhancer','MT-Forcing-GGUF']),
+            ('阶跃星辰','stepfun-ai','step3_vl_original','Step3-VL-10B',['Step3-VL-10B-FP8','Step3-VL-10B-GGUF','Step3-VL-12B']),
+        ]:
+            cards=[{'id': k,'createdAt':'2026-11-20T00:00:00Z'} for k in
+                   [*[owner+'/'+n for n in [name,*extras]],'mirror/'+name]]
+            self.assertIn((vendor,owner,family),crawler.ACCOUNTS)
+            self.assertEqual([x['title'] for x in crawler.select_models(
+                cards,vendor,owner,family,NOW)],[name])
+        self.assertIsNotNone(crawler.TERMS.search('MT Forcing: Towards Stable and Consistent Multi-Turn Image Editing'))
+        self.assertIsNotNone(crawler.TERMS.search('STEP3-VL-10B Technical Report'))
+        self.assertIsNone(crawler.TERMS.search('MT-Forcing-GGUF: Towards Stable and Consistent'))
+
     def test_qianfan_and_tailsteer_canonical_model_sources(self):
         for vendor, owner, family, name, exclusions in [
             ('百度','baidu','qianfan_vl_original','Qianfan-VL-3B',['Qianfan-VL-8B','Qianfan-VL-70B']),

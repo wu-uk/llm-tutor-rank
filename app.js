@@ -148,18 +148,29 @@
   }
   const normalize=s=>s.normalize('NFKC').toLocaleLowerCase().trim();
   const evidenceAliases={'2609.23153':'SparkWan Wan2.1 万相','2609.06712':'SparkWan 万相','2609.14725':'SparkWan 万相','2606.03784':'ERVLA','2602.19710':'PoseVLA','2504.10485':'Nexus','2610.37662':'FVQ','2611.13004':'G-STAR','2602.22801':'HDP Hyper Diffusion Planner','2506.09800':'R2SE','2609.22068':'MiMo','2606.30406':'MiMo','2302.14042':'KAD','2611.34575':'Sage-Med-Preview','2510.23691':'Game-TARS ByteDance Seed','2511.08892':'Lumine ByteDance Seed','2611.18397':'Gamer miHoYo','2610.28698':'GameScaling miHoYo','2509.02544':'UI-TARS-2 UITARS ByteDance Seed','2605.10819':'ALAM ABot Amap','2611.37090':'FantasyEvo ABot-World-0.5 Amap','2507.12898':'Vidar Shengshu','2608.30237':'Motus2 Shengshu','2610.36022':'GeoUG ByteDance Seed','2607.00678':'ABot-M0.5 Amap','2602.11236':'ABot-M0 Amap','2603.23376':'ABot-PhysWorld Amap','2607.28993':'ST-WAM Amap','2405.04233':'Vidu Shengshu','2512.13030':'Motus Shengshu','2604.27792':'MotuBrain Shengshu','2606.25473':'Causal-rCM Cosmos3','2512.16093':'TurboDiffusion Vidu','2606.19271':'TurboServe Vidu','2607.03118':'Vidu S1 Shengshu','2609.11638':'Vidu S2 Shengshu','2510.08377':'UniVideo','2512.11749':'SVG-T2I','2609.38597':'PixelUMM','2401.14818':'ChemDFM AISpeech','2603.25746':'ShotStream','2605.29948':'HoliTok','2612.03383':'D²RO D2RO PaddleOCR','2512.25066':'X-Dub','2512.07831':'UnityVideo','2608.11593':'Luna-TTS 宇生月伴','2602.08794':'MOVA OpenMOSS MOSI','2603.18090':'MOSS-TTS OpenMOSS','2606.01802':'MOSS-Audio OpenMOSS','2511.15848':'Step-Audio-R1','2608.02673':'dots.tts.edit RedNote','2606.07639':'MOSS-Video-Preview OpenMOSS','2608.15045':'MOSS-VL OpenMOSS','2601.01554':'MOSS-Transcribe-Diarize OpenMOSS'};
+  const schoolTokens=new Map([
+    ['浙大','浙江大学'],['zju','浙江大学'],
+    ['南大','南京大学'],['nju','南京大学'],
+    ['华科','华中科技大学'],['华科大','华中科技大学'],['hust','华中科技大学'],
+    ['北邮','北京邮电大学'],['bupt','北京邮电大学'],
+  ]);
   const schoolAliases=org=>org.includes('上海交通大学')?'上海交大 上交 SJTU':org==='北京航空航天大学'?'北航 BUAA':org==='北京大学'?'北大 PKU':org==='香港中文大学'?'港中大 港中文 CUHK':/中国科学院大学|国科大/.test(org)?'国科大 中国科学院大学 UCAS':'';
   function render(){
     const terms=normalize(search.value).split(/\s+/).filter(Boolean);
     const selectedVendor=vendor.value;
     const ts=d.teachers.flatMap(t=>{
       const identity=normalize([t.name,t.org,schoolAliases(t.org)].join(' '));
+      const affiliations=normalize(t.org).split('/').map(part=>part.trim());
       const matching=t.evidence.filter(e=>{
         if(selectedVendor&&e.vendor!==selectedVendor)return false;
         // These providers cover distinct families; their badge labels are not paper aliases.
         const badgeAlias=['小米','微软研究院','上海人工智能实验室'].includes(e.vendor)?'':(modelByVendor[e.vendor]?.[0]||'');
         const paper=normalize([e.title,evidenceAliases[e.id]||'',e.vendor,badgeAlias].join(' '));
-        return terms.every(q=>q==='kling'?e.vendor==='快手':q==='ling'||q==='ring'?e.vendor==='蚂蚁 inclusionAI':identity.includes(q)||paper.includes(q));
+        return terms.every(q=>{
+          const school=schoolTokens.get(q);
+          if(school)return affiliations.includes(normalize(school));
+          return q==='kling'?e.vendor==='快手':q==='ling'||q==='ring'?e.vendor==='蚂蚁 inclusionAI':identity.includes(q)||paper.includes(q);
+        });
       });
       return matching.length?[[t,matching]]:[];
     });

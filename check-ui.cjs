@@ -97,6 +97,7 @@ for(const [query,expectedNames] of [
   ['北大 SparkWan',['袁坤','崔斌']],
   ['CrossDistill',['袁坤']],
   ['港中大 TailSteer',['薛天帆']],
+  ['MT Forcing',['林达华','赵昊','饶安逸']],
   ['Qwen-CUA',['余涛']],
 ]){
   get('clear').onclick();search.value=query;search.oninput();
@@ -104,6 +105,26 @@ for(const [query,expectedNames] of [
 }
 matchesSchool('港中文',facts.filter(t=>t.org.includes('香港中文大学')));
 matchesSchool('PKU',facts.filter(t=>t.org==='北京大学'));
+for(const [queries,school] of [
+  [['浙大','ZJU'],'浙江大学'],[['南大','NJU'],'南京大学'],
+  [['华科','华科大','HUST'],'华中科技大学'],[['北邮','BUPT'],'北京邮电大学'],
+]){
+  const expected=facts.filter(t=>t.org.normalize('NFKC').split('/').map(s=>s.trim()).includes(school));
+  for(const q of queries){
+    get('clear').onclick();search.value=q;search.oninput();
+    assert.deepEqual(renderedNames().sort(),Array.from(expected,t=>t.name).sort(),q);
+  }
+}
+assert.ok(facts.some(t=>t.org.includes('浙江大学／')));
+assert.ok(facts.some(t=>t.org==='中南大学'));
+for(const [query,names] of [
+  ['浙大 ZoomGain',['尹建伟']],['华科 FVQ',['刘文予','王兴刚']],['南大 MatVerse',['符天凡']],
+  ['南大 中南大学',[]],['华科 MatVerse',[]],
+]){
+  get('clear').onclick();search.value=query;search.oninput();
+  assert.deepEqual(renderedNames().sort(),names.sort(),query);
+}
+
 const fullScope=/名次、学生数、论文数为全站统计/;
 get('clear').onclick();
 assert.doesNotMatch(get('result').textContent,fullScope);

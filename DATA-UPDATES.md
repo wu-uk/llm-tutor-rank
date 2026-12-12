@@ -1,5 +1,11 @@
 # 数据更新记录
 
+## 2026-12-12：补录商汤 MT Forcing 与阶跃星辰 Step3-VL-10B
+
+- 商汤 [MT Forcing](https://arxiv.org/abs/2610.25404v2) 发布了[完整 BF16 权重](https://huggingface.co/sensenova/MT-Forcing/tree/main)。按同一篇报告核对正式署名，不将第二版新增作者回填到第一版。赵昊、饶安逸、林达华各新增 4 对去重共同署名。
+- 阶跃星辰 [Step3-VL-10B](https://arxiv.org/abs/2601.09668v2) 有[正式发布说明](https://stepfun-ai.github.io/Step3-VL-10B/)及[完整权重](https://huggingface.co/stepfun-ai/Step3-VL-10B/tree/main)，本轮只补发布来源，不计分。
+- 学校简称可和模型名称一起搜，例如「浙大 ZoomGain」「华科 FVQ」「南大 MatVerse」；搜「南大」不会误匹配中南大学。
+
 ## 2026-12-12：补录商汤 TailSteer 与百度千帆两份报告
 
 - 香港中文大学、商汤及上海人工智能实验室联合署名的 [TailSteer](https://arxiv.org/abs/2611.06741v2) 已由商汤发布[全模型训练后的完整权重](https://huggingface.co/sensenova/SenseNova-U1.5-8B-MoT-TailSteer/tree/main)，不把它算作从零训练的底座，也不将实验用的其他底座归为相应厂商发布。港中大薛天帆新增 4 对去重共同署名。
