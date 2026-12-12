@@ -1,5 +1,12 @@
 # 数据更新记录
 
+## 2026-12-13：补录音视频模型、DeepSeek 推理方法和小米署名
+
+- 百度 [NAVA v1](https://arxiv.org/abs/2605.30073v1) 于 5 月 28 日提交，次日[发布原始权重](https://huggingface.co/baidu/NAVA/commits/main)。它从 Wan2.2 初始化，另行训练音频对齐和音视频融合模块。原始完整权重与随后发布的 FP8 版本按同一报告处理。
+- 美团在 2025 年 12 月 16 日发布 [LongCat-Video-Avatar 初版报告](https://github.com/meituan-longcat/LongCat-Video/blob/58eb336edc5c8c63389838727e40b8c18434e54e/assets/LongCat-Video-Avatar-Tech-Report.pdf)和[原始单人、多人权重](https://huggingface.co/meituan-longcat/LongCat-Video-Avatar/tree/main)。与 LongCat-Video、Avatar 1.5 和 1.6 区分。初版报告首页只署团队，不按附录名单计分。
+- [DSpark v1](https://arxiv.org/html/2607.05147v1#S5.SS4) 是实际用于 DeepSeek-V4 线上推理的推测解码方法，[官方提供权重](https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-DSpark)。按方法来源收录，不计为一款新底座。NAVA、Avatar 初版和 DSpark 本轮均未新增计分。
+- 同济陈广在小米 [ReWorld](https://arxiv.org/abs/2606.27504v2)、[DriveVA](https://arxiv.org/abs/2604.04198v1)和 [UNIVERSE](https://arxiv.org/abs/2607.05133v1)各补 2 条经核对的共同署名，跨论文去重后合计新增 4 对。
+
 ## 2026-12-13：补录美团视频模型发布和小米共同署名
 
 - 美团 [LongCat-Video](https://arxiv.org/abs/2510.22200v1) 于 2025 年 10 月 25 日[发布原始视频生成权重](https://huggingface.co/meituan-longcat/LongCat-Video/tree/main/dit)。独立训练的 [Avatar 1.5](https://arxiv.org/abs/2605.26486v1) 于 2026 年 5 月 21 日[发布](https://github.com/meituan-longcat/LongCat-Video#-latest-news)，5 月 26 日上线具名报告；[非量化原始权重](https://huggingface.co/meituan-longcat/LongCat-Video-Avatar-1.5/tree/main/base_model)与八步蒸馏加速包不重复收录。本轮两份报告只补发布来源，不计分。

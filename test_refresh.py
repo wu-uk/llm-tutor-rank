@@ -278,6 +278,23 @@ class DiscoveryTests(unittest.TestCase):
             'UniDriveVLA: Unifying Understanding, Perception, and Action Planning'))
         self.assertIsNone(crawler.TERMS.search('UniDriveVLA-GGUF: Unifying Understanding, Perception, and Action Planning'))
 
+    def test_avatar_initial_nava_and_dspark_exact_release_cards(self):
+        for vendor,owner,family,expected,excluded in [
+            ('美团','meituan-longcat','longcat_avatar_initial_original',['LongCat-Video-Avatar'],
+             ['LongCat-Video-Avatar-1.5','LongCat-Video-Avatar-1.6','LongCat-Video-Avatar-INT8']),
+            ('百度','baidu','baidu_nava_original',['NAVA'],['NAVA-XL','NAVA-FP8','NAVA_Eval']),
+            ('DeepSeek','deepseek-ai','deepseek_dspark_original',
+             ['DeepSeek-V4-Flash-DSpark','DeepSeek-V4-Pro-DSpark'],
+             ['DeepSeek-V4-Flash-DSpark-GGUF','DeepSeek-V4-Flash-0731','DeepSeek-V4-Flash-v2-DSpark']),
+        ]:
+            cards=[{'id':o+'/'+n,'createdAt':'2026-11-20T00:00:00Z'}
+                   for o in (owner,'mirror') for n in [*expected,*excluded]]
+            self.assertIn((vendor,owner,family),crawler.ACCOUNTS)
+            self.assertEqual(sorted(x['title'] for x in crawler.select_models(cards,vendor,owner,family,NOW)),sorted(expected))
+        for title in ('Native Audio-Visual Alignment for Generation',
+                      'DSpark: Confidence-Scheduled Speculative Decoding with Semi-Autoregressive Generation'):
+            self.assertIsNotNone(crawler.TERMS.search(title),title)
+
     def test_dfly2_original_adopted_drafter(self):
         vendor,owner,family='腾讯','AngelSlim','dfly2_original'
         names=['Hy4-flash-DFly2-B6','Hy4-flash-DFly2-B6-GGUF','DeepSeek-V4.1-Flash-DFly2-B6']
