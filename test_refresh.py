@@ -231,6 +231,19 @@ class DiscoveryTests(unittest.TestCase):
             self.assertCountEqual([x['title'] for x in crawler.select_models(
                 cards, vendor, account, family, NOW)], originals)
 
+    def test_xiaomi_embodied_exact_report_and_original_release(self):
+        vendor,owner,family='小米','xiaomi-research','xiaomi_onevl_original'
+        names=['OneVL_NAVSIM','OneVL_NAVSIM-FP8','OneVL_NAVSIM-Adapter','OneVL_NAVSIM-v2']
+        cards=[{'id': k,'createdAt':'2026-11-20T00:00:00Z'} for k in
+               [*[owner+'/'+n for n in names],'mirror/'+names[0]]]
+        self.assertIn((vendor,owner,family),crawler.ACCOUNTS)
+        self.assertEqual([x['title'] for x in crawler.select_models(
+            cards,vendor,owner,family,NOW)],names[:1])
+        for t in ['XEmbodied: A Foundation Model with Enhanced Geometric and Physical Cues',
+                  'Xiaomi OneVL: One-Step Latent Reasoning and Planning']:
+            self.assertIsNotNone(crawler.TERMS.search(t),t)
+        self.assertIsNone(crawler.TERMS.search('OneVL-NAVSIM-GGUF: One-Step Latent Reasoning'))
+
     def test_prism_omniweaving_and_longcat_image_originals(self):
         for vendor,owner,family,name,extras in [
             ('腾讯','FrancisRing','prism_hunyuan_original','Prism',['Prism-Pro','Prism-FP8']),

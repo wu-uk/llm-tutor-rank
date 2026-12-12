@@ -1,5 +1,10 @@
 # 数据更新记录
 
+## 2026-12-12：补录小米 XEmbodied 和 OneVL
+
+- [XEmbodied 首版](https://arxiv.org/abs/2604.18484v1)对应小米发布的 [3DA 主模型权重](https://github.com/xiaomi-research/xiaomi_spatialembodied#checkpoints)。它在既有视觉语言底座上训练几何分支及融合模型；本次只核录实际发布的部分，不把未发布的 EIEA 权重算作另一模型。清华杨殿阁、江昆各新增 3 对去重共同署名。
+- [OneVL](https://arxiv.org/abs/2604.18486v3)有[官方完整 NAVSIM 权重](https://huggingface.co/xiaomi-research/OneVL_NAVSIM/tree/main)，与 XEmbodied 和既有的 MiMo-Embodied 分开核对。本轮只补发布来源，不计分。
+
 ## 2026-12-12：补录腾讯混元视频模型和美团 LongCat-Image
 
 - 混元、复旦与浙大联合研究的 [Prism](https://arxiv.org/abs/2610.05416v1) [发布了训练后的完整权重](https://github.com/Tencent-Hunyuan/Prism#news)。它从 MOVA 初始化后独立训练，不重复归入 MOVA；两种预览版权重按同一报告处理。复旦吴祖煊、姜育刚各新增 2 对去重共同署名。

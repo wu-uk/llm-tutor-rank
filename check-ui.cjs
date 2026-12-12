@@ -101,6 +101,7 @@ for(const [query,expectedNames] of [
   ['Open Vision Reasoner',['Vishal M. Patel']],
   ['复旦 Prism',['吴祖煊','姜育刚']],
   ['浙大 OmniWeaving',['唐四亮']],
+  ['清华 XEmbodied',['杨殿阁','江昆']],
   ['Qwen-CUA',['余涛']],
 ]){
   get('clear').onclick();search.value=query;search.oninput();
