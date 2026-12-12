@@ -1,5 +1,12 @@
 # 数据更新记录
 
+## 2026-12-13：补录地平线、百度和 DeepSeek 模型来源及署名
+
+- 地平线与高校合作的 [Ego4WAM v1](https://arxiv.org/abs/2609.40341v1) 于 9 月 30 日提交。收录地平线官方发布的[联合训练原始权重](https://huggingface.co/HorizonRobotics/Ego4WAM/tree/main/Ego4WAM_VideoPretrained_RoboDojoJoint)，不把视频初始化权重另算一款模型。复旦大学吴祖煊新增 2 对去重共同署名。
+- DeepSeek-V4 的[技术报告第 2.2 节](https://arxiv.org/html/2606.19348v1#S2.SS2)明确采用 [mHC](https://arxiv.org/abs/2512.24880v2)。按引用使用的 20 人版本收录，首版时间为 2025 年 12 月 31 日；本次不计分，也不算作一款新底座。
+- DeepSeek-V4.1-Flash [技术报告第 2.4 节](https://arxiv.org/html/2609.19969v1#S2.SS4)确认采用 [Engram](https://aclanthology.org/2026.acl-long.226/) 与已收录的 [DSpark](https://arxiv.org/abs/2607.05147v1)。北大赵东岩、张辉帅各补 3 条论文署名记录；跨篇去重后各新增 2 对。
+- 百度 [ERNIE-Code](https://arxiv.org/abs/2212.06742v1) 于 2022 年 12 月 13 日提交，2023 年的[正式论文](https://aclanthology.org/2023.findings-acl.676/)与首版均署 6 人。模型在 mT5 基础上进行了多语言代码预训练，已有[完整权重](https://huggingface.co/ernie-research/ernie-code-560m/tree/main)，本次不计分。
+
 ## 2026-12-13：补录音视频模型、DeepSeek 推理方法和小米署名
 
 - 百度 [NAVA v1](https://arxiv.org/abs/2605.30073v1) 于 5 月 28 日提交，次日[发布原始权重](https://huggingface.co/baidu/NAVA/commits/main)。它从 Wan2.2 初始化，另行训练音频对齐和音视频融合模块。原始完整权重与随后发布的 FP8 版本按同一报告处理。

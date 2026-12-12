@@ -280,6 +280,8 @@ class DiscoveryTests(unittest.TestCase):
 
     def test_avatar_initial_nava_and_dspark_exact_release_cards(self):
         for vendor,owner,family,expected,excluded in [
+            ('地平线','HorizonRobotics','horizon_ego4wam_original',['Ego4WAM'],['Ego4WAM-GGUF','Ego4WAMv2','EgoWAM','CogWAM']),
+            ('百度','ernie-research','baidu_ernie_code_original',['ernie-code-560m'],['ernie-code-560m-fp16','ernie-code-small','ernie-code-560m-ONNX']),
             ('美团','meituan-longcat','longcat_avatar_initial_original',['LongCat-Video-Avatar'],
              ['LongCat-Video-Avatar-1.5','LongCat-Video-Avatar-1.6','LongCat-Video-Avatar-INT8']),
             ('百度','baidu','baidu_nava_original',['NAVA'],['NAVA-XL','NAVA-FP8','NAVA_Eval']),
@@ -291,7 +293,11 @@ class DiscoveryTests(unittest.TestCase):
                    for o in (owner,'mirror') for n in [*expected,*excluded]]
             self.assertIn((vendor,owner,family),crawler.ACCOUNTS)
             self.assertEqual(sorted(x['title'] for x in crawler.select_models(cards,vendor,owner,family,NOW)),sorted(expected))
-        for title in ('Native Audio-Visual Alignment for Generation',
+        for title in ('Ego4WAM: What Matters When Scaling Egocentric Human Data for Robot Learning?',
+                      'ERNIE-Code: Plugging into Programming Languages',
+                      'mHC: Manifold-Constrained Hyper-Connections',
+                      'Conditional Memory via Scalable Lookup: A New Axis of Sparsity for Large Language Models',
+                      'Native Audio-Visual Alignment for Generation',
                       'DSpark: Confidence-Scheduled Speculative Decoding with Semi-Autoregressive Generation'):
             self.assertIsNotNone(crawler.TERMS.search(title),title)
 
