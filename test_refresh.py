@@ -231,6 +231,31 @@ class DiscoveryTests(unittest.TestCase):
             self.assertCountEqual([x['title'] for x in crawler.select_models(
                 cards, vendor, account, family, NOW)], originals)
 
+    def test_dfly2_original_adopted_drafter(self):
+        vendor,owner,family='腾讯','AngelSlim','dfly2_original'
+        names=['Hy4-flash-DFly2-B6','Hy4-flash-DFly2-B6-GGUF','DeepSeek-V4.1-Flash-DFly2-B6']
+        cards=[{'id': k,'createdAt':'2026-11-20T00:00:00Z'} for k in
+               [*[owner+'/'+n for n in names],'mirror/'+names[0]]]
+        self.assertIn((vendor,owner,family),crawler.ACCOUNTS)
+        self.assertEqual([x['title'] for x in crawler.select_models(
+            cards,vendor,owner,family,NOW)],names[:1])
+        self.assertIsNotNone(crawler.TERMS.search('DFly2: Turbocharging Long-Context'))
+        self.assertIsNone(crawler.TERMS.search('DFly20: Turbocharging Long-Context'))
+
+    def test_pacore_and_open_vision_reasoner_release_sources(self):
+        for owner,family,name,extras in [
+            ('stepfun-ai','pacore_original','PaCoRe-8B',['PaCoRe-8B-GGUF','PaCoRe-8B-Adapter']),
+            ('Kangheng','ovr_original','OVR-7B-RL',['OVR-7B-ColdStart','OVR-7B-RL-FP8']),
+        ]:
+            cards=[{'id': k,'createdAt':'2026-11-20T00:00:00Z'} for k in
+                   [*[owner+'/'+n for n in [name,*extras]],'mirror/'+name]]
+            self.assertIn(('阶跃星辰',owner,family),crawler.ACCOUNTS)
+            self.assertEqual([x['title'] for x in crawler.select_models(
+                cards,'阶跃星辰',owner,family,NOW)],[name])
+        self.assertIsNotNone(crawler.TERMS.search('PaCoRe: Learning to Scale Test-Time Compute'))
+        self.assertIsNotNone(crawler.TERMS.search('Open Vision Reasoner: Transferring Linguistic Cognitive Behavior'))
+        self.assertIsNone(crawler.TERMS.search('PaCoRe-8B-GGUF: Learning to Scale Test-Time Compute'))
+
     def test_mt_forcing_and_step3_vl_canonical_sources(self):
         for vendor, owner, family, name, extras in [
             ('商汤','sensenova','mt_forcing_original','MT-Forcing',['MT-Forcing-Prompt-Enhancer','MT-Forcing-GGUF']),

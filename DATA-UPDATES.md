@@ -1,5 +1,11 @@
 # 数据更新记录
 
+## 2026-12-12：补录 PaCoRe、Open Vision Reasoner 和腾讯 DFly2
+
+- 阶跃星辰 [PaCoRe](https://arxiv.org/abs/2601.05593v1) 有[原始 8B 权重](https://huggingface.co/stepfun-ai/PaCoRe-8B/tree/main)，其并行汇总方案也实际用于 [Step3-VL-10B 的推理](https://arxiv.org/html/2601.09668v2#S4.SS1.SSS0.Px2)。方法单独核对，本轮只补发布证据，不改分。
+- 约翰斯·霍普金斯大学、阶跃星辰等联合完成的 [Open Vision Reasoner](https://proceedings.neurips.cc/paper_files/paper/2025/hash/06d86daa7001b7ea755ac4c80dc93497-Abstract-Conference.html) 公开了[经冷启动训练的权重](https://huggingface.co/Kangheng/OVR-7B-ColdStart/tree/main)和[进一步做强化学习的权重](https://huggingface.co/Kangheng/OVR-7B-RL/tree/main)（后者下载需同意访问条件）。两者属于一份联合发布；Vishal M. Patel 新增 4 对去重共同署名。
+- 腾讯 [DFly2](https://arxiv.org/abs/2611.34776v1) 的推测解码方案[随混元 Hy4 和 Hy4 flash 发布](https://github.com/Tencent/AngelSpec#dfly2)，并提供 [Hy4 flash 的独立草稿模型权重](https://huggingface.co/AngelSlim/Hy4-flash-DFly2-B6/tree/main)。本轮只补采用来源，不将草稿模型算成新底座，不计分。
+
 ## 2026-12-12：补录商汤 MT Forcing 与阶跃星辰 Step3-VL-10B
 
 - 商汤 [MT Forcing](https://arxiv.org/abs/2610.25404v2) 发布了[完整 BF16 权重](https://huggingface.co/sensenova/MT-Forcing/tree/main)。按同一篇报告核对正式署名，不将第二版新增作者回填到第一版。赵昊、饶安逸、林达华各新增 4 对去重共同署名。
