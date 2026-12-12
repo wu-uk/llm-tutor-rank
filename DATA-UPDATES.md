@@ -1,5 +1,11 @@
 # 数据更新记录
 
+## 2026-12-13：补录 CogWAM、初代 ERNIE-ViLG 和 DeepSeek 路由方法
+
+- 地平线 [CogWAM v1](https://arxiv.org/abs/2609.37721v1) 于 9 月 29 日提交，[地平线原始权重](https://huggingface.co/HorizonRobotics/CogWAM/tree/main)对应 RoboDojo，不把论文中的其他实验算作已发布权重。西安交大周三平、中科大王杰各新增 2 对共同署名。
+- [无辅助损失的负载均衡方法](https://arxiv.org/abs/2408.15664v1)已由 [DeepSeek-V3](https://arxiv.org/html/2412.19437v1#S2.SS1.SSS2)和 [DeepSeek-V4](https://arxiv.org/html/2606.19348v1#S2.SS1)采用，作为方法来源收录，不另算一款底座。北大孙栩新增 1 对共同署名。
+- 百度初代 [ERNIE-ViLG](https://arxiv.org/abs/2112.15283v1) 于 2021 年 12 月 31 日提交，[PaddleHub 固定版本文档](https://github.com/PaddlePaddle/PaddleHub/blob/v2.3.0/modules/image/text_to_image/ernie_vilg/README.md)记录了 2022 年的同款模型推理 API。与 ERNIE-ViLG 2.0 区分，不标为开源权重，本次不计分。
+
 ## 2026-12-13：补录地平线、百度和 DeepSeek 模型来源及署名
 
 - 地平线与高校合作的 [Ego4WAM v1](https://arxiv.org/abs/2609.40341v1) 于 9 月 30 日提交。收录地平线官方发布的[联合训练原始权重](https://huggingface.co/HorizonRobotics/Ego4WAM/tree/main/Ego4WAM_VideoPretrained_RoboDojoJoint)，不把视频初始化权重另算一款模型。复旦大学吴祖煊新增 2 对去重共同署名。

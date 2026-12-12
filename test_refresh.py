@@ -280,6 +280,7 @@ class DiscoveryTests(unittest.TestCase):
 
     def test_avatar_initial_nava_and_dspark_exact_release_cards(self):
         for vendor,owner,family,expected,excluded in [
+            ('地平线','HorizonRobotics','horizon_cogwam_original',['CogWAM'],['CogWAM-GGUF','CogWAM-v2','ReWAM']),
             ('地平线','HorizonRobotics','horizon_ego4wam_original',['Ego4WAM'],['Ego4WAM-GGUF','Ego4WAMv2','EgoWAM','CogWAM']),
             ('百度','ernie-research','baidu_ernie_code_original',['ernie-code-560m'],['ernie-code-560m-fp16','ernie-code-small','ernie-code-560m-ONNX']),
             ('美团','meituan-longcat','longcat_avatar_initial_original',['LongCat-Video-Avatar'],
@@ -294,7 +295,10 @@ class DiscoveryTests(unittest.TestCase):
             self.assertIn((vendor,owner,family),crawler.ACCOUNTS)
             self.assertEqual(sorted(x['title'] for x in crawler.select_models(cards,vendor,owner,family,NOW)),sorted(expected))
         for title in ('Ego4WAM: What Matters When Scaling Egocentric Human Data for Robot Learning?',
-                      'ERNIE-Code: Plugging into Programming Languages',
+                      'ERNIE-Code: Beyond English-Centric Cross-lingual Pretraining for Programming Languages',
+                      'ERNIE-ViLG: Unified Generative Pre-training for Bidirectional Vision-Language Generation',
+                      'CogWAM: Aligning Semantic Cognition with World Action Modeling via Event-Driven Interfaces',
+                      'Auxiliary-Loss-Free Load Balancing Strategy for Mixture-of-Experts',
                       'mHC: Manifold-Constrained Hyper-Connections',
                       'Conditional Memory via Scalable Lookup: A New Axis of Sparsity for Large Language Models',
                       'Native Audio-Visual Alignment for Generation',

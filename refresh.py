@@ -21,6 +21,7 @@ FAMILY_PATTERNS = {
     'omniweaving_original': r'hy[-_]omniweaving$',
     'longcat_avatar_initial_original': r'longcat[-_]video[-_]avatar$',
     'baidu_nava_original': r'nava$',
+    'horizon_cogwam_original': r'cogwam$',
     'horizon_ego4wam_original': r'ego4wam$',
     'baidu_ernie_code_original': r'ernie[-_]code[-_]560m$',
     'deepseek_dspark_original': r'deepseek[-_]v4[-_](?:flash|pro)[-_]dspark$',
@@ -191,13 +192,13 @@ FAMILY_PATTERNS = {
     'joyai': r'joyai[-_. ](?:image|video|llm|text|omni|math|vl|echo|ra)(?:[-_. ](?:edit|v?\d+(?:\.\d+)*))?',
 }
 # These generic/ambiguous terms are meaningful only in the curated model-card accounts.
-MODEL_CARD_ONLY={'horizon_ego4wam_original','baidu_ernie_code_original','longcat_avatar_initial_original','baidu_nava_original','deepseek_dspark_original','longcat_video_original','longcat_video_avatar15_original','xiaomi_onevl_original','prism_hunyuan_original','omniweaving_original','longcat_image_original','dfly2_original','pacore_original','ovr_original','mt_forcing_original','step3_vl_original','qianfan_vl_original','qianfan_ocr_original','tailsteer_original','spark_wan_original','ernie_image_original','cubecomposer_original','nvcomposer_original','gencompositor_original','vast_edenlive_original','baidu_docparse_original','amphionlive_original','ant_zwz_sante_original','tele_robotics_original','keye_video_reasoning_original','keye_vl2_original','spark_tts_original','meituan_robotics0_original','kelix_aedit_original','onereason_original','ksa_original','ksa_v2_original','dasheng_audiogen_original','dreamx_creator_original','xing_audio_tools_original','kat_v1_original','kat_hipo_original','xing_audio_asr_original','longcat_audiodit2_original','vgr_searcher_original','aha_wam_original','wave0_original','xiaomi_xr1_original','vino_original','ervla_original','aura_original','wadi_original','meanvc_original','msvae_original','grow_wavcube_original','mundo_original','nexus_original','fvq_original','gstar_original','sjtu_sat_original','xiaomi_ev_original','xiaomi_world_original',
+MODEL_CARD_ONLY={'horizon_cogwam_original','horizon_ego4wam_original','baidu_ernie_code_original','longcat_avatar_initial_original','baidu_nava_original','deepseek_dspark_original','longcat_video_original','longcat_video_avatar15_original','xiaomi_onevl_original','prism_hunyuan_original','omniweaving_original','longcat_image_original','dfly2_original','pacore_original','ovr_original','mt_forcing_original','step3_vl_original','qianfan_vl_original','qianfan_ocr_original','tailsteer_original','spark_wan_original','ernie_image_original','cubecomposer_original','nvcomposer_original','gencompositor_original','vast_edenlive_original','baidu_docparse_original','amphionlive_original','ant_zwz_sante_original','tele_robotics_original','keye_video_reasoning_original','keye_vl2_original','spark_tts_original','meituan_robotics0_original','kelix_aedit_original','onereason_original','ksa_original','ksa_v2_original','dasheng_audiogen_original','dreamx_creator_original','xing_audio_tools_original','kat_v1_original','kat_hipo_original','xing_audio_asr_original','longcat_audiodit2_original','vgr_searcher_original','aha_wam_original','wave0_original','xiaomi_xr1_original','vino_original','ervla_original','aura_original','wadi_original','meanvc_original','msvae_original','grow_wavcube_original','mundo_original','nexus_original','fvq_original','gstar_original','sjtu_sat_original','xiaomi_ev_original','xiaomi_world_original',
                  'xiaomi_driveva_original','hermes_original','hermes_plus_original'}
 TERMS=re.compile(
     r'(?<![A-Za-z0-9])(?:large language models?|llms?|vision[- ]language models?|'
     r'xembodied:\s+a foundation model with enhanced geometric|(?:xiaomi )?onevl:\s+one[- ]step latent reasoning|'
     r'prism:\s+dynamic sparse attention for native 2k|omniweaving:\s+towards unified video generation|longcat[-_]image technical report|'
-    r'ego4wam:\s+what matters when scaling|ernie[- ]code:\s+plugging|mhc:\s+manifold[- ]constrained hyper[- ]connections|conditional memory via scalable lookup:\s+a new axis of sparsity|'
+    r'ego4wam:\s+what matters when scaling|ernie[- ]code:\s+beyond english[- ]centric|ernie[- ]vilg:\s+unified generative pre[- ]training|cogwam:\s+aligning semantic cognition|auxiliary[- ]loss[- ]free load balancing strategy for mixture[- ]of[- ]experts|mhc:\s+manifold[- ]constrained hyper[- ]connections|conditional memory via scalable lookup:\s+a new axis of sparsity|'
     r'native audio[- ]visual alignment for generation|dspark:\s+confidence[- ]scheduled speculative decoding|unidrivevla:\s+unifying understanding, perception, and action planning|dfly2:\s+turbocharging long[- ]context|pacore:\s+learning to scale test[- ]time|open vision reasoner:\s+transferring linguistic|'
     r'mt[- ]forcing:\s+towards stable and consistent|step3[-_]vl[-_]10b\s+technical report|'
     r'qianfan[-_]vl:\s+domain[- ]enhanced|qianfan[-_]ocr:\s+a unified end[- ]to[- ]end|tailsteer:\s+trajectory[- ]tail steering|'
@@ -232,6 +233,7 @@ ACCOUNTS = [
     ('美团','meituan-longcat','longcat_avatar_initial_original'),
     ('百度','baidu','baidu_nava_original'),
     ('地平线','HorizonRobotics','horizon_ego4wam_original'),
+    ('地平线','HorizonRobotics','horizon_cogwam_original'),
     ('百度','ernie-research','baidu_ernie_code_original'),
     ('DeepSeek','deepseek-ai','deepseek_dspark_original'),
     ('美团','meituan-longcat','longcat_video_avatar15_original'),
