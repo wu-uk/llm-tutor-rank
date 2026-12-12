@@ -12,6 +12,8 @@ ROOT=Path(__file__).resolve().parent
 # Versioned tokens avoid generic words such as "ring", “KAT”, and "Pangu".
 FAMILY_PATTERNS = {
     'baidu_docparse_original': r'(?:unlimited[-_]ocr[-_]2|hpd[-_]parsing)$',
+    'spark_wan_original': r'sparkwan2\.1[-_]t2v[-_]14b[-_]720p[-_]0\.97sparsity$',
+    'ernie_image_original': r'ernie[-_]image$',
     'cubecomposer_original': r'cubecomposer$',
     'nvcomposer_original': r'nvcomposer$',
     'gencompositor_original': r'gencompositor$',
@@ -170,10 +172,11 @@ FAMILY_PATTERNS = {
     'joyai': r'joyai[-_. ](?:image|video|llm|text|omni|math|vl|echo|ra)(?:[-_. ](?:edit|v?\d+(?:\.\d+)*))?',
 }
 # These generic/ambiguous terms are meaningful only in the curated model-card accounts.
-MODEL_CARD_ONLY={'cubecomposer_original','nvcomposer_original','gencompositor_original','vast_edenlive_original','baidu_docparse_original','amphionlive_original','ant_zwz_sante_original','tele_robotics_original','keye_video_reasoning_original','keye_vl2_original','spark_tts_original','meituan_robotics0_original','kelix_aedit_original','onereason_original','ksa_original','ksa_v2_original','dasheng_audiogen_original','dreamx_creator_original','xing_audio_tools_original','kat_v1_original','kat_hipo_original','xing_audio_asr_original','longcat_audiodit2_original','vgr_searcher_original','aha_wam_original','wave0_original','xiaomi_xr1_original','vino_original','ervla_original','aura_original','wadi_original','meanvc_original','msvae_original','grow_wavcube_original','mundo_original','nexus_original','fvq_original','gstar_original','sjtu_sat_original','xiaomi_ev_original','xiaomi_world_original',
+MODEL_CARD_ONLY={'spark_wan_original','ernie_image_original','cubecomposer_original','nvcomposer_original','gencompositor_original','vast_edenlive_original','baidu_docparse_original','amphionlive_original','ant_zwz_sante_original','tele_robotics_original','keye_video_reasoning_original','keye_vl2_original','spark_tts_original','meituan_robotics0_original','kelix_aedit_original','onereason_original','ksa_original','ksa_v2_original','dasheng_audiogen_original','dreamx_creator_original','xing_audio_tools_original','kat_v1_original','kat_hipo_original','xing_audio_asr_original','longcat_audiodit2_original','vgr_searcher_original','aha_wam_original','wave0_original','xiaomi_xr1_original','vino_original','ervla_original','aura_original','wadi_original','meanvc_original','msvae_original','grow_wavcube_original','mundo_original','nexus_original','fvq_original','gstar_original','sjtu_sat_original','xiaomi_ev_original','xiaomi_world_original',
                  'xiaomi_driveva_original','hermes_original','hermes_plus_original'}
 TERMS=re.compile(
     r'(?<![A-Za-z0-9])(?:large language models?|llms?|vision[- ]language models?|'
+    r'sparkdiffusion:\s+mitigating the high[- ]sparsity trap|rola:\s+rotary[- ]positioned low[- ]rank|crossdistill:\s+balancing quality and diversity|ernie[-_ ]image technical report|'
     r'cubecomposer:\s+spatio[- ]temporal autoregressive|nvcomposer:\s+boosting generative novel view|gencompositor:\s+generative video compositing|'
     r'sgf\+:\s+decoupling gradient flows|self gradient forcing:\s+native long video|edenlive:\s+real[- ]time generative rendering|'
     r'telechat technical report|videoar:\s+autoregressive video|joyai[-_ ]retail[-_ ]vl(?![.A-Za-z0-9_-])|'
@@ -187,6 +190,8 @@ TERMS=re.compile(
 ID=re.compile(r'\d{4}\.\d{4,5}')
 # Curated official namespaces; these are discovery sources, never rank inputs.
 ACCOUNTS = [
+    ('阿里巴巴','alibabagroup','spark_wan_original'),
+    ('百度','baidu','ernie_image_original'),
     ('腾讯','TencentARC','cubecomposer_original'),
     ('腾讯','TencentARC','nvcomposer_original'),
     ('腾讯','TencentARC','gencompositor_original'),

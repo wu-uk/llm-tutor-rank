@@ -231,6 +231,20 @@ class DiscoveryTests(unittest.TestCase):
             self.assertCountEqual([x['title'] for x in crawler.select_models(
                 cards, vendor, account, family, NOW)], originals)
 
+    def test_spark_wan_and_ernie_image_model_sources(self):
+        for vendor, owner, family, name, other in [
+            ('阿里巴巴','alibabagroup','spark_wan_original','SparkWan2.1-T2V-14B-720P-0.97Sparsity','SparkStreamer-H3-33B-158F-4Step-FP8'),
+            ('百度','baidu','ernie_image_original','ERNIE-Image','ERNIE-Image-Turbo'),
+        ]:
+            self.assertIn((vendor,owner,family),crawler.ACCOUNTS)
+            cards=[{'id': k,'createdAt':'2026-11-20T00:00:00Z'} for k in
+                   [owner+'/'+name,owner+'/'+name+'-GGUF',owner+'/'+other,'mirror/'+name]]
+            self.assertEqual([x['title'] for x in crawler.select_models(
+                cards,vendor,owner,family,NOW)],[name])
+        for title in ('SparkDiffusion: Mitigating the High-Sparsity Trap', 'RoLA: Rotary-Positioned Low-Rank',
+                      'CrossDistill: Balancing Quality and Diversity', 'ERNIE-Image Technical Report'):
+            self.assertIsNotNone(crawler.TERMS.search(title),title)
+
     def test_tencent_arc_full_composer_family(self):
         names=['CubeComposer','NVComposer','GenCompositor']
         cards=[{'id': owner+'/'+name, 'createdAt':'2026-11-20T00:00:00Z'}

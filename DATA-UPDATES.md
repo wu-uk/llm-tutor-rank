@@ -1,5 +1,10 @@
 # 数据更新记录
 
+## 2026-12-12：补录 SparkDiffusion 与百度 ERNIE-Image
+
+- 阿里巴巴和高校联合署名的 [SparkDiffusion](https://arxiv.org/abs/2609.23153v2) 发布了[训练后的 SparkWan 14B 模型权重](https://huggingface.co/alibabagroup/SparkWan2.1-T2V-14B-720P-0.97Sparsity)，保留 Wan 底座组件，不作为从零训练的新底座。模型卡确认采用 [RoLA](https://arxiv.org/abs/2609.06712v3) 的稀疏注意力和 [CrossDistill](https://arxiv.org/abs/2609.14725v2) 的蒸馏方法。三个报告分别核对署名，模型尺寸和稀疏率版本不另算；北大袁坤、崔斌各新增 4 对去重共同署名。
+- 百度 [ERNIE-Image](https://arxiv.org/abs/2605.25347v1) 已公开[完整图像生成权重](https://huggingface.co/baidu/ERNIE-Image/tree/main)，Base、Turbo 和 Aes 不拆算三份报告。本次只补发布来源，不计分。
+
 ## 2026-12-12：补录腾讯 ARC 联合发布的三个视频模型
 
 - [CubeComposer](https://arxiv.org/abs/2603.04291v1) 开放 [3K 和 4K 权重](https://huggingface.co/TencentARC/CubeComposer/tree/main)，两种分辨率按一篇报告归并；[NVComposer](https://arxiv.org/abs/2412.03517v2) 则有独立的[完整发布](https://huggingface.co/TencentARC/NVComposer/tree/main)。港中大窦琪、薛天帆分别新增 1 对和 2 对，相同共同署名跨篇只计一次。
