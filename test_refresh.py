@@ -231,6 +231,25 @@ class DiscoveryTests(unittest.TestCase):
             self.assertCountEqual([x['title'] for x in crawler.select_models(
                 cards, vendor, account, family, NOW)], originals)
 
+    def test_qianfan_and_tailsteer_canonical_model_sources(self):
+        for vendor, owner, family, name, exclusions in [
+            ('百度','baidu','qianfan_vl_original','Qianfan-VL-3B',['Qianfan-VL-8B','Qianfan-VL-70B']),
+            ('百度','baidu','qianfan_ocr_original','Qianfan-OCR',['Qianfan-OCR-v2','Qianfan-OCR-Adapter']),
+            ('商汤','sensenova','tailsteer_original','SenseNova-U1.5-8B-MoT-TailSteer',
+             ['SenseNova-U1.5-8B-MoT','SenseNova-U1.5-8B-MoT-TailSteer-LoRA']),
+        ]:
+            self.assertIn((vendor,owner,family),crawler.ACCOUNTS)
+            cards=[{'id': k,'createdAt':'2026-11-20T00:00:00Z'} for k in
+                   [*[owner+'/'+n for n in [name,name+'-GGUF',*exclusions]],'mirror/'+name]]
+            self.assertEqual([x['title'] for x in crawler.select_models(
+                cards,vendor,owner,family,NOW)],[name])
+        for title in ('Qianfan-VL: Domain-Enhanced Universal Vision-Language Models',
+                      'Qianfan-OCR: A Unified End-to-End Model for Document Intelligence',
+                      'TailSteer: Trajectory-Tail Steering for Drift-Resistant Multi-turn Image Editing'):
+            self.assertIsNotNone(crawler.TERMS.search(title),title)
+        self.assertIsNone(crawler.TERMS.search('TailSteer-GGUF: Trajectory-Tail Steering'))
+        self.assertIsNone(crawler.TERMS.search('Qianfan-OCR-v2: A Unified End-to-End Model'))
+
     def test_spark_wan_and_ernie_image_model_sources(self):
         for vendor, owner, family, name, other in [
             ('阿里巴巴','alibabagroup','spark_wan_original','SparkWan2.1-T2V-14B-720P-0.97Sparsity','SparkStreamer-H3-33B-158F-4Step-FP8'),

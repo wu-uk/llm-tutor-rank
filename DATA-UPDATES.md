@@ -1,5 +1,10 @@
 # 数据更新记录
 
+## 2026-12-12：补录商汤 TailSteer 与百度千帆两份报告
+
+- 香港中文大学、商汤及上海人工智能实验室联合署名的 [TailSteer](https://arxiv.org/abs/2611.06741v2) 已由商汤发布[全模型训练后的完整权重](https://huggingface.co/sensenova/SenseNova-U1.5-8B-MoT-TailSteer/tree/main)，不把它算作从零训练的底座，也不将实验用的其他底座归为相应厂商发布。港中大薛天帆新增 4 对去重共同署名。
+- 百度千帆 [Qianfan-VL](https://arxiv.org/abs/2509.18189v1) [同时发布 3B、8B 和 70B](https://cloud.baidu.com/news/news_8a9355bf-8e8d-4e37-ae08-8047fccdb190)，按一篇报告合并；独立的 [Qianfan-OCR](https://arxiv.org/abs/2603.13398v1) 有[完整权重](https://huggingface.co/baidu/Qianfan-OCR/tree/main)。两份报告本轮只补发布来源，未计入新的师生共同署名。
+
 ## 2026-12-12：补录 SparkDiffusion 与百度 ERNIE-Image
 
 - 阿里巴巴和高校联合署名的 [SparkDiffusion](https://arxiv.org/abs/2609.23153v2) 发布了[训练后的 SparkWan 14B 模型权重](https://huggingface.co/alibabagroup/SparkWan2.1-T2V-14B-720P-0.97Sparsity)，保留 Wan 底座组件，不作为从零训练的新底座。模型卡确认采用 [RoLA](https://arxiv.org/abs/2609.06712v3) 的稀疏注意力和 [CrossDistill](https://arxiv.org/abs/2609.14725v2) 的蒸馏方法。三个报告分别核对署名，模型尺寸和稀疏率版本不另算；北大袁坤、崔斌各新增 4 对去重共同署名。

@@ -96,6 +96,7 @@ for(const [query,expectedNames] of [
   ['北大 GenCompositor',['张健']],
   ['北大 SparkWan',['袁坤','崔斌']],
   ['CrossDistill',['袁坤']],
+  ['港中大 TailSteer',['薛天帆']],
   ['Qwen-CUA',['余涛']],
 ]){
   get('clear').onclick();search.value=query;search.oninput();
