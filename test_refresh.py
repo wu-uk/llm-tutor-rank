@@ -231,6 +231,22 @@ class DiscoveryTests(unittest.TestCase):
             self.assertCountEqual([x['title'] for x in crawler.select_models(
                 cards, vendor, account, family, NOW)], originals)
 
+    def test_prism_omniweaving_and_longcat_image_originals(self):
+        for vendor,owner,family,name,extras in [
+            ('腾讯','FrancisRing','prism_hunyuan_original','Prism',['Prism-Pro','Prism-FP8']),
+            ('腾讯','tencent','omniweaving_original','HY-OmniWeaving',['HY-OmniWeaving-FP8','HY-OmniWeaving-Adapter']),
+            ('美团','meituan-longcat','longcat_image_original','LongCat-Image',['LongCat-Image-Edit','LongCat-Image-Turbo']),
+        ]:
+            cards=[{'id': k,'createdAt':'2026-11-20T00:00:00Z'} for k in
+                   [*[owner+'/'+n for n in [name,*extras]],'mirror/'+name]]
+            self.assertIn((vendor,owner,family),crawler.ACCOUNTS)
+            self.assertEqual([x['title'] for x in crawler.select_models(
+                cards,vendor,owner,family,NOW)],[name])
+        self.assertIsNotNone(crawler.TERMS.search('Prism: Dynamic Sparse Attention for Native 2K'))
+        self.assertIsNotNone(crawler.TERMS.search('OmniWeaving: Towards Unified Video Generation'))
+        self.assertIsNotNone(crawler.TERMS.search('LongCat-Image Technical Report'))
+        self.assertIsNone(crawler.TERMS.search('Prism-Pro: Dynamic Sparse Attention for Native 2K'))
+
     def test_dfly2_original_adopted_drafter(self):
         vendor,owner,family='腾讯','AngelSlim','dfly2_original'
         names=['Hy4-flash-DFly2-B6','Hy4-flash-DFly2-B6-GGUF','DeepSeek-V4.1-Flash-DFly2-B6']

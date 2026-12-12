@@ -99,6 +99,8 @@ for(const [query,expectedNames] of [
   ['港中大 TailSteer',['薛天帆']],
   ['MT Forcing',['林达华','赵昊','饶安逸']],
   ['Open Vision Reasoner',['Vishal M. Patel']],
+  ['复旦 Prism',['吴祖煊','姜育刚']],
+  ['浙大 OmniWeaving',['唐四亮']],
   ['Qwen-CUA',['余涛']],
 ]){
   get('clear').onclick();search.value=query;search.oninput();

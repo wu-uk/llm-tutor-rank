@@ -1,5 +1,11 @@
 # 数据更新记录
 
+## 2026-12-12：补录腾讯混元视频模型和美团 LongCat-Image
+
+- 混元、复旦与浙大联合研究的 [Prism](https://arxiv.org/abs/2610.05416v1) [发布了训练后的完整权重](https://github.com/Tencent-Hunyuan/Prism#news)。它从 MOVA 初始化后独立训练，不重复归入 MOVA；两种预览版权重按同一报告处理。复旦吴祖煊、姜育刚各新增 2 对去重共同署名。
+- 混元 [OmniWeaving](https://arxiv.org/abs/2603.24458v2) 有[完整官方权重](https://huggingface.co/tencent/HY-OmniWeaving/tree/main)。按发布对应的 v2 核对，不将 v3 新增署名倒填；浙大唐四亮新增 1 对。
+- 美团 [LongCat-Image](https://arxiv.org/abs/2512.07584v1) 的原始图像生成模型有[完整官方权重](https://huggingface.co/meituan-longcat/LongCat-Image/tree/main)。本轮只补发布来源，不计分。
+
 ## 2026-12-12：补录 PaCoRe、Open Vision Reasoner 和腾讯 DFly2
 
 - 阶跃星辰 [PaCoRe](https://arxiv.org/abs/2601.05593v1) 有[原始 8B 权重](https://huggingface.co/stepfun-ai/PaCoRe-8B/tree/main)，其并行汇总方案也实际用于 [Step3-VL-10B 的推理](https://arxiv.org/html/2601.09668v2#S4.SS1.SSS0.Px2)。方法单独核对，本轮只补发布证据，不改分。
