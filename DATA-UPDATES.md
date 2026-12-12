@@ -1,5 +1,9 @@
 # 数据更新记录
 
+## 2026-12-12：补录小米 OneVL 和 MiMo-Embodied 的共同署名
+
+- 按首次发布对应的 [OneVL v1](https://arxiv.org/abs/2604.18486v1)（[官方 NAVSIM 权重](https://huggingface.co/xiaomi-research/OneVL_NAVSIM/tree/main)）和 [MiMo-Embodied v1](https://arxiv.org/abs/2511.16518v1)（[官方 7B 权重](https://huggingface.co/XiaomiMiMo/MiMo-Embodied-7B)）核对具名作者。同济大学陈广在两篇分别有 9 对、6 对，跨篇去重后新增 12 对；清华大学丁文伯在 MiMo-Embodied 新增 6 对。两篇都已收录，本次不重复增加报告数。
+
 ## 2026-12-12：补录小米 XEmbodied 和 OneVL
 
 - [XEmbodied 首版](https://arxiv.org/abs/2604.18484v1)对应小米发布的 [3DA 主模型权重](https://github.com/xiaomi-research/xiaomi_spatialembodied#checkpoints)。它在既有视觉语言底座上训练几何分支及融合模型；本次只核录实际发布的部分，不把未发布的 EIEA 权重算作另一模型。清华杨殿阁、江昆各新增 3 对去重共同署名。
