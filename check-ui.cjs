@@ -103,6 +103,8 @@ for(const [query,expectedNames] of [
   ['浙大 OmniWeaving',['唐四亮']],
   ['清华 XEmbodied',['杨殿阁','江昆']],
   ['同济 OneVL',['陈广']],
+  ['同济 UniDriveVLA',['陈广']],
+  ['华科 UniDriveVLA',['刘文予','王兴刚']],
   ['清华 MiMo-Embodied',['丁文伯']],
   ['Qwen-CUA',['余涛']],
 ]){

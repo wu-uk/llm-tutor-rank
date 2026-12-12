@@ -1,5 +1,11 @@
 # 数据更新记录
 
+## 2026-12-13：补录美团视频模型发布和小米共同署名
+
+- 美团 [LongCat-Video](https://arxiv.org/abs/2510.22200v1) 于 2025 年 10 月 25 日[发布原始视频生成权重](https://huggingface.co/meituan-longcat/LongCat-Video/tree/main/dit)。独立训练的 [Avatar 1.5](https://arxiv.org/abs/2605.26486v1) 于 2026 年 5 月 21 日[发布](https://github.com/meituan-longcat/LongCat-Video#-latest-news)，5 月 26 日上线具名报告；[非量化原始权重](https://huggingface.co/meituan-longcat/LongCat-Video-Avatar-1.5/tree/main/base_model)与八步蒸馏加速包不重复收录。本轮两份报告只补发布来源，不计分。
+- Avatar 1.5 的[报告第 3.5 节](https://arxiv.org/html/2605.26486v1#S3.SS5)确认采用已收录的 MultiTalk 训练方案及 L-RoPE；Avatar 1.6 的[报告第 2.3.3 节](https://arxiv.org/html/2611.18822v2#S2.SS3.SSS3)确认采用已收录的 OPSD-V 上下文替换。补一手来源，不重复计分。
+- 小米 [UniDriveVLA v1](https://arxiv.org/abs/2604.02190v1) 和 [MiMo-Embodied v1](https://arxiv.org/abs/2511.16518v1) 均已收录。复核正式署名和同期身份后，陈广在 UniDriveVLA 新增 4 对；MiMo-Embodied 为陈广、丁文伯各新增 1 对。合计新增 6 对去重共同署名。
+
 ## 2026-12-12：补录小米 OneVL 和 MiMo-Embodied 的共同署名
 
 - 按首次发布对应的 [OneVL v1](https://arxiv.org/abs/2604.18486v1)（[官方 NAVSIM 权重](https://huggingface.co/xiaomi-research/OneVL_NAVSIM/tree/main)）和 [MiMo-Embodied v1](https://arxiv.org/abs/2511.16518v1)（[官方 7B 权重](https://huggingface.co/XiaomiMiMo/MiMo-Embodied-7B)）核对具名作者。同济大学陈广在两篇分别有 9 对、6 对，跨篇去重后新增 12 对；清华大学丁文伯在 MiMo-Embodied 新增 6 对。两篇都已收录，本次不重复增加报告数。

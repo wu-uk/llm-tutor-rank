@@ -260,6 +260,24 @@ class DiscoveryTests(unittest.TestCase):
         self.assertIsNotNone(crawler.TERMS.search('LongCat-Image Technical Report'))
         self.assertIsNone(crawler.TERMS.search('Prism-Pro: Dynamic Sparse Attention for Native 2K'))
 
+    def test_longcat_video_variants_and_unidrive_report(self):
+        owner='meituan-longcat'
+        cases={
+            'longcat_video_original':'LongCat-Video',
+            'longcat_video_avatar15_original':'LongCat-Video-Avatar-1.5',
+            'longcat_avatar':'LongCat-Video-Avatar-1.6',
+        }
+        names=[*cases.values(),'LongCat-Video-FP8','LongCat-Video-Avatar-1.5-INT8',
+               'LongCat-Video-Avatar-1.51','LongCat-Video-Avatar-1.6-Index']
+        cards=[{'id':prefix+'/'+name,'createdAt':'2026-11-20T00:00:00Z'}
+               for prefix in (owner,'mirror') for name in names]
+        for family,name in cases.items():
+            self.assertIn(('美团',owner,family),crawler.ACCOUNTS)
+            self.assertEqual([x['title'] for x in crawler.select_models(cards,'美团',owner,family,NOW)],[name])
+        self.assertIsNotNone(crawler.TERMS.search(
+            'UniDriveVLA: Unifying Understanding, Perception, and Action Planning'))
+        self.assertIsNone(crawler.TERMS.search('UniDriveVLA-GGUF: Unifying Understanding, Perception, and Action Planning'))
+
     def test_dfly2_original_adopted_drafter(self):
         vendor,owner,family='腾讯','AngelSlim','dfly2_original'
         names=['Hy4-flash-DFly2-B6','Hy4-flash-DFly2-B6-GGUF','DeepSeek-V4.1-Flash-DFly2-B6']
