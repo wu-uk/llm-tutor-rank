@@ -573,3 +573,14 @@ for (const [q, expected] of [
   assert.deepEqual(renderedNames().sort(),expected.sort(),q);
 }
 get('clear').onclick(); all();
+
+for (const [q, expected] of [
+  ['阿里巴巴 RynnUnify',['Shijian Lu','Jianfei Yang','刘成菊','梁小丹','王越']],
+  ['RynnBrain 1.1',['Shijian Lu','Jianfei Yang','刘成菊']],
+  ['浙江大学 RynnBrain',['张文桥']],
+  ['HoloCT',[]],
+]) {
+  get('clear').onclick(); search.value=q; search.oninput();
+  assert.deepEqual(renderedNames().sort(),expected.sort(),q);
+}
+get('clear').onclick(); all();

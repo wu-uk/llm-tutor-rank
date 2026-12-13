@@ -631,3 +631,10 @@
 
 - [Lumos-1 v1](https://arxiv.org/abs/2507.08801v1) 于 2025 年 7 月 11 日提交，[同月原始检查点](https://huggingface.co/Alibaba-DAMO-Academy/Lumos-1/commit/6fdd15e521c5e544ebb4a417e74322661d82eed3)包括原始 1B 和 3B 发布。同篇报告的模型规模、训练阶段及后续 SFT 不另计；浙江大学杨易新增 3 对共同署名。
 - [LumosX v1](https://arxiv.org/abs/2603.20192v1)（[ICLR 正式版](https://proceedings.iclr.cc/paper_files/paper/2026/hash/ee6e771ce962badeea34b918d3f962dd-Abstract-Conference.html)）与 Lumos-1 是独立技术报告，有[原始完整训练权重](https://huggingface.co/Alibaba-DAMO-Academy/LumosX/commit/975c5cee57c86193d293a0b63ea9ba7b6ff691e7)。浙江大学刘勇新增 2 对共同署名。采集只匹配两款第一方模型卡，排除镜像、量化和适配包。
+
+## 2026-12-13：补录达摩院具身模型与 HoloCT
+
+- [RynnBrain 初代](https://arxiv.org/abs/2602.14979v1) 于 2 月 13 日提交报告，达摩院 [2 月 2 日公布权重](https://huggingface.co/Alibaba-DAMO-Academy/RynnBrain-8B)，对应[首批完整模型](https://huggingface.co/Alibaba-DAMO-Academy/RynnBrain-8B/commit/b530b95c2a1d33748205abc2ce2459fad9114b25)。[RynnBrain 1.1](https://arxiv.org/abs/2607.17977v1) 有[独立训练权重](https://huggingface.co/Alibaba-DAMO-Academy/RynnBrain1.1-2B/commit/426312a5b1f16b0fdcc639aa3e21ec1e909a5c72)，同一 1.1 报告的不同规模不重复计篇。
+- [RynnUnify](https://arxiv.org/abs/2610.32965v1) 采用原版 [16B 模型权重](https://huggingface.co/Alibaba-DAMO-Academy/RynnUnify-Base/commit/523b87652f444caa18f38b7edb1dc602f8749709)对应的初版具名署名。WAM、推理版本以及 Rynn-VP 评测不另算此报告。
+- 三篇具身报告跨篇去重后共新增 30 对共同署名，覆盖南洋理工大学、同济大学、浙江大学和中山大学的 6 位教师。以各篇报告当时可核验的身份为准。
+- [HoloCT](https://arxiv.org/abs/2611.06471v1) 的 [4B](https://huggingface.co/Alibaba-DAMO-Academy/HoloCT-4B/commit/ef5b106297c1487898e1c4aec5b2eeabef9934a9) 和 [8B](https://huggingface.co/Alibaba-DAMO-Academy/HoloCT-8B/commit/e07145e6417b3ae73820da0aa9c3126f715b067c) 发布共用一份报告。本轮只补发布来源，未新增计分。
