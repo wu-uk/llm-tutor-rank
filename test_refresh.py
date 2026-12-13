@@ -308,6 +308,8 @@ class DiscoveryTests(unittest.TestCase):
             ('阿里巴巴', 'Alibaba-DAMO-Academy', 'damo_rynnec_original', ['RynnEC-2B', 'RynnEC-7B'], ['RynnEC-Bench', 'RynnEC-2B-GGUF']),
             ('阿里巴巴', 'Alibaba-DAMO-Academy', 'damo_rynnvalue_original', ['RynnValue-4B', 'RynnValue-8B'], ['RynnValue-4B-Quantile', 'RynnValue-8B-GGUF']),
             ('阶跃星辰', 'stepfun-ai', 'step_nextstep1_original', ['NextStep-1-Large'], ['NextStep-1-Large-Edit', 'NextStep-1.1', 'NextStep-1-Large-GGUF']),
+            ('智谱', 'zai-org', 'zai_ui2code_n_original', ['UI2Code_N'], ['UI2Code_N-GGUF', 'UI2Code_N-LoRA', 'UI2Code_N-FP8']),
+            ('华为', 'paris-noah', 'huawei_mantisv2_original', ['MantisV2'], ['MantisV2-INT8', 'MantisV2-Demo', 'MantisPlus']),
             ('智谱', 'zai-org', 'zai_glm5_reviewed', ['GLM-5.1', 'GLM-5.2'], ['GLM-5.1-GGUF', 'GLM-5.2-FP8', 'GLM-5']),
             ('智谱', 'zai-org', 'zai_cogvideox_reviewed', ['CogVideoX-5b'], ['CogVideoX-5b-I2V', 'CogVideoX1.5-5B', 'CogVideoX-5b-GGUF']),
             ('智谱', 'zai-org', 'zai_cogview_reviewed', ['CogView4-6B', 'CogView3-Plus-3B'], ['CogView4-6B-GGUF', 'CogView3-Plus-3B-LoRA']),
