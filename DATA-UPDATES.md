@@ -602,3 +602,12 @@
 - 腾讯 ARC [Looking Ahead v1](https://arxiv.org/abs/2610.29989v1) 发布[原始全量权重](https://huggingface.co/TencentARC/Looking-Ahead/tree/main)，两个规模与对照权重仍是同篇报告。南京大学王利民计 2 对；区分了同名的另一位教师和这篇的学生作者。
 - 腾讯混元 [WorldMirror v1](https://arxiv.org/abs/2510.10726v1) 是独立的三维重建模型，[官方仓库](https://github.com/Tencent-Hunyuan/HunyuanWorld-Mirror#news) 记录 2025 年 10 月 22 日开放原始权重。香港中文大学袁奕萱与浙江大学罗亚威各计 2 对。
 - 模型卡扫描增加地平线 Uni3R、NoDrift3R 与腾讯 Looking Ahead 的精确官方仓库匹配；量化、镜像和评测衍生版本不重复收录。
+
+## 2026-12-13：腾讯世界模型与快手风格生成
+
+- 腾讯混元 [Voyager v1](https://arxiv.org/abs/2506.04225v1) 有[原始视频变换器权重](https://huggingface.co/tencent/HunyuanWorld-Voyager/tree/main/Voyager/transformers)。哈尔滨工业大学左旺孟、香港城市大学 Rynson W. H. Lau 各有 4 位经核在读的学生共同署名。
+- 腾讯混元 [WorldPlay v1](https://arxiv.org/abs/2512.14614v1) 对应 [HY-World 1.5](https://github.com/Tencent-Hunyuan/HY-WorldPlay)，[原始自回归权重](https://huggingface.co/tencent/HY-WorldPlay/tree/main/ar_model)与同报告的大小、蒸馏及训练变体去重。北航王云红、香港科技大学张军各计 1 对。
+- 腾讯混元 [HY-World 2.0 v1](https://arxiv.org/abs/2604.14268v1) 发布了 [WorldMirror 2.0 等原始权重](https://huggingface.co/tencent/HY-World-2.0)，与前代独立报告区分；报告正文署团队名，个人贡献名单不计分。
+- 腾讯 ARC [Multics v1](https://arxiv.org/abs/2610.17201v1) 发布[经过训练的四人版原始权重](https://huggingface.co/TencentARC/Multics/commit/16805ce5e9e3ff0f116a15d13f0e35c140f0009e)，香港大学刘希慧增加 4 对共同署名。
+- 快手 Kolors [CoTyle v1](https://arxiv.org/abs/2511.10555v1) 有[官方原始权重](https://huggingface.co/Kwai-Kolors/CoTyle/tree/main)，包括自回归风格生成器和继续训练的扩散模型。北京航空航天大学康国梁计 1 对；使用论文正式署名，不以项目页名单或毕业后的校名署名替代。
+- 模型卡采集增加上述五个第一方型号的精确匹配；镜像、量化和其他版本不重复计算。

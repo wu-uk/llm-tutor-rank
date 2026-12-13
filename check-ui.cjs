@@ -528,3 +528,14 @@ for(const [q,expected] of [
   assert.deepEqual(renderedNames().sort(),expected.sort(),q);
 }
 get('clear').onclick(); all();
+
+for(const [q,expected] of [
+  ['腾讯 HunyuanWorld-Voyager',['左旺孟','Rynson W. H. Lau']],
+  ['HY-WorldPlay',['张军','王云红']],
+  ['腾讯 Multics',['刘希慧']],
+  ['快手 CoTyle',['康国梁']],
+]){
+  get('clear').onclick();search.value=q;search.oninput();
+  assert.deepEqual(renderedNames().sort(),expected.sort(),q);
+}
+get('clear').onclick(); all();
