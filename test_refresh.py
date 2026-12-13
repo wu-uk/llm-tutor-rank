@@ -293,6 +293,8 @@ class DiscoveryTests(unittest.TestCase):
             ('地平线','HorizonRobotics','horizon_holobrain05_original',['HoloBrain_v0.5','HoloBrain-v0.5-Discrete'],['HoloBrain_v0.5_sim','HoloBrain-v0.5-Discrete-GGUF','HoloBrain_v0.0_Qwen']),
             ('地平线','HorizonRobotics','horizon_uni3r_original',['Uni3R'],['Uni3R-GGUF','Uni3R-Mirror','Uni3R-v2']),
             ('地平线','HorizonRobotics','horizon_nodrift3r_original',['NoDrift3R'],['NoDrift3R-FP8','NoDrift3R-Eval','NoDrift3R-v2']),
+            ('阿里巴巴', 'Alibaba-DAMO-Academy', 'damo_lumos_1_original', ['Lumos-1'], ['Lumos-1-GGUF', 'Lumos-1-SFT', 'Lumos-1-Nexus', 'Lumos-1-LoRA']),
+            ('阿里巴巴', 'Alibaba-DAMO-Academy', 'damo_lumos_x_original', ['LumosX'], ['LumosX-GGUF', 'LumosX-PG', 'LumosX-LoRA', 'UniLumos']),
             ('腾讯','tencent','tencent_hy_world2_original',['HY-World-2.0'],['HY-World-2.0-GGUF','HY-World-2.0-Mirror','HY-World-2.1']),
             ('腾讯','tencent','tencent_worldplay_original',['HY-WorldPlay'],['HY-WorldPlay-FP8','HY-WorldPlay-Eval','HY-WorldPlay2']),
             ('腾讯','tencent','tencent_voyager_original',['HunyuanWorld-Voyager'],['HunyuanWorld-Voyager-FP8','HunyuanWorld-Voyager-Adapter','HunyuanWorld-Mirror']),

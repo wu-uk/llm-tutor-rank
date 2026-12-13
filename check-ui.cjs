@@ -563,3 +563,13 @@ for (const [q, expected] of [
   assert.deepEqual(renderedNames().sort(),expected.sort(),q);
 }
 get('clear').onclick(); all();
+
+for (const [q, expected] of [
+  ['达摩院 Lumos-1',['杨易']],
+  ['阿里巴巴 LumosX',['刘勇']],
+  ['Lumos-Nexus',[]],
+]) {
+  get('clear').onclick(); search.value=q; search.oninput();
+  assert.deepEqual(renderedNames().sort(),expected.sort(),q);
+}
+get('clear').onclick(); all();

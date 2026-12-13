@@ -626,3 +626,8 @@
 - 蚂蚁 [VideoMAR v1](https://arxiv.org/abs/2506.14168v1) 与 [NeurIPS 正式版](https://papers.neurips.cc/paper_files/paper/2025/hash/5255f5dcf1bd6532aed9470bb556c64a-Abstract-Conference.html)均为同样的 8 位具名作者，对应[官方原始双阶段权重](https://huggingface.co/inclusionAI/Ming-VideoMAR/commit/b1ffb1d00e751d6888562dbb5aa38e749c3a5c27)。中国科学技术大学赵峰新增 1 对。
 - 蚂蚁 [Ming-Lite-Uni](https://arxiv.org/abs/2505.02471v1) 与 [Ming-Omni](https://arxiv.org/abs/2506.09344v1) 是不同报告；后者实际采用前者的视觉生成模块，首发权重名为 [Ming-Lite-Omni](https://huggingface.co/inclusionAI/Ming-Lite-Omni/commit/dd5f8319833877ce82342e96816e3823585c850c)。[Ming-Flash-Omni](https://arxiv.org/abs/2510.24821v1) 的 [Preview](https://huggingface.co/inclusionAI/Ming-flash-omni-Preview) 和 [2.0](https://huggingface.co/inclusionAI/Ming-flash-omni-2.0) 共享同一报告 ID，不重复收录。三份报告首页署团队，只补来源。
 - 美团 [LongCat-2.5](https://tech.meituan.com/2026/11/02/Meituan-LongCat-2.5.html) 于 11 月 2 日发布，11 月 10 日[开放原始模型](https://tech.meituan.com/2026/11/10/Meituan-LongCat-2.5-Open-Source.html)，[官方文件目录](https://huggingface.co/meituan-longcat/LongCat-2.5/tree/main)含 208 个主权重分片；公司技术文章补发布来源，不计个人署名。
+
+## 2026-12-13：补录阿里达摩院 Lumos 系列具名报告
+
+- [Lumos-1 v1](https://arxiv.org/abs/2507.08801v1) 于 2025 年 7 月 11 日提交，[同月原始检查点](https://huggingface.co/Alibaba-DAMO-Academy/Lumos-1/commit/6fdd15e521c5e544ebb4a417e74322661d82eed3)包括原始 1B 和 3B 发布。同篇报告的模型规模、训练阶段及后续 SFT 不另计；浙江大学杨易新增 3 对共同署名。
+- [LumosX v1](https://arxiv.org/abs/2603.20192v1)（[ICLR 正式版](https://proceedings.iclr.cc/paper_files/paper/2026/hash/ee6e771ce962badeea34b918d3f962dd-Abstract-Conference.html)）与 Lumos-1 是独立技术报告，有[原始完整训练权重](https://huggingface.co/Alibaba-DAMO-Academy/LumosX/commit/975c5cee57c86193d293a0b63ea9ba7b6ff691e7)。浙江大学刘勇新增 2 对共同署名。采集只匹配两款第一方模型卡，排除镜像、量化和适配包。
