@@ -584,3 +584,14 @@ for (const [q, expected] of [
   assert.deepEqual(renderedNames().sort(),expected.sort(),q);
 }
 get('clear').onclick(); all();
+
+for (const [q, expected] of [
+  ['香港中文大学 RynnVLA-Latent',['李钟毓']],
+  ['RynnWorld-Latent',['李钟毓']],
+  ['RynnVLA-002',['Hao Chen']],
+  ['MolinX Neso',[]],
+]) {
+  get('clear').onclick(); search.value=q; search.oninput();
+  assert.deepEqual(renderedNames().sort(),expected.sort(),q);
+}
+get('clear').onclick(); all();

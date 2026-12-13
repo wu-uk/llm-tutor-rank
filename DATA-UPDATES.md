@@ -638,3 +638,10 @@
 - [RynnUnify](https://arxiv.org/abs/2610.32965v1) 采用原版 [16B 模型权重](https://huggingface.co/Alibaba-DAMO-Academy/RynnUnify-Base/commit/523b87652f444caa18f38b7edb1dc602f8749709)对应的初版具名署名。WAM、推理版本以及 Rynn-VP 评测不另算此报告。
 - 三篇具身报告跨篇去重后共新增 26 对共同署名，覆盖南洋理工大学、同济大学、浙江大学和中山大学的 5 位教师。以各篇报告当时可核验的身份为准。
 - [HoloCT](https://arxiv.org/abs/2611.06471v1) 的 [4B](https://huggingface.co/Alibaba-DAMO-Academy/HoloCT-4B/commit/ef5b106297c1487898e1c4aec5b2eeabef9934a9) 和 [8B](https://huggingface.co/Alibaba-DAMO-Academy/HoloCT-8B/commit/e07145e6417b3ae73820da0aa9c3126f715b067c) 发布共用一份报告。本轮只补发布来源，未新增计分。
+
+## 2026-12-13：补录 RynnVLA、RynnWorld 和 MolinX Neso
+
+- 达摩院 [RynnVLA-Latent](https://arxiv.org/abs/2610.34356v1) 与 [RynnWorld-Latent](https://arxiv.org/abs/2610.36791v1) 分别发布[原始 VLA 检查点](https://huggingface.co/Alibaba-DAMO-Academy/RynnVLA-Latent-4B/commit/1f8878794fe9d062696abe574a68f74b44bffb21)和[原始世界模型权重](https://huggingface.co/Alibaba-DAMO-Academy/RynnWorld-Latent/commit/c5bd62287d4d42cb737198661024993327db7b48)。两篇报告各有 2 条通过核对的共同署名，跨篇去重后香港中文大学李钟毓新增 3 对。
+- [RynnVLA-002 初版](https://arxiv.org/pdf/2511.17502v1#page=1)与[公司完整模型存档](https://huggingface.co/Alibaba-DAMO-Academy/RynnVLA-002/commit/be44787bfdf010799129dbd3752637f5c52ca957)补入。浙江大学 Hao Chen 新增 1 对，以首版正式具名名单为准，不混用后续版本。
+- [RynnUnify 初版](https://arxiv.org/abs/2610.32965v1)的一位作者补齐了同期在读证据，对 4 位既有教师各新增 1 对。此前无法消歧的同名作者仍不计。
+- [Neso](https://arxiv.org/abs/2612.02557v1) 来自 [MolinX](https://molinx.com/research/neso/index.html)，[4B](https://huggingface.co/molinx-ai/Neso-4B/commit/6323268ff1e89f0775c77a99a3a0c408abd3ddb7) 和 [27B](https://huggingface.co/molinx-ai/Neso-27B/commit/64941f20f78fbdc20a180595fb9b36826200698d) 共享一份报告。正式首页只署团队，贡献名单不计个人分。
