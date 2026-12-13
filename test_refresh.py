@@ -280,6 +280,8 @@ class DiscoveryTests(unittest.TestCase):
 
     def test_avatar_initial_nava_and_dspark_exact_release_cards(self):
         for vendor,owner,family,expected,excluded in [
+            ('地平线','HorizonRobotics','horizon_holobrain_original',['HoloBrain_v0.0_GD','HoloBrain_v0.0_Qwen'],['HoloBrain_v0.5','HoloBrain_v0.0_GD-GGUF']),
+            ('地平线','HorizonRobotics','horizon_holobrain05_original',['HoloBrain_v0.5','HoloBrain-v0.5-Discrete'],['HoloBrain_v0.5_sim','HoloBrain-v0.5-Discrete-GGUF','HoloBrain_v0.0_Qwen']),
             ('地平线','HorizonRobotics','horizon_cogwam_original',['CogWAM'],['CogWAM-GGUF','CogWAM-v2','ReWAM']),
             ('地平线','HorizonRobotics','horizon_ego4wam_original',['Ego4WAM'],['Ego4WAM-GGUF','Ego4WAMv2','EgoWAM','CogWAM']),
             ('百度','ernie-research','baidu_ernie_code_original',['ernie-code-560m'],['ernie-code-560m-fp16','ernie-code-small','ernie-code-560m-ONNX']),
@@ -297,6 +299,7 @@ class DiscoveryTests(unittest.TestCase):
         for title in ('Ego4WAM: What Matters When Scaling Egocentric Human Data for Robot Learning?',
                       'ERNIE-Code: Beyond English-Centric Cross-lingual Pretraining for Programming Languages',
                       'ERNIE-ViLG: Unified Generative Pre-training for Bidirectional Vision-Language Generation',
+                      'HoloBrain-0 Technical Report', 'HoloBrain-0.5 Technical Report',
                       'CogWAM: Aligning Semantic Cognition with World Action Modeling via Event-Driven Interfaces',
                       'Auxiliary-Loss-Free Load Balancing Strategy for Mixture-of-Experts',
                       'mHC: Manifold-Constrained Hyper-Connections',

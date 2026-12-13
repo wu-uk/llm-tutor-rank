@@ -1,5 +1,10 @@
 # 数据更新记录
 
+## 2026-12-13：补录地平线 HoloBrain 和 DeepSeekMoE 署名
+
+- 地平线 [HoloBrain-0](https://arxiv.org/abs/2602.12062v1) 于 2 月 12 日提交报告，次日[公开基座与权重](https://www.horizon.auto/news/technology/435)。[HoloBrain-0.5](https://arxiv.org/abs/2611.34449v1) 则于 11 月 24 日[发布](https://www.horizon.auto/news/product/489)，次日提交 arXiv。两代分开收录；同一份 0.5 报告对应的[连续](https://huggingface.co/HorizonRobotics/HoloBrain_v0.5/tree/main)与[离散](https://huggingface.co/HorizonRobotics/HoloBrain-v0.5-Discrete/tree/main)权重不重复计数。两份技术报告本次只补公开来源，不计分。
+- 复核已收录的 [DeepSeekMoE 2024 年 1 月首版](https://arxiv.org/abs/2401.06066v1)与[官方原始模型](https://huggingface.co/deepseek-ai/deepseek-moe-16b-base/tree/main)。北大穗志方新增 3 对去重共同署名，按 1 月时的学生身份核实，不用后续会议发表日期替代。
+
 ## 2026-12-13：补录 CogWAM、初代 ERNIE-ViLG 和 DeepSeek 路由方法
 
 - 地平线 [CogWAM v1](https://arxiv.org/abs/2609.37721v1) 于 9 月 29 日提交，[地平线原始权重](https://huggingface.co/HorizonRobotics/CogWAM/tree/main)对应 RoboDojo，不把论文中的其他实验算作已发布权重。西安交大周三平、中科大王杰各新增 2 对共同署名。

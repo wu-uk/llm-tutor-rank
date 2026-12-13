@@ -336,6 +336,8 @@ for(const [q,expected] of [
   ['上海交大 GROW',['陈谐']],
   ['复旦 Ego4WAM',['吴祖煊']],
   ['CogWAM',['周三平','王杰']],
+  ['北大 DeepSeekMoE',['穗志方']],
+  ['HoloBrain-0',[]],
   ['北大 Auxiliary-Loss-Free',['孙栩']],
   ['上海交大 CogWAM',[]],
   ['北京大学 DSpark',['张辉帅','赵东岩']],
