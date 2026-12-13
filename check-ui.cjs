@@ -539,3 +539,16 @@ for(const [q,expected] of [
   assert.deepEqual(renderedNames().sort(),expected.sort(),q);
 }
 get('clear').onclick(); all();
+
+for (const [q, expected] of [
+  ['腾讯 GAE-D64-1B',['刘缘','杨世杰']],
+  ['腾讯 RollingForcing',['Shijian Lu']],
+  ['腾讯 WorldCompass',['赵恒爽','赵洲']],
+  ['快手 LPM',['王斌']],
+  ['WorldCrafter',[]],
+  ['Ming-UniAudio',[]],
+]) {
+  get('clear').onclick(); search.value=q; search.oninput();
+  assert.deepEqual(renderedNames().sort(),expected.sort(),q);
+}
+get('clear').onclick(); all();

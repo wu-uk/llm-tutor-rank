@@ -611,3 +611,11 @@
 - 腾讯 ARC [Multics v1](https://arxiv.org/abs/2610.17201v1) 发布[经过训练的四人版原始权重](https://huggingface.co/TencentARC/Multics/commit/16805ce5e9e3ff0f116a15d13f0e35c140f0009e)，香港大学刘希慧增加 4 对共同署名。
 - 快手 Kolors [CoTyle v1](https://arxiv.org/abs/2511.10555v1) 有[官方原始权重](https://huggingface.co/Kwai-Kolors/CoTyle/tree/main)，包括自回归风格生成器和继续训练的扩散模型。北京航空航天大学康国梁计 1 对；使用论文正式署名，不以项目页名单或毕业后的校名署名替代。
 - 模型卡采集增加上述五个第一方型号的精确匹配；镜像、量化和其他版本不重复计算。
+
+## 2026-12-13：补录腾讯世界模型、快手视频修复和蚂蚁语音模型
+
+- 腾讯 ARC [GAE-D64-1B](https://arxiv.org/abs/2609.24981v1) 于 9 月 21 日提交，次日[发布完整权重](https://huggingface.co/TencentARC/GAE-D64-1B/commit/9825f88245fd9b7b296388d3cfbdff4fc5ff37ca)，对应报告中的定性展示模型，不是表 5 至 7 的评测权重。香港科技大学刘缘、杨世杰各计 3 对。
+- 腾讯 ARC [Rolling Forcing v1](https://arxiv.org/abs/2509.25161v1) 提交于 2025 年 9 月 29 日，[完整后训练权重](https://huggingface.co/TencentARC/RollingForcing/commit/2901927d0aebb3a9648a918b55b5eba64b8bbbe2)于 10 月 22 日发布。南洋理工大学 Shijian Lu 计 1 对。[WorldCrafter v1](https://arxiv.org/abs/2609.24984v1) 和[原始 Base 权重](https://huggingface.co/TencentARC/WorldCrafter-Base/commit/11cc7fa067fc196f44514724f2edab4c6c803b3e)只补发布覆盖，不计分。
+- 腾讯混元 [WorldCompass v1](https://arxiv.org/abs/2602.09022v1) 是 [WorldPlay 采用的强化学习后训练方法](https://github.com/Tencent-Hunyuan/HY-WorldPlay/blob/main/worldcompass/README.md)，不另算一款底座。香港大学赵恒爽、浙江大学赵洲各计 2 对；复核 [WorldPlay v1](https://arxiv.org/abs/2512.14614v1) 的同期身份后，香港科技大学张军和北航王云红各增 1 对。
+- 快手 [LPM v2](https://arxiv.org/html/2607.13460v2#S4) 的报告明确记录其已用于快手生产视频处理，不标为开放权重。清华大学王斌和学生的 1 对共同署名以 11 月 6 日 v2 为准；7 月 15 日的 v1 不含这组署名，不重复计篇。
+- 蚂蚁 [Ming-UniAudio v1](https://arxiv.org/abs/2511.05516v1) 对应[官方原始权重](https://huggingface.co/inclusionAI/Ming-UniAudio-16B-A3B/commit/56ce1c42af40eb5277507e9ac0cafde81f8a5f0d)，报告首页署团队，只补发布覆盖。模型卡扫描新增四个精确官方型号，排除量化、镜像及不同衍生模型。
