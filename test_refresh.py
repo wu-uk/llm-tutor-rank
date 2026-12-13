@@ -278,6 +278,15 @@ class DiscoveryTests(unittest.TestCase):
             'UniDriveVLA: Unifying Understanding, Perception, and Action Planning'))
         self.assertIsNone(crawler.TERMS.search('UniDriveVLA-GGUF: Unifying Understanding, Perception, and Action Planning'))
 
+    def test_longcat_25_uses_exact_official_route(self):
+        owner = 'meituan-longcat'
+        candidates = [{'id': owner + '/' + n, 'createdAt': '2026-11-20T00:00:00Z'}
+                      for n in ['LongCat-2.5', 'LongCat-2.5-FP8', 'LongCat-2.5-LoRA', 'LongCat-2.6']]
+        exact = crawler.select_models(candidates, '美团', owner, 'longcat_25_original', NOW)
+        broad = crawler.select_models(candidates, '美团', owner, 'longcat', NOW)
+        self.assertEqual([x['title'] for x in exact], ['LongCat-2.5'])
+        self.assertEqual([x['title'] for x in broad], ['LongCat-2.6'])
+
     def test_avatar_initial_nava_and_dspark_exact_release_cards(self):
         for vendor,owner,family,expected,excluded in [
             ('地平线','HorizonRobotics','horizon_holobrain_original',['HoloBrain_v0.0_GD','HoloBrain_v0.0_Qwen'],['HoloBrain_v0.5','HoloBrain_v0.0_GD-GGUF']),
@@ -287,6 +296,12 @@ class DiscoveryTests(unittest.TestCase):
             ('腾讯','tencent','tencent_hy_world2_original',['HY-World-2.0'],['HY-World-2.0-GGUF','HY-World-2.0-Mirror','HY-World-2.1']),
             ('腾讯','tencent','tencent_worldplay_original',['HY-WorldPlay'],['HY-WorldPlay-FP8','HY-WorldPlay-Eval','HY-WorldPlay2']),
             ('腾讯','tencent','tencent_voyager_original',['HunyuanWorld-Voyager'],['HunyuanWorld-Voyager-FP8','HunyuanWorld-Voyager-Adapter','HunyuanWorld-Mirror']),
+            ('蚂蚁 inclusionAI', 'inclusionAI', 'ant_ming_flash_omni_original', ['Ming-flash-omni-Preview', 'Ming-flash-omni-2.0'], ['Ming-flash-omni-2.0-GGUF', 'Ming-flash-omni-Preview-Mirror', 'Ming-flash-omni-3.0']),
+            ('蚂蚁 inclusionAI', 'inclusionAI', 'ant_ming_lite_uni_original', ['Ming-Lite-Uni'], ['Ming-Lite-Uni-GGUF', 'Ming-Lite-Uni-LoRA']),
+            ('蚂蚁 inclusionAI', 'inclusionAI', 'ant_ming_lite_omni_original', ['Ming-Lite-Omni', 'Ming-Lite-Omni-1.5'], ['Ming-Lite-Omni-FP8', 'Ming-Lite-Omni-1.6']),
+            ('蚂蚁 inclusionAI', 'inclusionAI', 'ant_zwz_initial_original', ['ZwZ-8B'], ['ZwZ-8B-Adapter', 'ZwZ2-4B', 'ZwZ-8B-GGUF']),
+            ('蚂蚁 inclusionAI', 'inclusionAI', 'ant_ming_videomar_original', ['Ming-VideoMAR'], ['Ming-VideoMAR-FP8', 'Ming-VideoMAR-2.0']),
+            ('美团', 'meituan-longcat', 'longcat_25_original', ['LongCat-2.5'], ['LongCat-2.5-GGUF', 'LongCat-2.5-LoRA', 'LongCat-2.6']),
             ('腾讯', 'TencentARC', 'tencent_gae_d64_original', ['GAE-D64-1B'], ['GAE-D64-1B-FP8', 'GAE-D32-1B', 'GAE-D64-1B-LoRA']),
             ('腾讯', 'TencentARC', 'tencent_rolling_forcing_original', ['RollingForcing'], ['RollingForcing-GGUF', 'RollingForcing-Mirror', 'RollingForcing-LoRA']),
             ('腾讯', 'TencentARC', 'tencent_worldcrafter_base_original', ['WorldCrafter-Base'], ['WorldCrafter-Base-FP8', 'WorldCrafter-Adapter', 'WorldCrafter-LoRA']),

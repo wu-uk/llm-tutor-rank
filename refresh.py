@@ -11,6 +11,12 @@ from urllib.request import Request,urlopen
 ROOT=Path(__file__).resolve().parent
 # Versioned tokens avoid generic words such as "ring", “KAT”, and "Pangu".
 FAMILY_PATTERNS = {
+    'ant_ming_flash_omni_original': r'ming-flash-omni-(?:preview|2\.0)$',
+    'ant_ming_lite_uni_original': r'ming-lite-uni$',
+    'ant_ming_lite_omni_original': r'ming-lite-omni(?:-1\.5)?$',
+    'ant_zwz_initial_original': r'zwz-8b$',
+    'ant_ming_videomar_original': r'ming-videomar$',
+    'longcat_25_original': r'longcat-2\.5$',
     'tencent_gae_d64_original': r'gae-d64-1b$',
     'tencent_rolling_forcing_original': r'rollingforcing$',
     'tencent_worldcrafter_base_original': r'worldcrafter-base$',
@@ -206,7 +212,7 @@ FAMILY_PATTERNS = {
     'joyai': r'joyai[-_. ](?:image|video|llm|text|omni|math|vl|echo|ra)(?:[-_. ](?:edit|v?\d+(?:\.\d+)*))?',
 }
 # These generic/ambiguous terms are meaningful only in the curated model-card accounts.
-MODEL_CARD_ONLY={'tencent_gae_d64_original','tencent_rolling_forcing_original','tencent_worldcrafter_base_original','ant_ming_uniaudio_original','tencent_hy_world2_original','tencent_worldplay_original','tencent_voyager_original','tencent_multics_original','kwaikolors_cotyle_original','horizon_uni3r_original','horizon_nodrift3r_original','tencent_looking_ahead_original','horizon_holobrain_original','horizon_holobrain05_original','horizon_cogwam_original','horizon_ego4wam_original','baidu_ernie_code_original','longcat_avatar_initial_original','baidu_nava_original','deepseek_dspark_original','longcat_video_original','longcat_video_avatar15_original','xiaomi_onevl_original','prism_hunyuan_original','omniweaving_original','longcat_image_original','dfly2_original','pacore_original','ovr_original','mt_forcing_original','step3_vl_original','qianfan_vl_original','qianfan_ocr_original','tailsteer_original','spark_wan_original','ernie_image_original','cubecomposer_original','nvcomposer_original','gencompositor_original','vast_edenlive_original','baidu_docparse_original','amphionlive_original','ant_zwz_sante_original','tele_robotics_original','keye_video_reasoning_original','keye_vl2_original','spark_tts_original','meituan_robotics0_original','kelix_aedit_original','onereason_original','ksa_original','ksa_v2_original','dasheng_audiogen_original','dreamx_creator_original','xing_audio_tools_original','kat_v1_original','kat_hipo_original','xing_audio_asr_original','longcat_audiodit2_original','vgr_searcher_original','aha_wam_original','wave0_original','xiaomi_xr1_original','vino_original','ervla_original','aura_original','wadi_original','meanvc_original','msvae_original','grow_wavcube_original','mundo_original','nexus_original','fvq_original','gstar_original','sjtu_sat_original','xiaomi_ev_original','xiaomi_world_original',
+MODEL_CARD_ONLY={'ant_ming_flash_omni_original','ant_ming_lite_uni_original','ant_ming_lite_omni_original','ant_zwz_initial_original','ant_ming_videomar_original','longcat_25_original','tencent_gae_d64_original','tencent_rolling_forcing_original','tencent_worldcrafter_base_original','ant_ming_uniaudio_original','tencent_hy_world2_original','tencent_worldplay_original','tencent_voyager_original','tencent_multics_original','kwaikolors_cotyle_original','horizon_uni3r_original','horizon_nodrift3r_original','tencent_looking_ahead_original','horizon_holobrain_original','horizon_holobrain05_original','horizon_cogwam_original','horizon_ego4wam_original','baidu_ernie_code_original','longcat_avatar_initial_original','baidu_nava_original','deepseek_dspark_original','longcat_video_original','longcat_video_avatar15_original','xiaomi_onevl_original','prism_hunyuan_original','omniweaving_original','longcat_image_original','dfly2_original','pacore_original','ovr_original','mt_forcing_original','step3_vl_original','qianfan_vl_original','qianfan_ocr_original','tailsteer_original','spark_wan_original','ernie_image_original','cubecomposer_original','nvcomposer_original','gencompositor_original','vast_edenlive_original','baidu_docparse_original','amphionlive_original','ant_zwz_sante_original','tele_robotics_original','keye_video_reasoning_original','keye_vl2_original','spark_tts_original','meituan_robotics0_original','kelix_aedit_original','onereason_original','ksa_original','ksa_v2_original','dasheng_audiogen_original','dreamx_creator_original','xing_audio_tools_original','kat_v1_original','kat_hipo_original','xing_audio_asr_original','longcat_audiodit2_original','vgr_searcher_original','aha_wam_original','wave0_original','xiaomi_xr1_original','vino_original','ervla_original','aura_original','wadi_original','meanvc_original','msvae_original','grow_wavcube_original','mundo_original','nexus_original','fvq_original','gstar_original','sjtu_sat_original','xiaomi_ev_original','xiaomi_world_original',
                  'xiaomi_driveva_original','hermes_original','hermes_plus_original'}
 TERMS=re.compile(
     r'(?<![A-Za-z0-9])(?:large language models?|llms?|vision[- ]language models?|'
@@ -275,6 +281,12 @@ ACCOUNTS = [
     ('百度','PaddlePaddle','baidu_docparse_original'),
     ('Amphion','AmphionLive','amphionlive_original'),
     ('蚂蚁 inclusionAI','inclusionAI','ant_zwz_sante_original'),
+    ('蚂蚁 inclusionAI','inclusionAI','ant_ming_flash_omni_original'),
+    ('蚂蚁 inclusionAI','inclusionAI','ant_ming_lite_uni_original'),
+    ('蚂蚁 inclusionAI','inclusionAI','ant_ming_lite_omni_original'),
+    ('蚂蚁 inclusionAI','inclusionAI','ant_zwz_initial_original'),
+    ('蚂蚁 inclusionAI','inclusionAI','ant_ming_videomar_original'),
+    ('美团','meituan-longcat','longcat_25_original'),
     ('中国电信','TeleEmbodied','tele_robotics_original'),
     ('快手','Kling-Keye-Official','keye_video_reasoning_original'),
     ('快手','Kling-Keye-Official','keye_vl2_original'),
@@ -481,7 +493,7 @@ def select_models(entries, vendor, account, family, now):
         # Dedicated routes verify these model cards; do not re-admit derivatives
         # through the broad LongCat prefix or let them crowd out other series.
         if family=='kat' and re.match(r'kat[-_]v1[-_]40b(?:$|[-_.])',name,re.I): continue
-        if family=='longcat' and re.match(r'longcat[-_](?:audiodit|flash[-_]lite)',name,re.I): continue
+        if family=='longcat' and re.match(r'longcat[-_](?:audiodit|flash[-_]lite|2\.5(?=$|[-_.]))',name,re.I): continue
         if family=='ling_ring' and re.match(r'llada2\.0[-_]uni',name,re.I): continue
         # The JD namespace also carries previews and evaluation artifacts.
         # A preview is a valid lead only until the same model's full card exists.

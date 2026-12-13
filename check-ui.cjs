@@ -552,3 +552,14 @@ for (const [q, expected] of [
   assert.deepEqual(renderedNames().sort(),expected.sort(),q);
 }
 get('clear').onclick(); all();
+
+for (const [q, expected] of [
+  ['上海交大 ZwZ-8B',['黄维然','张倬胜','孔令和']],
+  ['Ming-VideoMAR',['赵峰']],
+  ['Ming-Flash-Omni',[]],
+  ['LongCat-2.5',[]],
+]) {
+  get('clear').onclick(); search.value=q; search.oninput();
+  assert.deepEqual(renderedNames().sort(),expected.sort(),q);
+}
+get('clear').onclick(); all();

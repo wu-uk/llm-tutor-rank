@@ -619,3 +619,10 @@
 - 腾讯混元 [WorldCompass v1](https://arxiv.org/abs/2602.09022v1) 是 [WorldPlay 采用的强化学习后训练方法](https://github.com/Tencent-Hunyuan/HY-WorldPlay/blob/main/worldcompass/README.md)，不另算一款底座。香港大学赵恒爽、浙江大学赵洲各计 2 对；复核 [WorldPlay v1](https://arxiv.org/abs/2512.14614v1) 的同期身份后，香港科技大学张军和北航王云红各增 1 对。
 - 快手 [LPM v2](https://arxiv.org/html/2607.13460v2#S4) 的报告明确记录其已用于快手生产视频处理，不标为开放权重。清华大学王斌和学生的 1 对共同署名以 11 月 6 日 v2 为准；7 月 15 日的 v1 不含这组署名，不重复计篇。
 - 蚂蚁 [Ming-UniAudio v1](https://arxiv.org/abs/2511.05516v1) 对应[官方原始权重](https://huggingface.co/inclusionAI/Ming-UniAudio-16B-A3B/commit/56ce1c42af40eb5277507e9ac0cafde81f8a5f0d)，报告首页署团队，只补发布覆盖。模型卡扫描新增四个精确官方型号，排除量化、镜像及不同衍生模型。
+
+## 2026-12-13：补录蚂蚁多模态模型、上交共同署名与美团 LongCat-2.5
+
+- 蚂蚁 [初代 Zooming without Zooming](https://arxiv.org/abs/2602.11858v1) 于 2 月 12 日提交，[官方 ZwZ-8B 原始权重](https://huggingface.co/inclusionAI/ZwZ-8B/commit/41ec0a8b81cd1562d6210cafbee83105183ab563)于次日上传。上交黄维然、张倬胜、孔令和各补 1 条可查的论文署名；三对已在二代报告计过，总分不重复增加。
+- 蚂蚁 [VideoMAR v1](https://arxiv.org/abs/2506.14168v1) 与 [NeurIPS 正式版](https://papers.neurips.cc/paper_files/paper/2025/hash/5255f5dcf1bd6532aed9470bb556c64a-Abstract-Conference.html)均为同样的 8 位具名作者，对应[官方原始双阶段权重](https://huggingface.co/inclusionAI/Ming-VideoMAR/commit/b1ffb1d00e751d6888562dbb5aa38e749c3a5c27)。中国科学技术大学赵峰新增 1 对。
+- 蚂蚁 [Ming-Lite-Uni](https://arxiv.org/abs/2505.02471v1) 与 [Ming-Omni](https://arxiv.org/abs/2506.09344v1) 是不同报告；后者实际采用前者的视觉生成模块，首发权重名为 [Ming-Lite-Omni](https://huggingface.co/inclusionAI/Ming-Lite-Omni/commit/dd5f8319833877ce82342e96816e3823585c850c)。[Ming-Flash-Omni](https://arxiv.org/abs/2510.24821v1) 的 [Preview](https://huggingface.co/inclusionAI/Ming-flash-omni-Preview) 和 [2.0](https://huggingface.co/inclusionAI/Ming-flash-omni-2.0) 共享同一报告 ID，不重复收录。三份报告首页署团队，只补来源。
+- 美团 [LongCat-2.5](https://tech.meituan.com/2026/11/02/Meituan-LongCat-2.5.html) 于 11 月 2 日发布，11 月 10 日[开放原始模型](https://tech.meituan.com/2026/11/10/Meituan-LongCat-2.5-Open-Source.html)，[官方文件目录](https://huggingface.co/meituan-longcat/LongCat-2.5/tree/main)含 208 个主权重分片；公司技术文章补发布来源，不计个人署名。
