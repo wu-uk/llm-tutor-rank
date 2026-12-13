@@ -282,6 +282,9 @@ class DiscoveryTests(unittest.TestCase):
         for vendor,owner,family,expected,excluded in [
             ('地平线','HorizonRobotics','horizon_holobrain_original',['HoloBrain_v0.0_GD','HoloBrain_v0.0_Qwen'],['HoloBrain_v0.5','HoloBrain_v0.0_GD-GGUF']),
             ('地平线','HorizonRobotics','horizon_holobrain05_original',['HoloBrain_v0.5','HoloBrain-v0.5-Discrete'],['HoloBrain_v0.5_sim','HoloBrain-v0.5-Discrete-GGUF','HoloBrain_v0.0_Qwen']),
+            ('地平线','HorizonRobotics','horizon_uni3r_original',['Uni3R'],['Uni3R-GGUF','Uni3R-Mirror','Uni3R-v2']),
+            ('地平线','HorizonRobotics','horizon_nodrift3r_original',['NoDrift3R'],['NoDrift3R-FP8','NoDrift3R-Eval','NoDrift3R-v2']),
+            ('腾讯','TencentARC','tencent_looking_ahead_original',['Looking-Ahead'],['Looking-Ahead-GGUF','Looking-Ahead-Dataset','Looking-Ahead-LoRA']),
             ('地平线','HorizonRobotics','horizon_cogwam_original',['CogWAM'],['CogWAM-GGUF','CogWAM-v2','ReWAM']),
             ('地平线','HorizonRobotics','horizon_ego4wam_original',['Ego4WAM'],['Ego4WAM-GGUF','Ego4WAMv2','EgoWAM','CogWAM']),
             ('百度','ernie-research','baidu_ernie_code_original',['ernie-code-560m'],['ernie-code-560m-fp16','ernie-code-small','ernie-code-560m-ONNX']),

@@ -516,3 +516,15 @@ for(const [q,expected] of [
   assert.deepEqual(renderedNames().sort(),expected.sort(),q);
 }
 get('clear').onclick(); all();
+
+for(const [q,expected] of [
+  ['Uni3R',['刘文予','王兴刚','Eunbyung Park']],
+  ['NoDrift3R',['Eunbyung Park']],
+  ['地平线 LoFT',['张鼎文']],
+  ['腾讯 Looking Ahead',['王利民']],
+  ['腾讯 WorldMirror',['袁奕萱','罗亚威']],
+]){
+  get('clear').onclick();search.value=q;search.oninput();
+  assert.deepEqual(renderedNames().sort(),expected.sort(),q);
+}
+get('clear').onclick(); all();

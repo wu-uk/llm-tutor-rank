@@ -594,3 +594,11 @@
 - 快手可灵：[DecMem](https://arxiv.org/abs/2605.31336v1)（[官方权重](https://huggingface.co/KlingTeam/DecMem/tree/main)）计 2 对、[HandsOnWorld](https://arxiv.org/abs/2607.02075v3)（[官方权重](https://huggingface.co/KlingTeam/HandsOnWorld/tree/main)）计 1 对、[MultiShotMaster](https://arxiv.org/abs/2512.03041v1)（[官方权重](https://huggingface.co/KlingTeam/MultiShotMaster/tree/main)）计 6 对。相同报告的不同模型尺寸、底座适配和发布版本不重复计分。
 - 独立模型研发团队 VoxDance Lab：[VoxMel](https://arxiv.org/abs/2611.20254v1)（[官方仓库](https://github.com/VoxDance-Lab/VoxMel)、[权重](https://huggingface.co/VoxDance-Lab/VoxMel-0.6B/tree/main)）为 0.3B 和 0.6B 共用的一篇报告。厦门大学李琳、洪青阳及上海交通大学陈谐各补录 2 对共同署名。
 - 扫描增加两团队的精确官方型号匹配；转换、量化和评测衍生条目继续排除。
+
+## 2026-12-13：地平线空间模型与腾讯视频生成
+
+- 地平线 [Uni3R v1](https://arxiv.org/abs/2508.03643v1) 有[官方代码](https://github.com/HorizonRobotics/Uni3R)及[首轮原始权重](https://huggingface.co/HorizonRobotics/Uni3R/commit/c7975a1160e064212405db8746ef8b9ebab34fc6)，采用初版署名和同期身份。华中科技大学刘文予、王兴刚及延世大学 Eunbyung Park 各有 4 对核实的共同署名。[NoDrift3R v2](https://arxiv.org/abs/2607.07168v2) 有[地平线原始权重](https://huggingface.co/HorizonRobotics/NoDrift3R/commit/1c3d072797cb81cb0ab12be18491291f9433e46a)，与 Uni3R 的两对重复，不增加该教师总分。
+- 地平线 [LoFT v1](https://arxiv.org/abs/2612.12494v1) 是[公司公开发布](https://www.horizon.auto/news/product/488)的视频几何模型，[官方仓库](https://github.com/HorizonRobotics/LoFT#checkpoint)指向原始权重。西北工业大学张鼎文计 1 对。
+- 腾讯 ARC [Looking Ahead v1](https://arxiv.org/abs/2610.29989v1) 发布[原始全量权重](https://huggingface.co/TencentARC/Looking-Ahead/tree/main)，两个规模与对照权重仍是同篇报告。南京大学王利民计 2 对；区分了同名的另一位教师和这篇的学生作者。
+- 腾讯混元 [WorldMirror v1](https://arxiv.org/abs/2510.10726v1) 是独立的三维重建模型，[官方仓库](https://github.com/Tencent-Hunyuan/HunyuanWorld-Mirror#news) 记录 2025 年 10 月 22 日开放原始权重。香港中文大学袁奕萱与浙江大学罗亚威各计 2 对。
+- 模型卡扫描增加地平线 Uni3R、NoDrift3R 与腾讯 Looking Ahead 的精确官方仓库匹配；量化、镜像和评测衍生版本不重复收录。
