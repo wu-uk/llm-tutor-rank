@@ -595,3 +595,15 @@ for (const [q, expected] of [
   assert.deepEqual(renderedNames().sort(),expected.sort(),q);
 }
 get('clear').onclick(); all();
+
+for(const [q, expected] of [
+  ['阶跃星辰 NextStep-1',['夏树涛']],
+  ['阿里巴巴 RynnValue',['Jianfei Yang','王东林','彭佩玺']],
+  ['RynnWorld-Teleop',[]],
+  ['RynnEC',[]],
+  ['Step 5 Preview',[]],
+]){
+  get('clear').onclick(); search.value=q; search.oninput();
+  assert.deepEqual(renderedNames().sort(),expected.sort(),q);
+}
+get('clear').onclick(); all();
