@@ -636,5 +636,5 @@
 
 - [RynnBrain 初代](https://arxiv.org/abs/2602.14979v1) 于 2 月 13 日提交报告，达摩院 [2 月 2 日公布权重](https://huggingface.co/Alibaba-DAMO-Academy/RynnBrain-8B)，对应[首批完整模型](https://huggingface.co/Alibaba-DAMO-Academy/RynnBrain-8B/commit/b530b95c2a1d33748205abc2ce2459fad9114b25)。[RynnBrain 1.1](https://arxiv.org/abs/2607.17977v1) 有[独立训练权重](https://huggingface.co/Alibaba-DAMO-Academy/RynnBrain1.1-2B/commit/426312a5b1f16b0fdcc639aa3e21ec1e909a5c72)，同一 1.1 报告的不同规模不重复计篇。
 - [RynnUnify](https://arxiv.org/abs/2610.32965v1) 采用原版 [16B 模型权重](https://huggingface.co/Alibaba-DAMO-Academy/RynnUnify-Base/commit/523b87652f444caa18f38b7edb1dc602f8749709)对应的初版具名署名。WAM、推理版本以及 Rynn-VP 评测不另算此报告。
-- 三篇具身报告跨篇去重后共新增 30 对共同署名，覆盖南洋理工大学、同济大学、浙江大学和中山大学的 6 位教师。以各篇报告当时可核验的身份为准。
+- 三篇具身报告跨篇去重后共新增 26 对共同署名，覆盖南洋理工大学、同济大学、浙江大学和中山大学的 5 位教师。以各篇报告当时可核验的身份为准。
 - [HoloCT](https://arxiv.org/abs/2611.06471v1) 的 [4B](https://huggingface.co/Alibaba-DAMO-Academy/HoloCT-4B/commit/ef5b106297c1487898e1c4aec5b2eeabef9934a9) 和 [8B](https://huggingface.co/Alibaba-DAMO-Academy/HoloCT-8B/commit/e07145e6417b3ae73820da0aa9c3126f715b067c) 发布共用一份报告。本轮只补发布来源，未新增计分。
