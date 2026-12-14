@@ -628,3 +628,5 @@ assert.equal(facts.flatMap(t=>t.evidence).filter(e=>e.id==='2611.05036')
 const vlaFacts=facts.flatMap(t=>t.evidence.map(e=>[t.name,e])).filter(([,e])=>e.id==='2601.18692'||e.id==='2607.06403');
 assert.deepEqual(Array.from(vlaFacts,([name,e])=>[name,e.id,e.count,e.url]),[['李永露','2601.18692',1,'https://arxiv.org/abs/2601.18692v1']]);
 assert.ok(facts.every(t=>t.evidence.every(e=>e.id!=='2610.11156')));
+
+assert.ok(facts.every(t=>t.evidence.every(e=>!['2601.20540','2601.21998','2601.17895'].includes(e.id))));

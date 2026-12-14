@@ -1,5 +1,12 @@
 # 数据更新记录
 
+## 2026-12-14：补录初代 LingBot 的公开报告
+
+- [LingBot-World](https://arxiv.org/pdf/2601.20540v1) 首页署名为 Robbyant Team，[原始 Base-Cam 权重](https://huggingface.co/robbyant/lingbot-world-base-cam/tree/6fc824ffc338d64c97c77e2eb8c0f4cfc24d82bd)已核，不使用索引或分工列表计个人分，也不与 World 2.0 合并。
+- [LingBot-VA](https://arxiv.org/abs/2601.21998v1)有[共享主干原始权重](https://huggingface.co/robbyant/lingbot-va-base/tree/68b7bc1b35da6ddc67ea94c4ceb58d768fbb3f9c)。[LingBot-Depth](https://arxiv.org/abs/2601.17895v1)对应[官方预训练权重 v0.5](https://huggingface.co/robbyant/lingbot-depth-pretrain-vitl-14-v0.5/tree/79204ed6b837f4fdd192cf563e59481fecfa0295)，这是同一报告的修正版。两份均计入覆盖，未增加教师分数。
+- 发布线索：[小米 MiMo-V2.5-ASR 原始权重](https://huggingface.co/XiaomiMiMo/MiMo-V2.5-ASR/tree/9e1560acca535511749d4c72d6bf4b1c80e832b3)与[百度文心一镜微表情 2.0 的官方接口](https://cloud.baidu.com/doc/qianfan-api/s/zmxea96va)单独记录，不算作新增具名论文，不沿用相邻版本的作者。
+
+
 ## 2026-12-14：补录 PPMem 和 TTS-PRISM
 
 - 蚂蚁灵波 [PPMem v1](https://arxiv.org/abs/2610.23795v1)有 7 人正式署名，10 月 19 日[官方发布完整模型权重](https://huggingface.co/Robbyant-Research/PPMem/tree/983c1590d1bdcd6bdfcdc0a2e62c30830edb202e)。第一阶段训练整套视频主干，不是只发适配器。清华大学刘永进与香港科技大学徐英豪分别有 2 条共同署名证据。另补核 [LingBot-World 2.0](https://arxiv.org/abs/2607.07534v1)同期在读证据；跨篇合计新增 5 对。
