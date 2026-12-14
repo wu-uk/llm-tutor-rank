@@ -71,6 +71,7 @@ const renderedNames=()=>tbody.children.filter(tr=>tr.children.length===5)
   .map(tr=>tr.children[1].children[0].children[0].textContent);
 for(const [query,expectedNames] of [
   ['LingBot-World 2.0',['徐英豪','姚遥']],
+  ['上海交大 LingBot-VLA',['李永露']],
   ['LingBot-Map 2.0',['徐英豪','姚遥']],
   ['厦门大学 MiLMMT-46',['苏劲松']],
   ['上海交大 Optics GPT',['义理林','胡卫生']],
@@ -621,3 +622,7 @@ const teamOnly = new Set(['2609.15818','2602.08794','2611.21072','2611.34575']);
 assert.ok(facts.every(t=>t.evidence.every(e=>!teamOnly.has(e.id))));
 assert.equal(facts.flatMap(t=>t.evidence).filter(e=>e.id==='2611.05036')
   .reduce((n,e)=>n+e.count,0),48);
+
+const vlaFacts=facts.flatMap(t=>t.evidence.map(e=>[t.name,e])).filter(([,e])=>e.id==='2601.18692'||e.id==='2607.06403');
+assert.deepEqual(Array.from(vlaFacts,([name,e])=>[name,e.id,e.count,e.url]),[['李永露','2601.18692',1,'https://arxiv.org/abs/2601.18692v1']]);
+assert.ok(facts.every(t=>t.evidence.every(e=>e.id!=='2610.11156')));

@@ -1,5 +1,12 @@
 # 数据更新记录
 
+## 2026-12-14：补录 LingBot-VLA、LingBot-Vision 与 MiDashengLM-Spatial
+
+- [LingBot-VLA 初代具名报告](https://arxiv.org/abs/2601.18692v1)对应[原始 4B 权重](https://huggingface.co/robbyant/lingbot-vla-4b/tree/87712223fb463f0f6a6565f8feba64c35418e393)，补录上海交通大学李永露的 1 对共同署名。[LingBot-VLA 2.0](https://arxiv.org/abs/2607.06403v1)采用独立具名报告及[原始 6B 权重](https://huggingface.co/robbyant/lingbot-vla-v2-6b/tree/11c703bf6a5c1f45b3b69168482da11fdbba53d7)，不沿用初代作者。不同深度配置和 RoboTwin 后训练版不重复计报告。
+- [LingBot-Vision](https://arxiv.org/abs/2607.05247v1)对应[原始视觉权重](https://huggingface.co/robbyant/lingbot-vision-vit-giant/tree/7ca14190a041ddc2ce901aadd41afe6b7e831133)，本轮先纳入覆盖。已有的 [LingBot-World 2.0](https://arxiv.org/abs/2607.07534v1)另补同期在读证据，徐英豪与姚遥各新增 1 对。
+- 小米 [MiDashengLM-Spatial](https://arxiv.org/pdf/2610.11156v1)与[原始七分片权重](https://huggingface.co/mispeech/midashenglm-spatial/tree/bc0ee48469f2e46925abfc8d4e1abb0534fabda4)一并核对。正式报告署团队，不用索引或代码仓库引用里的名字计个人分。
+
+
 ## 2026-12-14：补录蚂蚁灵波与小米翻译模型
 
 - [LingBot-World 2.0](https://arxiv.org/abs/2607.07534v1) 于 7 月 8 日提交报告，7 月 9 日[发布首批模型](https://github.com/Robbyant/lingbot-world-v2#news)，9 月 10 日补发[原始因果预训练权重](https://huggingface.co/robbyant/lingbot-world-v2-14b-causal-pretrain/tree/e355acb838450f2016c347c0ec19705fc9e6690f)。不同尺寸和蒸馏版本不重复计报告。
