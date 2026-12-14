@@ -1,5 +1,11 @@
 # 数据更新记录
 
+## 2026-12-14：补录 PPMem 和 TTS-PRISM
+
+- 蚂蚁灵波 [PPMem v1](https://arxiv.org/abs/2610.23795v1)有 7 人正式署名，10 月 19 日[官方发布完整模型权重](https://huggingface.co/Robbyant-Research/PPMem/tree/983c1590d1bdcd6bdfcdc0a2e62c30830edb202e)。第一阶段训练整套视频主干，不是只发适配器。清华大学刘永进与香港科技大学徐英豪分别有 2 条共同署名证据。另补核 [LingBot-World 2.0](https://arxiv.org/abs/2607.07534v1)同期在读证据；跨篇合计新增 5 对。
+- 小米 [TTS-PRISM v1](https://arxiv.org/abs/2604.22225v1)采用 MiMo-Audio 全参数微调，并[公开完整语音诊断模型权重](https://huggingface.co/xiaomi-research/TTS-PRISM-7B/tree/f9ecc2dd5d12049189dcb7aa01d2d35a3b55d1be)。它是独立训练发布的诊断模型，不是新的语音生成基座；清华大学吴志勇新增 3 对同期共同署名。
+
+
 ## 2026-12-14：补录 LingBot-VLA、LingBot-Vision 与 MiDashengLM-Spatial
 
 - [LingBot-VLA 初代具名报告](https://arxiv.org/abs/2601.18692v1)对应[原始 4B 权重](https://huggingface.co/robbyant/lingbot-vla-4b/tree/87712223fb463f0f6a6565f8feba64c35418e393)，补录上海交通大学李永露的 1 对共同署名。[LingBot-VLA 2.0](https://arxiv.org/abs/2607.06403v1)采用独立具名报告及[原始 6B 权重](https://huggingface.co/robbyant/lingbot-vla-v2-6b/tree/11c703bf6a5c1f45b3b69168482da11fdbba53d7)，不沿用初代作者。不同深度配置和 RoboTwin 后训练版不重复计报告。

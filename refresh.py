@@ -194,6 +194,8 @@ FAMILY_PATTERNS = {
 
     'xiaomi_milmmt_originals': r'milmmt[-_]46[-_]12b[-_](?:pretrain|v1\.0)(?![.A-Za-z0-9_-])',
     'robbyant_lingbot_world_map': r'(?:lingbot[-_]world[-_]v2[-_]14b[-_]causal[-_]pretrain|lingbot[-_]map(?:[-_]v2[-_]base[-_]streaming)?)(?![.A-Za-z0-9_-])',
+    'robbyant_ppmem_original': r'ppmem(?![.A-Za-z0-9_-])',
+    'xiaomi_tts_prism_original': r'tts[-_]prism[-_]7b(?![.A-Za-z0-9_-])',
     'robbyant_lingbot_vision_vla': r'(?:lingbot[-_]vision[-_]vit[-_]giant|lingbot[-_]vla[-_](?:4b|v2[-_]6b))(?![.A-Za-z0-9_-])',
     'xiaomi_dasheng_spatial': r'midashenglm[-_]spatial(?![.A-Za-z0-9_-])',
     'robbyant_lingbot_video': r'lingbot[-_]video[-_]moe[-_]30b[-_]a3b(?![.A-Za-z0-9_-])',
@@ -268,7 +270,7 @@ TERMS=re.compile(
     r'amphionlive(?![.A-Za-z0-9_-])|zooming without zooming v2(?![.0-9])|lingsante[-_ ]3\.1[-_ ]flash(?![.A-Za-z0-9_-])|realtime[-_ ]venus(?=:|$)|'
     r'smart:\s+zero-shot\s+sim-to-real|prts:\s+a\s+primitive|adversarial locomotion and motion imitation|timechat[-_ ]online(?![.A-Za-z0-9_-])|r1[-_ ]reward(?![.A-Za-z0-9_-])|assemlm:(?=\s+spatial)|'
     r'videotemp[-_ ]o3(?![.A-Za-z0-9_-])|thyme:\s+think\s+beyond\s+images|lightgts(?![.A-Za-z0-9_-])|rose:\s+register\s+assisted|spark[-_ ]audio[-_ ]1\.0(?![.0-9])|keye[-_ ]vl[-_ ]2\.0(?![.0-9])|spark[-_ ]tts(?![.A-Za-z0-9_-])|xiaomi[-_ ]tabldm(?![.A-Za-z0-9_-])|onelatent(?![.A-Za-z0-9_-])|c2t:\s+a\s+classifier[- ]based\s+tree|meituan[-_ ]robotics[-_ ]0(?![.A-Za-z0-9_-])|foley[-_ ]omni(?![.A-Za-z0-9_-])|anytalker(?![.A-Za-z0-9_-])|dasheng[-_ ]audiogen|omni[-_ ]?shot[-_ ]?cut|dreamx[-_ ]creator|foundation models?|language model training|(?:technical|system) report|'
-    r'(?-i:HiPO)(?![.A-Za-z0-9_-])|xing[-_]audio(?:4\.0[-_]asr)?(?![.A-Za-z0-9_-])|videmo:\s+affective[- ]tree reasoning|infinite worlds with versatile interactions|geometric context transformer for streaming 3d reconstruction|reconsolidatable streaming 3d reconstruction|vision pretraining for dense spatial perception|a pragmatic vla foundation model|from foundation to application:\s+improving vla models in practice|midashenglm[-_]spatial(?![.A-Za-z0-9_-])|milmmt[-_]46(?![.A-Za-z0-9_-])|scaling mixture[- ]of[- ]experts video pretraining for embodied intelligence|movieroll:\s+a systematic framework for rolling out long[- ]form videos|streamhoi:\s+interaction[- ]aware temporal memory adaptation|kling[-_]motioncontrol(?![.A-Za-z0-9_-])|domino:\s+decoupling causal modeling|longcat[-_]audiodit2(?![.A-Za-z0-9_-])|hyff(?![.A-Za-z0-9_-])|vgr[-_]searcher(?![.A-Za-z0-9_-])|aha[-_]wam(?![.A-Za-z0-9_-])|wave[-_]0(?![.A-Za-z0-9_-])|xiaomi[-_]robotics[-_]1(?![.A-Za-z0-9_-])|ervla(?![.A-Za-z0-9_-])|wavtts|agentdog2|agentdog[ -]1\.5|ui[- ]venus[- ]2|evocua|memocr|dllm[- ]agent|qwen|deepseek|nemotron|gemini|llama|mistral|minicpm|olmo|glm|kimi|seed[-. ]oss|gpt[-. ]oss|'
+    r'(?-i:HiPO)(?![.A-Za-z0-9_-])|xing[-_]audio(?:4\.0[-_]asr)?(?![.A-Za-z0-9_-])|videmo:\s+affective[- ]tree reasoning|infinite worlds with versatile interactions|geometric context transformer for streaming 3d reconstruction|reconsolidatable streaming 3d reconstruction|persistent planar memory for video world models|tts[-_]prism:\s+a perceptual reasoning|vision pretraining for dense spatial perception|a pragmatic vla foundation model|from foundation to application:\s+improving vla models in practice|midashenglm[-_]spatial(?![.A-Za-z0-9_-])|milmmt[-_]46(?![.A-Za-z0-9_-])|scaling mixture[- ]of[- ]experts video pretraining for embodied intelligence|movieroll:\s+a systematic framework for rolling out long[- ]form videos|streamhoi:\s+interaction[- ]aware temporal memory adaptation|kling[-_]motioncontrol(?![.A-Za-z0-9_-])|domino:\s+decoupling causal modeling|longcat[-_]audiodit2(?![.A-Za-z0-9_-])|hyff(?![.A-Za-z0-9_-])|vgr[-_]searcher(?![.A-Za-z0-9_-])|aha[-_]wam(?![.A-Za-z0-9_-])|wave[-_]0(?![.A-Za-z0-9_-])|xiaomi[-_]robotics[-_]1(?![.A-Za-z0-9_-])|ervla(?![.A-Za-z0-9_-])|wavtts|agentdog2|agentdog[ -]1\.5|ui[- ]venus[- ]2|evocua|memocr|dllm[- ]agent|qwen|deepseek|nemotron|gemini|llama|mistral|minicpm|olmo|glm|kimi|seed[-. ]oss|gpt[-. ]oss|'
     + '|'.join(pattern for family,pattern in FAMILY_PATTERNS.items() if family not in MODEL_CARD_ONLY) + r')(?![A-Za-z0-9])', re.I)
 ID=re.compile(r'\d{4}\.\d{4,5}')
 # Curated official namespaces; these are discovery sources, never rank inputs.
@@ -450,6 +452,8 @@ ACCOUNTS = [
     ('NVIDIA','Efficient-Large-Model','nvidia_longlive'),
     ('快手','KlingTeam','kling_world_releases'),
     ('快手','KlingTeam','kling_media_releases'),
+    ('蚂蚁灵波','Robbyant-Research','robbyant_ppmem_original'),
+    ('小米','xiaomi-research','xiaomi_tts_prism_original'),
     ('蚂蚁灵波','robbyant','robbyant_lingbot_vision_vla'),
     ('小米','mispeech','xiaomi_dasheng_spatial'),
     ('蚂蚁灵波','robbyant','robbyant_lingbot_video'),

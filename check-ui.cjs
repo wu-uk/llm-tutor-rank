@@ -71,6 +71,8 @@ const renderedNames=()=>tbody.children.filter(tr=>tr.children.length===5)
   .map(tr=>tr.children[1].children[0].children[0].textContent);
 for(const [query,expectedNames] of [
   ['LingBot-World 2.0',['徐英豪','姚遥']],
+  ['PPMem',['刘永进','徐英豪']],
+  ['TTS-PRISM',['吴志勇']],
   ['上海交大 LingBot-VLA',['李永露']],
   ['LingBot-Map 2.0',['徐英豪','姚遥']],
   ['厦门大学 MiLMMT-46',['苏劲松']],
