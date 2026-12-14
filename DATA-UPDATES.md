@@ -1,5 +1,11 @@
 # 数据更新记录
 
+## 2026-12-15：补录 DocPrompt 与元宝搜索模型
+
+- 百度 [DocPrompt](https://arxiv.org/abs/2308.10959v1)在 ERNIE-Layout 上继续预训练文档问答模型。[PaddleNLP v2.4.1](https://github.com/PaddlePaddle/PaddleNLP/releases/tag/v2.4.1)单独发布 DocPrompt；[可下载推理包](https://bj.bcebos.com/paddlenlp/taskflow/document_intelligence/docprompt/docprompt_params.tar)对应文档理解模型，不标为完整的理解与生成集成方案。
+- 腾讯元宝 [Rubric Alignment](https://arxiv.org/abs/2611.22503v1)和 [LARF](https://arxiv.org/abs/2611.32125v1)是两份独立报告。前者在元宝搜索线上分阶段测试重新训练的检索、重排与选取模型，后者在线上测试蒸馏后的 1.7B 搜索相关性模型。未将线上 A/B 测试写成开放权重或全量上线，也不与 Yuanbao-Reranker v1.5 合并。本轮仅补充覆盖，排名不变。
+
+
 ## 2026-12-14：补录 Nanbeige4.3、元宝重排与百度地理语言模型
 
 - BOSS 直聘 [Nanbeige4.3-3B 技术报告](https://huggingface.co/Nanbeige/Nanbeige4.3-3B/resolve/1d82735fc754fcf480960f6e15ab8e59ba343a82/report.pdf)于 12 月 10 日上传，区别于 12 月 8 日发布的[完整两分片权重](https://huggingface.co/Nanbeige/Nanbeige4.3-3B/tree/8584464d69b60bc92ba00715ca50b332fc23c638)。以固定报告为去重依据，不沿用 4.2 的作者。封面署 Nanbeige Lab, Boss Zhipin，不从附录作者名单计个人分。

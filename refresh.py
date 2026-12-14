@@ -259,6 +259,9 @@ MODEL_CARD_ONLY={'zai_ui2code_n_original','huawei_mantisv2_original','zai_glm5_r
                  'xiaomi_driveva_original','hermes_original','hermes_plus_original'}
 TERMS=re.compile(
     r'(?<![A-Za-z0-9])(?:large language models?|llms?|vision[- ]language models?|'
+    r'docprompt:\s+large[- ]scale continue pretrain for zero[- ]shot and few[- ]shot document question answering|'
+    r'from relevance to utility:\s+rubric alignment in yuanbao search|'
+    r'larf:\s+learning[- ]aligned reasoning framework for search relevance|'
     r'xembodied:\s+a foundation model with enhanced geometric|(?:xiaomi )?onevl:\s+one[- ]step latent reasoning|'
     r'prism:\s+dynamic sparse attention for native 2k|omniweaving:\s+towards unified video generation|longcat[-_]image technical report|'
     r'holobrain[- ]0(?:\.5)?\s+technical report|'
