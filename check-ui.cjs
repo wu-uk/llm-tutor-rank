@@ -636,3 +636,7 @@ assert.ok(facts.every(t=>t.evidence.every(e=>!['2601.20540','2601.21998','2601.1
 const adaFacts=facts.flatMap(t=>t.evidence.filter(e=>e.id==='2609.32472').map(e=>t.name+'|'+e.count+'|'+e.url));
 assert.deepEqual(Array.from(adaFacts).sort(),['刘磊','李斌'].map(n=>n+'|1|https://arxiv.org/abs/2609.32472v1').sort());
 assert.ok(facts.every(t=>t.evidence.every(e=>!['2512.06266','2607.22083'].includes(e.id))));
+
+const ganderFacts=facts.flatMap(t=>t.evidence.filter(e=>e.id==='2609.08977').map(e=>t.name+'|'+e.count+'|'+e.url));
+assert.deepEqual(Array.from(ganderFacts).sort(),['赵洲','沈晓宇'].map(n=>n+'|6|https://arxiv.org/abs/2609.08977v3').sort());
+assert.ok(facts.every(t=>t.evidence.every(e=>e.id!=='meituan-longcat-2.0')));

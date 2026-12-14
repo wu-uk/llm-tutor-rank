@@ -1,5 +1,10 @@
 # 数据更新记录
 
+## 2026-12-15：补录 Gander 与 LongCat-2.0
+
+- 腾讯混元语音团队合作的 [Gander v3](https://arxiv.org/abs/2609.08977v3)从 MiniCPM-o 4.5 继续训练，公开了[原版 Thinker、Talker 和语音解码权重](https://huggingface.co/Gander-Omni/Gander/tree/0a953cacef764ee3cc5923db73c24dc2e6685757)，不含外接 Brain 模型。按同一报告去重，采用 v3 正式署名。浙江大学赵洲、宁波东方理工大学沈晓宇各新增 6 对共同署名。
+- 美团 [LongCat-2.0 官方技术文章](https://tech.meituan.com/2026/06/30/LongCat2.0.html)与[原版 194 分片权重](https://huggingface.co/meituan-longcat/LongCat-2.0/tree/834bf5ffe3047aa9f6cc7a64a9bc068b146b8274)单独收录，与 2.5 和 DeepResearch 不合并。文章只署团队，未增加个人分。
+
 ## 2026-12-15：补录 Nanbeige4.1-3B 与三份 LongCat 报告
 
 - BOSS 直聘 [Nanbeige4.1-3B](https://arxiv.org/abs/2602.13367v1)在初代基座上继续训练，对应[2 月 10 日上传的原版双分片、索引和配置](https://huggingface.co/Nanbeige/Nanbeige4.1-3B/tree/665db7823c077aaeb7f3bc162c9178ed468eab7f)，不是量化版，也不与初代或 4.2 合并。2 月 13 日报告封面署团队，仅补充覆盖。

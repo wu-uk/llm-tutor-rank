@@ -27,6 +27,10 @@ class DiscoveryTests(unittest.TestCase):
 
     def test_model_team_source_boundaries(self):
         cases = [
+            ('美团','meituan-longcat','longcat_20_original','LongCat-2.0',
+             ['LongCat-2.0-Preview','LongCat-2.0-GGUF','LongCat-2.01','LongCat-2.5']),
+            ('腾讯','Gander-Omni','gander_original','Gander',
+             ['Gander-GGUF','Gander-Adapter','Gander2']),
             ('腾讯','kailinjiang','adatutorank_original','AdaTutoRank-8B',
              ['AdaTutoRank-8B-AWQ','AdaTutoRank-8B-Adapter','AdaTutoRank-80B']),
             ('BOSS直聘','Nanbeige','nanbeige_early_originals','Nanbeige4-3B-Base',
