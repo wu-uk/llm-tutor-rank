@@ -31,6 +31,8 @@ class DiscoveryTests(unittest.TestCase):
              ['AdaTutoRank-8B-AWQ','AdaTutoRank-8B-Adapter','AdaTutoRank-80B']),
             ('BOSS直聘','Nanbeige','nanbeige_early_originals','Nanbeige4-3B-Base',
              ['Nanbeige4-3B-Thinking-2511','Nanbeige4-3B-Base-GGUF','Nanbeige4-3B-Base2']),
+            ('BOSS直聘','Nanbeige','nanbeige_early_originals','Nanbeige4.1-3B',
+             ['Nanbeige4.1-3B-GGUF','Nanbeige4.1-3B-Adapter','Nanbeige4.10-3B']),
             ('BOSS直聘','Nanbeige','nanbeige_early_originals','Nanbeige4.2-3B',
              ['Nanbeige4.2-3B-Base','Nanbeige4.2-3B-GGUF','Nanbeige4.20-3B']),
             ('BOSS直聘','Nanbeige','nanbeige_43_original','Nanbeige4.3-3B',

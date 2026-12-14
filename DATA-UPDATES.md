@@ -1,5 +1,11 @@
 # 数据更新记录
 
+## 2026-12-15：补录 Nanbeige4.1-3B 与三份 LongCat 报告
+
+- BOSS 直聘 [Nanbeige4.1-3B](https://arxiv.org/abs/2602.13367v1)在初代基座上继续训练，对应[2 月 10 日上传的原版双分片、索引和配置](https://huggingface.co/Nanbeige/Nanbeige4.1-3B/tree/665db7823c077aaeb7f3bc162c9178ed468eab7f)，不是量化版，也不与初代或 4.2 合并。2 月 13 日报告封面署团队，仅补充覆盖。
+
+- 美团 [Flash-Thinking](https://arxiv.org/abs/2509.18883v1)、[Flash-Thinking-2601](https://arxiv.org/abs/2601.16725v1)和 [Flash-Omni](https://arxiv.org/abs/2511.00279v1)分别对应[原版 75 分片](https://huggingface.co/meituan-longcat/LongCat-Flash-Thinking/tree/7c9aad1e2daceaeab3a5a03deedb8e11e7a7819f)、[2601 原版 75 分片](https://huggingface.co/meituan-longcat/LongCat-Flash-Thinking-2601/tree/dc72d0840cc7b4f1488bf32a14eedc5c3c8a2164)和 [Omni 原版 80 分片](https://huggingface.co/meituan-longcat/LongCat-Flash-Omni/tree/f65b9038a559d3624d5e52fad28bbe083eb2341e)。不将量化或不同格式的权重重复计数。三份报告封面均署 Meituan LongCat Team，不计个人分。
+
 ## 2026-12-15：补录 AdaTutoRank 与南北阁早期报告
 
 - 腾讯元宝与中国科学技术大学合作的 [AdaTutoRank](https://arxiv.org/abs/2609.32472v1) 在[项目主页](https://adatutorank.github.io/)链接了[七分片原版 8B 权重](https://huggingface.co/kailinjiang/AdaTutoRank-8B/tree/95879022652211329600c77e3f75c733a5856347)。核对正式署名与同期身份后，中国科学技术大学李斌、刘磊各新增 1 对共同署名。

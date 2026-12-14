@@ -226,7 +226,7 @@ FAMILY_PATTERNS = {
     'longcat_prover': r'longcat[-_]flash[-_]prover(?![.A-Za-z0-9_-])',
     'xing_teleocr': r'(?:xing4\.1[-_]preview|teleocr)(?![.A-Za-z0-9_-])',
     'yuanbao_reranker_v15_original': r'tencent-yuanbao-reranker-v1\.5-0\.4b$',
-    'nanbeige_early_originals': r'nanbeige(?:4-3b-base|4\.2-3b)$',
+    'nanbeige_early_originals': r'nanbeige(?:4-3b-base|4\.[12]-3b)$',
     'adatutorank_original': r'adatutorank-8b$',
     'nanbeige_43_original': r'nanbeige4\.3-3b$',
     'yuanbao_reranker': r'yuanbao[-_]reranker[-_](?:0\.6|4|8)b(?![.A-Za-z0-9_-])',
