@@ -22,6 +22,11 @@ class DiscoveryTests(unittest.TestCase):
 
     def test_model_team_source_boundaries(self):
         cases = [
+            ('BOSS直聘','Nanbeige','nanbeige_43_original','Nanbeige4.3-3B',
+             ['Nanbeige4.2-3B','Nanbeige4.3-33B','Nanbeige4.3-3B-GGUF','Nanbeige4.3-3B-LoRA']),
+            ('腾讯','tencent','yuanbao_reranker_v15_original','Tencent-Yuanbao-Reranker-v1.5-0.4B',
+             ['Tencent-Yuanbao-Reranker-v1.5-2B','Tencent-Yuanbao-Reranker-v1.5-0.4B-AWQ',
+              'Tencent-Yuanbao-Reranker-v1.50-0.4B','Yuanbao-Reranker-0.6B']),
             ('蚂蚁灵波','robbyant','robbyant_lingbot_world_map','lingbot-world-v2-14b-causal-pretrain',
              ['lingbot-world-v2-14b-causal-fast','lingbot-world-v2-14b-causal-pretrain-AWQ','lingbot-world-v2-1.3b-causal-fast']),
             ('蚂蚁灵波','robbyant','robbyant_lingbot_world_map','lingbot-map-v2-base-streaming',

@@ -1,5 +1,12 @@
 # 数据更新记录
 
+## 2026-12-14：补录 Nanbeige4.3、元宝重排与百度地理语言模型
+
+- BOSS 直聘 [Nanbeige4.3-3B 技术报告](https://huggingface.co/Nanbeige/Nanbeige4.3-3B/resolve/1d82735fc754fcf480960f6e15ab8e59ba343a82/report.pdf)于 12 月 10 日上传，区别于 12 月 8 日发布的[完整两分片权重](https://huggingface.co/Nanbeige/Nanbeige4.3-3B/tree/8584464d69b60bc92ba00715ca50b332fc23c638)。以固定报告为去重依据，不沿用 4.2 的作者。封面署 Nanbeige Lab, Boss Zhipin，不从附录作者名单计个人分。
+- 腾讯 [Yuanbao-Reranker v1.5](https://arxiv.org/abs/2612.01429v1)公开了继续训练后的 [0.4B](https://huggingface.co/tencent/Tencent-Yuanbao-Reranker-v1.5-0.4B/tree/2eea5fed9e74a1a80dd58ddb675b30cf270dfadc) 和 [2B](https://huggingface.co/tencent/Tencent-Yuanbao-Reranker-v1.5-2B/tree/424f968518e5e0a8db14eae0fc6f2088e65c2283) 两款完整重排模型。与 v1 分开，两个尺寸同一报告。
+- 百度 [ERNIE-GeoL](https://arxiv.org/abs/2203.09127v3)是针对地图应用训练的地理位置–语言模型；[百度官方说明](https://cloud.baidu.com/support/news?action=detail&id=2861)与 [KDD 正式报告](https://doi.org/10.1145/3534678.3539021)核实其已用于百度地图。与同一报告早期的 POLARIS 合并，不标作开放权重。本轮只增加覆盖，教师排名不变。
+
+
 ## 2026-12-14：补录百度原版 UIE 与 ERNIE-Layout
 
 - 百度与中科院软件所合作的 [UIE v1](https://arxiv.org/abs/2203.12277v1) 已与 [ACL 正式版](https://aclanthology.org/2022.acl-long.395/)核对。联合项目发布的[原版 Base](https://huggingface.co/luyaojie/uie-base-en/tree/966f8b1fc4c74e94ab552081605913ad5133cc41)和[原版 Large](https://huggingface.co/luyaojie/uie-large-en/tree/458a7066e8d6217b25945fe71f04f375910e8487)共用一份报告，不与后续 Paddle 指针版合并。中国科学院大学韩先培、孙乐各新增 2 对同期共同署名。
