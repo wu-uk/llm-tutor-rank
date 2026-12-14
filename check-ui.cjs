@@ -632,3 +632,7 @@ assert.deepEqual(Array.from(vlaFacts,([name,e])=>[name,e.id,e.count,e.url]),[['�
 assert.ok(facts.every(t=>t.evidence.every(e=>e.id!=='2610.11156')));
 
 assert.ok(facts.every(t=>t.evidence.every(e=>!['2601.20540','2601.21998','2601.17895'].includes(e.id))));
+
+const adaFacts=facts.flatMap(t=>t.evidence.filter(e=>e.id==='2609.32472').map(e=>t.name+'|'+e.count+'|'+e.url));
+assert.deepEqual(Array.from(adaFacts).sort(),['刘磊','李斌'].map(n=>n+'|1|https://arxiv.org/abs/2609.32472v1').sort());
+assert.ok(facts.every(t=>t.evidence.every(e=>!['2512.06266','2607.22083'].includes(e.id))));

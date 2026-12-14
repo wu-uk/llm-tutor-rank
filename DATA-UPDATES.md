@@ -1,5 +1,11 @@
 # 数据更新记录
 
+## 2026-12-15：补录 AdaTutoRank 与南北阁早期报告
+
+- 腾讯元宝与中国科学技术大学合作的 [AdaTutoRank](https://arxiv.org/abs/2609.32472v1) 在[项目主页](https://adatutorank.github.io/)链接了[七分片原版 8B 权重](https://huggingface.co/kailinjiang/AdaTutoRank-8B/tree/95879022652211329600c77e3f75c733a5856347)。核对正式署名与同期身份后，中国科学技术大学李斌、刘磊各新增 1 对共同署名。
+- BOSS 直聘的[初代 Nanbeige4-3B](https://arxiv.org/abs/2512.06266v1)与[Nanbeige4.2-3B](https://arxiv.org/abs/2607.22083v1)是不同报告，也不与 4.3 合并。核对[初代原始 Base 权重](https://huggingface.co/Nanbeige/Nanbeige4-3B-Base/tree/cec014e09dfec68365e21a8bdf738f3ec1fad06d)与 [4.2 原始分片](https://huggingface.co/Nanbeige/Nanbeige4.2-3B/tree/d5ddbf2df49f2d633d1d52cf137cdaf1c96f1ab5)，并确认 [4.2 带配置的版本](https://huggingface.co/Nanbeige/Nanbeige4.2-3B/tree/b82e54bd609793562a75cbf9337970a93369eab5)保留相同权重。两份封面均署团队，不按附录名单计个人分。
+
+
 ## 2026-12-15：补录 DocPrompt 与元宝搜索模型
 
 - 百度 [DocPrompt](https://arxiv.org/abs/2308.10959v1)在 ERNIE-Layout 上继续预训练文档问答模型。[PaddleNLP v2.4.1](https://github.com/PaddlePaddle/PaddleNLP/releases/tag/v2.4.1)单独发布 DocPrompt；[可下载推理包](https://bj.bcebos.com/paddlenlp/taskflow/document_intelligence/docprompt/docprompt_params.tar)对应文档理解模型，不标为完整的理解与生成集成方案。
