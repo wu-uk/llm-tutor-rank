@@ -1,5 +1,12 @@
 # 数据更新记录
 
+## 2026-12-14：补录蚂蚁灵波与小米翻译模型
+
+- [LingBot-World 2.0](https://arxiv.org/abs/2607.07534v1) 于 7 月 8 日提交报告，7 月 9 日[发布首批模型](https://github.com/Robbyant/lingbot-world-v2#news)，9 月 10 日补发[原始因果预训练权重](https://huggingface.co/robbyant/lingbot-world-v2-14b-causal-pretrain/tree/e355acb838450f2016c347c0ec19705fc9e6690f)。不同尺寸和蒸馏版本不重复计报告。
+- [LingBot-Map v1](https://arxiv.org/abs/2604.14141v1) 与 [Map 2.0 v1](https://arxiv.org/abs/2611.36099v1) 是独立报告。[初代权重](https://huggingface.co/robbyant/lingbot-map/tree/832df2c9083d335a0b0eb02859a35ae577ad37ed)和 [2.0 流式基座](https://huggingface.co/robbyant/lingbot-map-v2-base-streaming/tree/b089a8a9a0899aadfcff2a632effd4abe78913aa)分别核验；2.0 公开的是基础流式模型，不标为已公开 GCR 变体。连同已收录的 [LingBot-Video](https://arxiv.org/abs/2607.07675v1) 补核，香港科技大学徐英豪和南京大学姚遥各新增 8 对去重共同署名。
+- 小米 [MiLMMT-46 预训练报告 v3](https://arxiv.org/abs/2602.11961v3)对应[原始 12B 权重](https://huggingface.co/xiaomi-research/MiLMMT-46-12B-Pretrain/tree/2dc4e7ab55e22b2c3e544cd4246aed4c4eef37de)，厦门大学苏劲松新增 1 对共同署名。另收录具名的 [MiLMMT-46 v1.0 后训练报告 v2](https://arxiv.org/abs/2608.10812v2) 和[原始 12B 权重](https://huggingface.co/xiaomi-research/MiLMMT-46-12B-v1.0/tree/a27dbbb37142ff076990820a1c9f0827beb5d6ea)，两份报告分别核对，不把前者的作者移到后者，后者暂不计分。
+
+
 ## 2026-12-14：补录 Optics GPT、MovieRoll 和 LingBot-Video 的具名合作
 
 - [Optics GPT](https://doi.org/10.1364/OFC.2026.Th4C.1)由上海交通大学于 1 月 25 日发布；[学校原始下载页](https://ifibertrans.sjtu.edu.cn/use/)直链 [完整模型权重](https://modelscope.cn/models/ckdckd/OpticsGPT-v0)。OFC 论文有上海交大、中国电信研究院和鹏城实验室具名作者，按联合论文收录，不标为中国电信独立发布。上海交大义理林、胡卫生各新增 2 对共同署名。

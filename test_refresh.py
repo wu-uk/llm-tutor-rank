@@ -22,6 +22,14 @@ class DiscoveryTests(unittest.TestCase):
 
     def test_model_team_source_boundaries(self):
         cases = [
+            ('蚂蚁灵波','robbyant','robbyant_lingbot_world_map','lingbot-world-v2-14b-causal-pretrain',
+             ['lingbot-world-v2-14b-causal-fast','lingbot-world-v2-14b-causal-pretrain-AWQ','lingbot-world-v2-1.3b-causal-fast']),
+            ('蚂蚁灵波','robbyant','robbyant_lingbot_world_map','lingbot-map-v2-base-streaming',
+             ['lingbot-map-v2-base-streaming-GGUF','lingbot-map2slam','lingbot-map-v2-base-streaming-eval']),
+            ('小米','xiaomi-research','xiaomi_milmmt_originals','MiLMMT-46-12B-Pretrain',
+             ['MiLMMT-46-12B-Pretrain-GGUF','MiLMMT-46-12B-Adapter','MiLMMT-46-12B-v1.01']),
+            ('小米','xiaomi-research','xiaomi_milmmt_originals','MiLMMT-46-12B-v1.0',
+             ['MiLMMT-46-12B-v1.0-FP8','MiLMMT-46-12B-v1.0-Bench']),
             ('蚂蚁灵波','robbyant','robbyant_lingbot_video','lingbot-video-moe-30b-a3b',
              ['lingbot-video-moe-30b-a3b-AWQ','lingbot-video-moe-30b-a3b-Bench','LingBot-VLA-2.0','LingBot-World-2.0']),
             ('快手','KlingTeam','kling_media_releases','StreamHOI',
