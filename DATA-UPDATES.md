@@ -1,5 +1,13 @@
 # 数据更新记录
 
+## 2026-12-14：按正式署名复核四份模型技术报告
+
+- [Atria Dawn Preview v2](https://arxiv.org/pdf/2609.15818v2#page=1)、[MOVA v1](https://arxiv.org/pdf/2602.08794v1#page=1)、[Sage S2.1 Flash v3](https://arxiv.org/pdf/2611.21072v3#page=1)和 [Sage-Med v1](https://arxiv.org/pdf/2611.34575v1#page=1)的首页只署团队。四份报告仍保留收录；同一报告的附录贡献名单和推荐引用不用于个人计分。[ToolSpace v1](https://arxiv.org/abs/2611.05036v1)等独立具名论文的记录保留。
+- 四篇报告共移出 276 条按论文计的记录；保留其他具名论文支持的同一组合后，复核使榜单减少 170 对去重共同署名。
+- 补录快手可灵与南开合作的 [VidEmo v1](https://arxiv.org/abs/2511.02712v1)。论文于 2025 年 11 月 4 日提交，[3B](https://huggingface.co/KlingTeam/VidEmo-3B/tree/bfcdaf852efc0a181da4dce0aa0cfa98c5c4ed51)和 [7B](https://huggingface.co/KlingTeam/VidEmo-7B/tree/46edc1635f0b63854b4c318f616fbad9820747a4)模型卡于 12 月 1 日建立，原始完整权重于 12 月 3 日公开，同一报告不重复收录。南开大学杨巨峰新增 2 对去重共同署名。
+- 同时补录 [StreamHOI v1](https://arxiv.org/abs/2607.20174v1)。7 月 22 日提交，8 月 1 日[发布](https://huggingface.co/KlingTeam/StreamHOI/tree/ccc156f19fafc7fbce4455b7f688f8bafeaa5459)独立训练的流式生成器及配套适配权重，二者只计一份报告，不把初始 Wan2.2 底座算作快手发布。中国科学院大学唐帆、国立成功大学李同益各新增 1 对。
+
+
 ## 2026-12-13：补录地平线 HoloBrain 和 DeepSeekMoE 署名
 
 - 地平线 [HoloBrain-0](https://arxiv.org/abs/2602.12062v1) 于 2 月 12 日提交报告，次日[公开基座与权重](https://www.horizon.auto/news/technology/435)。[HoloBrain-0.5](https://arxiv.org/abs/2611.34449v1) 则于 11 月 24 日[发布](https://www.horizon.auto/news/product/489)，次日提交 arXiv。两代分开收录；同一份 0.5 报告对应的[连续](https://huggingface.co/HorizonRobotics/HoloBrain_v0.5/tree/main)与[离散](https://huggingface.co/HorizonRobotics/HoloBrain-v0.5-Discrete/tree/main)权重不重复计数。两份技术报告本次只补公开来源，不计分。

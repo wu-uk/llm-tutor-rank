@@ -53,7 +53,7 @@ const sjtu=facts.filter(t=>t.org.includes('上海交通大学'));
 assert.ok(sjtu.length>=3);
 for(const q of ['上海交大','上交','上海交通大学','SJTU'])matchesSchool(q,sjtu);
 assert.ok(sjtu.some(t=>t.name==='王瑞'));
-for (const [query,size] of Object.entries({CodeFuse:3, PosterOmni:1, 'VibeVoice-ASR':2, 'Omni-Captioner':4, MobileDreamer:1, D2RO:1, PaddleOCR:1, 'X-Dub':1, Kling:facts.filter(t=>t.vendors.includes('快手')).length, 'Luna-TTS':3, MOVA:4, OpenMOSS:4, 'MOSS-TTS':1, 'MOSS-Audio':1, 'Step-Audio-R1':1, 'dots.tts.edit':2, 'MOSS-Video-Preview':1, UnityVideo:1, UniVideo:1, 'SVG-T2I':2, Vidu:8, 'Vidu S1':5, 'Vidu S2':4, 'Vidu S3':4, UniTranslator:2, WavTTS:2, 'DLLM Agent':1, 'SoulX-Duplug':3, 'Echo-Infinity':1, EchoWM:1, 'SoulX-Podcast':2, Shengshu:6, Motus:2, MotuBrain:1, 'Causal-rCM':2, TurboDiffusion:4, TurboServe:3, PixelUMM:2, ShotStream:1, ChemDFM:2, AISpeech:2, HoliTok:1, TCOD:1, 'Route-DMD':1})){
+for (const [query,size] of Object.entries({CodeFuse:3, PosterOmni:1, 'VibeVoice-ASR':2, 'Omni-Captioner':4, MobileDreamer:1, D2RO:1, PaddleOCR:1, 'X-Dub':1, Kling:facts.filter(t=>t.vendors.includes('快手')).length, 'Luna-TTS':3, MOVA:1, OpenMOSS:1, 'MOSS-TTS':1, 'MOSS-Audio':1, 'Step-Audio-R1':1, 'dots.tts.edit':2, 'MOSS-Video-Preview':1, UnityVideo:1, UniVideo:1, 'SVG-T2I':2, Vidu:8, 'Vidu S1':5, 'Vidu S2':4, 'Vidu S3':4, UniTranslator:2, WavTTS:2, 'DLLM Agent':1, 'SoulX-Duplug':3, 'Echo-Infinity':1, EchoWM:1, 'SoulX-Podcast':2, Shengshu:6, Motus:2, MotuBrain:1, 'Causal-rCM':2, TurboDiffusion:4, TurboServe:3, PixelUMM:2, ShotStream:1, ChemDFM:2, AISpeech:2, HoliTok:1, TCOD:1, 'Route-DMD':1})){
   get('clear').onclick();search.value=query;search.oninput();assert.equal(tbody.children.length,size,query);
 }
 get('clear').onclick();search.value='PosterOmni';search.oninput();
@@ -70,6 +70,8 @@ for(const [query,count] of [['GeoUG',2],['ABot-M0.5',1],['ST-WAM',2],['Vidar',2]
 const renderedNames=()=>tbody.children.filter(tr=>tr.children.length===5)
   .map(tr=>tr.children[1].children[0].children[0].textContent);
 for(const [query,expectedNames] of [
+  ['南开 VidEmo',['杨巨峰']],
+  ['StreamHOI',['唐帆','李同益']],
   ['上海交大 DisCa',['张林峰']],
   ['上海交大 AuK',['陈谐','俞凯']],
   ['上海交大 UI-TARS-2',['刘鹏飞']],
@@ -187,7 +189,7 @@ tbody.children[0].children[1].children[0].children[0].onclick();
 assert.equal(get('detail-list').children[0].children[0].href,
   'https://github.com/sii-nex/Nex-N3-266B-Base/blob/7523cb9be0e6ecd8f5832b366c1633dbcad5caf7/report.pdf');
 get('clear').onclick();search.value='上海交大 Sage-Med-Preview';search.oninput();
-assert.deepEqual(renderedNames(),['顾运']);
+assert.deepEqual(renderedNames(),[]);
 get('clear').onclick();search.value='帝国理工 UniMedVL';search.oninput();
 assert.deepEqual(renderedNames(),['Guang Yang']);
 tbody.children[0].children[1].children[0].children[0].onclick();
@@ -607,3 +609,9 @@ for(const [q, expected] of [
   assert.deepEqual(renderedNames().sort(),expected.sort(),q);
 }
 get('clear').onclick(); all();
+
+// Collective-only covers stay out of individual evidence after the score audit.
+const teamOnly = new Set(['2609.15818','2602.08794','2611.21072','2611.34575']);
+assert.ok(facts.every(t=>t.evidence.every(e=>!teamOnly.has(e.id))));
+assert.equal(facts.flatMap(t=>t.evidence).filter(e=>e.id==='2611.05036')
+  .reduce((n,e)=>n+e.count,0),48);
