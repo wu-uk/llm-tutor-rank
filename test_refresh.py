@@ -11,9 +11,9 @@ class DiscoveryTests(unittest.TestCase):
     def test_paper_terms_and_known_exclusion(self):
         positives = ["MiMo-V2-Flash", "Hy3 Preview", "Hunyuan-A13B", "KAT-V1", "KAT-Coder-V2.5", "Hy4-flash",
                      "LongCat-Flash", "ERNIE 4.5", "openPangu", "Ling-2.6",
-                     "Ring-V2", "Pangu Ultra", "LLaDA2.1 model", "WeMM-Video", "Hy-Nomas", "MeiGen-MultiTalk", "OPSD-V", "InfiniteTalk: Audio-driven Video Generation", "ERNIE-ViLG 2.0", "Mage-VL-Cowork", "PanGu-α", "EnvACE-Qwen3-1.7B", "Vidu S3: Real-Time Interaction", "WavTTS: Towards High-Quality", "DLLM Agent: See Farther", "SoulX-Duplug: Plug-and-Play", "SoulX-Transcriber: A Robust End-to-End Framework", "Echo-Infinity: Learning Evolving Memory", "EchoWM: Open and Enterable", "EvoCUA: Evolving Computer Use Agents", "MemOCR: Layout-Aware Visual Memory", "LLaDA-UI: Bringing Block-wise Diffusion", "UI-Venus-2 Technical Report", "AgentDoG 1.5: A Lightweight Framework", "VidEmo: Affective-Tree Reasoning for Emotion-Centric Video Foundation Models", "StreamHOI: Interaction-aware Temporal Memory Adaptation for Streaming HOI Video Generation"]
+                     "Ring-V2", "Pangu Ultra", "LLaDA2.1 model", "WeMM-Video", "Hy-Nomas", "MeiGen-MultiTalk", "OPSD-V", "InfiniteTalk: Audio-driven Video Generation", "ERNIE-ViLG 2.0", "Mage-VL-Cowork", "PanGu-α", "EnvACE-Qwen3-1.7B", "Vidu S3: Real-Time Interaction", "WavTTS: Towards High-Quality", "DLLM Agent: See Farther", "SoulX-Duplug: Plug-and-Play", "SoulX-Transcriber: A Robust End-to-End Framework", "Echo-Infinity: Learning Evolving Memory", "EchoWM: Open and Enterable", "EvoCUA: Evolving Computer Use Agents", "MemOCR: Layout-Aware Visual Memory", "LLaDA-UI: Bringing Block-wise Diffusion", "UI-Venus-2 Technical Report", "AgentDoG 1.5: A Lightweight Framework", "VidEmo: Affective-Tree Reasoning for Emotion-Centric Video Foundation Models", "StreamHOI: Interaction-aware Temporal Memory Adaptation for Streaming HOI Video Generation", "MovieRoll: A Systematic Framework for Rolling Out Long-Form Videos", "Scaling Mixture-of-Experts Video Pretraining for Embodied Intelligence"]
         negatives = ["KRAS Ring binding", "yearling variation", "Pangu Festival",
-                     "KAT enzyme", "mimosa", "SHY3", "Hy3alpha", "Hyperscanning", "Infinite talking in dialogue", "WavTTSBench", "DLLM Agencies", "MyMemOCRStudy", "EvoCUAX", "VidEmoBench: Affective-Tree Reasoning", "StreamHOIBench: Interaction-aware Temporal Memory Adaptation"]
+                     "KAT enzyme", "mimosa", "SHY3", "Hy3alpha", "Hyperscanning", "Infinite talking in dialogue", "WavTTSBench", "DLLM Agencies", "MyMemOCRStudy", "EvoCUAX", "VidEmoBench: Affective-Tree Reasoning", "StreamHOIBench: Interaction-aware Temporal Memory Adaptation", "MovieRollBench: A Systematic Framework for Rolling Out Long-Form Videos"]
         names = positives + negatives + ["A Duplicate MiMo"] + ["MiMo already scored"]
         rows = [{"paper": {"id": f"2612.{i:05d}", "title": title}} for i, title in enumerate(names)]
         out = crawler.select([rows, rows], {f"2612.{len(names)-1:05d}"})
@@ -22,6 +22,8 @@ class DiscoveryTests(unittest.TestCase):
 
     def test_model_team_source_boundaries(self):
         cases = [
+            ('蚂蚁灵波','robbyant','robbyant_lingbot_video','lingbot-video-moe-30b-a3b',
+             ['lingbot-video-moe-30b-a3b-AWQ','lingbot-video-moe-30b-a3b-Bench','LingBot-VLA-2.0','LingBot-World-2.0']),
             ('快手','KlingTeam','kling_media_releases','StreamHOI',
              ['StreamHOIBench','StreamHOI-LoRA','StreamHOI-GGUF','StreamHOI2','MODA']),
             ('快手','KlingTeam','kling_media_releases','VidEmo-3B',

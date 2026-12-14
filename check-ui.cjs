@@ -70,6 +70,9 @@ for(const [query,count] of [['GeoUG',2],['ABot-M0.5',1],['ST-WAM',2],['Vidar',2]
 const renderedNames=()=>tbody.children.filter(tr=>tr.children.length===5)
   .map(tr=>tr.children[1].children[0].children[0].textContent);
 for(const [query,expectedNames] of [
+  ['上海交大 Optics GPT',['义理林','胡卫生']],
+  ['北大 MovieRoll',['袁粒']],
+  ['香港科技大学 LingBot-Video',['徐英豪']],
   ['南开 VidEmo',['杨巨峰']],
   ['StreamHOI',['唐帆','李同益']],
   ['上海交大 DisCa',['张林峰']],

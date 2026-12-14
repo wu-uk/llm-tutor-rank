@@ -21,6 +21,7 @@ assert all(x['papers']==len(x['evidence']) for x in rows)
 assert all(set(t)=={'rank','name','org','students','baseline','papers','vendors','source','evidence'} for t in rows)
 # Reviewed non-arXiv reports need an explicit stable ID and exact pinned source.
 publisher_reports={
+    'doi-10.1364-ofc.2026.th4c.1':'https://doi.org/10.1364/OFC.2026.Th4C.1',
     'sii-nex-n3-266b-base':
         'https://github.com/sii-nex/Nex-N3-266B-Base/blob/7523cb9be0e6ecd8f5832b366c1633dbcad5caf7/report.pdf',
 }

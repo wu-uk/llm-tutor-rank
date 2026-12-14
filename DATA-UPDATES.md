@@ -1,5 +1,13 @@
 # 数据更新记录
 
+## 2026-12-14：补录 Optics GPT、MovieRoll 和 LingBot-Video 的具名合作
+
+- [Optics GPT](https://doi.org/10.1364/OFC.2026.Th4C.1)由上海交通大学于 1 月 25 日发布；[学校原始下载页](https://ifibertrans.sjtu.edu.cn/use/)直链 [完整模型权重](https://modelscope.cn/models/ckdckd/OpticsGPT-v0)。OFC 论文有上海交大、中国电信研究院和鹏城实验室具名作者，按联合论文收录，不标为中国电信独立发布。上海交大义理林、胡卫生各新增 2 对共同署名。
+- 腾讯混元与高校合作的 [MovieRoll v1](https://arxiv.org/abs/2611.21339v1)于 11 月 16 日提交，同日[发布代码](https://github.com/Tencent-Hunyuan/MovieRoll)。[原始模型及蒸馏权重](https://huggingface.co/yunyangge/MovieRoll/tree/fe3150d9233e54c504c04b4b42e12ebbc76b7765)见官方仓库指定目录；下载需登录并同意仓库条款，多个权重只记同一篇。北大袁粒新增 4 对去重共同署名。
+- 蚂蚁灵波 [LingBot-Video](https://technology.robbyant.com/lingbot-video) 具名[报告 v1](https://arxiv.org/abs/2607.07675v1)于 7 月 8 日提交，[官方 30B-A3B 原始权重](https://huggingface.co/robbyant/lingbot-video-moe-30b-a3b/tree/f2e538f64afe00cc4ae674db2aeb52e2945edfd5)仅对应 Video 系列。香港科技大学徐英豪新增 2 对去重共同署名。
+- [Hy-Embodied-Apexio-1.0 正式 arXiv 版本](https://arxiv.org/pdf/2612.13810v1#page=1)与已收录的官方报告归为同一款。首页署团队，未新增计分。
+
+
 ## 2026-12-14：按正式署名复核四份模型技术报告
 
 - [Atria Dawn Preview v2](https://arxiv.org/pdf/2609.15818v2#page=1)、[MOVA v1](https://arxiv.org/pdf/2602.08794v1#page=1)、[Sage S2.1 Flash v3](https://arxiv.org/pdf/2611.21072v3#page=1)和 [Sage-Med v1](https://arxiv.org/pdf/2611.34575v1#page=1)的首页只署团队。四份报告仍保留收录；同一报告的附录贡献名单和推荐引用不用于个人计分。[ToolSpace v1](https://arxiv.org/abs/2611.05036v1)等独立具名论文的记录保留。
