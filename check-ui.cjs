@@ -71,6 +71,8 @@ const renderedNames=()=>tbody.children.filter(tr=>tr.children.length===5)
   .map(tr=>tr.children[1].children[0].children[0].textContent);
 for(const [query,expectedNames] of [
   ['LingBot-World 2.0',['徐英豪','姚遥']],
+  ['ERNIE-Layout',['张寅']],
+  ['国科大 Unified Structure Generation',['孙乐','韩先培']],
   ['PPMem',['刘永进','徐英豪']],
   ['TTS-PRISM',['吴志勇']],
   ['上海交大 LingBot-VLA',['李永露']],

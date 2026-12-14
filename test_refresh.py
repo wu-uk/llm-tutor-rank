@@ -30,6 +30,8 @@ class DiscoveryTests(unittest.TestCase):
              ['MiLMMT-46-12B-Pretrain-GGUF','MiLMMT-46-12B-Adapter','MiLMMT-46-12B-v1.01']),
             ('小米','xiaomi-research','xiaomi_milmmt_originals','MiLMMT-46-12B-v1.0',
              ['MiLMMT-46-12B-v1.0-FP8','MiLMMT-46-12B-v1.0-Bench']),
+            ('百度','luyaojie','baidu_cas_uie_original','uie-base-en',
+             ['uie-large-en','uie-base','uie-x-base','uie-base-en-GGUF','uie-base-en-adapter']),
             ('蚂蚁灵波','robbyant','robbyant_lingbot_first_generation','lingbot-world-base-cam',
              ['lingbot-world-base-cam-GGUF','lingbot-world-v2-base-cam','lingbot-world-base-act']),
             ('蚂蚁灵波','robbyant','robbyant_lingbot_first_generation','lingbot-va-base',

@@ -1,5 +1,11 @@
 # 数据更新记录
 
+## 2026-12-14：补录百度原版 UIE 与 ERNIE-Layout
+
+- 百度与中科院软件所合作的 [UIE v1](https://arxiv.org/abs/2203.12277v1) 已与 [ACL 正式版](https://aclanthology.org/2022.acl-long.395/)核对。联合项目发布的[原版 Base](https://huggingface.co/luyaojie/uie-base-en/tree/966f8b1fc4c74e94ab552081605913ad5133cc41)和[原版 Large](https://huggingface.co/luyaojie/uie-large-en/tree/458a7066e8d6217b25945fe71f04f375910e8487)共用一份报告，不与后续 Paddle 指针版合并。中国科学院大学韩先培、孙乐各新增 2 对同期共同署名。
+- [ERNIE-Layout v1](https://arxiv.org/abs/2210.06155v1)采用正式首页署名，核对了 [PaddleNLP 固定版本的原始权重配置](https://github.com/PaddlePaddle/PaddleNLP/blob/7c76976f9459c0778b5cc387bb705f3b44976f9f/paddlenlp/transformers/ernie_layout/configuration.py#L93)。浙江大学张寅新增 1 对共同署名。
+
+
 ## 2026-12-14：补录初代 LingBot 的公开报告
 
 - [LingBot-World](https://arxiv.org/pdf/2601.20540v1) 首页署名为 Robbyant Team，[原始 Base-Cam 权重](https://huggingface.co/robbyant/lingbot-world-base-cam/tree/6fc824ffc338d64c97c77e2eb8c0f4cfc24d82bd)已核，不使用索引或分工列表计个人分，也不与 World 2.0 合并。
