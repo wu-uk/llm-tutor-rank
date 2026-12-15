@@ -1,5 +1,10 @@
 # 数据更新记录
 
+## 2026-12-15：复核 VoxMel，补录百度 Unlimited-SVG
+
+- 补核 [VoxMel v1](https://arxiv.org/abs/2611.20254v1) 中两位具名作者的同期学生身份，厦门大学李琳、洪青阳各新增 2 对跨篇去重的共同署名。陈谐的这两对已有其他论文记录，不重复计分。
+- 百度 [Unlimited-SVG](https://github.com/baidu/Unlimited-SVG/blob/7dca319d1a34bf09476d76dbb88163508fcc9793/README.md#overview) 于 12 月 1 日发布技术说明，核对了 [11 月 30 日首次上传的原始权重](https://huggingface.co/baidu/Unlimited-SVG/tree/c48af24bad5637c85b9e1ed8db7890c72e4a8cd2)。技术发布仅署团队，纳入来源覆盖，不计个人分，也不将后续权重替换计为新报告。
+
 ## 2026-12-15：补录 XTurnix 和 Google 实时伴奏模型
 
 - 上交 X-LANCE 等机构合作的 [XTurnix v1](https://arxiv.org/abs/2610.04400v1)公开了[原始预训练权重](https://huggingface.co/xcczach/xturnix-pt/tree/742eafdb4752dab9fe83f2d6320a31fca32813dd)和[中文基础权重](https://huggingface.co/xcczach/xturnix-zh-base/tree/2cd21dc3390fc81bf914e90fdcd90fe96882e5dd)，合计一份报告。[X-Talk](https://xtalk.readthedocs.io/technical_reference/supported_models/#turn-detection)已接入；按报告具名署名去重后，邱锡鹏、曾星宇各新增 1 对共同署名。
