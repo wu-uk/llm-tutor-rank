@@ -27,6 +27,9 @@ class DiscoveryTests(unittest.TestCase):
 
     def test_model_team_source_boundaries(self):
         cases = [
+            ('X-LANCE', 'xcczach', 'xlance_xturnix_original', 'xturnix-pt', ['xturnix-pt-GGUF', 'xturnix-zh-base-ONNX', 'xturnix-zh-base2']),
+            ('X-LANCE', 'xcczach', 'xlance_xturnix_original', 'xturnix-zh-base', ['xturnix-en-base', 'xturnix-pt-AWQ']),
+            ('Google DeepMind', 'google', 'google_magenta_mrt3_original', 'magenta-realtime-3', ['magenta-realtime-2', 'magenta-realtime-3-MLX', 'magenta-realtime-30']),
             ('X-LANCE', 'junxiliu', 'xlance_tiny_original', 'TinyAudio', ['TinyAudio-MF', 'TinyAudio-ONNX', 'TinyAudio-Bench']),
             ('X-LANCE', 'AndreasXi', 'xlance_meanaudio_original', 'MeanAudio', ['MeanAudio-ONNX', 'MeanAudio-GGUF', 'MeanAudio-Adapter']),
             ('X-LANCE', 'AndreasXi', 'xlance_resonate_original', 'Resonate', ['Resonate-PT', 'Resonate-GRPO-GGUF', 'Resonated']),

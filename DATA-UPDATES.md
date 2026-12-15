@@ -1,5 +1,10 @@
 # 数据更新记录
 
+## 2026-12-15：补录 XTurnix 和 Google 实时伴奏模型
+
+- 上交 X-LANCE 等机构合作的 [XTurnix v1](https://arxiv.org/abs/2610.04400v1)公开了[原始预训练权重](https://huggingface.co/xcczach/xturnix-pt/tree/742eafdb4752dab9fe83f2d6320a31fca32813dd)和[中文基础权重](https://huggingface.co/xcczach/xturnix-zh-base/tree/2cd21dc3390fc81bf914e90fdcd90fe96882e5dd)，合计一份报告。[X-Talk](https://xtalk.readthedocs.io/technical_reference/supported_models/#turn-detection)已接入；按报告具名署名去重后，邱锡鹏、曾星宇各新增 1 对共同署名。
+- Google DeepMind 的 [Magenta RealTime 3](https://magenta.withgoogle.com/magenta-realtime-3)有官方技术文章、[原始权重](https://huggingface.co/google/magenta-realtime-3/tree/b4eaeb3df0d2ff37e5b48aa0a98d3c89f0c69007)和 [HelloA2A 演示](https://magenta.withgoogle.com/mrt3)。技术文章仅署团队，纳入来源覆盖，不计个人分。
+
 ## 2026-12-15：补录 X-LANCE 音频生成与小米音频组件
 
 - 上交 X-LANCE 的 [TinyAudio v1](https://arxiv.org/abs/2609.31525v1)、[MeanAudio v2](https://arxiv.org/abs/2508.06098v2)、[Resonate v1](https://arxiv.org/abs/2603.11661v1) 分别有[原始 TinyAudio 权重](https://huggingface.co/junxiliu/TinyAudio/tree/167e5bbb759b39bea97735aa26224f8148d5a3c6)、[原始 MeanAudio 权重](https://huggingface.co/AndreasXi/MeanAudio/tree/6e072062d4f9af21c647e2bae5aafc1da2c84014)和[原始 Resonate 权重](https://huggingface.co/AndreasXi/Resonate/tree/7da0d6b3059021a9b89b45c9900bcf6881b58cce)。按各报告正式署名核对，陈谐跨篇去重后新增 3 对共同署名；同一报告中的加速或后训练变体不另计。
