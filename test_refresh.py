@@ -29,6 +29,7 @@ class DiscoveryTests(unittest.TestCase):
         cases = [
             ('X-LANCE', 'xcczach', 'xlance_xturnix_original', 'xturnix-pt', ['xturnix-pt-GGUF', 'xturnix-zh-base-ONNX', 'xturnix-zh-base2']),
             ('X-LANCE', 'xcczach', 'xlance_xturnix_original', 'xturnix-zh-base', ['xturnix-en-base', 'xturnix-pt-AWQ']),
+            ('SpeechColab', 'Antares97', 'speechcolab_gigaspeech3_original', 'gigaspeech3_model', ['gigaspeech3_model-GGUF', 'gigaspeech3_model-v2', 'gigaspeech3-data']),
             ('百度', 'baidu', 'baidu_unlimited_svg_original', 'Unlimited-SVG', ['Unlimited-SVG-GGUF', 'Unlimited-SVG-ONNX', 'Unlimited-SVG-2']),
             ('Google DeepMind', 'google', 'google_magenta_mrt3_original', 'magenta-realtime-3', ['magenta-realtime-2', 'magenta-realtime-3-MLX', 'magenta-realtime-30']),
             ('X-LANCE', 'junxiliu', 'xlance_tiny_original', 'TinyAudio', ['TinyAudio-MF', 'TinyAudio-ONNX', 'TinyAudio-Bench']),
@@ -699,6 +700,18 @@ class DiscoveryTests(unittest.TestCase):
             self.assertCountEqual([r['title'] for r in crawler.select_models(cards,vendor,owner,family,NOW)],exact)
         cards=[{'id':'Kwaipilot/KAT-V1-40B'+suffix,'createdAt':'2026-11-22T00:00:00Z'} for suffix in ('','-Eval')]
         self.assertEqual(crawler.select_models(cards,'快手','Kwaipilot','kat',NOW),[])
+
+    def test_hypde_release_requires_original_uploaded_asset(self):
+        import refresh
+        from datetime import datetime, timezone
+        repo='Tencent-Hunyuan/Hyra-results'
+        url='https://github.com/'+repo+'/releases/tag/hypde-weights'
+        now=datetime(2026,12,15,tzinfo=timezone.utc)
+        a=dict(name='model.safetensors',size=1293902212,state='uploaded',created_at='2026-11-05T06:43:00Z')
+        r=dict(name='HyPDE weights',tag_name='hypde-weights',html_url=url,assets=[a])
+        self.assertEqual([x['date'] for x in refresh.select_releases([r],'腾讯',repo,now)],['2026-11-05'])
+        for bad in [{**a,'name':'model-fp8.safetensors'},{**a,'state':'new'},{**a,'size':0}]:
+            self.assertEqual(refresh.select_releases([{**r,'assets':[bad]}],'腾讯',repo,now),[])
 
     def test_lewam_vgr_and_hyff_discovery_are_source_scoped(self):
         for title in ('LeWAM: Latent evolving World Action Model','VGR-Searcher: Enhancing Visually Grounded Reasoning','HyFF: Atomic Foundation Models'):

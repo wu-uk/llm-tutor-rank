@@ -1,5 +1,10 @@
 # 数据更新记录
 
+## 2026-12-15：补录 GigaSpeech 3 和混元 HyPDE
+
+- [GigaSpeech 3 v2](https://arxiv.org/abs/2611.02476v2) 是上交 X-LANCE、SpeechColab 等机构共同参与的阿拉伯语方言识别项目。[官方项目](https://github.com/Antares-97/GigaSpeech3)链接到[六套从头训练的 Zipformer 原始权重](https://huggingface.co/Antares97/gigaspeech3_model/tree/18b55529c5363af5716641f96811f3531ea402af)，合计一份报告；不把数据集、评测集或 Qwen 适配另计。正式署名核实后新增 5 对跨篇去重的共同署名。
+- 腾讯混元 [HyPDE](https://github.com/Tencent-Hunyuan/Hyra-results/blob/6652784a7858b463409121be85c313db15f84c28/AI4Science/hypde/README.md) 是 2D 偏微分方程模型，11 月 4 日公告、11 月 5 日发布[原始权重](https://github.com/Tencent-Hunyuan/Hyra-results/releases/tag/hypde-weights)。技术说明仅署 Hyra Team，纳入来源覆盖，不计个人分，不与 HyFF 混算。
+
 ## 2026-12-15：复核 VoxMel，补录百度 Unlimited-SVG
 
 - 补核 [VoxMel v1](https://arxiv.org/abs/2611.20254v1) 中两位具名作者的同期学生身份，厦门大学李琳、洪青阳各新增 2 对跨篇去重的共同署名。陈谐的这两对已有其他论文记录，不重复计分。
