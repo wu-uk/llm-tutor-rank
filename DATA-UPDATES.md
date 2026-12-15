@@ -1,5 +1,11 @@
 # 数据更新记录
 
+## 2026-12-15：补录小米音频、Ring-lite 和上交 X-Live
+
+- 小米 [MiDashengLM v1](https://arxiv.org/abs/2508.03983v1) 和 [MiDashengLM-Gen v1](https://arxiv.org/abs/2608.11804v1) 分别用于音频理解与生成，核对了[初代 0804 原版](https://huggingface.co/mispeech/midashenglm-7b-0804-fp32/tree/64d40b767071414730dc9db21f1f97bcd1e4cc9c)和[生成模型原版](https://huggingface.co/mispeech/midashenglm-gen/tree/598b91a0abbdf15b5f979a0f8d8b0ef86533dbc1)。两份只补来源覆盖，不沿用 Dasheng AudioGen 的署名。
+- 蚂蚁 [Ring-lite v1](https://arxiv.org/abs/2506.14731v1) 对应[原版完整权重](https://huggingface.co/inclusionAI/Ring-lite/tree/237e860a5d7eec45a6bd9dcc8301a77708c62bd3)，与 Ring-linear 不同；报告首页仅署团队，贡献章节不计个人分。
+- 上海交通大学 X-LANCE 与上海创智学院的 [X-Live v1](https://arxiv.org/abs/2612.14829v1) 有[公开训练权重](https://huggingface.co/HengtaoWu/X-Live-Base/tree/2d9b74d491a2db119b5935109b8fc44764ab3718)，外接组件不算独立发布。上海交通大学陈谐新增 1 对共同署名。
+
 ## 2026-12-15：补录 Ring-linear，复核 Gander 署名
 
 - 蚂蚁 inclusionAI 的 [Ring-linear v1](https://arxiv.org/abs/2510.19338v1)对应[原版 Mini 四分片](https://huggingface.co/inclusionAI/Ring-mini-linear-2.0/tree/01e368418a49a712bc1558ff302f0e97a714c0f5)和[原版 Flash 三十一分片](https://huggingface.co/inclusionAI/Ring-flash-linear-2.0/tree/82b35417df6d649da5948dadad67fce0769b40f2)，两套模型合计一份报告。未核实可计分的教师与学生共同署名，不加个人分。

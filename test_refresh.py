@@ -27,6 +27,9 @@ class DiscoveryTests(unittest.TestCase):
 
     def test_model_team_source_boundaries(self):
         cases = [
+            ('小米', 'mispeech', 'xiaomi_dasheng_gen_original', 'MiDashengLM-Gen', ['MiDashengLM-Gen-AWQ', 'MiDashengLM-Spatial', 'MiDashengLM-Gen2']),
+            ('X-LANCE', 'HengtaoWu', 'x_lance_xlive_original', 'X-Live-Base', ['X-Live-Dual', 'X-Live-Base-GGUF', 'X-Live-Base-Adapter']),
+            ('蚂蚁 inclusionAI', 'inclusionAI', 'ant_ring_lite_initial', 'Ring-lite', ['Ring-lite-2506', 'Ring-lite-2507', 'Ring-lite-distill-preview', 'Ring-lite-GPTQ']),
             ('美团','meituan-longcat','longcat_20_original','LongCat-2.0',
              ['LongCat-2.0-Preview','LongCat-2.0-GGUF','LongCat-2.01','LongCat-2.5']),
             ('蚂蚁 inclusionAI','inclusionAI','ant_ring_linear_original','Ring-flash-linear-2.0',
