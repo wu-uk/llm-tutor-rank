@@ -1,5 +1,11 @@
 # 数据更新记录
 
+## 2026-12-15：复核 GigaSpeech 3，补录两条图像模型来源
+
+- 复核 [GigaSpeech 3 v2](https://arxiv.org/abs/2611.02476v2) 的同期学籍后，邱锡鹏、张卫强各新增 1 对去重共同署名；另两对已在其他报告计过。
+- 字节 Seed [GenFirst v1](https://arxiv.org/abs/2608.29335v1)有原始生成模型，[12 月 2 日提交](https://huggingface.co/ByteDance-Seed/GenFirst/tree/5a2fdd943c444e2b019cab922e0391bf8f9163c3)新增 EAR 权重和对应 VAE。合计一份报告，同期身份未核完，暂不计个人分。
+- 蚂蚁 [Ming-Image-0.2](https://github.com/inclusionAI/Ming-Image/blob/859376435bb8215184ee83cdb861ae61a65c3e71/README.md)同一技术说明发布 [Design](https://huggingface.co/inclusionAI/Ming-Image-0.2-Design/tree/675d9c3c3143ebece150b0b04b08f5edf0af80e4) 和 [Design-Layer](https://huggingface.co/inclusionAI/Ming-Image-0.2-Design-Layer/tree/6690fa1d857cc549564f34de2432d6ece8084a8e)，分别用于生成和可编辑图层分解。按一条发布记录补来源，不计个人分。
+
 ## 2026-12-15：补录 GigaSpeech 3 和混元 HyPDE
 
 - [GigaSpeech 3 v2](https://arxiv.org/abs/2611.02476v2) 是上交 X-LANCE、SpeechColab 等机构共同参与的阿拉伯语方言识别项目。[官方项目](https://github.com/Antares-97/GigaSpeech3)链接到[六套从头训练的 Zipformer 原始权重](https://huggingface.co/Antares97/gigaspeech3_model/tree/18b55529c5363af5716641f96811f3531ea402af)，合计一份报告；不把数据集、评测集或 Qwen 适配另计。正式署名核实后新增 5 对跨篇去重的共同署名。
