@@ -1,5 +1,10 @@
 # 数据更新记录
 
+## 2026-12-16：补录字节 Seed3D 3.0 与 Seed Audio 1.5
+
+- 字节 Seed [Seed3D 3.0](https://seed.bytedance.com/zh/blog/introducing-seed3d-3-0-finer-detail-more-control)于 12 月 14 日发布技术介绍，新增多视图参考、部件级精修和语义部件规划。官方确认已上线即梦；公告所提及的 API 当时尚未发布。只补发布来源，不计个人分。
+- [Seed Audio 1.5](https://seed.bytedance.com/zh/seedaudio1_5)于 11 月 30 日发布技术说明，将文本、参考音频与视频放在统一时间轴对齐，支持多轨输出。已核对[火山引擎现行 API 文档](https://docs.volcengine.com/docs/ark/seed-audio-1-5?lang=zh)。不继承旧版署名或分数，不把不同使用入口重复收录。
+
 ## 2026-12-16：补录百度 Unlimited OCR 首版和商汤 Realita
 
 - 百度 [Unlimited OCR 首版](https://arxiv.org/abs/2606.23050v1)替换了解码器注意力机制，并在 DeepSeek OCR 基础上继续训练。[6 月 22 日原始权重](https://huggingface.co/baidu/Unlimited-OCR/tree/d549bb9d6a055dbe291408916d66acc2cd5920f6)与[百度 7 月 2 日上线的公测 API](https://ai.baidu.com/ai-doc/OCR/8m1gdhfkv)均对应首版，不与后续 Unlimited OCR 2 混算。暂无通过核验的共同署名组合，不计个人分。
