@@ -350,7 +350,7 @@ ACCOUNTS = [
     ('百度','baidu','baidu_unlimited_svg_original'),
     ('SpeechColab','Antares97','speechcolab_gigaspeech3_original'),
     ('字节跳动','ByteDance-Seed','seed_genfirst_original'),
-    ('蚂蚁','inclusionAI','ant_ming_image02_design_original'),
+    ('蚂蚁 inclusionAI','inclusionAI','ant_ming_image02_design_original'),
     ('X-LANCE','junxiliu','xlance_tiny_original'),
     ('X-LANCE','AndreasXi','xlance_meanaudio_original'),
     ('X-LANCE','AndreasXi','xlance_resonate_original'),
