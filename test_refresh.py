@@ -29,6 +29,8 @@ class DiscoveryTests(unittest.TestCase):
         cases = [
             ('美团','meituan-longcat','longcat_20_original','LongCat-2.0',
              ['LongCat-2.0-Preview','LongCat-2.0-GGUF','LongCat-2.01','LongCat-2.5']),
+            ('蚂蚁 inclusionAI','inclusionAI','ant_ring_linear_original','Ring-flash-linear-2.0',
+             ['Ring-mini-linear-2.0','Ring-flash-linear-2.0-128k','Ring-flash-linear-2.0-GPTQ-int4','Ring-flash-linear-2.01']),
             ('腾讯','Gander-Omni','gander_original','Gander',
              ['Gander-GGUF','Gander-Adapter','Gander2']),
             ('腾讯','kailinjiang','adatutorank_original','AdaTutoRank-8B',

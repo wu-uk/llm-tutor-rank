@@ -1,5 +1,10 @@
 # 数据更新记录
 
+## 2026-12-15：补录 Ring-linear，复核 Gander 署名
+
+- 蚂蚁 inclusionAI 的 [Ring-linear v1](https://arxiv.org/abs/2510.19338v1)对应[原版 Mini 四分片](https://huggingface.co/inclusionAI/Ring-mini-linear-2.0/tree/01e368418a49a712bc1558ff302f0e97a714c0f5)和[原版 Flash 三十一分片](https://huggingface.co/inclusionAI/Ring-flash-linear-2.0/tree/82b35417df6d649da5948dadad67fce0769b40f2)，两套模型合计一份报告。未核实可计分的教师与学生共同署名，不加个人分。
+- 复核 [Gander v3](https://arxiv.org/abs/2609.08977v3) 的同期身份后，浙江大学赵洲、宁波东方理工大学沈晓宇分别再增加 1 对去重共同署名。
+
 ## 2026-12-15：补录 Gander 与 LongCat-2.0
 
 - 腾讯混元语音团队合作的 [Gander v3](https://arxiv.org/abs/2609.08977v3)从 MiniCPM-o 4.5 继续训练，公开了[原版 Thinker、Talker 和语音解码权重](https://huggingface.co/Gander-Omni/Gander/tree/0a953cacef764ee3cc5923db73c24dc2e6685757)，不含外接 Brain 模型。按同一报告去重，采用 v3 正式署名。浙江大学赵洲、宁波东方理工大学沈晓宇各新增 6 对共同署名。
