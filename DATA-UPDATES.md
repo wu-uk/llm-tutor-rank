@@ -1,5 +1,10 @@
 # 数据更新记录
 
+## 2026-12-15：补录 X-LANCE 音频生成与小米音频组件
+
+- 上交 X-LANCE 的 [TinyAudio v1](https://arxiv.org/abs/2609.31525v1)、[MeanAudio v2](https://arxiv.org/abs/2508.06098v2)、[Resonate v1](https://arxiv.org/abs/2603.11661v1) 分别有[原始 TinyAudio 权重](https://huggingface.co/junxiliu/TinyAudio/tree/167e5bbb759b39bea97735aa26224f8148d5a3c6)、[原始 MeanAudio 权重](https://huggingface.co/AndreasXi/MeanAudio/tree/6e072062d4f9af21c647e2bae5aafc1da2c84014)和[原始 Resonate 权重](https://huggingface.co/AndreasXi/Resonate/tree/7da0d6b3059021a9b89b45c9900bcf6881b58cce)。按各报告正式署名核对，陈谐跨篇去重后新增 3 对共同署名；同一报告中的加速或后训练变体不另计。
+- 小米补录 [Dasheng 编码器 v2](https://arxiv.org/abs/2406.06992v2)和 [DashengTokenizer v1](https://arxiv.org/abs/2602.23765v1)。[原版 Dasheng-0.6B](https://huggingface.co/mispeech/dasheng-0.6B/tree/ac03390138a4b1ef150c563561cc5c1895abfcac)用于 [MiDashengLM](https://arxiv.org/html/2508.03983v1#S4.SS2)，[原版 tokenizer](https://huggingface.co/mispeech/dashengtokenizer/tree/46a0902499644aaf63bc7ba18698eea04ef160f9)用于 [Dasheng AudioGen](https://arxiv.org/html/2605.27838v1#S3.SS3)。按独立发布且有明确采用证据的组件补来源，不增加个人分。
+
 ## 2026-12-15：补录小米音频、Ring-lite 和上交 X-Live
 
 - 小米 [MiDashengLM v1](https://arxiv.org/abs/2508.03983v1) 和 [MiDashengLM-Gen v1](https://arxiv.org/abs/2608.11804v1) 分别用于音频理解与生成，核对了[初代 0804 原版](https://huggingface.co/mispeech/midashenglm-7b-0804-fp32/tree/64d40b767071414730dc9db21f1f97bcd1e4cc9c)和[生成模型原版](https://huggingface.co/mispeech/midashenglm-gen/tree/598b91a0abbdf15b5f979a0f8d8b0ef86533dbc1)。两份只补来源覆盖，不沿用 Dasheng AudioGen 的署名。

@@ -27,6 +27,11 @@ class DiscoveryTests(unittest.TestCase):
 
     def test_model_team_source_boundaries(self):
         cases = [
+            ('X-LANCE', 'junxiliu', 'xlance_tiny_original', 'TinyAudio', ['TinyAudio-MF', 'TinyAudio-ONNX', 'TinyAudio-Bench']),
+            ('X-LANCE', 'AndreasXi', 'xlance_meanaudio_original', 'MeanAudio', ['MeanAudio-ONNX', 'MeanAudio-GGUF', 'MeanAudio-Adapter']),
+            ('X-LANCE', 'AndreasXi', 'xlance_resonate_original', 'Resonate', ['Resonate-PT', 'Resonate-GRPO-GGUF', 'Resonated']),
+            ('小米', 'mispeech', 'xiaomi_dasheng_adopted', 'dasheng-0.6B', ['dasheng-1.2B', 'dasheng-0.6B-GGUF', 'dasheng-0.60B']),
+            ('小米', 'mispeech', 'xiaomi_dasheng_adopted', 'dashengtokenizer', ['dashengtokenizer-ONNX', 'dashengtokenizer-adapter']),
             ('小米', 'mispeech', 'xiaomi_dasheng_gen_original', 'MiDashengLM-Gen', ['MiDashengLM-Gen-AWQ', 'MiDashengLM-Spatial', 'MiDashengLM-Gen2']),
             ('X-LANCE', 'HengtaoWu', 'x_lance_xlive_original', 'X-Live-Base', ['X-Live-Dual', 'X-Live-Base-GGUF', 'X-Live-Base-Adapter']),
             ('蚂蚁 inclusionAI', 'inclusionAI', 'ant_ring_lite_initial', 'Ring-lite', ['Ring-lite-2506', 'Ring-lite-2507', 'Ring-lite-distill-preview', 'Ring-lite-GPTQ']),

@@ -637,6 +637,9 @@ const adaFacts=facts.flatMap(t=>t.evidence.filter(e=>e.id==='2609.32472').map(e=
 assert.deepEqual(Array.from(adaFacts).sort(),['刘磊','李斌'].map(n=>n+'|1|https://arxiv.org/abs/2609.32472v1').sort());
 assert.ok(facts.every(t=>t.evidence.every(e=>!['2512.06266','2607.22083'].includes(e.id))));
 
+const newAudioIDs=['2609.31525','2603.11661','2508.06098'];
+assert.deepEqual(Array.from(facts.flatMap(t=>t.evidence.filter(e=>newAudioIDs.includes(e.id)).map(e=>t.name+'|'+e.id+'|'+e.count))),['陈谐|2609.31525|6','陈谐|2603.11661|4','陈谐|2508.06098|5']);
+assert.ok(facts.every(t=>t.evidence.every(e=>!['2406.06992','2602.23765'].includes(e.id))));
 const newXLive=facts.flatMap(t=>t.evidence.filter(e=>e.id==='2612.14829').map(e=>t.name+'|'+e.count+'|'+e.vendor));
 assert.deepEqual(Array.from(newXLive),['陈谐|1|X-LANCE']);
 assert.ok(facts.every(t=>t.evidence.every(e=>!['2506.14731','2608.11804','2508.03983'].includes(e.id))));
