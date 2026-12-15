@@ -1,5 +1,11 @@
 # 数据更新记录
 
+## 2026-12-16：补录 Seedream 5.5、Seedance 2.5 和 SeedRealtime
+
+- [Seedream 5.5](https://seed.bytedance.com/en/blog/more-realistic-images-more-stable-editing-across-100-rounds-introducing-seedream-5-5)于 11 月 9 日发布。官方介绍了针对多轮编辑的像素保留训练和原生 RGBA 输出，[火山方舟文档](https://docs.volcengine.com/docs/ark/seedream-5-5?lang=zh)列出了对应模型。不另计尚未核实发布的 5.5 Pro。
+- [Seedance 2.5](https://seed.bytedance.com/en/blog/one-take-creation-flexible-referencing-introducing-seedance-2-5?trk=public_profile__reactions-text)于 7 月 31 日发布，扩展了音视频联合生成的长视频和多模态参考能力。即梦等渠道已推出，[官方 API 页面](https://seed.bytedance.com/en/seedance-enterprise/api)也列出该版本；不按分辨率重复收录。
+- [SeedRealtime](https://seed.bytedance.com/en/blog/seedrealtime-audio-visual-full-duplex-llm-released-toward-omni-modal-natural-interaction?view_from=homepage_tabn)于 8 月 5 日发布并确认已上线。它将音频、视频和文本融合到同一个端到端全双工模型。三条记录仅补发布来源，不计个人分。
+
 ## 2026-12-16：补录字节 Seed3D 3.0 与 Seed Audio 1.5
 
 - 字节 Seed [Seed3D 3.0](https://seed.bytedance.com/zh/blog/introducing-seed3d-3-0-finer-detail-more-control)于 12 月 14 日发布技术介绍，新增多视图参考、部件级精修和语义部件规划。官方确认已上线即梦；公告所提及的 API 当时尚未发布。只补发布来源，不计个人分。
