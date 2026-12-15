@@ -85,6 +85,7 @@ for(const [query,expectedNames] of [
   ['StreamHOI',['唐帆','李同益']],
   ['上海交大 DisCa',['张林峰']],
   ['上海交大 AuK',['陈谐','俞凯']],
+  ['GenFirst',['张燕咏','邓家俊']],
   ['GigaSpeech 3',['俞凯','陈谐','邱锡鹏','张卫强']],
   ['VoxMel',['李琳','洪青阳','陈谐']],
   ['XTurnix',['曾星宇','邱锡鹏','陈谐']],
