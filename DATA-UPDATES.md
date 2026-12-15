@@ -1,5 +1,10 @@
 # 数据更新记录
 
+## 2026-12-16：补录百度 Unlimited OCR 首版和商汤 Realita
+
+- 百度 [Unlimited OCR 首版](https://arxiv.org/abs/2606.23050v1)替换了解码器注意力机制，并在 DeepSeek OCR 基础上继续训练。[6 月 22 日原始权重](https://huggingface.co/baidu/Unlimited-OCR/tree/d549bb9d6a055dbe291408916d66acc2cd5920f6)与[百度 7 月 2 日上线的公测 API](https://ai.baidu.com/ai-doc/OCR/8m1gdhfkv)均对应首版，不与后续 Unlimited OCR 2 混算。暂无通过核验的共同署名组合，不计个人分。
+- 商汤 [SenseNova Realita](https://github.com/OpenSenseNova/SenseNova-Realita#method)为实时音视频生成训练了独立的蒸馏组件，有 [14 个原始权重分片](https://huggingface.co/sensenova/SenseNova-Realita-V1.0/tree/b8641ebd2e991523b5a7c7f809a766ee0ba6541d/transformer_realita)及 [12 月 11 日正式发布的 API](https://www.sensetime.com/en/news/realita-press-release-20261214-1056)。技术引用只署团队，API 模式与量化版本也不另计。
+
 ## 2026-12-16：复核 GigaSpeech 3，补录 Zyphra 模型
 
 - 再核对 [GigaSpeech 3 v2](https://arxiv.org/abs/2611.02476v2) 的同期学籍，俞凯、陈谐、邱锡鹏、张卫强各新增 1 对去重共同署名。

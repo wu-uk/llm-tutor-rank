@@ -29,6 +29,8 @@ class DiscoveryTests(unittest.TestCase):
         cases = [
             ('X-LANCE', 'xcczach', 'xlance_xturnix_original', 'xturnix-pt', ['xturnix-pt-GGUF', 'xturnix-zh-base-ONNX', 'xturnix-zh-base2']),
             ('X-LANCE', 'xcczach', 'xlance_xturnix_original', 'xturnix-zh-base', ['xturnix-en-base', 'xturnix-pt-AWQ']),
+            ('百度','baidu','baidu_unlimited_ocr_v1_original','Unlimited-OCR',['Unlimited-OCR-2','Unlimited-OCR-GGUF','Unlimited-OCR-AWQ']),
+            ('商汤','sensenova','sense_realita_v1_original','SenseNova-Realita-V1.0',['SenseNova-Realita-V1.0-FP8','SenseNova-Realita-V1.0-GGUF','SenseNova-Realita-V1.01','SenseNova-Realita-V1.0-LightX2V']),
             ('Zyphra','Zyphra','zyphra_zaya15_diffusion_original','ZAYA1.5-8B-Diffusion',['ZAYA1.5-8B-Diffusion-FP8','ZAYA1.5-8B-Diffusion-GGUF','ZAYA1-8B']),
             ('字节跳动','ByteDance-Seed','seed_genfirst_original','GenFirst',['GenFirst-FP8','GenFirst-VAE']),
             ('蚂蚁 inclusionAI','inclusionAI','ant_ming_image02_design_original','Ming-Image-0.2-Design-Layer',['Ming-Image-0.2-Design-Layer-MLX','Ming-Image-0.1-Design-Layer','Ming-Image-0.2-Design-GGUF']),
