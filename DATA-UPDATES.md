@@ -1,5 +1,10 @@
 # 数据更新记录
 
+## 2026-12-16：复核 GigaSpeech 3，补录 Zyphra 模型
+
+- 再核对 [GigaSpeech 3 v2](https://arxiv.org/abs/2611.02476v2) 的同期学籍，俞凯、陈谐、邱锡鹏、张卫强各新增 1 对去重共同署名。
+- Zyphra 的 [ZAYA1.5-8B-Diffusion](https://zyphra.com/our-work/zaya1.5-8b-diffusion)于 12 月 10 日发布技术说明及[原始模型权重](https://huggingface.co/Zyphra/ZAYA1.5-8B-Diffusion/tree/2132336e05ca50467de2b760aa4f0755a2c48051)。同一模型的主权重与扩散预测头合计一条覆盖记录；正式技术报告尚未发布，不计个人分。
+
 ## 2026-12-15：复核 GenFirst 共同署名
 
 - 核对 [GenFirst v1](https://arxiv.org/abs/2608.29335v1) 的正式署名和同期学籍后，中国科学技术大学邓家俊、张燕咏各新增 1 对去重共同署名。其余未核实的身份不计分。
