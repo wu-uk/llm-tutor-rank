@@ -27,6 +27,7 @@ class DiscoveryTests(unittest.TestCase):
 
     def test_model_team_source_boundaries(self):
         cases = [
+            ('美团','meituan-longcat','longcat_lsa_original','LongCat-Flash-Lite-Sparse',['LongCat-Flash-Lite-Sparse-GGUF','LongCat-Flash-Lite-Sparse-FP8','LongCat-Flash-Lite']),
             ('蚂蚁 inclusionAI','inclusionAI','ant_ling32_flash_original','Ling-3.2-flash',['Ling-3.2-flash-GGUF','Ling-3.2-flash-FP8-converted','Ling-3.2-flash-uncensored','Ling-3.20-flash']),
             ('X-LANCE', 'xcczach', 'xlance_xturnix_original', 'xturnix-pt', ['xturnix-pt-GGUF', 'xturnix-zh-base-ONNX', 'xturnix-zh-base2']),
             ('X-LANCE', 'xcczach', 'xlance_xturnix_original', 'xturnix-zh-base', ['xturnix-en-base', 'xturnix-pt-AWQ']),
@@ -707,6 +708,15 @@ class DiscoveryTests(unittest.TestCase):
         cards=[{'id':'Kwaipilot/KAT-V1-40B'+suffix,'createdAt':'2026-11-22T00:00:00Z'} for suffix in ('','-Eval')]
         self.assertEqual(crawler.select_models(cards,'快手','Kwaipilot','kat',NOW),[])
 
+    def test_hyeeg_uses_native_asset_upload_date(self):
+        repo='Tencent-Hunyuan/Hyra-results'
+        url='https://github.com/'+repo+'/releases/tag/hyeeg-weights'
+        a=dict(name='hyeeg-base.safetensors',size=38113768,state='uploaded',created_at='2026-11-28T14:07:58Z')
+        r=dict(name='HyEEG weights',tag_name='hyeeg-weights',html_url=url,assets=[a])
+        self.assertEqual([x['date'] for x in crawler.select_releases([r],'腾讯',repo,NOW)],['2026-11-28'])
+        for bad in [{**a,'name':'SHA256SUMS.txt'},{**a,'name':'hyeeg-base-fp8.safetensors'},{**a,'state':'new'}]:
+            self.assertEqual(crawler.select_releases([{**r,'assets':[bad]}],'腾讯',repo,NOW),[])
+
     def test_hypde_release_requires_original_uploaded_asset(self):
         import refresh
         from datetime import datetime, timezone
@@ -1000,12 +1010,13 @@ class DiscoveryTests(unittest.TestCase):
 
     def test_narrow_longcat_routes_do_not_leak_derivatives_through_broad_feed(self):
         names=['LongCat-2.0','LongCat-AudioDiT-1B','LongCat-AudioDiT-3.5B',
-               'LongCat-AudioDiT-3.5B-Eval','LongCat-Flash-Lite','LongCat-Flash-Lite-Sparse']
+               'LongCat-AudioDiT-3.5B-Eval','LongCat-Flash-Lite','LongCat-Flash-Lite-Sparse',
+               'LongCat-Flash-Lite-Sparse-AWQ','LongCat-Flash-Lite-Sparse-32K']
         rows=[dict(id='meituan-longcat/'+n,createdAt='2026-12-01T00:00:00Z') for n in names]
         with patch.object(crawler,'load_models',side_effect=lambda a:rows if a=='meituan-longcat' else []):
             cards,failures=crawler.scan_model_cards(NOW)
         self.assertEqual(failures,[])
-        self.assertEqual({c['title'] for c in cards},{names[i] for i in (0,1,2,4)})
+        self.assertEqual({c['title'] for c in cards},{names[i] for i in (0,1,2,4,5)})
 
     def test_uni_variants_do_not_leak_from_broad_ant_feed(self):
         names=['LLaDA2.0-Uni','LLaDA2.0-Uni-Eval','LLaDA2.0-Mini']

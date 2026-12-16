@@ -1,5 +1,10 @@
 # 数据更新记录
 
+## 2026-12-16：补录腾讯 HyEEG 和美团 LongCat 稀疏注意力
+
+- 腾讯混元 [HyEEG 技术报告](https://github.com/Tencent-Hunyuan/Hyra-results/blob/318e8df1567ec8fe39b9552b91f7d0174efe1f9e/AI4Science/hyeeg/HyEEG_Technical_Report.pdf)介绍了用于脑电信号的预训练模型。[11 月 28 日发布的三个原始权重](https://github.com/Tencent-Hunyuan/Hyra-results/releases/tag/hyeeg-weights)共用一份报告，仅署 Hyra Team。
+- 美团 [LongCat Sparse Attention v2](https://arxiv.org/abs/2608.01662v2)有独立续训的 [LongCat-Flash-Lite-Sparse 原始权重](https://huggingface.co/meituan-longcat/LongCat-Flash-Lite-Sparse/tree/bc076cbcc3a7ee14c813995dc4e1901ba9b9488a)，该方法也用于 LongCat-2.0。不把权重分片或相邻版本重复收录。两项只补来源，不计个人分。
+
 ## 2026-12-16：补录快手可灵 4.0 和蚂蚁 Ling-3.2-flash
 
 - 快手 [Kling 4.0 视频模型](https://ir.kuaishou.com/zh-hans/news-releases/news-release-details/kelingaixinyidaimoxingklin1g-40zhengshishangxian/)于 10 月 15 日正式上线，支持单次最长 30 秒的原生视频生成，[官方 API](https://kling.ai/document-api/api/usage-guide/kling-4-0)区分生成与编辑能力。11 月单独发布的 [Kling Image 4.0](https://kling.ai/release-note/release-notes/Kling_Image_4)统一图像理解与生成，提供[原生 8K 图像接口](https://kling.ai/document-api/api/usage-guide/kling-image-4-0)。两者各计一条发布来源，试用、分辨率和接口升级不另计。
