@@ -27,6 +27,9 @@ class DiscoveryTests(unittest.TestCase):
 
     def test_model_team_source_boundaries(self):
         cases = [
+            ('百度','PaddleMIX','paddle_docbee_original','PPDocBee-2B-1129',['PPDocBee-7B-1210','PPDocBee-2B-1129-GGUF']),
+            ('百度','PaddleMIX','paddle_docbee_original','PPDocBee2-3B',['PPDocBee2-3B-AWQ','PPDocBee2-30B']),
+            ('快手','KlingTeam','kling_robomaster_original','RoboMaster',['RoboMaster-GGUF','RoboMaster-Eval','RoboMaster2']),
             ('地平线','HorizonRobotics','horizon_hwm0_original','HWM-0-RoboDojo',['HWM-0-Preview-RoboDojo','HWM-0-RoboTwin','HWM-0-RoboDojo-GGUF','HWM-0-RoboDojo-Eval']),
             ('百度','PaddlePaddle','paddle_formulanet_original','PP-FormulaNet-L',['PP-FormulaNet-S','PP-FormulaNet-L-ONNX','PP-FormulaNet-L-GGUF']),
             ('DexForce','RobbinWang123','dexforce_unitas_original','Unitas',['Unitas-Mixed','Unitas-Adapter','Unitas-GGUF']),

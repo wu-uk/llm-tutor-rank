@@ -1,5 +1,10 @@
 # 数据更新记录
 
+## 2026-12-16：补录 RoboMaster 与 PP-DocBee 两代报告
+
+- 快手可灵联合发布的 [RoboMaster v3](https://arxiv.org/abs/2506.01943v3)在 CogVideoX-5B 基础上训练了新的轨迹控制组件。[官方权重](https://huggingface.co/KlingTeam/RoboMaster/tree/b46079069a9c5ac8c757d09b6e1eaaa940fe4944/ckpts/RoboMaster)与复用底座分开。核验同期身份后，香港中文大学林达华新增 3 对共同署名。
+- 百度 [PP-DocBee v1](https://arxiv.org/abs/2503.04065v1)与 [PP-DocBee2 v1](https://arxiv.org/abs/2506.18023v1)分别对应[首代 2B](https://huggingface.co/PaddleMIX/PPDocBee-2B-1129/tree/8600e040642f6f448cccfae097fc676c705cff0b)和[第二代 3B](https://huggingface.co/PaddleMIX/PPDocBee2-3B/tree/2153160f52233b4c6b3ca3d4522ef029885ca227)原始训练权重，两代均进入[飞桨文档理解流程](https://www.paddleocr.ai/v3.0.2/en/version3.x/pipeline_usage/doc_understanding.html)。同代不同尺寸不重复收录，两份报告只补覆盖，不计个人分。
+
 ## 2026-12-16：补录 SVTR 与 HWM-0，复核 UNITAS
 
 - [SVTR v1](https://arxiv.org/abs/2205.00159v1)由北交、复旦与百度联合署名。百度[官方文档](https://www.paddleocr.ai/main/en/papers.html#paper-svtr)确认它是 PP-OCRv3 识别模块采用的方法基础。核验同期身份后，贾彩燕、姜育刚各新增 2 对，陈智能新增 1 对；另 1 对已在其他报告计过。
