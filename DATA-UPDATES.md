@@ -1,5 +1,10 @@
 # 数据更新记录
 
+## 2026-12-17：补录华为联合发布的 PixArt-α 与 PixArt-Σ
+
+- [PixArt-α v1](https://arxiv.org/abs/2310.00426v1)和[PixArt-Σ v1](https://arxiv.org/abs/2403.04692v1)分别有[α 原始权重](https://huggingface.co/PixArt-alpha/PixArt-alpha/commit/7cf1ca46a7fea15f3e0e4730d905c4e587ef3a47)和[Σ 原始权重](https://huggingface.co/PixArt-alpha/PixArt-Sigma/blob/53796c6856aa7a927016071e3ec1c908fd7084f8/PixArt-Sigma-XL-2-1024-MS.pth)。Σ 在 α 基础上换用新的训练数据和压缩注意力，不是同一权重换格式。
+- 核对正式署名和同期身份后，罗平、卢湖川、郭天佑各新增 4 对共同署名。两份报告中重复出现的组合只计一次。
+
 ## 2026-12-17：补录腾讯 Hy4 正式版与 Qwen4-35B-A3B
 
 - 腾讯 [Hy4 旗舰版](https://www.tencent.com/tencent-launches-hy4-joining-the-ranks-of-the-worlds-leading-open-source-ai-models/)于 11 月 4 日发布，新增视觉理解并上线 [TokenHub](https://cloud.tencent.com/product/tokenhub)，随后公开[原始权重](https://huggingface.co/tencent/Hy4/tree/c10c0de5b6f850703fb0a90e65d1c32b558b9167)。它与 Hy4 flash 是不同的模型，不将预览版、Base 或 FP8 再重复收录；IndexCache 是架构引用，不是 Hy4 署名。只补来源，不计个人分。

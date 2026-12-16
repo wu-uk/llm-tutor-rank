@@ -475,6 +475,8 @@ get('clear').onclick(); all();
 
 
 for(const [q,expected] of [
+  ['PixArt',['卢湖川','罗平','郭天佑']],
+  ['香港科技大学 PixArt',['郭天佑']],
   ['VideoTemp-o3',['刘萌','尉寅玮','宋雪萌']],
   ['Thyme',['傅朝友','王亮','张彰']],
   ['华东师范大学 LightGTS',['郭晨娟','杨彬','树扬']],
