@@ -27,6 +27,7 @@ class DiscoveryTests(unittest.TestCase):
 
     def test_model_team_source_boundaries(self):
         cases = [
+            ('地平线','HorizonRobotics','horizon_hwm0_original','HWM-0-RoboDojo',['HWM-0-Preview-RoboDojo','HWM-0-RoboTwin','HWM-0-RoboDojo-GGUF','HWM-0-RoboDojo-Eval']),
             ('百度','PaddlePaddle','paddle_formulanet_original','PP-FormulaNet-L',['PP-FormulaNet-S','PP-FormulaNet-L-ONNX','PP-FormulaNet-L-GGUF']),
             ('DexForce','RobbinWang123','dexforce_unitas_original','Unitas',['Unitas-Mixed','Unitas-Adapter','Unitas-GGUF']),
             ('美团','meituan-longcat','longcat_lsa_original','LongCat-Flash-Lite-Sparse',['LongCat-Flash-Lite-Sparse-GGUF','LongCat-Flash-Lite-Sparse-FP8','LongCat-Flash-Lite']),

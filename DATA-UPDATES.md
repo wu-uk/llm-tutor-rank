@@ -1,5 +1,11 @@
 # 数据更新记录
 
+## 2026-12-16：补录 SVTR 与 HWM-0，复核 UNITAS
+
+- [SVTR v1](https://arxiv.org/abs/2205.00159v1)由北交、复旦与百度联合署名。百度[官方文档](https://www.paddleocr.ai/main/en/papers.html#paper-svtr)确认它是 PP-OCRv3 识别模块采用的方法基础。核验同期身份后，贾彩燕、姜育刚各新增 2 对，陈智能新增 1 对；另 1 对已在其他报告计过。
+- 复核 [UNITAS v1](https://arxiv.org/abs/2610.12099v1) 同期学籍后，贾奎、刘桂良、邢晓芬各新增 1 对去重共同署名。
+- 地平线 [HWM-0 正式报告](https://arxiv.org/html/2612.24933v1)于 12 月 15 日提交，封面仅署团队。[12 月发布的 RoboDojo 检查点](https://huggingface.co/HorizonRobotics/HWM-0-RoboDojo/tree/ab252e359fdbf0e3aba46398e8d9e263b4d6fcea)不同于 10 月预览。只补一份报告，不按任务检查点拆分，也不计个人分。
+
 ## 2026-12-16：补录 UNITAS 和 PP-FormulaNet
 
 - DexForce 与高校共同发布的 [UNITAS v1](https://arxiv.org/abs/2610.12099v1)有[官方项目链接的原始权重](https://huggingface.co/RobbinWang123/Unitas/tree/88880815d0bd2e86cf9ad7c43687dfe507203504)。核验同期身份后，香港中文大学（深圳）贾奎、刘桂良和华南理工大学邢晓芬各新增 1 对共同署名。同一报告的不同任务权重不重复计分。
