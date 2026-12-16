@@ -1,5 +1,10 @@
 # 数据更新记录
 
+## 2026-12-17：补录混元 Hy4 已采用的 IndexCache
+
+- [IndexCache v1](https://arxiv.org/abs/2603.12201v1)由清华大学与智谱联合署名，[腾讯 Hy4 模型卡](https://huggingface.co/tencent/Hy4/blob/c10c0de5b6f850703fb0a90e65d1c32b558b9167/README.md)明确记载其采用此方法。只按原技术论文归智谱，不把作者视为 Hy4 作者，也不把可选的 GLM-5 推理补丁当成默认部署。
+- 唐杰、李涓子各新增 1 对去重共同署名；另外两对已在其他报告计入。
+
 ## 2026-12-17：补录华为联合发布的 PixArt-α 与 PixArt-Σ
 
 - [PixArt-α v1](https://arxiv.org/abs/2310.00426v1)和[PixArt-Σ v1](https://arxiv.org/abs/2403.04692v1)分别有[α 原始权重](https://huggingface.co/PixArt-alpha/PixArt-alpha/commit/7cf1ca46a7fea15f3e0e4730d905c4e587ef3a47)和[Σ 原始权重](https://huggingface.co/PixArt-alpha/PixArt-Sigma/blob/53796c6856aa7a927016071e3ec1c908fd7084f8/PixArt-Sigma-XL-2-1024-MS.pth)。Σ 在 α 基础上换用新的训练数据和压缩注意力，不是同一权重换格式。

@@ -475,6 +475,7 @@ get('clear').onclick(); all();
 
 
 for(const [q,expected] of [
+  ['IndexCache',['唐杰','李涓子']],
   ['PixArt',['卢湖川','罗平','郭天佑']],
   ['香港科技大学 PixArt',['郭天佑']],
   ['VideoTemp-o3',['刘萌','尉寅玮','宋雪萌']],
