@@ -27,6 +27,7 @@ class DiscoveryTests(unittest.TestCase):
 
     def test_model_team_source_boundaries(self):
         cases = [
+            ('蚂蚁 inclusionAI','inclusionAI','ant_ling32_flash_original','Ling-3.2-flash',['Ling-3.2-flash-GGUF','Ling-3.2-flash-FP8-converted','Ling-3.2-flash-uncensored','Ling-3.20-flash']),
             ('X-LANCE', 'xcczach', 'xlance_xturnix_original', 'xturnix-pt', ['xturnix-pt-GGUF', 'xturnix-zh-base-ONNX', 'xturnix-zh-base2']),
             ('X-LANCE', 'xcczach', 'xlance_xturnix_original', 'xturnix-zh-base', ['xturnix-en-base', 'xturnix-pt-AWQ']),
             ('百度','baidu','baidu_unlimited_ocr_v1_original','Unlimited-OCR',['Unlimited-OCR-2','Unlimited-OCR-GGUF','Unlimited-OCR-AWQ']),

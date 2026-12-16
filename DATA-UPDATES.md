@@ -1,5 +1,10 @@
 # 数据更新记录
 
+## 2026-12-16：补录快手可灵 4.0 和蚂蚁 Ling-3.2-flash
+
+- 快手 [Kling 4.0 视频模型](https://ir.kuaishou.com/zh-hans/news-releases/news-release-details/kelingaixinyidaimoxingklin1g-40zhengshishangxian/)于 10 月 15 日正式上线，支持单次最长 30 秒的原生视频生成，[官方 API](https://kling.ai/document-api/api/usage-guide/kling-4-0)区分生成与编辑能力。11 月单独发布的 [Kling Image 4.0](https://kling.ai/release-note/release-notes/Kling_Image_4)统一图像理解与生成，提供[原生 8K 图像接口](https://kling.ai/document-api/api/usage-guide/kling-image-4-0)。两者各计一条发布来源，试用、分辨率和接口升级不另计。
+- 蚂蚁 [Ling-3.2-flash](https://huggingface.co/inclusionAI/Ling-3.2-flash/blob/main/README.md)是支持文本、图像和视频的多模态模型，核验了 [12 月 7 日首批 54 个官方权重分片](https://huggingface.co/inclusionAI/Ling-3.2-flash/tree/98c961533524ae1221a825e739409c1e1f7400b5)。官方首版权重以 FP8 发布，不计第三方转换或相邻版本。三条记录均不计个人分。
+
 ## 2026-12-16：补录 Seedream 5.5、Seedance 2.5 和 SeedRealtime
 
 - [Seedream 5.5](https://seed.bytedance.com/en/blog/more-realistic-images-more-stable-editing-across-100-rounds-introducing-seedream-5-5)于 11 月 9 日发布。官方介绍了针对多轮编辑的像素保留训练和原生 RGBA 输出，[火山方舟文档](https://docs.volcengine.com/docs/ark/seedream-5-5?lang=zh)列出了对应模型。不另计尚未核实发布的 5.5 Pro。
