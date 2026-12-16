@@ -1,5 +1,10 @@
 # 数据更新记录
 
+## 2026-12-16：补录 UNITAS 和 PP-FormulaNet
+
+- DexForce 与高校共同发布的 [UNITAS v1](https://arxiv.org/abs/2610.12099v1)有[官方项目链接的原始权重](https://huggingface.co/RobbinWang123/Unitas/tree/88880815d0bd2e86cf9ad7c43687dfe507203504)。核验同期身份后，香港中文大学（深圳）贾奎、刘桂良和华南理工大学邢晓芬各新增 1 对共同署名。同一报告的不同任务权重不重复计分。
+- 百度 [PP-FormulaNet v1](https://arxiv.org/abs/2503.18382v1)是 PaddleOCR 的公式识别模型，[官方原始权重](https://huggingface.co/PaddlePaddle/PP-FormulaNet-L/tree/edd24e26e78267f74a54fde76780e67eb8561e80)可查。核验同期身份后，天津大学潘刚新增 1 对共同署名；不与浙江大学同罗马字拼写的作者混淆。
+
 ## 2026-12-16：补录腾讯 HyEEG 和美团 LongCat 稀疏注意力
 
 - 腾讯混元 [HyEEG 技术报告](https://github.com/Tencent-Hunyuan/Hyra-results/blob/318e8df1567ec8fe39b9552b91f7d0174efe1f9e/AI4Science/hyeeg/HyEEG_Technical_Report.pdf)介绍了用于脑电信号的预训练模型。[11 月 28 日发布的三个原始权重](https://github.com/Tencent-Hunyuan/Hyra-results/releases/tag/hyeeg-weights)共用一份报告，仅署 Hyra Team。

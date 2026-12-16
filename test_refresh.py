@@ -27,6 +27,8 @@ class DiscoveryTests(unittest.TestCase):
 
     def test_model_team_source_boundaries(self):
         cases = [
+            ('百度','PaddlePaddle','paddle_formulanet_original','PP-FormulaNet-L',['PP-FormulaNet-S','PP-FormulaNet-L-ONNX','PP-FormulaNet-L-GGUF']),
+            ('DexForce','RobbinWang123','dexforce_unitas_original','Unitas',['Unitas-Mixed','Unitas-Adapter','Unitas-GGUF']),
             ('美团','meituan-longcat','longcat_lsa_original','LongCat-Flash-Lite-Sparse',['LongCat-Flash-Lite-Sparse-GGUF','LongCat-Flash-Lite-Sparse-FP8','LongCat-Flash-Lite']),
             ('蚂蚁 inclusionAI','inclusionAI','ant_ling32_flash_original','Ling-3.2-flash',['Ling-3.2-flash-GGUF','Ling-3.2-flash-FP8-converted','Ling-3.2-flash-uncensored','Ling-3.20-flash']),
             ('X-LANCE', 'xcczach', 'xlance_xturnix_original', 'xturnix-pt', ['xturnix-pt-GGUF', 'xturnix-zh-base-ONNX', 'xturnix-zh-base2']),
