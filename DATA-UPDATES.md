@@ -1,5 +1,11 @@
 # 数据更新记录
 
+## 2026-12-16：补录腾讯混元与华为 Noah-Wukong
+
+- 腾讯 [Hy3D 3.6](https://www.prnewswire.com/news-releases/tencent-launches-hy3d-3-6-to-advance-professional-3d-asset-generation-302952420.html)于 11 月 30 日上线 [TokenHub](https://cloud.tencent.com/document/product/1823/141364)，并接入 Miora、LAP 和 WorkRally。腾讯披露了联合几何与纹理表示、扩散模型及后训练方案。[Flash 接口](https://cloud.tencent.com/document/product/1823/142355)作为同代变体，不另计。
+- [Hy ASR 3.0 v1](https://arxiv.org/abs/2611.14908v1)于 11 月 11 日发布技术报告，[正式接口](https://cloud.tencent.com/document/product/1823/141837)最迟 12 月 4 日已有官方调用文档。预览版不重复收录。报告列了具名贡献者，但没有核实可计分的同期师生共同署名。腾讯两项只补来源，不计个人分。
+- 华为诺亚方舟实验室与中山大学联合发布的 [Wukong v4](https://arxiv.org/abs/2202.06767v4)同时介绍了中文图文预训练模型。作者项目页分别列有 [Wukong ViT-B 和 ViT-L 原始检查点](https://wukong-dataset.github.io/wukong-dataset/benchmark.html)。按 NeurIPS 正式版署名和同期身份核验，梁小丹新增 1 对共同署名。不同骨干不另计，不与 Wukong-Huahua 混计。
+
 ## 2026-12-16：补录 DeepSeek Flash 1214、MiniMax M4 和 PixVerse V7
 
 - [DeepSeek-V4.1-Flash-1214](https://api-docs.deepseek.com/news/news261214/)于 12 月 14 日上线网页、App 和 API，并发布了[完整原始权重](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/tree/075b4f041184789053d4c7146be0f5b7b394c747)。不沿用 1017 的署名。
