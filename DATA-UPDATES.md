@@ -1,5 +1,11 @@
 # 数据更新记录
 
+## 2026-12-16：补录 DeepSeek Flash 1214、MiniMax M4 和 PixVerse V7
+
+- [DeepSeek-V4.1-Flash-1214](https://api-docs.deepseek.com/news/news261214/)于 12 月 14 日上线网页、App 和 API，并发布了[完整原始权重](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/tree/075b4f041184789053d4c7146be0f5b7b394c747)。不沿用 1017 的署名。
+- [MiniMax M4](https://www.minimax.io/blog/m4)于 12 月 3 日上线 API 和 MiniMax Code。[正式技术报告](https://github.com/MiniMax-AI/MiniMax-M4/blob/834ee3a9b3e95d3412c7429e762e7474cf3809ee/docs/MiniMax_M4_Technical_Report.pdf)仅署团队。此条核实的是通用版服务发布，不代表权重已经开放。
+- [PixVerse V7](https://pixverse.ai/en/blog/pixverse-unveils-v7)于 12 月 15 日上线网页、App 和 API。官方技术说明介绍了统一的音视频生成骨干；最长 60 秒模式仍为测试功能，不另计。三条发布仅补来源，不计个人分。
+
 ## 2026-12-16：补录 RoboMaster 与 PP-DocBee 两代报告
 
 - 快手可灵联合发布的 [RoboMaster v3](https://arxiv.org/abs/2506.01943v3)在 CogVideoX-5B 基础上训练了新的轨迹控制组件。[官方权重](https://huggingface.co/KlingTeam/RoboMaster/tree/b46079069a9c5ac8c757d09b6e1eaaa940fe4944/ckpts/RoboMaster)与复用底座分开。核验同期身份后，香港中文大学林达华新增 3 对共同署名。

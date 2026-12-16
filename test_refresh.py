@@ -27,6 +27,7 @@ class DiscoveryTests(unittest.TestCase):
 
     def test_model_team_source_boundaries(self):
         cases = [
+            ('DeepSeek','deepseek-ai','deepseek_flash1214_original','DeepSeek-V4.1-Flash-1214',['DeepSeek-V4.1-Flash-1214-GGUF','DeepSeek-V4.1-Flash-1017','DeepSeek-V4.1-Flash-12140']),
             ('百度','PaddleMIX','paddle_docbee_original','PPDocBee-2B-1129',['PPDocBee-7B-1210','PPDocBee-2B-1129-GGUF']),
             ('百度','PaddleMIX','paddle_docbee_original','PPDocBee2-3B',['PPDocBee2-3B-AWQ','PPDocBee2-30B']),
             ('快手','KlingTeam','kling_robomaster_original','RoboMaster',['RoboMaster-GGUF','RoboMaster-Eval','RoboMaster2']),
