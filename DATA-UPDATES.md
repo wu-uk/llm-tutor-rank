@@ -1,5 +1,10 @@
 # 数据更新记录
 
+## 2026-12-17：补录腾讯 Hy4 正式版与 Qwen4-35B-A3B
+
+- 腾讯 [Hy4 旗舰版](https://www.tencent.com/tencent-launches-hy4-joining-the-ranks-of-the-worlds-leading-open-source-ai-models/)于 11 月 4 日发布，新增视觉理解并上线 [TokenHub](https://cloud.tencent.com/product/tokenhub)，随后公开[原始权重](https://huggingface.co/tencent/Hy4/tree/c10c0de5b6f850703fb0a90e65d1c32b558b9167)。它与 Hy4 flash 是不同的模型，不将预览版、Base 或 FP8 再重复收录；IndexCache 是架构引用，不是 Hy4 署名。只补来源，不计个人分。
+- 阿里巴巴 [Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B)公开了[首版原始权重](https://huggingface.co/Qwen/Qwen4-35B-A3B/tree/42b50dc5d504e7678b5345558b45b2dad56ebeee)。模型卡单列该版本，只署 Qwen Team；不把量化版本另算，也不沿用 Qwen3.8-Next 的署名。
+
 ## 2026-12-16：补录商汤 DeCLIP 与腾讯 Hy4 flash
 
 - 商汤、得克萨斯大学奥斯汀分校和悉尼大学联合署名的 [DeCLIP v1](https://arxiv.org/abs/2110.05208v1)有[官方公开的完整图文模型权重](https://github.com/Sense-GVT/DeCLIP#declip-model-zoo)，不把不同骨干拆开。核验同期身份后，悉尼大学欧阳万里新增 3 对去重共同署名。

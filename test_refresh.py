@@ -454,6 +454,25 @@ class DiscoveryTests(unittest.TestCase):
                       'DSpark: Confidence-Scheduled Speculative Decoding with Semi-Autoregressive Generation'):
             self.assertIsNotNone(crawler.TERMS.search(title),title)
 
+    def test_qwen4_35b_exact_origin(self):
+        vendor,owner,family='阿里巴巴','Qwen','qwen4_35_original'
+        target='Qwen4-35B-A3B'
+        ids=[owner+'/'+target,owner+'/'+target+'-FP8',owner+'/'+target+'-GGUF',
+             owner+'/Qwen4-Max','mirror/'+target]
+        rows=[{'id': k,'createdAt':'2026-12-04T00:00:00Z'} for k in ids]
+        self.assertIn((vendor,owner,family),crawler.ACCOUNTS)
+        self.assertEqual([r['title'] for r in crawler.select_models(
+            rows,vendor,owner,family,NOW)],[target])
+
+    def test_hy4_flagship_selects_only_exact_release(self):
+        vendor,owner,family='腾讯','tencent','hy4_flagship_original'
+        ids=[owner+'/'+k for k in ['Hy4','Hy4-preview','Hy4-base','Hy4-FP8','Hy4-flash']]
+        ids.append('mirror/Hy4')
+        rows=[{'id': k,'createdAt':'2026-11-20T00:00:00Z'} for k in ids]
+        self.assertIn((vendor,owner,family),crawler.ACCOUNTS)
+        self.assertEqual([r['title'] for r in crawler.select_models(
+            rows,vendor,owner,family,NOW)],['Hy4'])
+
     def test_hy4_flash_exact_original_excludes_siblings(self):
         vendor,owner,family='腾讯','tencent','hy4_flash_original'
         names=['Hy4-flash','Hy4-flash-base','Hy4-flash-FP8','Hy4-flash-DFly2-B6','Hy4-flash-GGUF']
