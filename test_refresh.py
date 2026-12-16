@@ -454,6 +454,15 @@ class DiscoveryTests(unittest.TestCase):
                       'DSpark: Confidence-Scheduled Speculative Decoding with Semi-Autoregressive Generation'):
             self.assertIsNotNone(crawler.TERMS.search(title),title)
 
+    def test_hy4_flash_exact_original_excludes_siblings(self):
+        vendor,owner,family='腾讯','tencent','hy4_flash_original'
+        names=['Hy4-flash','Hy4-flash-base','Hy4-flash-FP8','Hy4-flash-DFly2-B6','Hy4-flash-GGUF']
+        ids=[*[owner+'/'+n for n in names],'mirror/Hy4-flash','AngelSlim/Hy4-flash-DFly2-B6']
+        cards=[{'id': k,'createdAt':'2026-11-20T00:00:00Z'} for k in ids]
+        self.assertIn((vendor,owner,family),crawler.ACCOUNTS)
+        self.assertEqual([x['title'] for x in crawler.select_models(
+            cards,vendor,owner,family,NOW)],names[:1])
+
     def test_dfly2_original_adopted_drafter(self):
         vendor,owner,family='腾讯','AngelSlim','dfly2_original'
         names=['Hy4-flash-DFly2-B6','Hy4-flash-DFly2-B6-GGUF','DeepSeek-V4.1-Flash-DFly2-B6']

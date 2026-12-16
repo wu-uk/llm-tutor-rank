@@ -1,5 +1,10 @@
 # 数据更新记录
 
+## 2026-12-16：补录商汤 DeCLIP 与腾讯 Hy4 flash
+
+- 商汤、得克萨斯大学奥斯汀分校和悉尼大学联合署名的 [DeCLIP v1](https://arxiv.org/abs/2110.05208v1)有[官方公开的完整图文模型权重](https://github.com/Sense-GVT/DeCLIP#declip-model-zoo)，不把不同骨干拆开。核验同期身份后，悉尼大学欧阳万里新增 3 对去重共同署名。
+- 腾讯 [Hy4 flash](https://www.tencent.com/tencent-launches-hy4-flash-to-power-high-speed-cost-efficient-ai-deployment-for-everyday-workflows/)有[完整原始权重](https://huggingface.co/tencent/Hy4-flash/tree/bf68d9f09796535235469a2acc7839c5eacba101)和 [TokenHub 正式接口](https://cloud.tencent.com/document/product/1823/130079)。只补一条来源，不把 Base、FP8 或 DFly2 草稿模型另算，不计个人分。
+
 ## 2026-12-16：补录腾讯混元与华为 Noah-Wukong
 
 - 腾讯 [Hy3D 3.6](https://www.prnewswire.com/news-releases/tencent-launches-hy3d-3-6-to-advance-professional-3d-asset-generation-302952420.html)于 11 月 30 日上线 [TokenHub](https://cloud.tencent.com/document/product/1823/141364)，并接入 Miora、LAP 和 WorkRally。腾讯披露了联合几何与纹理表示、扩散模型及后训练方案。[Flash 接口](https://cloud.tencent.com/document/product/1823/142355)作为同代变体，不另计。
