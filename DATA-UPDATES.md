@@ -1,5 +1,10 @@
 # 数据更新记录
 
+## 2026-12-17：补录 Wukong 采用的 FILIP 与字节 Seed2.1
+
+- 华为联合署名的 [FILIP v1](https://arxiv.org/abs/2111.07783v1)提出图文词元细粒度对齐，[Wukong 技术报告](https://arxiv.org/html/2202.06767v4#S4.SS2)明确在独立的 Wukong ViT-B/L 模型中采用该方法，并公开[对应检查点](https://wukong-dataset.github.io/wukong-dataset/benchmark.html)。这不代表 2021 年 FILIP 原始训练权重已发布。正式署名核验后，梁小丹新增 1 对去重共同署名。
+- 字节 [Seed2.1](https://seed.bytedance.com/en/blog/seed2-1-officially-released-advancing-ai-productivity)于 6 月 23 日正式发布，官方技术说明提供任务评测及部署入口。该系列只收一条来源，未核实具名技术报告，不计个人分。
+
 ## 2026-12-17：补录混元 Hy4 已采用的 IndexCache
 
 - [IndexCache v1](https://arxiv.org/abs/2603.12201v1)由清华大学与智谱联合署名，[腾讯 Hy4 模型卡](https://huggingface.co/tencent/Hy4/blob/c10c0de5b6f850703fb0a90e65d1c32b558b9167/README.md)明确记载其采用此方法。只按原技术论文归智谱，不把作者视为 Hy4 作者，也不把可选的 GLM-5 推理补丁当成默认部署。
