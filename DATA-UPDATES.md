@@ -1,5 +1,10 @@
 # 数据更新记录
 
+## 2026-12-18：补录 CosyVoice 三代报告与网易有道 Confucius4-TTS
+
+- 阿里 [CosyVoice](https://arxiv.org/abs/2407.05407v1)、[CosyVoice 2](https://arxiv.org/abs/2412.10117v1)与 [CosyVoice 3](https://arxiv.org/abs/2505.17589v1)各有独立报告及[对应发布记录](https://github.com/QwenAudio/CosyVoice#roadmap)。CosyVoice 3 的[官方 2512 权重](https://huggingface.co/FunAudioLLM/Fun-CosyVoice3-0.5B-2512/tree/e0dfdde37d9a6acdc3cf92d51acfeea069003a9b)晚于论文首版，同代基础和 RL 权重不重复计。
+- 网易有道 [Confucius4-TTS](https://arxiv.org/abs/2608.11650v1)公开了[文本到语音语义及语义到声学的原生权重](https://huggingface.co/netease-youdao/Confucius4-TTS/tree/e187907bb257486caeb0da44c5a3e3ccbf7cd8ec)。这四份报告本轮只更新覆盖，不计个人分。
+
 ## 2026-12-18：补录 StyleMaster、Fun-Audio-Chat 与 DrVoice
 
 - 快手与香港科技大学联合研发的 [StyleMaster](https://arxiv.org/abs/2412.07744v1)训练了风格和运动适配模块，并公开[对应权重](https://huggingface.co/KlingTeam/StyleMaster/tree/main)。这是专用视频风格化模型，不是新的上游基座。按首版日期核对署名和同期身份后，香港科技大学罗文寒新增 1 对去重共同署名。

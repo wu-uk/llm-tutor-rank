@@ -680,3 +680,4 @@ get('clear').onclick();search.value='香港科技大学 StyleMaster';search.onin
 assert.deepEqual(renderedNames(),['罗文寒']);
 get('clear').onclick();all();
 assert.ok(facts.every(t=>t.evidence.every(e=>!['2512.20156','2506.09349'].includes(e.id))));
+assert.ok(facts.every(t=>t.evidence.every(e=>!['2407.05407','2412.10117','2505.17589','2608.11650'].includes(e.id))));
