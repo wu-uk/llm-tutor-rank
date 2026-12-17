@@ -1,5 +1,10 @@
 # 数据更新记录
 
+## 2026-12-17：补录华为联合研发的 VidMan 和字节 Seedream 5.0 Pro
+
+- [VidMan v1](https://arxiv.org/abs/2411.09153v1)由[鹏城实验室、中山大学与华为诺亚方舟实验室等联合研发](https://www.pcl.ac.cn/html/943/2025-01-21/content-4557.html)，公开了[训练后的模型权重](https://huggingface.co/jirufengyu/vidman/blob/219824dc7854c1af0442df8b8fbb9389ca50a268/ckpt.zip)。按 NeurIPS 正式署名和同期身份核验，梁小丹、赵屾各新增 1 对去重共同署名。
+- 字节 [Seedream 5.0 Pro](https://seed.bytedance.com/en/blog/beyond-generation-it-understands-design-introducing-seedream-5-0-pro)于 7 月 8 日正式发布，[BytePlus 文档](https://docs.byteplus.com/en/docs/ModelArk/seedream-5-0-pro)列有可调用型号。只补一条来源，不计个人分，同代 Flash 不另计。
+
 ## 2026-12-17：补录 Qwen-Image-2.1 技术报告
 
 - 阿里 [Qwen-Image-2.1](https://qwen.ai/blog?id=qwen-image-2.1)于 9 月 20 日正式发布，支持同一模型做图像生成、编辑和透明图层。已核对[原版发布权重](https://huggingface.co/Qwen/Qwen-Image-2.1/tree/840b4adb1e2c21c7d77967203188b55b678c535f)和 [12 月 11 日的技术报告 v1](https://arxiv.org/html/2612.18943v1)。报告首页署 Qwen-Image Team，不根据文末名单计个人分；此前收录的 Qwen-Image-PE 是独立提示词改写器，不与主模型混计。

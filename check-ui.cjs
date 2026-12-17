@@ -128,6 +128,7 @@ for(const [query,expectedNames] of [
   ['清华 MiMo-Embodied',['丁文伯']],
   ['Qwen-CUA',['余涛']],
   ['中山大学 FILIP',['梁小丹']],
+  ['中山大学 VidMan',['梁小丹','赵屾']],
 ]){
   get('clear').onclick();search.value=query;search.oninput();
   for(const name of expectedNames)assert.ok(renderedNames().includes(name),query+': '+name);
