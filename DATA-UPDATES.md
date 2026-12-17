@@ -1,5 +1,10 @@
 # 数据更新记录
 
+## 2026-12-17：补录字节 Cola 系列与百度 ViSTA
+
+- 字节 [Cola DLM](https://arxiv.org/abs/2605.06548v1)和 [Cola2](https://arxiv.org/abs/2610.31305v1)采用不同的训练流程，分别公开了[原生模型权重](https://huggingface.co/ByteDance-Seed/Cola-DLM/tree/c1eafdd9cfd8064aeb917d569ef70a075b353eed)和 [Cola2 原生模型权重](https://huggingface.co/ByteDance-Seed/Cola2/tree/db876b905cf719b60da33c12a75021ac111f7a67)。香港大学赵恒爽新增 4 对跨报告去重的共同署名。
+- 百度在已发布的[商品图文检索模型 VIMER-UMS](https://github.com/PaddlePaddle/VIMER/tree/main/UMS#download-inference-models)中采用了 ViSTA 的图文检索方法。核对 [ViSTA 正式署名](https://arxiv.org/pdf/2203.16778v1#page=1)与同期身份后，北京大学陈杰新增 1 对共同署名。
+
 ## 2026-12-17：补录百度 ERNIE-SAT、VIMER-UFO 与字节 SeedEdit 3.0
 
 - 百度 [ERNIE-SAT](https://arxiv.org/abs/2211.03545v1)公开了[原生语音模型权重](https://github.com/PaddlePaddle/PaddleSpeech/blob/6b25a400008d393f9c3af837b3c692b17f29ee1a/examples/aishell3_vctk/ernie_sat/README.md#pretrained-model)，其对齐与掩码方法沿用 [A³T](https://proceedings.mlr.press/v162/bai22d.html)。核对两篇署名与同期身份后，俄勒冈州立大学黄亮新增 3 对去重共同署名。
