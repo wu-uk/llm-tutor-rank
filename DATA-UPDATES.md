@@ -1,5 +1,10 @@
 # 数据更新记录
 
+## 2026-12-17：补录百度 StrucTexT 与字节 Stable-DiffCoder 署名
+
+- 百度 [StrucTexT](https://arxiv.org/pdf/2108.02923v1#page=1)是面向文档结构理解的预训练模型，[百度发布记录](https://ai.baidu.com/support/news?action=detail&id=2728)确认实际用于医疗理赔。本次补录正式报告，不计个人分。
+- 字节 [Stable-DiffCoder](https://arxiv.org/pdf/2601.15892v2#page=1)已在来源库，这次核对了[扩散预训练模型的原生权重](https://huggingface.co/ByteDance-Seed/Stable-DiffCoder-8B-Base/tree/9a79dfa4d6d0cb56d4308fa2fde3447ddb86462f)、具名署名和同期身份。华中科技大学魏巍新增 2 对去重共同署名，Base 和 Instruct 不重复计。
+
 ## 2026-12-17：补录字节 Cola 系列与百度 ViSTA
 
 - 字节 [Cola DLM](https://arxiv.org/abs/2605.06548v1)和 [Cola2](https://arxiv.org/abs/2610.31305v1)采用不同的训练流程，分别公开了[原生模型权重](https://huggingface.co/ByteDance-Seed/Cola-DLM/tree/c1eafdd9cfd8064aeb917d569ef70a075b353eed)和 [Cola2 原生模型权重](https://huggingface.co/ByteDance-Seed/Cola2/tree/db876b905cf719b60da33c12a75021ac111f7a67)。香港大学赵恒爽新增 4 对跨报告去重的共同署名。
