@@ -1,5 +1,10 @@
 # 数据更新记录
 
+## 2026-12-17：补录百度 ERNIE-SAT、VIMER-UFO 与字节 SeedEdit 3.0
+
+- 百度 [ERNIE-SAT](https://arxiv.org/abs/2211.03545v1)公开了[原生语音模型权重](https://github.com/PaddlePaddle/PaddleSpeech/blob/6b25a400008d393f9c3af837b3c692b17f29ee1a/examples/aishell3_vctk/ernie_sat/README.md#pretrained-model)，其对齐与掩码方法沿用 [A³T](https://proceedings.mlr.press/v162/bai22d.html)。核对两篇署名与同期身份后，俄勒冈州立大学黄亮新增 3 对去重共同署名。
+- 百度 [VIMER-UFO](https://arxiv.org/abs/2207.10341v1)的技术[已用于文心交通大模型](https://cloud.baidu.com/support/news?action=detail&id=3028)；字节 [SeedEdit 3.0](https://arxiv.org/abs/2506.05083v2)是[单独发布的图像编辑模型](https://seed.bytedance.com/en/blog/bytedance-released-image-editing-model-seededit-3-0-enhanced-image-consistency-and-usability-rate)。两条来源均不计个人分。
+
 ## 2026-12-17：补录百度 RocketQA 系列与字节 Seed3D 2.0
 
 - 百度 [RocketQA](https://arxiv.org/abs/2010.08191v1)、[RocketQAv2](https://arxiv.org/abs/2110.07367v1) 与 [PAIR](https://aclanthology.org/2021.findings-acl.191/)各有[原生训练权重](https://github.com/PaddlePaddle/RocketQA/blob/3a99cf2720486df8cc54acc0e9ce4cbcee993413/rocketqa/rocketqa.py#L17-L43)。第二代联合训练检索和重排，PAIR 则单独训练段落检索。赵鑫、文继荣各新增 1 对去重共同署名，同一组合跨论文不重复计分。
