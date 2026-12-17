@@ -1,5 +1,9 @@
 # 数据更新记录
 
+## 2026-12-18：补录快手联合研发的 VANS
+
+- 快手可灵团队与香港城市大学联合研发的 [VANS](https://arxiv.org/abs/2511.16669v2)通过 Joint-GRPO 联合训练视觉语言与视频生成模块，已公开[训练权重](https://huggingface.co/KlingTeam/VANS/tree/main)。这不是上游基座模型的新版本。核对署名与同期身份后，香港城市大学廖菁新增 1 对去重共同署名。
+
 ## 2026-12-18：补录快手 StereoPilot 与字节联合研发的 VINCIE-NExT
 
 - 快手可灵团队参与研发的 [StereoPilot](https://arxiv.org/abs/2512.16915v1)是独立训练的立体视频转换模型，已公开[原生模型权重](https://huggingface.co/KlingTeam/StereoPilot/tree/main)。核对正式署名及同期身份后，香港科技大学（广州）陈颖聪新增 2 对去重共同署名。
