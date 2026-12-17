@@ -1,5 +1,10 @@
 # 数据更新记录
 
+## 2026-12-17：补录百度 RocketQA 系列与字节 Seed3D 2.0
+
+- 百度 [RocketQA](https://arxiv.org/abs/2010.08191v1)、[RocketQAv2](https://arxiv.org/abs/2110.07367v1) 与 [PAIR](https://aclanthology.org/2021.findings-acl.191/)各有[原生训练权重](https://github.com/PaddlePaddle/RocketQA/blob/3a99cf2720486df8cc54acc0e9ce4cbcee993413/rocketqa/rocketqa.py#L17-L43)。第二代联合训练检索和重排，PAIR 则单独训练段落检索。赵鑫、文继荣各新增 1 对去重共同署名，同一组合跨论文不重复计分。
+- 字节 [Seed3D 2.0 技术报告](https://arxiv.org/html/2605.13862v1)对应[已发布的火山引擎模型](https://seed.bytedance.com/en/blog/seed3d-2-0-released-higher-precision-and-greater-usability)，与 3.0 是不同版本。只补来源，不按贡献者名单计个人分。
+
 ## 2026-12-17：补录 TinyBERT 与字节 Seed1.8
 
 - [TinyBERT v1](https://arxiv.org/abs/1909.10351v1)使用通用语料蒸馏训练了较小的模型，并非压缩文件或单任务微调。华为官方仓库公开了[通用预训练权重](https://huggingface.co/huawei-noah/TinyBERT_General_4L_312D/blob/78376769be8088c6d6ec087159ae3a9504a0e810/pytorch_model.bin)。核对正式署名及同期身份后，华中科技大学王芳新增 1 对去重共同署名；不同尺寸不另计。
