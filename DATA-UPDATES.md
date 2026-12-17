@@ -1,5 +1,10 @@
 # 数据更新记录
 
+## 2026-12-17：补录 TinyBERT 与字节 Seed1.8
+
+- [TinyBERT v1](https://arxiv.org/abs/1909.10351v1)使用通用语料蒸馏训练了较小的模型，并非压缩文件或单任务微调。华为官方仓库公开了[通用预训练权重](https://huggingface.co/huawei-noah/TinyBERT_General_4L_312D/blob/78376769be8088c6d6ec087159ae3a9504a0e810/pytorch_model.bin)。核对正式署名及同期身份后，华中科技大学王芳新增 1 对去重共同署名；不同尺寸不另计。
+- 字节 [Seed1.8](https://seed.bytedance.com/en/blog/official-release-of-seed1-8-a-generalized-agentic-model)于 2025 年 12 月正式发布，并有 [BytePlus 历史上线记录](https://docs.byteplus.com/en/docs/modelark/model-release-announcement?redirect=1)。[模型卡 v1](https://arxiv.org/abs/2603.20633v1)仅署团队，本轮只补来源，不计个人分。
+
 ## 2026-12-17：补录华为联合研发的 VidMan 和字节 Seedream 5.0 Pro
 
 - [VidMan v1](https://arxiv.org/abs/2411.09153v1)由[鹏城实验室、中山大学与华为诺亚方舟实验室等联合研发](https://www.pcl.ac.cn/html/943/2025-01-21/content-4557.html)，公开了[训练后的模型权重](https://huggingface.co/jirufengyu/vidman/blob/219824dc7854c1af0442df8b8fbb9389ca50a268/ckpt.zip)。按 NeurIPS 正式署名和同期身份核验，梁小丹、赵屾各新增 1 对去重共同署名。
