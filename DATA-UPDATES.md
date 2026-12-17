@@ -1,5 +1,9 @@
 # 数据更新记录
 
+## 2026-12-17：补录 Qwen-Image-2.1 技术报告
+
+- 阿里 [Qwen-Image-2.1](https://qwen.ai/blog?id=qwen-image-2.1)于 9 月 20 日正式发布，支持同一模型做图像生成、编辑和透明图层。已核对[原版发布权重](https://huggingface.co/Qwen/Qwen-Image-2.1/tree/840b4adb1e2c21c7d77967203188b55b678c535f)和 [12 月 11 日的技术报告 v1](https://arxiv.org/html/2612.18943v1)。报告首页署 Qwen-Image Team，不根据文末名单计个人分；此前收录的 Qwen-Image-PE 是独立提示词改写器，不与主模型混计。
+
 ## 2026-12-17：补录 Wukong 采用的 FILIP 与字节 Seed2.1
 
 - 华为联合署名的 [FILIP v1](https://arxiv.org/abs/2111.07783v1)提出图文词元细粒度对齐，[Wukong 技术报告](https://arxiv.org/html/2202.06767v4#S4.SS2)明确在独立的 Wukong ViT-B/L 模型中采用该方法，并公开[对应检查点](https://wukong-dataset.github.io/wukong-dataset/benchmark.html)。这不代表 2021 年 FILIP 原始训练权重已发布。正式署名核验后，梁小丹新增 1 对去重共同署名。
