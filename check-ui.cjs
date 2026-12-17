@@ -676,3 +676,7 @@ get('clear').onclick();all();
 get('clear').onclick();search.value='香港城市大学 Video-as-Answer';search.oninput();
 assert.deepEqual(renderedNames(),['廖菁']);
 get('clear').onclick();all();
+get('clear').onclick();search.value='香港科技大学 StyleMaster';search.oninput();
+assert.deepEqual(renderedNames(),['罗文寒']);
+get('clear').onclick();all();
+assert.ok(facts.every(t=>t.evidence.every(e=>!['2512.20156','2506.09349'].includes(e.id))));

@@ -1,5 +1,10 @@
 # 数据更新记录
 
+## 2026-12-18：补录 StyleMaster、Fun-Audio-Chat 与 DrVoice
+
+- 快手与香港科技大学联合研发的 [StyleMaster](https://arxiv.org/abs/2412.07744v1)训练了风格和运动适配模块，并公开[对应权重](https://huggingface.co/KlingTeam/StyleMaster/tree/main)。这是专用视频风格化模型，不是新的上游基座。按首版日期核对署名和同期身份后，香港科技大学罗文寒新增 1 对去重共同署名。
+- 阿里 [Fun-Audio-Chat](https://arxiv.org/html/2512.20156v1)的[原生 8B 权重](https://huggingface.co/FunAudioLLM/Fun-Audio-Chat-8B/tree/fa4f933741797f0b907647f179c4b541a07c4cc1)已发布，报告正式署名为 Tongyi Fun Team。其报告明确采用 [DrVoice](https://arxiv.org/abs/2506.09349v4)的双分辨率语音表示和训练方法，不代表两者共用权重。两份报告仅更新覆盖，不计个人分。
+
 ## 2026-12-18：补录快手联合研发的 VANS
 
 - 快手可灵团队与香港城市大学联合研发的 [VANS](https://arxiv.org/abs/2511.16669v2)通过 Joint-GRPO 联合训练视觉语言与视频生成模块，已公开[训练权重](https://huggingface.co/KlingTeam/VANS/tree/main)。这不是上游基座模型的新版本。核对署名与同期身份后，香港城市大学廖菁新增 1 对去重共同署名。
