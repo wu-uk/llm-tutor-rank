@@ -1,5 +1,10 @@
 # 数据更新记录
 
+## 2026-12-17：补录百度联合研发的 HAP 与字节 VINCIE
+
+- [HAP](https://arxiv.org/abs/2310.20695v1)由浙江大学与百度等联合研发。项目组曾公开[原生 HAP ViT-Base 检查点](https://github.com/junkunyuan/HAP/blob/672419eb9fa4c50ca0224297a6827caf2021a206/README.md#-results)，并[确认可复现论文表 1](https://github.com/junkunyuan/HAP/issues/3#issuecomment-1827460802)。核对正式署名与同期身份后，浙江大学况琨、林兰芬、吴飞各新增 4 对去重共同署名。
+- 字节 [VINCIE](https://arxiv.org/abs/2506.10941v1)用视频训练图像编辑模型，[官方项目](https://github.com/ByteDance-Seed/VINCIE)已公开[原生 7B 权重](https://huggingface.co/ByteDance-Seed/VINCIE-7B)。按 2025 年 6 月的 v1 署名核验，新加坡国立大学蔡达昇新增 1 对去重共同署名。
+
 ## 2026-12-17：补录百度 StrucTexT 与字节 Stable-DiffCoder 署名
 
 - 百度 [StrucTexT](https://arxiv.org/pdf/2108.02923v1#page=1)是面向文档结构理解的预训练模型，[百度发布记录](https://ai.baidu.com/support/news?action=detail&id=2728)确认实际用于医疗理赔。本次补录正式报告，不计个人分。

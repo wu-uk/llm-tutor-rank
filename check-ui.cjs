@@ -661,3 +661,11 @@ assert.ok(facts.every(t=>t.evidence.every(e=>!['2506.14731','2608.11804','2508.0
 const ganderFacts=facts.flatMap(t=>t.evidence.filter(e=>e.id==='2609.08977').map(e=>t.name+'|'+e.count+'|'+e.url));
 assert.deepEqual(Array.from(ganderFacts).sort(),['赵洲','沈晓宇'].map(n=>n+'|7|https://arxiv.org/abs/2609.08977v3').sort());
 assert.ok(facts.every(t=>t.evidence.every(e=>!['meituan-longcat-2.0','2510.19338'].includes(e.id))));
+for (const [q, expectedNames] of [
+  ['浙江大学 HAP: Structure-Aware',['况琨','林兰芬','吴飞']],
+  ['新加坡国立大学 VINCIE',['蔡达昇']],
+]) {
+  get('clear').onclick();search.value=q;search.oninput();
+  assert.deepEqual(renderedNames().sort(),expectedNames.sort(),q);
+}
+get('clear').onclick();all();
