@@ -1,5 +1,10 @@
 # 数据更新记录
 
+## 2026-12-18：补录快手 StereoPilot 与字节联合研发的 VINCIE-NExT
+
+- 快手可灵团队参与研发的 [StereoPilot](https://arxiv.org/abs/2512.16915v1)是独立训练的立体视频转换模型，已公开[原生模型权重](https://huggingface.co/KlingTeam/StereoPilot/tree/main)。核对正式署名及同期身份后，香港科技大学（广州）陈颖聪新增 2 对去重共同署名。
+- [VINCIE-NExT](https://arxiv.org/abs/2610.12104v1)由新加坡国立大学、字节 Seed 和中国科学技术大学联合研发。项目组发布了[两套新训练的视频编辑权重](https://huggingface.co/leigangqu/VINCIE-NExT/tree/8b6dbc2b14359d99eaf3dd2e3b7912172ffd3aac)，同属一份报告，与初代 VINCIE 区分。本次只补来源，不计个人分。
+
 ## 2026-12-17：补录百度联合研发的 HAP 与字节 VINCIE
 
 - [HAP](https://arxiv.org/abs/2310.20695v1)由浙江大学与百度等联合研发。项目组曾公开[原生 HAP ViT-Base 检查点](https://github.com/junkunyuan/HAP/blob/672419eb9fa4c50ca0224297a6827caf2021a206/README.md#-results)，并[确认可复现论文表 1](https://github.com/junkunyuan/HAP/issues/3#issuecomment-1827460802)。核对正式署名与同期身份后，浙江大学况琨、林兰芬、吴飞各新增 4 对去重共同署名。

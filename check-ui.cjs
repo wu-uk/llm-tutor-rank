@@ -669,3 +669,7 @@ for (const [q, expectedNames] of [
   assert.deepEqual(renderedNames().sort(),expectedNames.sort(),q);
 }
 get('clear').onclick();all();
+get('clear').onclick();search.value='香港科技大学（广州） StereoPilot';search.oninput();
+assert.deepEqual(renderedNames(),['陈颖聪']);
+assert.ok(facts.every(t=>t.evidence.every(e=>e.id!=='2610.12104')));
+get('clear').onclick();all();
