@@ -1,5 +1,10 @@
 # 数据更新记录
 
+## 2026-12-18：补录快手 ReCamMaster 与华为 PanGu-CodeCLM
+
+- 快手与高校合作的 [ReCamMaster](https://arxiv.org/abs/2503.11647v2)已[公开采用同一方法、基于 Wan2.1 重新训练的版本](https://huggingface.co/KlingTeam/ReCamMaster-Wan2.1/tree/e8b08da205422e2e9d28acaea448a968b9d3ac00)。这不是论文所用的内部模型权重，也未核实用于可灵产品。核对同期身份后，华中科技大学白翔、浙江大学刘佐珠与胡浩基各新增 3 对去重共同署名。
+- 华为诺亚方舟实验室 [PanGu-CodeCLM](https://arxiv.org/abs/2402.05783v1)在 PanGu-Coder 基础上继续预训练，[已发布完整模型权重](https://huggingface.co/huawei-noah/pangu-CodeCLM-full-300m/tree/efd0e4e7b16ee919c9221cb3383bd2e55656a0bb)。按独立技术报告补录，不计个人分。
+
 ## 2026-12-18：补录上交、清华与快手联合研究 Think-Then-Generate
 
 - [Think-Then-Generate](https://arxiv.org/abs/2601.10332v1)的[正式发表版本](https://proceedings.mlr.press/v306/kou26b.html)列出上交、清华和快手作者，项目组已[发布原生权重](https://huggingface.co/SJTU-DENG-Lab/Think-Then-Generate-T2I/tree/7fbbdecf711e8ef44fb7373a892a0a0d0d1d5412)。这是联合研究模型，未核实被可灵采用。核对同期身份后，上海交通大学俞凯、清华大学朱军各新增 3 对，上海交通大学邓志杰新增 2 对；与 Orthus 已重复的一对不另计。
