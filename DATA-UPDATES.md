@@ -1,5 +1,10 @@
 # 数据更新记录
 
+## 2026-12-18：补录微信 WePM，并更新百度 Unlimited-SVG 出处
+
+- 腾讯微信 AI 的 [WePM](https://arxiv.org/abs/2611.27365v1)已发布[原生 2B 和 4B 模型](https://github.com/Tencent/WePocketModel)，按同一份报告收录，GGUF、MLX 等转换版不另计。尚未核实符合口径的同期师生共同署名。
+- 百度 Unlimited-SVG 改用[正式技术报告](https://arxiv.org/abs/2612.24780v1)，保留[原始权重发布](https://huggingface.co/baidu/Unlimited-SVG/tree/c48af24bad5637c85b9e1ed8db7890c72e4a8cd2)出处。论文与此前技术公告对应同一个模型，只计一条，不加个人分。
+
 ## 2026-12-18：补录 MiniMax M3.1 Flash 与 Tree-MSA，并合并 M4 重复来源
 
 - [MiniMax M3.1 Flash](https://www.minimax.io/blog/minimax-m31f)于 10 月 19 日上线，[官方模型卡及原生权重](https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash/tree/ce7f4df87d2e05262f5775f373dac4772f134041)可核验。早期版本 Space Bunny 不另计。

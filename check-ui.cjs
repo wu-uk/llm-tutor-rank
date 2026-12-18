@@ -683,3 +683,4 @@ assert.ok(facts.every(t=>t.evidence.every(e=>!['2512.20156','2506.09349'].includ
 assert.ok(facts.every(t=>t.evidence.every(e=>!['2407.05407','2412.10117','2505.17589','2608.11650'].includes(e.id))));
 assert.ok(facts.every(t=>t.evidence.every(e=>!['2612.11484','2612.07395','2612.09588','2609.13356','2612.09708'].includes(e.id))));
 assert.ok(facts.every(t=>t.evidence.every(e=>!['2612.16864','minimax-m31-flash-20261019'].includes(e.id))));
+assert.ok(facts.every(t=>t.evidence.every(e=>!['2611.27365','2612.24780'].includes(e.id))));
