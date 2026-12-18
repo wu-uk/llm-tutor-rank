@@ -692,3 +692,4 @@ assert.deepEqual(Array.from(t2g).sort(),['俞凯','朱军','邓志杰'].map(t=>t
 const recam=facts.flatMap(t=>t.evidence.filter(e=>e.id==='2503.11647').map(e=>t.name+'|'+e.count+'|'+e.url));
 assert.deepEqual(Array.from(recam).sort(),['白翔','刘佐珠','胡浩基'].map(t=>t+'|3|https://arxiv.org/abs/2503.11647v2').sort());
 assert.ok(facts.every(t=>t.evidence.every(e=>e.id!=='2402.05783')));
+assert.ok(facts.every(t=>t.evidence.every(e=>!['2010.12148','2012.15688','2012.15674','2012.15409','2209.15270','huawei-openpangu-vl-7b'].includes(e.id))));

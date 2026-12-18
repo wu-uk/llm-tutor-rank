@@ -1,5 +1,10 @@
 # 数据更新记录
 
+## 2026-12-18：补齐百度 ERNIE 历史报告和华为 openPangu-VL-7B
+
+- 百度 [ERNIE-Gram](https://arxiv.org/abs/2010.12148v1)和 [ERNIE-Doc](https://arxiv.org/abs/2012.15688v1)见[文心开源公告](https://cloud.baidu.com/support/news?action=detail&id=2464)；[ERNIE-M](https://arxiv.org/abs/2012.15674v1)和 [ERNIE-ViL 2.0](https://arxiv.org/abs/2209.15270v1)有原厂预训练权重。[UNIMO](https://arxiv.org/abs/2012.15409v1)另有[百度公告](https://ai.baidu.com/support/news?action=detail&id=2563)确认产品采用，未把文本分支权重当作完整多模态权重。
+- 华为 [openPangu-VL-7B 技术报告](https://huggingface.co/openpangu/openPangu-VL-7B/blob/506f3339a73092896f7aaa908d6c3a2a21f3512b/doc/technical_report.pdf)正式署名为 openPangu Team。已核实[华为官方 Hugging Face 权重](https://huggingface.co/openpangu/openPangu-VL-7B/tree/2a5683e58d2cd8ff2b02e17c9a8b99a7715582c8)于 4 月 2 日上传，该日不是对全平台首发日期的认定。六条仅补覆盖，个人分不变。
+
 ## 2026-12-18：补录快手 ReCamMaster 与华为 PanGu-CodeCLM
 
 - 快手与高校合作的 [ReCamMaster](https://arxiv.org/abs/2503.11647v2)已[公开采用同一方法、基于 Wan2.1 重新训练的版本](https://huggingface.co/KlingTeam/ReCamMaster-Wan2.1/tree/e8b08da205422e2e9d28acaea448a968b9d3ac00)。这不是论文所用的内部模型权重，也未核实用于可灵产品。核对同期身份后，华中科技大学白翔、浙江大学刘佐珠与胡浩基各新增 3 对去重共同署名。
