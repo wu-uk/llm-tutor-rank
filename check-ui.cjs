@@ -695,3 +695,4 @@ assert.ok(facts.every(t=>t.evidence.every(e=>e.id!=='2402.05783')));
 assert.ok(facts.every(t=>t.evidence.every(e=>!['2010.12148','2012.15688','2012.15674','2012.15409','2209.15270','huawei-openpangu-vl-7b'].includes(e.id))));
 assert.ok(facts.every(t=>t.evidence.every(e=>!['2006.16934','2107.02137','seed-seeduplex-20260409'].includes(e.id))));
 assert.ok(facts.every(t=>t.evidence.every(e=>!['2109.09519','2006.16779','1910.07931','2001.11314','huawei-openpangu-21-pro-20261120'].includes(e.id))));
+assert.ok(facts.every(t=>t.evidence.every(e=>!['1904.09223','1907.12412','doubao-seedance-2-6-261215','doubao-seed-2-2-turbo-261215','coze-2-2-turbo-261215'].includes(e.id))));

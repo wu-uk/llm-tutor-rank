@@ -1,5 +1,11 @@
 # 数据更新记录
 
+## 2026-12-19：补录百度初代 ERNIE 和字节 12 月 API 发布
+
+- 百度 [ERNIE 1.0](https://arxiv.org/abs/1904.09223v1) 和 [ERNIE 2.0](https://arxiv.org/abs/1907.12412v1) 都有[飞桨官方原始权重发布记录](https://github.com/PaddlePaddle/ERNIE/blob/legacy/develop/README.zh.md#L110-L117)。ERNIE 2.0 初版与 [AAAI 正式发表版](https://ojs.aaai.org/index.php/AAAI/article/view/6428)署名一致，不重复计篇。
+- [火山方舟 12 月 16 日发布公告](https://docs.volcengine.com/docs/ark/model-release-announcement?lang=zh)确认 Seedance 2.6、Seed 2.2 Turbo 和面向企业增强的 Coze 2.2 Turbo 上线，API 型号分别为 `doubao-seedance-2-6-261215`、`doubao-seed-2-2-turbo-261215`、`coze-2-2-turbo-261215`。按明确发布记录补覆盖；未核实具名报告，不计个人分，也不推断 Coze 与 Seed 使用不同的预训练基座。
+- 五条仅补覆盖，个人排名不变。
+
 ## 2026-12-19：补录百度早期生成模型与华为 openPangu-2.1-Pro
 
 - 百度初代 [PLATO](https://arxiv.org/abs/1910.07931v3)、[PLATO-2](https://arxiv.org/abs/2006.16779v1)、[PLATO-XL](https://arxiv.org/abs/2109.09519v1)和 [ERNIE-GEN](https://arxiv.org/abs/2001.11314v1)均有官方权重发布记录。PLATO-2 的[原始下载页](https://github.com/PaddlePaddle/Knover/blob/develop/projects/PLATO-2/README.md)对应初版报告，不把后续 ACL 扩展报告再算一代。
