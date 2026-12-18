@@ -1,9 +1,14 @@
 # 数据更新记录
 
-## 2026-12-18：补录 MiniMax M4 和中关村 ZGCM 系列
+## 2026-12-18：补录 MiniMax M3.1 Flash 与 Tree-MSA，并合并 M4 重复来源
+
+- [MiniMax M3.1 Flash](https://www.minimax.io/blog/minimax-m31f)于 10 月 19 日上线，[官方模型卡及原生权重](https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash/tree/ce7f4df87d2e05262f5775f373dac4772f134041)可核验。早期版本 Space Bunny 不另计。
+- [Tree-MSA](https://arxiv.org/abs/2612.16864v1)已用于 [M4 的 Forge 强化学习后训练](https://www.minimax.io/blog/forge-v2)，按采用技术收录，不另算新基座。把 M4 官网 PDF 与同一份报告的 arXiv 版本合并为一条。两份新增来源均不计个人分。
+
+## 2026-12-18：更新 MiniMax M4 来源并补录中关村 ZGCM 系列
 
 - [MiniMax M4](https://arxiv.org/abs/2612.11484v1)已在[官方产品](https://www.minimax.io/blog/m4)提供使用，报告首页只署 MiniMax。报告第 2.1 和 3.3.2 节分别明确采用 [MSA2](https://arxiv.org/abs/2612.07395v1) 与 [MFlashKV](https://arxiv.org/abs/2612.09588v1)；它们是已发布模型所用的技术，不是两个新基座。
-- 中关村学院与中关村人工智能研究院联合发布 [ZGCM-1](https://arxiv.org/abs/2609.13356v1) 和 [ZGCM-1.5-27B](https://arxiv.org/abs/2612.09708v1)，均有[初代原生权重](https://huggingface.co/zgcagi/ZGCM-1-7B/tree/d6bd413750238027baf80084609f21c13121b26a)或 [1.5 原生权重](https://huggingface.co/zgcagi/ZGCM-1.5-27B/tree/fe525c29fee64f44d7c34870d9655ceb621fe2fd)。初代从头训练，1.5 是基于 Qwen3.8-27B 实质后训练的独立版本，不把量化版重复计。两份报告正式署名为 ZGCM Team。本轮五份报告仅更新覆盖，个人排名不变。
+- 中关村学院与中关村人工智能研究院联合发布 [ZGCM-1](https://arxiv.org/abs/2609.13356v1) 和 [ZGCM-1.5-27B](https://arxiv.org/abs/2612.09708v1)，均有[初代原生权重](https://huggingface.co/zgcagi/ZGCM-1-7B/tree/d6bd413750238027baf80084609f21c13121b26a)或 [1.5 原生权重](https://huggingface.co/zgcagi/ZGCM-1.5-27B/tree/fe525c29fee64f44d7c34870d9655ceb621fe2fd)。初代从头训练，1.5 是基于 Qwen3.8-27B 实质后训练的独立版本，不把量化版重复计。两份报告正式署名为 ZGCM Team。本轮仅更新覆盖，个人排名不变。
 
 ## 2026-12-18：补录 CosyVoice 三代报告与网易有道 Confucius4-TTS
 
