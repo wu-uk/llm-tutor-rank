@@ -693,3 +693,4 @@ const recam=facts.flatMap(t=>t.evidence.filter(e=>e.id==='2503.11647').map(e=>t.
 assert.deepEqual(Array.from(recam).sort(),['白翔','刘佐珠','胡浩基'].map(t=>t+'|3|https://arxiv.org/abs/2503.11647v2').sort());
 assert.ok(facts.every(t=>t.evidence.every(e=>e.id!=='2402.05783')));
 assert.ok(facts.every(t=>t.evidence.every(e=>!['2010.12148','2012.15688','2012.15674','2012.15409','2209.15270','huawei-openpangu-vl-7b'].includes(e.id))));
+assert.ok(facts.every(t=>t.evidence.every(e=>!['2006.16934','2107.02137','seed-seeduplex-20260409'].includes(e.id))));

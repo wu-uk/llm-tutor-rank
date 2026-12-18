@@ -1,5 +1,10 @@
 # 数据更新记录
 
+## 2026-12-18：补录百度早期 ERNIE 与字节 Seeduplex
+
+- 百度初代 [ERNIE-ViL](https://arxiv.org/abs/2006.16934v1)有[官方开源记录](https://cloud.baidu.com/support/news?action=detail&id=2464)，与后来的 2.0 不同。[ERNIE 3.0](https://arxiv.org/abs/2107.02137v1)的[百度公告](https://cloud.baidu.com/support/news?action=detail&id=2684)确认开放官网体验；不把小规格同系列权重当作论文中的百亿级权重，也不与 Titan 或 Zeus 混算。
+- 字节 4 月发布的全双工语音模型 [Seeduplex](https://seed.bytedance.com/en/seeduplex)有[火山引擎接口](https://docs.volcengine.com/docs/doubao-voice/end-to-end-real-time-voice-full-duplex-version?lang=zh)，与 8 月发布的音视频模型 SeedRealtime 区分。本轮三条仅补覆盖，个人排名不变。
+
 ## 2026-12-18：补齐百度 ERNIE 历史报告和华为 openPangu-VL-7B
 
 - 百度 [ERNIE-Gram](https://arxiv.org/abs/2010.12148v1)和 [ERNIE-Doc](https://arxiv.org/abs/2012.15688v1)见[文心开源公告](https://cloud.baidu.com/support/news?action=detail&id=2464)；[ERNIE-M](https://arxiv.org/abs/2012.15674v1)和 [ERNIE-ViL 2.0](https://arxiv.org/abs/2209.15270v1)有原厂预训练权重。[UNIMO](https://arxiv.org/abs/2012.15409v1)另有[百度公告](https://ai.baidu.com/support/news?action=detail&id=2563)确认产品采用，未把文本分支权重当作完整多模态权重。
