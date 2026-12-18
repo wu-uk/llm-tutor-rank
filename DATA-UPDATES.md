@@ -1,5 +1,10 @@
 # 数据更新记录
 
+## 2026-12-19：补录百度早期生成模型与华为 openPangu-2.1-Pro
+
+- 百度初代 [PLATO](https://arxiv.org/abs/1910.07931v3)、[PLATO-2](https://arxiv.org/abs/2006.16779v1)、[PLATO-XL](https://arxiv.org/abs/2109.09519v1)和 [ERNIE-GEN](https://arxiv.org/abs/2001.11314v1)均有官方权重发布记录。PLATO-2 的[原始下载页](https://github.com/PaddlePaddle/Knover/blob/develop/projects/PLATO-2/README.md)对应初版报告，不把后续 ACL 扩展报告再算一代。
+- 华为 [openPangu-2.1-Pro](https://support.huaweicloud.com/bulletin-officeace/bulletin-officeace-0001.html)于 11 月 20 日上线 OfficeAce 移动端和小程序。已核实产品使用，未核实公开原始权重或个人署名。五条仅补覆盖，个人排名不变。
+
 ## 2026-12-18：补录百度早期 ERNIE 与字节 Seeduplex
 
 - 百度初代 [ERNIE-ViL](https://arxiv.org/abs/2006.16934v1)有[官方开源记录](https://cloud.baidu.com/support/news?action=detail&id=2464)，与后来的 2.0 不同。[ERNIE 3.0](https://arxiv.org/abs/2107.02137v1)的[百度公告](https://cloud.baidu.com/support/news?action=detail&id=2684)确认开放官网体验；不把小规格同系列权重当作论文中的百亿级权重，也不与 Titan 或 Zeus 混算。
