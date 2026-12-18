@@ -1,5 +1,9 @@
 # 数据更新记录
 
+## 2026-12-18：补录上交、清华与快手联合研究 Think-Then-Generate
+
+- [Think-Then-Generate](https://arxiv.org/abs/2601.10332v1)的[正式发表版本](https://proceedings.mlr.press/v306/kou26b.html)列出上交、清华和快手作者，项目组已[发布原生权重](https://huggingface.co/SJTU-DENG-Lab/Think-Then-Generate-T2I/tree/7fbbdecf711e8ef44fb7373a892a0a0d0d1d5412)。这是联合研究模型，未核实被可灵采用。核对同期身份后，上海交通大学俞凯、清华大学朱军各新增 3 对，上海交通大学邓志杰新增 2 对；与 Orthus 已重复的一对不另计。
+
 ## 2026-12-18：补录上交与快手联合模型 Orthus、LivePortrait 和 Ling-3.2-air
 
 - 上海交通大学与快手合作的 [Orthus](https://arxiv.org/abs/2412.00127v2)在 [ICML 2025](https://proceedings.mlr.press/v267/kou25a.html)发表，并[公开原生 7B 权重](https://huggingface.co/SJTU-Deng-Lab/Orthus-7B-base/tree/fbb38a891fc8a9ea8b4cd0156672c9800a8e7b61)。这是校企联合发布，不是可灵独立模型。核对正式署名和同期身份后，上海交通大学邓志杰新增 1 对去重共同署名。

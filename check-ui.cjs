@@ -687,3 +687,5 @@ assert.ok(facts.every(t=>t.evidence.every(e=>!['2611.27365','2612.24780'].includ
 let orthus=facts.flatMap(t=>t.evidence.filter(e=>e.id==='2412.00127').map(e=>t.name+'|'+e.count+'|'+e.url));
 assert.deepEqual(Array.from(orthus),['邓志杰|1|https://arxiv.org/abs/2412.00127v2']);
 assert.ok(facts.every(t=>t.evidence.every(e=>!['2407.03168','ant-ling32-air-20261123'].includes(e.id))));
+const t2g=facts.flatMap(t=>t.evidence.filter(e=>e.id==='2601.10332').map(e=>t.name+'|'+e.count+'|'+e.url));
+assert.deepEqual(Array.from(t2g).sort(),['俞凯','朱军','邓志杰'].map(t=>t+'|3|https://arxiv.org/abs/2601.10332v1').sort());
