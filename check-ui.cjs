@@ -684,3 +684,6 @@ assert.ok(facts.every(t=>t.evidence.every(e=>!['2407.05407','2412.10117','2505.1
 assert.ok(facts.every(t=>t.evidence.every(e=>!['2612.11484','2612.07395','2612.09588','2609.13356','2612.09708'].includes(e.id))));
 assert.ok(facts.every(t=>t.evidence.every(e=>!['2612.16864','minimax-m31-flash-20261019'].includes(e.id))));
 assert.ok(facts.every(t=>t.evidence.every(e=>!['2611.27365','2612.24780'].includes(e.id))));
+let orthus=facts.flatMap(t=>t.evidence.filter(e=>e.id==='2412.00127').map(e=>t.name+'|'+e.count+'|'+e.url));
+assert.deepEqual(Array.from(orthus),['邓志杰|1|https://arxiv.org/abs/2412.00127v2']);
+assert.ok(facts.every(t=>t.evidence.every(e=>!['2407.03168','ant-ling32-air-20261123'].includes(e.id))));

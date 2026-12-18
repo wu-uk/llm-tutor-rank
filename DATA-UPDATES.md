@@ -1,5 +1,10 @@
 # 数据更新记录
 
+## 2026-12-18：补录上交与快手联合模型 Orthus、LivePortrait 和 Ling-3.2-air
+
+- 上海交通大学与快手合作的 [Orthus](https://arxiv.org/abs/2412.00127v2)在 [ICML 2025](https://proceedings.mlr.press/v267/kou25a.html)发表，并[公开原生 7B 权重](https://huggingface.co/SJTU-Deng-Lab/Orthus-7B-base/tree/fbb38a891fc8a9ea8b4cd0156672c9800a8e7b61)。这是校企联合发布，不是可灵独立模型。核对正式署名和同期身份后，上海交通大学邓志杰新增 1 对去重共同署名。
+- 快手 [LivePortrait](https://arxiv.org/abs/2407.03168v2)已发布[原生动画权重](https://huggingface.co/KlingTeam/LivePortrait/tree/82a4fa6735ca58432b6ce39301b4b9ee066dea47/liveportrait/base_models)。蚂蚁 [Ling-3.2-air](https://huggingface.co/inclusionAI/Ling-3.2-air/tree/cfa6e1fe4e9fea205a9d921c6ab6e7c2ee0a0944)于 11 月 23 日上传初版原生权重，与另有权重和模型卡的 Flash 版分开。这两条仅更新覆盖，不计个人分。
+
 ## 2026-12-18：补录微信 WePM，并更新百度 Unlimited-SVG 出处
 
 - 腾讯微信 AI 的 [WePM](https://arxiv.org/abs/2611.27365v1)已发布[原生 2B 和 4B 模型](https://github.com/Tencent/WePocketModel)，按同一份报告收录，GGUF、MLX 等转换版不另计。尚未核实符合口径的同期师生共同署名。
