@@ -16,6 +16,8 @@
 | 蚂蚁 Ling-3.0-flash-VL | [官方模型卡](https://huggingface.co/inclusionAI/Ling-3.0-flash-VL)和[原始权重上传记录](https://huggingface.co/inclusionAI/Ling-3.0-flash-VL/commits/main)；这是在文本版上训练的图像、视频理解模型，不是 FP4 或 FP8 量化版。未核实同版本具名报告。 |
 | 百度文心一镜 ERNIE-Wizshot-R1 | [千帆视频生成 API](https://cloud.baidu.com/doc/qianfan-api/s/gmx2xotv0)列明型号 `ernie-wizshot-r1`，支持图像、视频或音频素材输入。与先前已记录的微表情 2.0 接口不同；未核实同版本具名报告。 |
 | Fish Audio Realtime1-Mini | [12 月 14 日具名技术报告](https://arxiv.org/abs/2612.21664v1)、[原始 Thinker 权重](https://huggingface.co/fishaudio/realtime1-mini-thinker/tree/main)和[官方实现](https://github.com/fishaudio/fish-realtime)。公开权重为语音输入、文本输出模块，不等同于整套托管语音服务；未核实可计分的共同署名。 |
+| 蚂蚁 Ling-3.0-flash-Fin | [官方模型卡](https://huggingface.co/inclusionAI/Ling-3.0-flash-Fin)说明基于文本版继续训练，并提供[原始权重](https://huggingface.co/inclusionAI/Ling-3.0-flash-Fin/tree/main)。这是金融领域续训模型，不是量化版；未核实同版本具名报告。 |
+| HappyWan（阿里云百炼） | [百炼上架记录](https://help.aliyun.com/zh/model-studio/newly-released-models)与[视频生成 API](https://help.aliyun.com/zh/model-studio/happywan-video-generation-api-reference)。标准版与优速版按同一产品家族记录，地区别名不另计；未核实同版本具名报告或训练方。 |
 
 ## 2026-12-19：补录百度初代 ERNIE 和字节 12 月 API 发布
 
