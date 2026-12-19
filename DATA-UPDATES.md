@@ -1,5 +1,18 @@
 # 数据更新记录
 
+## 2026-12-19：已核实的发布来源（尚未计入榜单）
+
+以下是独立核实的公开发布入口。本节不改变教师排名或当前统计。
+
+| 模型或报告 | 发布来源 |
+| --- | --- |
+| 腾讯优图 Youtu-VL 2.0 | [11 月 30 日的团队署名报告](https://arxiv.org/abs/2611.40926v1)，[12 月 15 日上传的完整 Base 权重](https://huggingface.co/tencent/Youtu-VL-A4B-Base/tree/9e2570378cb49ec2c16820834412ba4d1da20b66)。 |
+| 腾讯混元 Hy Image 3.5 正式版 | [混元发布说明](https://hunyuan.tencent.com/research/hy-image35)和 [TokenHub 正式型号](https://cloud.tencent.com/tokenhub/hy-image-v3.5)，区别于 9 月的预览版。 |
+| 美团 LongCat-2.6-Flash-Preview | [12 月 18 日上线记录](https://longcat.ai/platform/docs/ChangeLog.html#version-2026-12-18)和[官方模型目录](https://longcat.ai/platform/docs/api/models)，未见同版本具名报告。 |
+| 快手可灵 Kling 4.5 Preview | [12 月 14 日订阅者开放说明](https://kling.ai/blog/kling45preview-is-now-live-subscribers-get-early-access?tab=all)和[官方产品页](https://kling.ai/feature/kling-4-5-preview)。[API 日志](https://kling.ai/document-api/updates/api?date=2026-12-15)注明 API 为 Beta。 |
+| 腾讯研究 SelfLoop-RL | [具名报告](https://arxiv.org/abs/2612.28220v1)链接原作者的 [Ouro 2.6B 完整权重](https://huggingface.co/shibing624/SelfLoop-Ouro-2.6B/tree/0b6d0d2d62516f78eb3d6f52ffc2b1ef41e078f9)。这是研究发布，非商业 API。 |
+| 华为与高校联合研究 Depth-MOPD | [具名报告](https://arxiv.org/abs/2612.28238v1)和[作者发布的完整模型](https://huggingface.co/collections/ModalityDance/depth-mopd-6b20f75b15b6d7a0e258bbd7)。这是联合研究，不是盘古产品发布。 |
+
 ## 2026-12-19：补录百度初代 ERNIE 和字节 12 月 API 发布
 
 - 百度 [ERNIE 1.0](https://arxiv.org/abs/1904.09223v1) 和 [ERNIE 2.0](https://arxiv.org/abs/1907.12412v1) 都有[飞桨官方原始权重发布记录](https://github.com/PaddlePaddle/ERNIE/blob/legacy/develop/README.zh.md#L110-L117)。ERNIE 2.0 初版与 [AAAI 正式发表版](https://ojs.aaai.org/index.php/AAAI/article/view/6428)署名一致，不重复计篇。
