@@ -25,6 +25,38 @@ class DiscoveryTests(unittest.TestCase):
         self.assertEqual([x["title"] for x in out], positives + ["A Duplicate MiMo"])
         self.assertTrue(all(x["url"].startswith("https://arxiv.org/abs/") for x in out))
 
+    def test_youtu_vl_2_report_and_exact_native_model_lead(self):
+        title = 'Youtu-VL 2.0: Unlocking Native Multimodal Intelligence with Modality-Aware Capacity, Routing, and Memory'
+        self.assertIsNotNone(crawler.TERMS.search(title))
+        self.assertIsNone(crawler.TERMS.search('Youtu-VL 2.00: Unlocking Native Multimodal Intelligence'))
+        vendor, owner, family = '腾讯', 'tencent', 'youtu_vl_a4b_original'
+        self.assertIn((vendor, owner, family), crawler.ACCOUNTS)
+        rows = [{'id': model, 'createdAt': '2026-11-22T00:00:00Z'} for model in [
+            'tencent/Youtu-VL-A4B-Base', 'thirdparty/Youtu-VL-A4B-Base',
+            'tencent/Youtu-VL-A4B-Base-FP8', 'tencent/Youtu-VL-A4B-Base-Eval',
+            'tencent/Youtu-VL-4B-Instruct', 'tencent/Youtu-VL-A4B-Base-Reranker',
+        ]]
+        self.assertEqual([c['title'] for c in crawler.select_models(rows,vendor,owner,family,NOW)], ['Youtu-VL-A4B-Base'])
+        self.assertEqual(crawler.select_models([dict(rows[0], createdAt='2026-01-23T09:05:10Z',
+            lastModified='2026-11-22T00:00:00Z')], vendor,owner,family,NOW), [])
+
+    def test_model_pin_uses_weight_upload_not_repository_creation_or_readme_touch(self):
+        card = dict(vendor='腾讯', title='Youtu-VL-A4B-Base',
+                    url='https://huggingface.co/tencent/Youtu-VL-A4B-Base', date='2026-01-23')
+        dates = [(datetime(2026, 12, 15, 7, 48, 5, tzinfo=timezone.utc), False),
+                 (datetime(2026, 12, 15, 7, 48, 6, tzinfo=timezone.utc), True),
+                 (datetime(2027, 1, 30, tzinfo=timezone.utc), False)]
+        for date, expected in dates:
+            with self.subTest(date=date), patch('refresh.scan_sources', return_value=([], [])):
+                cards, failures = crawler.scan_model_cards(date)
+                self.assertEqual(bool(cards), expected)
+                self.assertEqual(failures, [])
+        with patch('refresh.scan_sources', return_value=([card], [])):
+            cards, _ = crawler.scan_model_cards(dates[1][0])
+        self.assertEqual(len(cards), 1)
+        self.assertEqual(cards[0]['date'], '2026-12-15')
+        self.assertTrue(cards[0]['url'].endswith('/tree/9e2570378cb49ec2c16820834412ba4d1da20b66'))
+
     def test_model_team_source_boundaries(self):
         cases = [
             ('DeepSeek','deepseek-ai','deepseek_flash1214_original','DeepSeek-V4.1-Flash-1214',['DeepSeek-V4.1-Flash-1214-GGUF','DeepSeek-V4.1-Flash-1017','DeepSeek-V4.1-Flash-12140']),

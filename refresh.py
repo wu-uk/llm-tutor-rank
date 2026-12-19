@@ -151,6 +151,7 @@ FAMILY_PATTERNS = {
     'aura_original': r'aura(?:[-_]2)?(?![.A-Za-z0-9_-])',
     'rotvla_original': r'rotvla(?![.A-Za-z0-9_-])',
     'wadi_original': r'wadi(?![.A-Za-z0-9_-])',
+    'youtu_vl_a4b_original': r'youtu-vl-a4b-base(?=$)',
     'wemm_omni_original': r'wemm[-_]embedding[-_]omni[-_](?:0\.9|3|5|9)b(?![.A-Za-z0-9_-])|wemm[-_]embedding[-_]omni[-_]35b[-_]a3b(?![.A-Za-z0-9_-])',
     'meanvc_original': r'meanvc2?(?![.A-Za-z0-9_-])',
     'sembridge_original': r'sembridge(?![.A-Za-z0-9_-])',
@@ -287,10 +288,11 @@ FAMILY_PATTERNS = {
     'joyai': r'joyai[-_. ](?:image|video|llm|text|omni|math|vl|echo|ra)(?:[-_. ](?:edit|v?\d+(?:\.\d+)*))?',
 }
 # These generic/ambiguous terms are meaningful only in the curated model-card accounts.
-MODEL_CARD_ONLY={'qwen4_35_original','hy4_flagship_original','hy4_flash_original','deepseek_flash1214_original','paddle_docbee_original','kling_robomaster_original','horizon_hwm0_original','paddle_formulanet_original','dexforce_unitas_original','longcat_lsa_original','ant_ling32_flash_original','baidu_unlimited_ocr_v1_original','sense_realita_v1_original','zyphra_zaya15_diffusion_original','seed_genfirst_original','ant_ming_image02_design_original','speechcolab_gigaspeech3_original','baidu_unlimited_svg_original','xlance_xturnix_original','google_magenta_mrt3_original','xlance_tiny_original','xlance_meanaudio_original','xlance_resonate_original','xiaomi_dasheng_adopted','xiaomi_dasheng_gen_original','x_lance_xlive_original','ant_ring_lite_initial','ant_ring_linear_original','longcat_20_original','gander_original','zai_ui2code_n_original','huawei_mantisv2_original','zai_glm5_reviewed','zai_cogvideox_reviewed','zai_cogview_reviewed','zai_glm_image_original','zai_glmtts_original','zai_scail2_original','step_nextstep11_original','step37_flash_original','huawei_tabby_original','huawei_unilat3d_original','damo_rynnworld_4d_original','damo_rynnworld_teleop_original','damo_worldvla_original','damo_rynnvla001_original','damo_rynnec_original','damo_rynnvalue_original','step_nextstep1_original','step5_preview_original','molinx_neso_original','damo_rynnvla_latent_original','damo_rynnworld_latent_original','damo_rynnvla002_original','damo_rynnbrain_original','damo_rynnbrain11_original','damo_rynnunify_original','damo_holoct_original','damo_lumos_1_original','damo_lumos_x_original','ant_ming_flash_omni_original','ant_ming_lite_uni_original','ant_ming_lite_omni_original','ant_zwz_initial_original','ant_ming_videomar_original','longcat_25_original','tencent_gae_d64_original','tencent_rolling_forcing_original','tencent_worldcrafter_base_original','ant_ming_uniaudio_original','tencent_hy_world2_original','tencent_worldplay_original','tencent_voyager_original','tencent_multics_original','kwaikolors_cotyle_original','horizon_uni3r_original','horizon_nodrift3r_original','tencent_looking_ahead_original','horizon_holobrain_original','horizon_holobrain05_original','horizon_cogwam_original','horizon_ego4wam_original','baidu_ernie_code_original','longcat_avatar_initial_original','baidu_nava_original','deepseek_dspark_original','longcat_video_original','longcat_video_avatar15_original','xiaomi_onevl_original','prism_hunyuan_original','omniweaving_original','longcat_image_original','dfly2_original','pacore_original','ovr_original','mt_forcing_original','step3_vl_original','qianfan_vl_original','qianfan_ocr_original','tailsteer_original','spark_wan_original','ernie_image_original','cubecomposer_original','nvcomposer_original','gencompositor_original','vast_edenlive_original','baidu_docparse_original','amphionlive_original','ant_zwz_sante_original','tele_robotics_original','keye_video_reasoning_original','keye_vl2_original','spark_tts_original','meituan_robotics0_original','kelix_aedit_original','onereason_original','ksa_original','ksa_v2_original','dasheng_audiogen_original','dreamx_creator_original','xing_audio_tools_original','kat_v1_original','kat_hipo_original','xing_audio_asr_original','longcat_audiodit2_original','vgr_searcher_original','aha_wam_original','wave0_original','xiaomi_xr1_original','vino_original','ervla_original','aura_original','wadi_original','meanvc_original','msvae_original','grow_wavcube_original','mundo_original','nexus_original','fvq_original','gstar_original','sjtu_sat_original','xiaomi_ev_original','xiaomi_world_original',
+MODEL_CARD_ONLY={'youtu_vl_a4b_original','qwen4_35_original','hy4_flagship_original','hy4_flash_original','deepseek_flash1214_original','paddle_docbee_original','kling_robomaster_original','horizon_hwm0_original','paddle_formulanet_original','dexforce_unitas_original','longcat_lsa_original','ant_ling32_flash_original','baidu_unlimited_ocr_v1_original','sense_realita_v1_original','zyphra_zaya15_diffusion_original','seed_genfirst_original','ant_ming_image02_design_original','speechcolab_gigaspeech3_original','baidu_unlimited_svg_original','xlance_xturnix_original','google_magenta_mrt3_original','xlance_tiny_original','xlance_meanaudio_original','xlance_resonate_original','xiaomi_dasheng_adopted','xiaomi_dasheng_gen_original','x_lance_xlive_original','ant_ring_lite_initial','ant_ring_linear_original','longcat_20_original','gander_original','zai_ui2code_n_original','huawei_mantisv2_original','zai_glm5_reviewed','zai_cogvideox_reviewed','zai_cogview_reviewed','zai_glm_image_original','zai_glmtts_original','zai_scail2_original','step_nextstep11_original','step37_flash_original','huawei_tabby_original','huawei_unilat3d_original','damo_rynnworld_4d_original','damo_rynnworld_teleop_original','damo_worldvla_original','damo_rynnvla001_original','damo_rynnec_original','damo_rynnvalue_original','step_nextstep1_original','step5_preview_original','molinx_neso_original','damo_rynnvla_latent_original','damo_rynnworld_latent_original','damo_rynnvla002_original','damo_rynnbrain_original','damo_rynnbrain11_original','damo_rynnunify_original','damo_holoct_original','damo_lumos_1_original','damo_lumos_x_original','ant_ming_flash_omni_original','ant_ming_lite_uni_original','ant_ming_lite_omni_original','ant_zwz_initial_original','ant_ming_videomar_original','longcat_25_original','tencent_gae_d64_original','tencent_rolling_forcing_original','tencent_worldcrafter_base_original','ant_ming_uniaudio_original','tencent_hy_world2_original','tencent_worldplay_original','tencent_voyager_original','tencent_multics_original','kwaikolors_cotyle_original','horizon_uni3r_original','horizon_nodrift3r_original','tencent_looking_ahead_original','horizon_holobrain_original','horizon_holobrain05_original','horizon_cogwam_original','horizon_ego4wam_original','baidu_ernie_code_original','longcat_avatar_initial_original','baidu_nava_original','deepseek_dspark_original','longcat_video_original','longcat_video_avatar15_original','xiaomi_onevl_original','prism_hunyuan_original','omniweaving_original','longcat_image_original','dfly2_original','pacore_original','ovr_original','mt_forcing_original','step3_vl_original','qianfan_vl_original','qianfan_ocr_original','tailsteer_original','spark_wan_original','ernie_image_original','cubecomposer_original','nvcomposer_original','gencompositor_original','vast_edenlive_original','baidu_docparse_original','amphionlive_original','ant_zwz_sante_original','tele_robotics_original','keye_video_reasoning_original','keye_vl2_original','spark_tts_original','meituan_robotics0_original','kelix_aedit_original','onereason_original','ksa_original','ksa_v2_original','dasheng_audiogen_original','dreamx_creator_original','xing_audio_tools_original','kat_v1_original','kat_hipo_original','xing_audio_asr_original','longcat_audiodit2_original','vgr_searcher_original','aha_wam_original','wave0_original','xiaomi_xr1_original','vino_original','ervla_original','aura_original','wadi_original','meanvc_original','msvae_original','grow_wavcube_original','mundo_original','nexus_original','fvq_original','gstar_original','sjtu_sat_original','xiaomi_ev_original','xiaomi_world_original',
                  'xiaomi_driveva_original','hermes_original','hermes_plus_original'}
 TERMS=re.compile(
     r'(?<![A-Za-z0-9])(?:large language models?|llms?|vision[- ]language models?|'
+    r'youtu[- ]vl\s+2\.0:\s+unlocking native multimodal intelligence|'
     r'docprompt:\s+large[- ]scale continue pretrain for zero[- ]shot and few[- ]shot document question answering|'
     r'from relevance to utility:\s+rubric alignment in yuanbao search|'
     r'larf:\s+learning[- ]aligned reasoning framework for search relevance|'
@@ -455,6 +457,7 @@ ACCOUNTS = [
     ('华为','aurateam','aura_original'),
     ('小米','QiweiLi','rotvla_original'),
     ('百度','gudaochangsheng','wadi_original'),
+    ('腾讯','tencent','youtu_vl_a4b_original'),
     ('腾讯','tencent','wemm_omni_original'),
     ('ASLP','ASLP-lab','meanvc_original'),
     ('Soul App','ASLP-lab','sembridge_original'),
@@ -733,6 +736,14 @@ def scan_sources(sources, loader, selector, now, namespace):
             failed.add(source)
     return cards,[source for source in endpoints if source in failed]
 
+# First public full-weight uploads verified against immutable trees. These are
+# discovery-only leads; repository creation can precede the real weight release.
+# Never derive a release date from lastModified or README-only changes.
+MODEL_UPLOAD_PINS = (
+    ('腾讯', 'tencent/Youtu-VL-A4B-Base', '2026-12-15T07:48:06Z', '9e2570378cb49ec2c16820834412ba4d1da20b66'),
+)
+
+
 def scan_model_cards(now):
     cards,failures=scan_sources(ACCOUNTS,load_models,select_models,now,'Hugging Face model card')
     # Multiple approved namespaces may mirror the same vendor's model. Keep
@@ -757,6 +768,15 @@ def scan_model_cards(now):
         key=vendor,group
         if key not in unique or priority(card)>priority(unique[key]):
             unique[key]=card
+    for vendor, model, uploaded_at, revision in MODEL_UPLOAD_PINS:
+        stamp = recent_stamp(uploaded_at, now)
+        if stamp is None or stamp > now:
+            continue
+        _, title = model.split('/', 1)
+        unique[vendor, model_group(title)] = dict(
+            vendor=vendor, title=title, url=f'https://huggingface.co/{model}/tree/{revision}',
+            date=stamp.date().isoformat(),
+        )
     return list(unique.values()),failures
 
 def scan_model_releases(now):
