@@ -1,5 +1,6 @@
+from urllib.error import HTTPError
 import unittest
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from unittest.mock import patch
 
 import refresh as crawler
@@ -1149,6 +1150,20 @@ class DiscoveryTests(unittest.TestCase):
             self.assertEqual(mocked.call_count,2)
         self.assertEqual(failures,['Team-ACE'])
         self.assertEqual([c['vendor'] for c in cards],['微软研究院'])
+
+    def test_papers_respect_rate_limit_without_retry(self):
+        too_many = HTTPError('https://huggingface.co/api/daily_papers', 429,
+                             'Too Many Requests', None, None)
+        with patch.object(crawler, 'load_day', side_effect=too_many) as load:
+            with self.assertRaisesRegex(ValueError, 'keeping previous snapshot'):
+                crawler.scan_papers(NOW)
+            self.assertEqual(load.call_count, 1)
+        with patch.object(crawler, 'load_day', side_effect=[[], too_many]) as load:
+            feeds, failures = crawler.scan_papers(NOW)
+            self.assertEqual(feeds, [[]])
+            self.assertEqual(failures, [(NOW.date()-timedelta(days=i)).isoformat()
+                                        for i in range(1, 7)])
+            self.assertEqual(load.call_count, 2)
 
     def test_paper_partial_failure_and_total_failure(self):
         rows=[{"paper":{"id":"2612.12345","title":"Hy3-Preview"}}]

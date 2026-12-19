@@ -5,6 +5,7 @@ from datetime import datetime, timedelta, timezone
 import json
 from pathlib import Path
 import re
+from urllib.error import HTTPError
 from urllib.parse import urlencode
 from urllib.request import Request,urlopen
 
@@ -803,6 +804,12 @@ def scan_papers(now):
         except (OSError,ValueError) as e:
             print(f'::warning::Daily Papers unavailable for {day}: {str(e)[:150]}')
             failures.append(day)
+            if isinstance(e, HTTPError) and e.code == 429:
+                # All seven dates use the same rate-limited endpoint. Do not
+                # retry it in this run; keep the remaining dates unavailable.
+                failures.extend((now.date()-timedelta(days=j)).isoformat()
+                                for j in range(i+1, 7))
+                break
     if not feeds:
         raise ValueError('all Daily Papers dates failed; keeping previous snapshot')
     return feeds,failures
