@@ -14,6 +14,7 @@
 | 华为与高校联合研究 Depth-MOPD | [具名报告](https://arxiv.org/abs/2612.28238v1)和[作者发布的完整模型](https://huggingface.co/collections/ModalityDance/depth-mopd-6b20f75b15b6d7a0e258bbd7)。这是联合研究，不是盘古产品发布。 |
 | 阿里云 Qwen-Audio-3.1-Understanding | [百炼调用文档](https://help.aliyun.com/zh/model-studio/qwen-audio-3-1-understanding)和[官方 API 定价](https://www.alibabacloud.com/help/en/model-studio/model-pricing)列明 `qwen-audio-3.1-understanding`，在北京及新加坡提供；未核实同版本具名报告。 |
 | 蚂蚁 Ling-3.0-flash-VL | [官方模型卡](https://huggingface.co/inclusionAI/Ling-3.0-flash-VL)和[原始权重上传记录](https://huggingface.co/inclusionAI/Ling-3.0-flash-VL/commits/main)；这是在文本版上训练的图像、视频理解模型，不是 FP4 或 FP8 量化版。未核实同版本具名报告。 |
+| 百度文心一镜 ERNIE-Wizshot-R1 | [千帆视频生成 API](https://cloud.baidu.com/doc/qianfan-api/s/gmx2xotv0)列明型号 `ernie-wizshot-r1`，支持图像、视频或音频素材输入。与先前已记录的微表情 2.0 接口不同；未核实同版本具名报告。 |
 
 ## 2026-12-19：补录百度初代 ERNIE 和字节 12 月 API 发布
 
