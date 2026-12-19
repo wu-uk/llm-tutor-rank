@@ -18,6 +18,9 @@
 | Fish Audio Realtime1-Mini | [12 月 14 日具名技术报告](https://arxiv.org/abs/2612.21664v1)、[原始 Thinker 权重](https://huggingface.co/fishaudio/realtime1-mini-thinker/tree/main)和[官方实现](https://github.com/fishaudio/fish-realtime)。公开权重为语音输入、文本输出模块，不等同于整套托管语音服务；未核实可计分的共同署名。 |
 | 蚂蚁 Ling-3.0-flash-Fin | [官方模型卡](https://huggingface.co/inclusionAI/Ling-3.0-flash-Fin)说明基于文本版继续训练，并提供[原始权重](https://huggingface.co/inclusionAI/Ling-3.0-flash-Fin/tree/main)。这是金融领域续训模型，不是量化版；未核实同版本具名报告。 |
 | HappyWan（阿里云百炼） | [百炼上架记录](https://help.aliyun.com/zh/model-studio/newly-released-models)与[视频生成 API](https://help.aliyun.com/zh/model-studio/happywan-video-generation-api-reference)。标准版与优速版按同一产品家族记录，地区别名不另计；未核实同版本具名报告或训练方。 |
+| 商汤 SenseNova 6.9 Flash | [12 月 14 日官方发布公告](https://www.sensetime.com/cn/news/sensenova-6-9-flash-launch-20261214-1902)和[公开 API 型号](https://www.sensetime.com/en/news/sensenova-6-9-flash-20261216-1725)，型号为 `sensenova-6.9-flash`。未核实同版本具名报告。 |
+| 面壁 MiniCPM5-15B-A2.5B | [12 月 3 日发布记录](https://github.com/openbmb/MiniCPM#changelog)和[官方 BF16 权重](https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B)。同模型的训练阶段检查点和量化版不另计；未核实同版本具名报告。 |
+| 面壁 MiniCPM-V 4.7 | [10 月 12 日发布记录](https://github.com/OpenBMB/MiniCPM-V)和原生权重：[1B](https://huggingface.co/openbmb/MiniCPM-V-4.7-1B)、[35B-A3B](https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B)。两个规格归同一版本，DSpark 解码头不另计；未核实同版本具名报告。 |
 
 ## 2026-12-19：补录百度初代 ERNIE 和字节 12 月 API 发布
 
