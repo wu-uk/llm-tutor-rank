@@ -21,6 +21,8 @@
 | 商汤 SenseNova 6.9 Flash | [12 月 14 日官方发布公告](https://www.sensetime.com/cn/news/sensenova-6-9-flash-launch-20261214-1902)和[公开 API 型号](https://www.sensetime.com/en/news/sensenova-6-9-flash-20261216-1725)，型号为 `sensenova-6.9-flash`。未核实同版本具名报告。 |
 | 面壁 MiniCPM5-15B-A2.5B | [12 月 3 日发布记录](https://github.com/openbmb/MiniCPM#changelog)和[官方 BF16 权重](https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B)。同模型的训练阶段检查点和量化版不另计；未核实同版本具名报告。 |
 | 面壁 MiniCPM-V 4.7 | [10 月 12 日发布记录](https://github.com/OpenBMB/MiniCPM-V)和原生权重：[1B](https://huggingface.co/openbmb/MiniCPM-V-4.7-1B)、[35B-A3B](https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B)。两个规格归同一版本，DSpark 解码头不另计；未核实同版本具名报告。 |
+| vivo BlueLM-7B | [2023 年 11 月 1 日蓝心模型系列发布](https://www.vivo.com.cn/brand/news/detail?id=1199&type=0)，附 vivo [原生 Base 权重](https://huggingface.co/vivo-ai/BlueLM-7B-Base/tree/main)和[团队署名技术报告](https://github.com/vivo-ai-lab/BlueLM/blob/main/BlueLM_technical_report.pdf)。系列发布日不是权重上传日；不计个人分。 |
+| OPPO AndesVL | [2025 年 10 月 13 日发布记录](https://github.com/OPPO-Mente-Lab/AndesVL_Evaluation)、[官方权重](https://huggingface.co/OPPOer/AndesVL-1B-Instruct/tree/main)和[技术报告](https://arxiv.org/html/2510.11496v1)。按同一报告记录，正式署名为团队，不计个人分。 |
 
 ## 2026-12-19：补录百度初代 ERNIE 和字节 12 月 API 发布
 
