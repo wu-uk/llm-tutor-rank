@@ -27,6 +27,8 @@
 | 百度 ERNIE-Light-DT-1.0 | [11 月 12 日千帆上线公告](https://cloud.baidu.com/article/9990664)和[官方 API 型号目录](https://intl.cloud.baidu.com/en/doc/qianfan/s/7m95lyy43-intl-en)列出文心闪电深度思考模型 `ernie-light-dt-1.0`。仅记录 API，未核实同版本具名报告。 |
 | 蚂蚁与高校联合研究 FunReason-MT | [具名技术报告](https://arxiv.org/abs/2510.24645v2)、[蚂蚁 AWorld 项目目录](https://github.com/inclusionAI/AWorld)和[作者公开的原生 4B 权重](https://huggingface.co/Bingguang/FunReason-MT)。与较早的 FunReason 报告区分；本轮仅补来源，不调整排名。 |
 | 腾讯混元 Hy3D PolyGen 3.0 | [12 月 9 日发布记录](https://developer.cloud.tencent.com/article/2807153)、[腾讯云 ADP 接入](https://adp.tencent.com/zh/blog/adp-hy3d-lowpoly-texture-asset-pipeline)及 TokenHub 的[图生低模](https://cloud.tencent.com/document/product/1823/141651)和[网格重拓扑](https://cloud.tencent.com/document/product/1823/141808)接口。独立于 Hy3D 3.6，旗舰版与 Flash 合记；未核实同版本具名报告，不计分。 |
+| 月之暗面 Kimi K3.1 Pro | [10 月 23 日 Kimi Code 上线](https://www.kimi.com/code/docs/en/kimi-code/whats-new.html)、[技术博客](https://www.kimi.ai/blog/kimi-k3-1-pro)、[官方 API](https://platform.kimi.ai/docs/models)及[原始发布权重](https://huggingface.co/moonshotai/Kimi-K3.1-Pro)。Highspeed 不另计；未核实同版本具名论文，不计分。 |
+| 小米 MiMo-V2-TTS | [3 月 18 日官方发布及 API 开放](https://mimo.xiaomi.com/mimo-v2-tts)；与后续 MiMo-V2.5-TTS 区分。未核实同版本具名报告，不计分。 |
 
 ## 2026-12-19：补录百度初代 ERNIE 和字节 12 月 API 发布
 
