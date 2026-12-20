@@ -23,6 +23,8 @@
 | 面壁 MiniCPM-V 4.7 | [10 月 12 日发布记录](https://github.com/OpenBMB/MiniCPM-V)和原生权重：[1B](https://huggingface.co/openbmb/MiniCPM-V-4.7-1B)、[35B-A3B](https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B)。两个规格归同一版本，DSpark 解码头不另计；未核实同版本具名报告。 |
 | vivo BlueLM-7B | [2023 年 11 月 1 日蓝心模型系列发布](https://www.vivo.com.cn/brand/news/detail?id=1199&type=0)，附 vivo [原生 Base 权重](https://huggingface.co/vivo-ai/BlueLM-7B-Base/tree/main)和[团队署名技术报告](https://github.com/vivo-ai-lab/BlueLM/blob/main/BlueLM_technical_report.pdf)。系列发布日不是权重上传日；不计个人分。 |
 | OPPO AndesVL | [2025 年 10 月 13 日发布记录](https://github.com/OPPO-Mente-Lab/AndesVL_Evaluation)、[官方权重](https://huggingface.co/OPPOer/AndesVL-1B-Instruct/tree/main)和[技术报告](https://arxiv.org/html/2510.11496v1)。按同一报告记录，正式署名为团队，不计个人分。 |
+| 字节 Seed-Evolving | [火山方舟调用与更新记录](https://docs.volcengine.com/docs/ark/latest-model?lang=zh)：2026 年 6 月 23 日首发，12 月 16 日同一 API 型号 `doubao-seed-evolving` 新增音频输入。按同一滚动型号记录，不把每次更新另计；未核实具名报告。 |
+| 百度 ERNIE-Light-DT-1.0 | [11 月 12 日千帆上线公告](https://cloud.baidu.com/article/9990664)和[官方 API 型号目录](https://intl.cloud.baidu.com/en/doc/qianfan/s/7m95lyy43-intl-en)列出文心闪电深度思考模型 `ernie-light-dt-1.0`。仅记录 API，未核实同版本具名报告。 |
 
 ## 2026-12-19：补录百度初代 ERNIE 和字节 12 月 API 发布
 
