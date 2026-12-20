@@ -25,6 +25,8 @@
 | OPPO AndesVL | [2025 年 10 月 13 日发布记录](https://github.com/OPPO-Mente-Lab/AndesVL_Evaluation)、[官方权重](https://huggingface.co/OPPOer/AndesVL-1B-Instruct/tree/main)和[技术报告](https://arxiv.org/html/2510.11496v1)。按同一报告记录，正式署名为团队，不计个人分。 |
 | 字节 Seed-Evolving | [火山方舟调用与更新记录](https://docs.volcengine.com/docs/ark/latest-model?lang=zh)：2026 年 6 月 23 日首发，12 月 16 日同一 API 型号 `doubao-seed-evolving` 新增音频输入。按同一滚动型号记录，不把每次更新另计；未核实具名报告。 |
 | 百度 ERNIE-Light-DT-1.0 | [11 月 12 日千帆上线公告](https://cloud.baidu.com/article/9990664)和[官方 API 型号目录](https://intl.cloud.baidu.com/en/doc/qianfan/s/7m95lyy43-intl-en)列出文心闪电深度思考模型 `ernie-light-dt-1.0`。仅记录 API，未核实同版本具名报告。 |
+| 蚂蚁与高校联合研究 FunReason-MT | [具名技术报告](https://arxiv.org/abs/2510.24645v2)、[蚂蚁 AWorld 项目目录](https://github.com/inclusionAI/AWorld)和[作者公开的原生 4B 权重](https://huggingface.co/Bingguang/FunReason-MT)。与较早的 FunReason 报告区分；本轮仅补来源，不调整排名。 |
+| 腾讯混元 Hy3D PolyGen 3.0 | [12 月 9 日发布记录](https://developer.cloud.tencent.com/article/2807153)、[腾讯云 ADP 接入](https://adp.tencent.com/zh/blog/adp-hy3d-lowpoly-texture-asset-pipeline)及 TokenHub 的[图生低模](https://cloud.tencent.com/document/product/1823/141651)和[网格重拓扑](https://cloud.tencent.com/document/product/1823/141808)接口。独立于 Hy3D 3.6，旗舰版与 Flash 合记；未核实同版本具名报告，不计分。 |
 
 ## 2026-12-19：补录百度初代 ERNIE 和字节 12 月 API 发布
 
