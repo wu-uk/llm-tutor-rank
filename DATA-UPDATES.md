@@ -42,6 +42,10 @@
 | 蚂蚁 Ming-3.0-asr-tiny | [官方仓库](https://github.com/inclusionAI/Ming-3.0-asr)与[2026 年 10 月 15 日原始模型包](https://huggingface.co/inclusionAI/Ming-3.0-asr-tiny/commit/2c656bd5e1f332aaa39a5ca69536c512b8b89a56)。是语音识别模型，与同期语音合成不同；后续权重清理不另计。未核实同版本具名报告，不计分。 |
 | 上海交大与深势科技联合研究 InnovatorVL-v2 | [2026 年 12 月 14 日具名报告](https://arxiv.org/pdf/2612.21257v1)和[完整原始权重](https://huggingface.co/InnovatorLab/InnovatorVL-v2/tree/8a0cea0547c5be79edb33aa0965909cf72179af7)。基于 Qwen3.5-9B-Base 另行训练，按联合研究记录，未核实企业独立发布或产品采用，不计分。 |
 | 快手 Klear-Reasoner-8B | [2025 年 8 月 11 日具名报告](https://arxiv.org/pdf/2508.07629v1)和[官方完整原始权重](https://huggingface.co/Kwai-Klear/Klear-Reasoner-8B/tree/ce412688b6181fc2fe2e51a3e86c60f08c08b7dc)。与 GoLongRL 为不同研究模型；未核实同期共同署名身份，不计分。 |
+| 百度文心 ERNIE 5.1 | [2026 年 5 月 9 日官方发布](https://ernie.baidu.com/research/posts/ernie-5.1-0508-release)；该版本沿用 5.0 的预训练基础，但调整了模型规模并另行后训练，区别于 5.0 和 5.5。已发布产品，未核实同版本具名报告，不计分。 |
+| 商汤 SenseNova U1.6 | [2026 年 11 月 24 日官方仓库发布记录](https://github.com/OpenSenseNova/SenseNova-U1/)和[完整原始 8B-MoT BF16 权重](https://huggingface.co/sensenova/SenseNova-U1.6-8B-MoT/tree/e90ed88a9645ce5a416f70c1322103db70377dfe)。蒸馏加速版、LoRA 和量化版不另计，未核实同版本具名报告，不计分。 |
+| 商汤 SenseNova 6.8 Flash | [2026 年 11 月 5 日官方公告](https://www.sensetime.com/en/news/sensenova-6-8-flash-release-20261103-1421)确认正式版开放 API 试用，与 6.9 Flash 区分。未核实同版本具名报告，不计分。 |
+| 蚂蚁 Ming-3.0-audio | [官方代码与推理说明](https://github.com/inclusionAI/Ming-3.0-audio-flash)及 [Flash](https://huggingface.co/inclusionAI/Ming-3.0-audio-flash/tree/main)、[tiny](https://huggingface.co/inclusionAI/Ming-3.0-audio-tiny)原始权重。音频输入输出模型的两个规格合记，区别于单独发布的 ASR 与 TTS；未核实同版本具名技术报告，不计分。 |
 
 ## 2026-12-19：补录百度初代 ERNIE 和字节 12 月 API 发布
 
