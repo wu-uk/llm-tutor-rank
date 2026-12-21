@@ -46,6 +46,8 @@
 | 商汤 SenseNova U1.6 | [2026 年 11 月 24 日官方仓库发布记录](https://github.com/OpenSenseNova/SenseNova-U1/)和[完整原始 8B-MoT BF16 权重](https://huggingface.co/sensenova/SenseNova-U1.6-8B-MoT/tree/e90ed88a9645ce5a416f70c1322103db70377dfe)。蒸馏加速版、LoRA 和量化版不另计，未核实同版本具名报告，不计分。 |
 | 商汤 SenseNova 6.8 Flash | [2026 年 11 月 5 日官方公告](https://www.sensetime.com/en/news/sensenova-6-8-flash-release-20261103-1421)确认正式版开放 API 试用，与 6.9 Flash 区分。未核实同版本具名报告，不计分。 |
 | 蚂蚁 Ming-3.0-audio | [官方代码与推理说明](https://github.com/inclusionAI/Ming-3.0-audio-flash)及 [Flash](https://huggingface.co/inclusionAI/Ming-3.0-audio-flash/tree/main)、[tiny](https://huggingface.co/inclusionAI/Ming-3.0-audio-tiny)原始权重。音频输入输出模型的两个规格合记，区别于单独发布的 ASR 与 TTS；未核实同版本具名技术报告，不计分。 |
+| 字节 Seed-OSS-36B | [官方发布记录](https://github.com/ByteDance-Seed/seed-oss)与[原始 Instruct 权重](https://huggingface.co/ByteDance-Seed/Seed-OSS-36B-Instruct/tree/5f4e324c9eda5e01d05eda9f328aadcac39309b4)。2025 年 8 月 20 日发布的两个 Base 规格和 Instruct 合记一个模型家族；发布材料署团队，不计分。 |
+| 字节 Seed-Coder-8B | [2025 年 5 月 19 日官方发布公告](https://seed.bytedance.com/en/blog/seed-coder-open-sourced-llm-based-code-data-building-method-validated)、[原始 BF16 权重](https://huggingface.co/ByteDance-Seed/Seed-Coder-8B-Reasoning-bf16/tree/aa14634327ec15c9b9130243104cb2df400f1a60)和[6 月 4 日具名报告](https://arxiv.org/abs/2506.03524v1)。Base、Instruct、Reasoning 合记同一系列；未核实符合条件的同期共同署名身份，不计分。 |
 
 ## 2026-12-19：补录百度初代 ERNIE 和字节 12 月 API 发布
 
