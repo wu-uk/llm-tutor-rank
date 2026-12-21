@@ -36,6 +36,8 @@
 | 阶跃星辰 StepAudio 3 正式版 | [12 月 18 日正式 API 与迁移公告](https://platform.stepfun.com/docs/zh/announcements/stepaudio-3-release)涵盖 Realtime、Chat、Gen 和 Music；原 Preview ID 于 12 月 31 日停用。只补已覆盖系列的发布来源，不重复计分。 |
 | 阶跃星辰 Step-Audio-R1.1 | [1 月 14 日官方发布记录](https://github.com/stepfun-ai/Step-Audio-R1)和[原始权重](https://huggingface.co/stepfun-ai/Step-Audio-R1.1)对应 R1 的实时语音升级；仅补发布来源，未核实同版本具名报告，不计分。 |
 | 蚂蚁 Ming-UniVision-16B-A3B | [原始权重](https://huggingface.co/inclusionAI/Ming-UniVision-16B-A3B)和[2025 年 10 月 8 日提交的报告](https://arxiv.org/html/2510.06590v1)。报告首页指向第 6 节的完整作者名单；本轮未核实符合条件的共同署名，不计分。 |
+| 百度 ERNIE 5.5 Flash Preview | [官方 API 发布说明](https://ernie.baidu.com/release/ernie-5-5-flash-preview/)、[11 月 24 日开源公告](https://cloud.baidu.com/article/10518469)和[官方原始权重](https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview/tree/32b76b6af10728554292bfc0f53e5dbb827109b4)。这是同系列基座的首个后训练版本，不重复计算模型家族；未核实同版本具名报告，不计分。 |
+| 蚂蚁 Ming-3.0-tts | [2026 年 10 月官方发布记录](https://github.com/inclusionAI/Ming-3.0-tts#news)与两套原始权重：[0.5B](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B)、[tiny](https://huggingface.co/inclusionAI/Ming-3.0-tts-tiny)。两种架构合记同一模型家族；未核实同版本具名技术报告，不计分。 |
 
 ## 2026-12-19：补录百度初代 ERNIE 和字节 12 月 API 发布
 
