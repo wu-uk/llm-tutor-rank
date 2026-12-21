@@ -38,6 +38,8 @@
 | 蚂蚁 Ming-UniVision-16B-A3B | [原始权重](https://huggingface.co/inclusionAI/Ming-UniVision-16B-A3B)和[2025 年 10 月 8 日提交的报告](https://arxiv.org/html/2510.06590v1)。报告首页指向第 6 节的完整作者名单；本轮未核实符合条件的共同署名，不计分。 |
 | 百度 ERNIE 5.5 Flash Preview | [官方 API 发布说明](https://ernie.baidu.com/release/ernie-5-5-flash-preview/)、[11 月 24 日开源公告](https://cloud.baidu.com/article/10518469)和[官方原始权重](https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview/tree/32b76b6af10728554292bfc0f53e5dbb827109b4)。这是同系列基座的首个后训练版本，不重复计算模型家族；未核实同版本具名报告，不计分。 |
 | 蚂蚁 Ming-3.0-tts | [2026 年 10 月官方发布记录](https://github.com/inclusionAI/Ming-3.0-tts#news)与两套原始权重：[0.5B](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B)、[tiny](https://huggingface.co/inclusionAI/Ming-3.0-tts-tiny)。两种架构合记同一模型家族；未核实同版本具名技术报告，不计分。 |
+| 快手 Kwai-Klear GoLongRL | [2026 年 5 月 19 日具名报告](https://arxiv.org/pdf/2605.19577v1)与两套[30B-A3B](https://huggingface.co/Kwai-Klear/GoLongRL-30B-A3B)及 [4B](https://huggingface.co/Kwai-Klear/GoLongRL-4B)原始权重。两种规格为同一长上下文强化学习研究；未核实同期共同署名身份，不计分。 |
+| 蚂蚁 Ming-3.0-asr-tiny | [官方仓库](https://github.com/inclusionAI/Ming-3.0-asr)与[2026 年 10 月 15 日原始模型包](https://huggingface.co/inclusionAI/Ming-3.0-asr-tiny/commit/2c656bd5e1f332aaa39a5ca69536c512b8b89a56)。是语音识别模型，与同期语音合成不同；后续权重清理不另计。未核实同版本具名报告，不计分。 |
 
 ## 2026-12-19：补录百度初代 ERNIE 和字节 12 月 API 发布
 
