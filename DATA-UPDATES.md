@@ -31,6 +31,9 @@
 | 小米 MiMo-V2-TTS | [3 月 18 日官方发布及 API 开放](https://mimo.xiaomi.com/mimo-v2-tts)；与后续 MiMo-V2.5-TTS 区分。未核实同版本具名报告，不计分。 |
 | 腾讯 Hy-Embodied-RxBrain-1.0 | [官方仓库](https://github.com/Tencent-Hunyuan/Hy-Embodied-RxBrain-1.0)记录 2026 年 7 月发布，附[原始权重](https://huggingface.co/tencent/Hy-Embodied-RxBrain-1.0)及[技术报告](https://arxiv.org/html/2607.14187v1)。报告首页为团队署名，不计分。 |
 | 小米 MiMo-Audio 7B | [小米官方仓库](https://github.com/XiaomiMiMo/MiMo-Audio)发布 Base 与 Instruct 原始权重，合记一个模型家族。[2025 年 12 月 29 日技术报告](https://arxiv.org/html/2512.23808v1)首页仅署小米团队，不计分。 |
+| 华为 openPangu-2.0 发布来源 | [6 月 30 日开源 92B Flash](https://www.huawei.com/cn/news/2026/6/open-pangu-flash-model)、[7 月 31 日开源 505B Pro 及技术报告](https://www.huawei.com/cn/news/2026/7/openpangu)。只补同系列两个原始权重的出处，不新增计分。 |
+| 阿里通义 Qwen4-Max | [11 月 16 日官方发布并开放 API](https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen4-max?_p_lc=1)，与 Qwen4-35B-A3B 区分。未核实同版本具名报告或原始权重，不计分。 |
+| 阶跃星辰 StepAudio 3 正式版 | [12 月 18 日正式 API 与迁移公告](https://platform.stepfun.com/docs/zh/announcements/stepaudio-3-release)涵盖 Realtime、Chat、Gen 和 Music；原 Preview ID 于 12 月 31 日停用。只补已覆盖系列的发布来源，不重复计分。 |
 
 ## 2026-12-19：补录百度初代 ERNIE 和字节 12 月 API 发布
 
