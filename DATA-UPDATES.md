@@ -34,6 +34,8 @@
 | 华为 openPangu-2.0 发布来源 | [6 月 30 日开源 92B Flash](https://www.huawei.com/cn/news/2026/6/open-pangu-flash-model)、[7 月 31 日开源 505B Pro 及技术报告](https://www.huawei.com/cn/news/2026/7/openpangu)。只补同系列两个原始权重的出处，不新增计分。 |
 | 阿里通义 Qwen4-Max | [11 月 16 日官方发布并开放 API](https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen4-max?_p_lc=1)，与 Qwen4-35B-A3B 区分。未核实同版本具名报告或原始权重，不计分。 |
 | 阶跃星辰 StepAudio 3 正式版 | [12 月 18 日正式 API 与迁移公告](https://platform.stepfun.com/docs/zh/announcements/stepaudio-3-release)涵盖 Realtime、Chat、Gen 和 Music；原 Preview ID 于 12 月 31 日停用。只补已覆盖系列的发布来源，不重复计分。 |
+| 阶跃星辰 Step-Audio-R1.1 | [1 月 14 日官方发布记录](https://github.com/stepfun-ai/Step-Audio-R1)和[原始权重](https://huggingface.co/stepfun-ai/Step-Audio-R1.1)对应 R1 的实时语音升级；仅补发布来源，未核实同版本具名报告，不计分。 |
+| 蚂蚁 Ming-UniVision-16B-A3B | [原始权重](https://huggingface.co/inclusionAI/Ming-UniVision-16B-A3B)和[2025 年 10 月 8 日提交的报告](https://arxiv.org/html/2510.06590v1)。报告首页指向第 6 节的完整作者名单；本轮未核实符合条件的共同署名，不计分。 |
 
 ## 2026-12-19：补录百度初代 ERNIE 和字节 12 月 API 发布
 
