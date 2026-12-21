@@ -52,6 +52,8 @@
 | 商汤 SenseNova-Loop-9B | [2026 年 11 月 17 日正式发布](https://github.com/OpenSenseNova/SenseNova-Loop)和[完整原始 BF16 权重](https://huggingface.co/sensenova/SenseNova-Loop-9B/tree/ca05fa026b14e19a897afaa0c38d07809e84aabb)。与 10 月 31 日 Preview 合记一个多模态模型家族；AWQ、GGUF 不另计。未核实同版本具名报告，不计分。 |
 | 面壁 MiniCPM5-2B | [2026 年 9 月 7 日官方发布记录](https://github.com/openbmb/MiniCPM#changelog)与[完整原始权重](https://huggingface.co/openbmb/MiniCPM5-2B/tree/d51d4c66ed6602a87bb6db31e61f0517e04cac22)。这是该系列原生稠密模型，不是已记录的 15B-A2.5B 量化版；未核实同版本具名报告，不计分。 |
 | 上海人工智能实验室 Atria Dawn 正式版 | [官方仓库](https://github.com/atria-asi/atria-dawn)区分 512K 正式版与 256K 预览版，原正式版权重入口现指向 [Sage-S2.1 原始权重](https://huggingface.co/internlm/Sage-S2.1/tree/b7d9d608206d4ccbd238a3a2fbceebfde20aa9b8)。补充同系列正式发布来源，非 Sage-S2.1-Flash，不另计 FP8 或共同署名。 |
+| 阿里通义 Qwen3.8-Max | [2026 年 8 月 3 日官方发布](https://www.alibabagroup.com/en-US/document-2021044032125272064)及同系列[完整原始文本权重 Qwen3.8-2.4T-A95B](https://huggingface.co/Qwen/Qwen3.8-2.4T-A95B/tree/4f885e51d6bbfee5866446d56d3f96f336c39723)。商用 Max 基于该检查点但另有功能，不等同于开放权重；快照别名不另计，未核实同版本具名报告，不计分。 |
+| 阿里通义 Qwen3.8-Flash | [2026 年 8 月 26 日百炼上架记录](https://help.aliyun.com/zh/model-studio/newly-released-models)及[官方 API 型号](https://help.aliyun.com/zh/model-studio/qwen3-8-flash)。境内外同一型号 `qwen3.8-flash` 合记，与 Max 和 Omni-Flash 区分；未核实同版本具名报告，不计分。 |
 
 ## 2026-12-19：补录百度初代 ERNIE 和字节 12 月 API 发布
 
