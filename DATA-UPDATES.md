@@ -50,6 +50,8 @@
 | 字节 Seed-Coder-8B | [2025 年 5 月 19 日官方发布公告](https://seed.bytedance.com/en/blog/seed-coder-open-sourced-llm-based-code-data-building-method-validated)、[原始 BF16 权重](https://huggingface.co/ByteDance-Seed/Seed-Coder-8B-Reasoning-bf16/tree/aa14634327ec15c9b9130243104cb2df400f1a60)和[6 月 4 日具名报告](https://arxiv.org/abs/2506.03524v1)。Base、Instruct、Reasoning 合记同一系列；未核实符合条件的同期共同署名身份，不计分。 |
 | 商汤 SenseNova-RoboRSI-27B-Preview | [2026 年 10 月 22 日官方发布记录](https://github.com/OpenSenseNova/SenseNova-RoboRSI)和[完整原始权重](https://huggingface.co/sensenova/SenseNova-RoboRSI-27B-Preview/tree/9f793e67c753e4106cae742529ed3335f1493aea)。这是可用于真实机器人和仿真的具身模型，不把工具框架报告当成同版本具名报告，不计分。 |
 | 商汤 SenseNova-Loop-9B | [2026 年 11 月 17 日正式发布](https://github.com/OpenSenseNova/SenseNova-Loop)和[完整原始 BF16 权重](https://huggingface.co/sensenova/SenseNova-Loop-9B/tree/ca05fa026b14e19a897afaa0c38d07809e84aabb)。与 10 月 31 日 Preview 合记一个多模态模型家族；AWQ、GGUF 不另计。未核实同版本具名报告，不计分。 |
+| 面壁 MiniCPM5-2B | [2026 年 9 月 7 日官方发布记录](https://github.com/openbmb/MiniCPM#changelog)与[完整原始权重](https://huggingface.co/openbmb/MiniCPM5-2B/tree/d51d4c66ed6602a87bb6db31e61f0517e04cac22)。这是该系列原生稠密模型，不是已记录的 15B-A2.5B 量化版；未核实同版本具名报告，不计分。 |
+| 上海人工智能实验室 Atria Dawn 正式版 | [官方仓库](https://github.com/atria-asi/atria-dawn)区分 512K 正式版与 256K 预览版，原正式版权重入口现指向 [Sage-S2.1 原始权重](https://huggingface.co/internlm/Sage-S2.1/tree/b7d9d608206d4ccbd238a3a2fbceebfde20aa9b8)。补充同系列正式发布来源，非 Sage-S2.1-Flash，不另计 FP8 或共同署名。 |
 
 ## 2026-12-19：补录百度初代 ERNIE 和字节 12 月 API 发布
 
