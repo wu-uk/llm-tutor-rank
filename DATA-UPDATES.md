@@ -40,6 +40,8 @@
 | 蚂蚁 Ming-3.0-tts | [2026 年 10 月官方发布记录](https://github.com/inclusionAI/Ming-3.0-tts#news)与两套原始权重：[0.5B](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B)、[tiny](https://huggingface.co/inclusionAI/Ming-3.0-tts-tiny)。两种架构合记同一模型家族；未核实同版本具名技术报告，不计分。 |
 | 快手 Kwai-Klear GoLongRL | [2026 年 5 月 19 日具名报告](https://arxiv.org/pdf/2605.19577v1)与两套[30B-A3B](https://huggingface.co/Kwai-Klear/GoLongRL-30B-A3B)及 [4B](https://huggingface.co/Kwai-Klear/GoLongRL-4B)原始权重。两种规格为同一长上下文强化学习研究；未核实同期共同署名身份，不计分。 |
 | 蚂蚁 Ming-3.0-asr-tiny | [官方仓库](https://github.com/inclusionAI/Ming-3.0-asr)与[2026 年 10 月 15 日原始模型包](https://huggingface.co/inclusionAI/Ming-3.0-asr-tiny/commit/2c656bd5e1f332aaa39a5ca69536c512b8b89a56)。是语音识别模型，与同期语音合成不同；后续权重清理不另计。未核实同版本具名报告，不计分。 |
+| 上海交大与深势科技联合研究 InnovatorVL-v2 | [2026 年 12 月 14 日具名报告](https://arxiv.org/pdf/2612.21257v1)和[完整原始权重](https://huggingface.co/InnovatorLab/InnovatorVL-v2/tree/8a0cea0547c5be79edb33aa0965909cf72179af7)。基于 Qwen3.5-9B-Base 另行训练，按联合研究记录，未核实企业独立发布或产品采用，不计分。 |
+| 快手 Klear-Reasoner-8B | [2025 年 8 月 11 日具名报告](https://arxiv.org/pdf/2508.07629v1)和[官方完整原始权重](https://huggingface.co/Kwai-Klear/Klear-Reasoner-8B/tree/ce412688b6181fc2fe2e51a3e86c60f08c08b7dc)。与 GoLongRL 为不同研究模型；未核实同期共同署名身份，不计分。 |
 
 ## 2026-12-19：补录百度初代 ERNIE 和字节 12 月 API 发布
 
