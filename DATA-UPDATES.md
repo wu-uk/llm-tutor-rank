@@ -54,6 +54,10 @@
 | 上海人工智能实验室 Atria Dawn 正式版 | [官方仓库](https://github.com/atria-asi/atria-dawn)区分 512K 正式版与 256K 预览版，原正式版权重入口现指向 [Sage-S2.1 原始权重](https://huggingface.co/internlm/Sage-S2.1/tree/b7d9d608206d4ccbd238a3a2fbceebfde20aa9b8)。补充同系列正式发布来源，非 Sage-S2.1-Flash，不另计 FP8 或共同署名。 |
 | 阿里通义 Qwen3.8-Max | [2026 年 8 月 3 日官方发布](https://www.alibabagroup.com/en-US/document-2021044032125272064)及同系列[完整原始文本权重 Qwen3.8-2.4T-A95B](https://huggingface.co/Qwen/Qwen3.8-2.4T-A95B/tree/4f885e51d6bbfee5866446d56d3f96f336c39723)。商用 Max 基于该检查点但另有功能，不等同于开放权重；快照别名不另计，未核实同版本具名报告，不计分。 |
 | 阿里通义 Qwen3.8-Flash | [2026 年 8 月 26 日百炼上架记录](https://help.aliyun.com/zh/model-studio/newly-released-models)及[官方 API 型号](https://help.aliyun.com/zh/model-studio/qwen3-8-flash)。境内外同一型号 `qwen3.8-flash` 合记，与 Max 和 Omni-Flash 区分；未核实同版本具名报告，不计分。 |
+| 科大讯飞 Spark-X2.5 | [2026 年 9 月 1 日官方发布记录](https://github.com/XHToken/Spark-X2.6#release)及[原始 4B 权重](https://huggingface.co/XHToken/Spark-X2.5-4B/tree/607bb1f124c3fa3377fdb01a636ef1b76acf7e00)。4B 和 1.7B 为同一端侧模型系列，量化版不另计；模型卡署团队，不计分。 |
+| 科大讯飞 Spark-X2.6 | [官方发布记录](https://github.com/XHToken/Spark-X2.6#release)列明 2026 年 10 月 21 日发布 4B、10 月 27 日发布 1.7B，[原始 4B 权重](https://huggingface.co/XHToken/Spark-X2.6-4B/tree/12ccdad6047e5a42fc84915b73ec854b50b6cba5)可用。沿用 X2.5 架构并改进后训练，不另算预训练基座；模型卡署团队，不计分。 |
+| 美团 LongCat-Flash-Chat 首发 | [2025 年 9 月 1 日官方首发](https://tech.meituan.com/2025/09/01/LongCat-Flash-Chat.html)及[原始权重](https://huggingface.co/meituan-longcat/LongCat-Flash-Chat/tree/f0b8e8d7380330f450ca1fde4ec56823a514584c)。仅补既有[技术报告](https://arxiv.org/html/2509.01322v1)的发布来源；报告首页署团队，不从贡献名单新增计分。 |
+| 华为 openPangu-2.1-Pro MaaS | [华为云 MaaS 公告](https://support.huaweicloud.com/bulletin-maas/bulletin-maas-0001.html)列出 2026 年 11 月 15 日版本及 512K 上下文，[官方调用示例](https://support.huaweicloud.com/bestpractice-maas/bestpractice_maas_0021_03.html)给出型号 `openpangu-2.1-pro`。只补已记录的同一模型服务来源，不另计模型或共同署名。 |
 
 ## 2026-12-19：补录百度初代 ERNIE 和字节 12 月 API 发布
 
