@@ -61,6 +61,11 @@
 | 字节 Seed-X-7B | [2025 年 7 月 18 日官方发布记录](https://github.com/ByteDance-Seed/Seed-X-7B#news)、[原始 Instruct 权重](https://huggingface.co/ByteDance-Seed/Seed-X-Instruct-7B/tree/8b00b68cf531b0d16c57563ed669f14c6a152c03)与[同日具名报告](https://arxiv.org/html/2507.13618v1)。Instruct、PPO 和 RM 合记同一多语翻译模型系列，后续量化版不另计；未核实符合条件的同期共同署名身份，不计分。 |
 | 科大讯飞 Spark-X2.6 云端版 | [讯飞 MaaS 文档](https://maas.xfyun.cn/document/guide/2%E3%80%81%E6%A8%A1%E5%9E%8B%E4%BB%8B%E7%BB%8D/2.1.1%20Spark-X2.6.html)确认 293B-A30B 版本于 2026 年 10 月 20 日上架，型号 `spark-x2.6`；[发布会公告](https://iflytekresearch.iflytek.com/news/news_lkSOLo0pVBAXbQOZI5)记载 10 月 22 日发布会。与端侧 4B、1.7B 权重区分，不另计系列或个人分。 |
 | 科大讯飞 Spark-Audio 1.0 | [9 月 9 日预览版公告](https://iflytekresearch.iflytek.com/technology/Spark-Audio-1.0)和[10 月正式版公告](https://iflytekresearch.iflytek.com/technology/model_54LEIhi6ous7HS7MWk)补充既有[报告](https://arxiv.org/abs/2610.31292v1)及[官方 API](https://www.xfyun.cn/doc/spark/spark_audio.html)的发布记录。预览与正式版合记，排名不变。 |
+| 科大讯飞 Spark-X2-Flash | [2026 年 7 月 22 日版 Coding Plan](https://www.xfyun.cn/doc/spark/CodingPlan.html)已列出历史 API `xsparkx2flash`，[MaaS 下线公告](https://maas.xfyun.cn/document/guide/0%E3%80%81%E5%85%AC%E5%91%8A/0.7%20%E8%80%81%E6%97%A7%E6%A8%A1%E5%9E%8B%E4%B8%8B%E7%BA%BF%E9%80%9A%E7%9F%A5%EF%BC%88261216%EF%BC%89.html)计划于 12 月 16 日停止服务。仅补历史发布来源，首发日、同版本具名报告未核实，不计分。 |
+| 科大讯飞 Spark X2 Agent | [官方 Coding Plan v2.2 更新](https://www.xfyun.cn/doc/spark/CodingPlan.html)确认 2026 年 7 月 10 日上线 300B-A30B 模型，型号 `xsparkx2agent`。与 Flash 区分，同系列不另推断独立预训练；未核实同版本具名报告，不计分。 |
+| 科大讯飞 Spark-X2.5 云端版 | [讯飞开放平台文档](https://www.xfyun.cn/doc/spark/Spark-X2.5%E6%A8%A1%E5%9E%8B%E4%BB%8B%E7%BB%8D.html)记录 2026 年 9 月 6 日上架的 293B-A30B、256K 型号 `spark-x2.5`。不是 4B/1.7B 端侧权重，只补同系列云端产品来源，不另计个人分。 |
+| 字节 BAGEL | [2025 年 5 月 20 日官方发布](https://github.com/bytedance-seed/BAGEL#news)、[原始 7B-MoT 权重](https://huggingface.co/ByteDance-Seed/BAGEL-7B-MoT/tree/5019f57d168e5816e8f3f701b17cc816bb7cf24b)及[具名报告](https://arxiv.org/abs/2505.14683v1)。统一多模态预训练模型；未核实符合条件的同期共同署名身份，不把第三方量化计为新模型，不计分。 |
+| 字节 Seedance 2.0 | [2026 年 2 月 12 日官方发布公告](https://seed.bytedance.com/en/blog/seedance-2-0-official-launch)和[4 月 15 日技术报告](https://arxiv.org/abs/2604.14148v1)补充 2.0 音视频生成系列的具体版本来源，区别于 2.5、2.6。报告首页署团队，未确认符合条件的个人共同署名，不计分。 |
 
 ## 2026-12-19：补录百度初代 ERNIE 和字节 12 月 API 发布
 
