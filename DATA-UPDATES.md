@@ -58,6 +58,7 @@
 | 科大讯飞 Spark-X2.6 | [官方发布记录](https://github.com/XHToken/Spark-X2.6#release)列明 2026 年 10 月 21 日发布 4B、10 月 27 日发布 1.7B，[原始 4B 权重](https://huggingface.co/XHToken/Spark-X2.6-4B/tree/12ccdad6047e5a42fc84915b73ec854b50b6cba5)可用。沿用 X2.5 架构并改进后训练，不另算预训练基座；模型卡署团队，不计分。 |
 | 美团 LongCat-Flash-Chat 首发 | [2025 年 9 月 1 日官方首发](https://tech.meituan.com/2025/09/01/LongCat-Flash-Chat.html)及[原始权重](https://huggingface.co/meituan-longcat/LongCat-Flash-Chat/tree/f0b8e8d7380330f450ca1fde4ec56823a514584c)。仅补既有[技术报告](https://arxiv.org/html/2509.01322v1)的发布来源；报告首页署团队，不从贡献名单新增计分。 |
 | 华为 openPangu-2.1-Pro MaaS | [华为云 MaaS 公告](https://support.huaweicloud.com/bulletin-maas/bulletin-maas-0001.html)列出 2026 年 11 月 15 日版本及 512K 上下文，[官方调用示例](https://support.huaweicloud.com/bestpractice-maas/bestpractice_maas_0021_03.html)给出型号 `openpangu-2.1-pro`。只补已记录的同一模型服务来源，不另计模型或共同署名。 |
+| 字节 Seed-X-7B | [2025 年 7 月 18 日官方发布记录](https://github.com/ByteDance-Seed/Seed-X-7B#news)、[原始 Instruct 权重](https://huggingface.co/ByteDance-Seed/Seed-X-Instruct-7B/tree/8b00b68cf531b0d16c57563ed669f14c6a152c03)与[同日具名报告](https://arxiv.org/html/2507.13618v1)。Instruct、PPO 和 RM 合记同一多语翻译模型系列，后续量化版不另计；未核实符合条件的同期共同署名身份，不计分。 |
 
 ## 2026-12-19：补录百度初代 ERNIE 和字节 12 月 API 发布
 
