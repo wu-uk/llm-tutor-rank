@@ -71,6 +71,10 @@
 | MiniMax M3 | [2026 年 6 月 1 日官方发布和 API](https://www.minimax.io/blog/minimax-m3)与[原始 59 分片权重](https://huggingface.co/MiniMaxAI/MiniMax-M3/tree/8f11016727d9e05be3ca12d45ce8ad88ccb2bafe)。与 M3.1 Flash 区分；[MSA 方法论文](https://arxiv.org/abs/2606.13392v1)不是同一模型的完整技术报告，不把其作者直接转记为 M3 作者，不计分。 |
 | MiniMax H3-Image | [2026 年 11 月 11 日官方发布](https://www.minimax.io/blog/minimax-h3-image)与[原始权重](https://huggingface.co/MiniMaxAI/MiniMax-H3-Image/tree/8ced60068623def5b74b4d10558117cb61d6482d)。基于 H3 另行后训练用于图像生成和编辑；同系列来源，不另计封装副本或未经核实的共同署名。 |
 | MiniMax Speech 2.8 | [2026 年 1 月 23 日官方发布公告](https://www.minimax.io/news/minimax-speech-28)及[API 型号](https://platform.minimax.io/docs/api-reference/api-overview)，HD 和 Turbo 合记一个语音系列。未核实同版本具名技术报告或原始权重，不计分。 |
+| 智谱 GLM-5.3-Flash | [2026 年 8 月 26 日官方发布](https://z.ai/blog/glm-5.3-flash)及[原始 FP8 62 分片权重](https://huggingface.co/zai-org/GLM-5.3-Flash/tree/46a050bec13002ad29ee795c16e61cf4fa3c4a9c)，官方说明使用新训多模态基座，与 GLM-5.3 区分；模型卡引用旧版 GLM-5 报告，不把旧报告署名转记，不计分。 |
+| 月之暗面 Kimi K2.7 Code | [2026 年 6 月 12 日 Kimi Code 发布记录](https://www.kimi.com/code/docs/en/kimi-code/whats-new.html#kimi-k2-7-code)及[官方原始 INT4 权重](https://huggingface.co/moonshotai/Kimi-K2.7-Code/tree/74797c9c62378b951a1f6fcf5c4631024e9b8bef)。为原生发布的代码专用版本，非第三方再量化；Highspeed 不另计，未核实同版本具名报告，不计分。 |
+| 蚂蚁 Ling-3.0 文本模型 | 官方原始权重记录：[Flash 8 月上传](https://huggingface.co/inclusionAI/Ling-3.0-flash/commits/main)、[Flash 固定版本](https://huggingface.co/inclusionAI/Ling-3.0-flash/tree/fcc60a52b34c69c6271d0ac8a8cb0815020b6a43)及[Tiny 固定版本](https://huggingface.co/inclusionAI/Ling-3.0-tiny/tree/9a98e35fe1c9ee255f78dd64771c7ae15a799481)。两规格合记文本系列，区别于已记录的 VL 和 Fin 续训版；未核实同版本具名报告，不计分。 |
+| 蚂蚁 Ling-3.1-flash | [官方模型卡](https://huggingface.co/inclusionAI/Ling-3.1-flash)与[2026 年 10 月上传的原始权重系列](https://huggingface.co/inclusionAI/Ling-3.1-flash/commits/main)，[固定 54 分片权重](https://huggingface.co/inclusionAI/Ling-3.1-flash/tree/c252f7838ab7192c982ec503f3a32b32bad0bd1f)。在 3.0 之上改进架构的 560B-A25B 版本；未核实同版本具名报告，不计分。 |
 
 ## 2026-12-19：补录百度初代 ERNIE 和字节 12 月 API 发布
 
