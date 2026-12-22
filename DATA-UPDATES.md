@@ -66,6 +66,11 @@
 | 科大讯飞 Spark-X2.5 云端版 | [讯飞开放平台文档](https://www.xfyun.cn/doc/spark/Spark-X2.5%E6%A8%A1%E5%9E%8B%E4%BB%8B%E7%BB%8D.html)记录 2026 年 9 月 6 日上架的 293B-A30B、256K 型号 `spark-x2.5`。不是 4B/1.7B 端侧权重，只补同系列云端产品来源，不另计个人分。 |
 | 字节 BAGEL | [2025 年 5 月 20 日官方发布](https://github.com/bytedance-seed/BAGEL#news)、[原始 7B-MoT 权重](https://huggingface.co/ByteDance-Seed/BAGEL-7B-MoT/tree/5019f57d168e5816e8f3f701b17cc816bb7cf24b)及[具名报告](https://arxiv.org/abs/2505.14683v1)。统一多模态预训练模型；未核实符合条件的同期共同署名身份，不把第三方量化计为新模型，不计分。 |
 | 字节 Seedance 2.0 | [2026 年 2 月 12 日官方发布公告](https://seed.bytedance.com/en/blog/seedance-2-0-official-launch)和[4 月 15 日技术报告](https://arxiv.org/abs/2604.14148v1)补充 2.0 音视频生成系列的具体版本来源，区别于 2.5、2.6。报告首页署团队，未确认符合条件的个人共同署名，不计分。 |
+| 京东 JoyAI-Video-Edit-1.1 | [2026 年 11 月 9 日官方发布记录](https://github.com/jd-opensource/JoyAI-Video-Edit#-news)和[11 月 1 日提交的原始 DiT 权重](https://huggingface.co/jdopensource/JoyAI-Video-Edit/commit/64ebcad90a787cb151ab0022a52983fc29e568ed)。补原系列升级版本出处；不把初版 2608.03974 的具名署名转记为 1.1 新证据，不另计分。 |
+| 京东 JoyAI-Image-Edit-Plus | [2026 年 6 月 23 日官方发布](https://github.com/jd-opensource/JoyAI-Image#-news)及[完整原始 BF16 Diffusers 权重](https://huggingface.co/jdopensource/JoyAI-Image-Edit-Plus-Diffusers/tree/c2686460c7b64d8aa11bc4d0da423fb316b33f9e)。支持多张参考图编辑，非单纯量化或封装更新；同系列补来源，未核实该版具名报告，不计分。 |
+| MiniMax M3 | [2026 年 6 月 1 日官方发布和 API](https://www.minimax.io/blog/minimax-m3)与[原始 59 分片权重](https://huggingface.co/MiniMaxAI/MiniMax-M3/tree/8f11016727d9e05be3ca12d45ce8ad88ccb2bafe)。与 M3.1 Flash 区分；[MSA 方法论文](https://arxiv.org/abs/2606.13392v1)不是同一模型的完整技术报告，不把其作者直接转记为 M3 作者，不计分。 |
+| MiniMax H3-Image | [2026 年 11 月 11 日官方发布](https://www.minimax.io/blog/minimax-h3-image)与[原始权重](https://huggingface.co/MiniMaxAI/MiniMax-H3-Image/tree/8ced60068623def5b74b4d10558117cb61d6482d)。基于 H3 另行后训练用于图像生成和编辑；同系列来源，不另计封装副本或未经核实的共同署名。 |
+| MiniMax Speech 2.8 | [2026 年 1 月 23 日官方发布公告](https://www.minimax.io/news/minimax-speech-28)及[API 型号](https://platform.minimax.io/docs/api-reference/api-overview)，HD 和 Turbo 合记一个语音系列。未核实同版本具名技术报告或原始权重，不计分。 |
 
 ## 2026-12-19：补录百度初代 ERNIE 和字节 12 月 API 发布
 
