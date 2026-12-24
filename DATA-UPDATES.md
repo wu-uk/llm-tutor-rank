@@ -275,6 +275,23 @@
 | IBM Granite 4.0 | [2025 年 10 月 2 日官方发布](https://newsroom.ibm.com/campaign?item=2416)及[原始混合版 Small 十四分片固定权重](https://huggingface.co/ibm-granite/granite-4.0-h-small/tree/6981d0f5bae46d76a9d8d2e882c02dee1bf49965)。区别于 3.0，同代尺寸合记，未核实具名报告。 |
 | 微软 Florence-2 | [2023 年 11 月 10 日具名报告](https://arxiv.org/abs/2311.06242v1)、[2024 年 6 月 15 日初始权重上传](https://huggingface.co/microsoft/Florence-2-large/commits/main)及[原始 Large 固定权重](https://huggingface.co/microsoft/Florence-2-large/tree/21a599d414c4d928c9032694c424fb94458e3594)。视觉语言生成基座，Base/Large 和同报告后训练版合记，格式转换不另计，不计分。 |
 
+## 2026-12-25：补录 12 项官方模型来源（尚未计入榜单）
+
+| 模型或报告 | 发布来源 |
+| --- | --- |
+| 腾讯 Hy World 3 | [12 月 21 日首发、12 月 23 日更新的具名 v2 报告](https://arxiv.org/html/2612.34622v2)链接[项目页](https://3d-models.hunyuan.tencent.com/world/)及[线上产品](https://3d.hunyuan.tencent.com/sceneTo3D)；v1 与 v2 归同一报告，未核实独立权重或 API 及同期共同署名身份。 |
+| 面壁 MiniCPM-o 5.5 | [官方 12 月 23 日 API 发布记录](https://github.com/OpenBMB/MiniCPM-o)和[官方接口指南](https://platform.modelbest.ai/console/docs/api/o5_5)；35B-A3B 实时全双工全模态模型，未核实同版本权重或具名报告，不继承 4.5 版分数。 |
+| 蚂蚁 FineRich | [12 月 7 日具名报告](https://arxiv.org/html/2612.11339v1)、[原厂实现](https://github.com/inclusionAI/FineRich)及原始权重 [4B](https://huggingface.co/inclusionAI/finerich_4B/tree/5e2a41b8a98e63b5c06a9314942c691e9c0a0aef)、[8B](https://huggingface.co/inclusionAI/finerich_8B/tree/ee0971d4932f17284582c1344064e80615fde97f)、[27B](https://huggingface.co/inclusionAI/finerich_27B/tree/3935e863b1bd0f4c3822a194c966e5cbe5d6b1f3)（分别 2、4、12 个模型分片），按同一报告记录；未核实同期师生身份。 |
+| LG EXAONE 3.5 | [2024 年 12 月 9 日发布记录](https://github.com/LG-AI-EXAONE/EXAONE-3.5)、[7.8B Instruct 原始权重](https://huggingface.co/LGAI-EXAONE/EXAONE-3.5-7.8B-Instruct/tree/553ea250b9a5317231459279d5847d6cf955b9aa)（七分片）、[正式报告](https://arxiv.org/pdf/2412.04862v1)首页明确指向附录 A 完整作者名单；尚未核实角色。 |
+| LG EXAONE Deep | [2025 年 3 月 18 日发布](https://github.com/LG-AI-EXAONE/EXAONE-Deep)，[7.8B 原始推理续训权重](https://huggingface.co/LGAI-EXAONE/EXAONE-Deep-7.8B/tree/8a120673fc7309b55be2175a2e61f9a0839e4f61)（四分片）；[报告首页](https://arxiv.org/pdf/2503.12524v1)明确指向附录 A 作者名单，尚未核实角色。 |
+| LG EXAONE 4.0 | [2025 年 7 月 15 日发布](https://github.com/LG-AI-EXAONE/EXAONE-4.0)、[1.2B 原始权重](https://huggingface.co/LGAI-EXAONE/EXAONE-4.0-1.2B/tree/3abf2810673c7c0778df64a73c2d52eab32d91c4)及[报告](https://arxiv.org/pdf/2507.11407v1)，首页明确指向附录 A 作者名单；尚未核实角色。 |
+| LG EXAONE 4.5 | [2026 年 4 月 9 日发布](https://github.com/LG-AI-EXAONE/EXAONE-4.5)、[33B 原始视觉语言模型](https://huggingface.co/LGAI-EXAONE/EXAONE-4.5-33B/tree/570aa4b15a4f45ba1133072b45f50198f6e3b4fd)（两分片）及[报告](https://arxiv.org/pdf/2604.08644v1)，首页明确指向附录 A 作者名单；尚未核实角色。 |
+| LG K-EXAONE | [2025 年 12 月 31 日发布](https://github.com/LG-AI-EXAONE/K-EXAONE)，[236B-A23B 原始权重](https://huggingface.co/LGAI-EXAONE/K-EXAONE-236B-A23B/tree/61e6d578eb102b578e5704e2916ac841df9eca0a)（96 分片）；[2026 年 1 月报告](https://arxiv.org/pdf/2601.01739v1)首页明确指向附录 A 作者名单，尚未核实角色。 |
+| LG K-EXAONE 2.0 | [2026 年 7 月 31 日公告](https://www.lgresearch.ai/news/view?seq=678)，[750B-A37B 原始权重](https://huggingface.co/LGAI-EXAONE/K-EXAONE-2.0-750B-A37B/tree/fec0c8dd25fdd20ffd09869d5af5277966d5523d)（16 主分片及 MTP）；[报告首页](https://arxiv.org/pdf/2608.04505v1)明确指向附录 A 作者名单，尚未核实角色。 |
+| Sarvam-M | [2025 年 5 月 23 日官方技术博客](https://www.sarvam.ai/blogs/sarvam-m)、[原始 24B 完整续训权重](https://huggingface.co/sarvamai/sarvam-m/tree/01534a53c46f2788e392dbb3d994e0fa8f04d3fd)（十分片）；基于 Mistral Small 3.1 后训练，非镜像或量化，未核实正式具名报告。 |
+| Rakuten AI 2.0 | [2025 年 2 月 12 日官方公告](https://global.rakuten.com/corp/news/press/2025/0212_02.html)与原始 [mini 1.5B](https://huggingface.co/Rakuten/RakutenAI-2.0-mini/tree/3740b0473010eb05d59143858408358bead777ba)、[8×7B MoE Instruct](https://huggingface.co/Rakuten/RakutenAI-2.0-8x7B-instruct/tree/66c35f6ad0e4446b2f06de22a63702688f928565)（八专家权重）；同一系列发布记录，未核实正式具名报告。 |
+| SB Intuitions Sarashina 2.2 | [2025 年 3 月 3 日官方权重上传记录](https://huggingface.co/sbintuitions/sarashina2.2-3b/commits/main)及[原始 3B 权重](https://huggingface.co/sbintuitions/sarashina2.2-3b/tree/9a06e768a2156c21bccb96cf4c99ae4b98755577)（两分片），尚未核实具名报告。 |
+
 ## 2026-12-19：补录百度初代 ERNIE 和字节 12 月 API 发布
 
 - 百度 [ERNIE 1.0](https://arxiv.org/abs/1904.09223v1) 和 [ERNIE 2.0](https://arxiv.org/abs/1907.12412v1) 都有[飞桨官方原始权重发布记录](https://github.com/PaddlePaddle/ERNIE/blob/legacy/develop/README.zh.md#L110-L117)。ERNIE 2.0 初版与 [AAAI 正式发表版](https://ojs.aaai.org/index.php/AAAI/article/view/6428)署名一致，不重复计篇。
