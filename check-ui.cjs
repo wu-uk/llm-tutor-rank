@@ -696,3 +696,16 @@ assert.ok(facts.every(t=>t.evidence.every(e=>!['2010.12148','2012.15688','2012.1
 assert.ok(facts.every(t=>t.evidence.every(e=>!['2006.16934','2107.02137','seed-seeduplex-20260409'].includes(e.id))));
 assert.ok(facts.every(t=>t.evidence.every(e=>!['2109.09519','2006.16779','1910.07931','2001.11314','huawei-openpangu-21-pro-20261120'].includes(e.id))));
 assert.ok(facts.every(t=>t.evidence.every(e=>!['1904.09223','1907.12412','doubao-seedance-2-6-261215','doubao-seed-2-2-turbo-261215','coze-2-2-turbo-261215'].includes(e.id))));
+
+for(const [query,n] of Object.entries({'Kling KAT-Coder':0,'可灵 KAT-Coder':0,'上海交大 Kling Habibi':0,'快手 KAT-Coder':2,'上海交大 Habibi':2,'Kling MotionControl':1,'可灵 MotionControl':1,'上海交大 AuK':2})){
+ get('clear').onclick();search.value=query;search.oninput();
+ assert.ok(get('result').textContent.startsWith('显示 '+n+' /'),query);
+ if(n===0)assert.equal(tbody.children[0].children[0].textContent,'没有符合条件的教师。');
+ if(query.includes('MotionControl')){tbody.children[0].children[1].children[0].children[0].onclick();assert.match(get('detail-list').children[0].children[0].textContent,/Kling-MotionControl/);}
+}
+for(const query of ['Kling','可灵']){
+ get('clear').onclick();search.value=query;search.oninput();
+ assert.ok(get('result').textContent.startsWith('显示 '+facts.filter(t=>t.vendors.includes('快手')).length+' /'));
+ assert.match(get('result').textContent,/按快手厂商筛选/);
+}
+get('clear').onclick();all();

@@ -164,18 +164,19 @@
       const matching=t.evidence.filter(e=>{
         if(selectedVendor&&e.vendor!==selectedVendor)return false;
         // These providers cover distinct families; their badge labels are not paper aliases.
-        const badgeAlias=['小米','微软研究院','上海人工智能实验室'].includes(e.vendor)?'':(modelByVendor[e.vendor]?.[0]||'');
+        const badgeAlias=['小米','微软研究院','上海人工智能实验室','快手'].includes(e.vendor)?'':(modelByVendor[e.vendor]?.[0]||'');
         const paper=normalize([e.title,evidenceAliases[e.id]||'',e.vendor,badgeAlias].join(' '));
         return terms.every(q=>{
           const school=schoolTokens.get(q);
           if(school)return affiliations.includes(normalize(school));
-          return q==='kling'?e.vendor==='快手':q==='ling'||q==='ring'?e.vendor==='蚂蚁 inclusionAI':identity.includes(q)||paper.includes(q);
+          if(q==='kling'||q==='可灵')return e.vendor==='快手'&&(terms.length===1||/kling|可灵/.test(normalize([e.title,evidenceAliases[e.id]||''].join(' '))));
+          return q==='ling'||q==='ring'?e.vendor==='蚂蚁 inclusionAI':identity.includes(q)||paper.includes(q);
         });
       });
       return matching.length?[[t,matching]]:[];
     });
     ts.sort(([a],[b])=>a.rank-b.rank);
-    el('result').textContent='显示 '+ts.length+' / '+d.teachers.length+' 位教师'+((terms.length||selectedVendor)?' · 名次、学生数、论文数为全站统计':'');
+    el('result').textContent='显示 '+ts.length+' / '+d.teachers.length+' 位教师'+(terms.length===1&&['kling','可灵'].includes(terms[0])?' · 按快手厂商筛选':'')+((terms.length||selectedVendor)?' · 名次、学生数、论文数为全站统计':'');
     const rows=ts.map(([t,matching])=>{
       const tr=make('tr'),r=make('td'),n=make('td'),pub=make('td'),b=make('button',t.name,'teacher'),tags=make('div',undefined,'tags');
       r.append(make('span',String(t.rank),'badge'+(t.rank<=3?' lead':'')));
