@@ -22,9 +22,13 @@ jobs:
         with:
           persist-credentials: false
       - uses: actions/configure-pages@v5
-      - name: Refresh recent public candidate papers
-        if: github.event_name != 'push'
-        run: python3 refresh.py
+      - name: Preserve or refresh recent public candidate papers
+        run: |
+          if [ "$GITHUB_EVENT_NAME" = push ] && python3 preserve_candidates.py; then
+            echo "Preserved recent public candidate snapshot"
+          else
+            python3 refresh.py
+          fi
       - name: Validate and stage public website
         run: |
           python3 check.py
