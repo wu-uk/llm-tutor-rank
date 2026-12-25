@@ -446,6 +446,35 @@
 | Udio v1.5 | [2024 年 7 月 23 日发布](https://www.udio.com/blog/introducing-v1-5)及[2025 年 3 月 18 日 Allegro 更新](https://help.udio.com/en/articles/10748731-changelog-what-s-new-with-udio)；仅官方产品发布记录。 |
 
 
+## 2026-12-25：补录 Ling 3.3、MiMo 历史型号和国际基座发布
+
+只补录官方公开发布证据；报告署名、模型发布和实际计分分别审核。
+
+| 模型或报告 | 发布来源 |
+| --- | --- |
+| 蚂蚁 Ling-3.3-flash | [12 月 25 日公开模型卡及原始 53 个分片](https://huggingface.co/inclusionAI/Ling-3.3-flash/tree/4f24b27d0e372c1fee7d434b45409f023a023034)，560B 总参数、25B 激活、原生多模态；不沿用前版报告署名。 |
+| 小米 MiMo-V2-Pro | [3 月 18 日发布](https://mimo.mi.com/docs/en-US/news/previous-news/v2-pro-release)与[官方 API 版本记录](https://mimo.mi.com/docs/en-US/updates/model)。 |
+| 小米 MiMo-V2-Omni | [3 月 18 日官方发布](https://mimo.mi.com/docs/en-US/news/latest/v2-omni-release)与[API 版本记录](https://mimo.mi.com/docs/en-US/updates/model)。 |
+| 小米 MiMo-V2.5-TTS | [4 月 23 日官方 API 更新记录](https://mimo.mi.com/docs/en-US/updates/model)，同系列音色设计、克隆等能力合并。 |
+| 腾讯 DSpine / DSpine2 | [9 月 28 日报告](https://arxiv.org/html/2609.36173v1)、[官方实现与发布记录](https://github.com/Tencent/DSpine)、[Qwen3.8-27B 的原始 drafter](https://huggingface.co/tencent/Qwen3.8-27B-DSpine-b16/tree/1167cb08d2b08e2f8710494d83235be2e6640712)与[Qwen4-35B-A3B DSpine2](https://huggingface.co/tencent/Qwen4-35B-A3B-DSpine2-b8/tree/db5ffe5cee2ef41bb1fb800b19e3dd0d3b5df4e2)；推测解码专项模型，不作为上游基座。 |
+| 蚂蚁 HumanSense | [2025 年 8 月 14 日报告](https://arxiv.org/html/2508.10576v1)和[原始四分片 RL 训练权重](https://huggingface.co/antgroup/HumanSense_Omni_Reasoning/tree/3f43ef4575bdbb426ce22c01808fc6d1773708c6)，Omni 专项模型；同期身份待独立去重。 |
+| 蚂蚁 Agentar-Scale-SQL | [2025 年 9 月 29 日报告](https://arxiv.org/html/2509.24403v1)、[11 月 27 日发布记录](https://github.com/antgroup/Agentar-Scale-SQL)与[11 月 28 日完整 14 分片权重](https://huggingface.co/antgroup/Agentar-Scale-SQL-Generation-32B/tree/62fe04c54995358ccdaf9c7e3514eb0fd396630a)，SQL 后训练模型。 |
+| Databricks Dolly 2.0 | [2023 年 4 月 12 日官方发布](https://www.databricks.com/blog/2023/04/12/dolly-first-open-commercially-viable-instruction-tuned-llm)，Pythia 12B 后训练；仅历史发布记录，当前权重元数据未能独立核实。 |
+| MosaicML MPT-7B | [2023 年 5 月 5 日发布](https://www.databricks.com/blog/mpt-7b)及[8K 续训版本](https://www.databricks.com/blog/long-context-mpt-7b-8k)，仅历史发布记录。 |
+| Databricks DBRX | [2024 年 3 月 27 日官方发布](https://www.databricks.com/company/newsroom/press-releases/databricks-launches-dbrx-new-standard-efficient-open-source-models)及[模型技术说明](https://www.databricks.com/blog/introducing-dbrx-new-state-art-open-llm)，Base/Instruct 合记，当前权重元数据未能独立核实。 |
+| Snowflake Arctic | [2024 年 4 月 24 日正式发布](https://www.snowflake.com/en/news/press-releases/snowflake-launches-arctic-the-most-open-enterprise-grade-large-language-model-2/)及[原始 195 个分片](https://huggingface.co/Snowflake/snowflake-arctic-base/tree/7f176173956a1738ca97f222daf15e389c02e005)。 |
+| Salesforce xLAM / xLAM2 | [2024 年首代发布记录](https://www.salesforce.com/blog/large-action-model-ai-agent/)、[报告](https://arxiv.org/abs/2409.03215v1)、[原始 8x7B 模型](https://huggingface.co/Salesforce/xLAM-8x7b-r/tree/03b876a2a1d220ad0623598698a01679376f2fdd)；[2025 年 5 月 1 日二代发布](https://www.salesforce.com/blog/xlam-large-action-models-v2/)与[原始 8B 权重](https://huggingface.co/Salesforce/Llama-xLAM-2-8b-fc-r/tree/a0efe39a575ef33d1d233cb2e799ae053b636c0e)，工具调用专项后训练。 |
+| Amazon Nova 初代 | [2024 年 12 月 3 日 Micro/Lite/Pro、Canvas/Reel 官方发布](https://aws.amazon.com/blogs/aws/introducing-amazon-nova-frontier-intelligence-and-industry-leading-price-performance/)及[API 文档](https://docs.aws.amazon.com/nova/latest/userguide/additional-resources.html)，区分文本、多模态、图像、视频型号。 |
+| Amazon Nova Premier | [2025 年 4 月 30 日 GA 与 API](https://aws.amazon.com/blogs/aws/amazon-nova-premier-our-most-capable-model-for-complex-tasks-and-teacher-for-model-distillation/)。 |
+| Google Gemini 1.0 | [2023 年 12 月 6 日发布](https://blog.google/innovation-and-ai/technology/ai/google-gemini-ai/)、[12 月 13 日 API](https://blog.google/innovation-and-ai/products/gemini-api-developers-cloud/)及[报告](https://arxiv.org/abs/2312.11805v1)，历史发布记录。 |
+| Google Gemini 1.5 | [2024 年 2 月 15 日预览](https://blog.google/innovation-and-ai/products/google-gemini-next-generation-model-february-2024/)、[5 月 14 日 Pro/Flash API](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-gemma-developer-updates-may-2024/)与[报告](https://arxiv.org/abs/2403.05530v1)。 |
+| Google Gemini 2.0 | [2024 年 12 月 11 日 Flash 实验 API](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/google-gemini-ai-update-december-2024/)。 |
+| Google Gemini 2.5 | [2025 年 3 月 25 日 Pro 预览](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-model-thinking-updates-march-2025/)、[6 月 17 日 Pro/Flash 稳定版](https://blog.google/products-and-platforms/products/gemini/gemini-2-5-model-family-expands/)。 |
+| Google Gemini 3 / 3.1 / 3.5 | [2025 年 11 月 18 日 3 Pro API 预览](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-3-developers/)、[2 月 19 日 3.1 Pro 预览](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-1-pro/)、[5 月 19 日 3.5 Flash GA](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-5/)。 |
+| Google Gemini 4 | [9 月 30 日 Argon 预览](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon/)、[10 月 13 日付费 API](https://blog.google/innovation-and-ai/technology/developers-tools/build-with-gemini-4-argon/)、[10 月 28 日 Carbon 公告](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/)、[11 月 12 日 Hydrogen](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/)及[11 月 18 日 Neon](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/)，同一家族发布，Carbon API 开放范围不推断。 |
+| Jais 13B | [2023 年具名报告](https://arxiv.org/abs/2308.16149v1)及[受限权重的公开元数据](https://huggingface.co/inception42/jais-13b/tree/0d5eb87f91e6577dac17bc319eee940fb875b899)，阿拉伯语/英语基座，Base/Chat 报告合记，未接受许可或下载。 |
+
+
 ## 2026-12-19：补录百度初代 ERNIE 和字节 12 月 API 发布
 
 - 百度 [ERNIE 1.0](https://arxiv.org/abs/1904.09223v1) 和 [ERNIE 2.0](https://arxiv.org/abs/1907.12412v1) 都有[飞桨官方原始权重发布记录](https://github.com/PaddlePaddle/ERNIE/blob/legacy/develop/README.zh.md#L110-L117)。ERNIE 2.0 初版与 [AAAI 正式发表版](https://ojs.aaai.org/index.php/AAAI/article/view/6428)署名一致，不重复计篇。
