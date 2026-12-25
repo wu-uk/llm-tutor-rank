@@ -475,6 +475,40 @@
 | Jais 13B | [2023 年具名报告](https://arxiv.org/abs/2308.16149v1)及[受限权重的公开元数据](https://huggingface.co/inception42/jais-13b/tree/0d5eb87f91e6577dac17bc319eee940fb875b899)，阿拉伯语/英语基座，Base/Chat 报告合记，未接受许可或下载。 |
 
 
+## 2026-12-26：补录早期国产基座及 OpenAI、Anthropic 官方发布
+
+本节仅补录经核实的官方发布来源，版本规格合记，不增加未经核实的个人共同署名。
+
+| 模型或报告 | 发布来源 |
+| --- | --- |
+| 01.AI Yi 初代 | [2023 年 11 月 2 日 6B/34B、11 月 5 日长上下文及 11 月 23 日 Chat 发布记录](https://github.com/01-ai/Yi/blob/main/README.md)、[2024 年 3 月 7 日报告](https://arxiv.org/abs/2403.04652v1)和[原始 34B 权重](https://huggingface.co/01-ai/Yi-34B/tree/e1fa7c83283f2e1d5a12cb4adea37c3f829e28f8)。 |
+| 01.AI Yi-VL | [2024 年 1 月 23 日官方发布](https://github.com/01-ai/Yi/blob/main/README.md)及[原始 34B 多模态模型](https://huggingface.co/01-ai/Yi-VL-34B/tree/2bd12c3b988c443b34b3c8b0355a01548aa2e33f)，6B/34B 合记。 |
+| 01.AI Yi-1.5 | [2024 年 5 月 13 日官方续训发布](https://github.com/01-ai/Yi-1.5)及[原始 34B 十五分片](https://huggingface.co/01-ai/Yi-1.5-34B/tree/58a29f6dca2a4eda38821c086c29c1906114aabb)。 |
+| 百川初代 7B/13B | [2023 年 6 月 15 日 7B 历史](https://huggingface.co/baichuan-inc/Baichuan-7B/commits/main)、[原始 7B](https://huggingface.co/baichuan-inc/Baichuan-7B/tree/5d86e56a58fe4a5b3292cd9bb7468afef6f93eab)、[7 月 10 日 13B 发布](https://github.com/baichuan-inc/Baichuan-13B/blob/main/README_EN.md)及[三分片 Base](https://huggingface.co/baichuan-inc/Baichuan-13B-Base/tree/0ef0739c7bdd34df954003ef76d80f3dabca2ff9)。 |
+| 百川 M2-32B | [2025 年 9 月报告](https://arxiv.org/abs/2509.02208v1)、[官方项目](https://github.com/baichuan-inc/Baichuan-M2-32B)和[原始十四分片](https://huggingface.co/baichuan-inc/Baichuan-M2-32B/tree/360f684d3cd527a4ef986c54071015eb0e6def58)，医疗专项后训练，不另作通用基座。 |
+| 百川 M3-235B | [1 月 13 日权重上传记录](https://huggingface.co/baichuan-inc/Baichuan-M3-235B/commits/main)、[官方报告](https://arxiv.org/abs/2602.06570v1)和[原始九十五个主模型分片](https://huggingface.co/baichuan-inc/Baichuan-M3-235B/tree/03a1fd5e4d5045b175cd850c576b1f92b335261e)，医疗领域模型。 |
+| 百川 Audio | [2025 年 2 月 21 日原始上传](https://huggingface.co/baichuan-inc/Baichuan-Audio-Base/commits/main)、[原始五分片](https://huggingface.co/baichuan-inc/Baichuan-Audio-Base/tree/0b25a755008a08dc106cf55d977d799bf11864ca)与[同期报告](https://arxiv.org/abs/2502.17239v1)。 |
+| 百川 Med-OCR | [原厂发布历史](https://huggingface.co/baichuan-inc/BaichuanMed-OCR-7B/commits/main)和[7B 原始四分片](https://huggingface.co/baichuan-inc/BaichuanMed-OCR-7B/tree/826944c768628385ead51cf5a168b75670a7b3fc)，医疗文档识别专项。 |
+| 智谱 ChatGLM-6B / ChatGLM2-6B / ChatGLM3-6B | [2023 年 3 月 14 日初代](https://github.com/zai-org/ChatGLM-6B/blob/main/README_en.md)、[原始 6B](https://huggingface.co/zai-org/chatglm-6b/tree/bf0f5cfb575eebebf9b655c5861177acfee03f16)、[6 月 25 日二代](https://huggingface.co/zai-org/chatglm2-6b/tree/d2e2d91789248536a747d9ce60642a336444186c)和[10 月 26 日三代](https://huggingface.co/zai-org/chatglm3-6b/tree/e9e0406d062cdb887444fe5bd546833920abd4ac)，仅历史独立版本证据。 |
+| 智谱 CogVLM / CogAgent | [2023 年 11 月 20 日 CogVLM 发布记录](https://github.com/zai-org/CogVLM/blob/main/README.md)、[原始八分片](https://huggingface.co/zai-org/cogvlm-chat-hf/tree/e29dc3ba206d524bf8efbfc60d80fc4556ab0e3c)、[2023 年 12 月 CogAgent 报告](https://arxiv.org/abs/2312.08914v1)；与既有 CogVLM2 区分。 |
+| 智谱 CogAgent 9B | [2024 年 12 月 20 日官方发布](https://github.com/zai-org/CogAgent)及[原始六分片](https://huggingface.co/zai-org/cogagent-9b-20241220/tree/0de2cad8d51f2621a15f9d6ba3eb2944a41f0292)，用于 GLM-PC。 |
+| 智谱 CodeGeeX2-6B | [2023 年 7 月 24 日官方发布记录](https://github.com/zai-org/CodeGeeX)与[原始七分片模型](https://huggingface.co/zai-org/codegeex2-6b/tree/341d8174042d97b618dc5a34b2a1e743be516375)。 |
+| OpenAI GPT-4 | [2023 年 3 月 14 日发布](https://openai.com/index/gpt-4/)与[7 月 6 日 API GA](https://openai.com/index/gpt-4-api-general-availability/)。 |
+| OpenAI GPT-4o / GPT-4.1 | [2024 年 5 月 13 日 GPT-4o](https://openai.com/index/hello-gpt-4o/)和[2025 年 4 月 14 日 GPT-4.1](https://openai.com/index/gpt-4-1/)，原厂 API 发布系列。 |
+| OpenAI o1 / o3 / o4-mini | [2024 年 9 月 12 日 o1 preview/mini](https://openai.com/index/introducing-openai-o1-preview/)与[2025 年 4 月 16 日 o3、o4-mini](https://openai.com/index/introducing-o3-and-o4-mini/)，原厂推理模型。 |
+| OpenAI GPT-5 / 5.1 / 5.2 | [官方 API 更新日志](https://developers.openai.com/api/docs/changelog)：2025 年 8 月 7 日 GPT-5、11 月 13 日 5.1、12 月 11 日 5.2。 |
+| OpenAI GPT-5.3 / 5.4 / 5.5 / 5.6 | [官方 API 更新日志](https://developers.openai.com/api/docs/changelog)：2 月 24 日 5.3 Codex、3 月 3 日 5.3 Instant、3 月 5 日 5.4、4 月 24 日 5.5、7 月 9 日 5.6，规格不另计。 |
+| OpenAI GPT-6 / 6.1 / 6.2 / 6.3 | [官方 API 更新日志](https://developers.openai.com/api/docs/changelog)：9 月 3 日 6 Astra、9 月 22 日 Sol/Luna、9 月 29 日 6.1 Sol、10 月 26 日 Terra、11 月 17 日 6.2 Astra/Sol、12 月 11 日 6.3 Astra。 |
+| OpenAI gpt-oss | [2025 年 8 月 5 日原厂发布](https://openai.com/index/introducing-gpt-oss/)、[模型卡](https://openai.com/index/gpt-oss-model-card/)与[原始 120B 权重](https://huggingface.co/openai/gpt-oss-120b/tree/b5c939de8f754692c1647ca79fbf85e8c1e70f8a)，原厂采用 MXFP4，不是第三方量化转换。20B 合记。 |
+| OpenAI GPT-Image / GPT Live / Sora 2 | [官方 API 更新日志](https://developers.openai.com/api/docs/changelog)：2025 年 4 月 23 日 GPT-Image 1、10 月 6 日 Sora 2/Pro 视频 API；2026 年 9 月 8 日 Image 2.5、9 月 10 日 Live 1 API。仅历史发布记录，不推断当前可用范围。 |
+| Anthropic Claude 2 / 2.1 | [2023 年 7 月 11 日 Claude 2](https://www.anthropic.com/news/claude-2)及[11 月 21 日 2.1](https://www.anthropic.com/news/claude-2-1)，历史 API 版本。 |
+| Anthropic Claude 3 / 3.5 / 3.7 | [2024 年 3 月 4 日 Claude 3 家族](https://www.anthropic.com/news/claude-3-family)、[官方版本记录](https://www.anthropic.com/news/models)与[API 发布日志](https://platform.claude.com/docs/en/release-notes/overview)，涵盖 3.5（2024 年 6 月和 10 月）及 3.7（2025 年 2 月 24 日）。 |
+| Anthropic Claude 4 / 4.1 / 4.5 | [官方发布日期](https://www.anthropic.com/news/models)及[API 日志](https://platform.claude.com/docs/en/release-notes/overview)：2025 年 5 月 22 日 4、8 月 5 日 4.1、9 月 29 日 4.5 Sonnet、10 月 15 日 Haiku、11 月 24 日 Opus。 |
+| Anthropic Claude 4.6 / 4.7 / 4.8 | [官方 API 历史](https://platform.claude.com/docs/en/release-notes/overview)：2 月 5 日 4.6 Opus、2 月 17 日 Sonnet、4 月 16 日 4.7、5 月 28 日 4.8。 |
+| Anthropic Claude 5 / 5.5 / 5.6 与 Fable 5 | [官方发布记录](https://www.anthropic.com/news/models)及[API 日志](https://platform.claude.com/docs/en/release-notes/overview)：6 月 9 日 Fable 5（9 月 15 日 5.1，11 月 9 日 5.2）、6 月 30 日 Sonnet 5、7 月 24 日 Opus 5、9 月 22 日 Opus 5.5、9 月 28 日 Sonnet、10 月 7 日 Haiku、12 月 21 日 Opus/Sonnet 5.6。受限 Mythos 不视为公众开放。 |
+| Apple Foundation Models 初代及二代 | [2024 年初代官方介绍](https://machinelearning.apple.com/research/introducing-apple-foundation-models)、[2025 年报告](https://machinelearning.apple.com/research/apple-foundation-models-tech-report-2025)与[开发者设备端框架](https://machinelearning.apple.com/research/apple-foundation-models-2025-updates)，不推断三代可用日期或个人身份。 |
+
+
 ## 2026-12-19：补录百度初代 ERNIE 和字节 12 月 API 发布
 
 - 百度 [ERNIE 1.0](https://arxiv.org/abs/1904.09223v1) 和 [ERNIE 2.0](https://arxiv.org/abs/1907.12412v1) 都有[飞桨官方原始权重发布记录](https://github.com/PaddlePaddle/ERNIE/blob/legacy/develop/README.zh.md#L110-L117)。ERNIE 2.0 初版与 [AAAI 正式发表版](https://ojs.aaai.org/index.php/AAAI/article/view/6428)署名一致，不重复计篇。
