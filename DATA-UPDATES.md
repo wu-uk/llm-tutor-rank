@@ -567,6 +567,33 @@
 | Preferred Networks PLaMo Prime、2.1 Prime 与 3.1 Prime | [2024 年 12 月初代 API](https://www.preferred.jp/en/news/pr20250513)、[2025-10-08 2.1 Prime](https://www.preferred.jp/en/news/pr20251007-2)、[2026-10-27 3.1 Prime 官方服务](https://www.preferred.jp/ja/blog/tech/plamo-3-1-prime-release)，系列不同版本的商业 API 发布证据，不推断下载权重。 |
 
 
+## 2026-12-26：补录中兴、达摩院、SK Telecom、Upstage 与 CyberAgent
+
+官方模型链接、公告日期与原始权重版本分开记录；专项后训练及同报告变体不重复计分，未核实个人身份的报告不计分。
+
+| 模型或报告 | 发布来源 |
+| --- | --- |
+| 中兴星云通信模型 | [2024 年 6 月官方通信行业发布](https://www.zte.com.cn/china/about/news/20240628c1/_jcr_content.html)，已公布商业部署，不等同于开放权重。 |
+| 中兴 NTele-R1 | [2025-04-17 Preview 原始 14 分片](https://huggingface.co/ZTE-AIM/NTele-R1-32B-Preview/tree/63450faf05e22e1bf38c53097b1a47f7aba98b3a)、[5 月 10 日 V1 原始 14 分片](https://huggingface.co/ZTE-AIM/NTele-R1-32B-V1/tree/a6630a4070bf0e201c3d4bbcbb449c1e6529d6cc)，同系列后训练。 |
+| 中兴 LLM-Adaptive ZMath/ZCode | [2504.11919](https://arxiv.org/abs/2504.11919)、[2025 年 4 月 ZMath 32B](https://huggingface.co/ZTE-AIM/LLM-Adaptive-ZMath-model-32B/tree/971c12ae23be8d6c84457acd7899725053b68d95)、[ZCode 32B 元数据（需许可）](https://huggingface.co/ZTE-AIM/LLM-Adaptive-ZCode-model-32B/tree/7fde478c84d5ae671c5660e9ae60acfde2b6d924)，同报告专项后训练。 |
+| 中兴 Curr-ReFT | [2503.07065v1](https://arxiv.org/abs/2503.07065v1)、[2025-03-25 原始发布记录](https://github.com/ding523/Curr_REFT)，[3B](https://huggingface.co/ZTE-AIM/3B-Curr-ReFT/tree/3a91e9a1aefbd99e781d44dd9a2e4d91e65180b2) 与 [7B](https://huggingface.co/ZTE-AIM/7B-Curr-ReFT/tree/0c4ef775b4ad78cc02d122875d3fd1e6210f32e4) 基于 Qwen2.5-VL 后训练。 |
+| 中兴 NebulaTele | [2026 年 10 月原始领域后训练权重 13 分片](https://huggingface.co/ZTE-AIM/NebulaTele/tree/0d6d96330f7f480acd28ab41441d2243e1e38816)，与 2024 产品公告不混同。 |
+| 中兴 NTele-Hybrid-27B-v1 | [2026 年 10 月原始七分片](https://huggingface.co/ZTE-AIM/NTele-Hybrid-27B-v1/tree/974da02782e4c61f49e5a5eb7f1fd663175e616f)，基于 Qwen3.8-27B 后训练。 |
+| 中兴 NTele-8B | [2025-12-23 官方四分片](https://huggingface.co/ZTE-AIM/NTele-8B/tree/f74cb414b90ffb2561e4ec3d5de1cd6beb8f136d)，原始文件元数据，不推断具体训练方法或独立基模。 |
+| 中兴 EmbodiedBrain | [2025-10-23 报告 2510.20578v1](https://arxiv.org/html/2510.20578v1) 首页团队署名；[原始 7B](https://huggingface.co/ZTE-AIM/EmbodiedBrain-7B/tree/0d7ba974af09d22f992756c75b609d5f47d2d2c0) 和 [32B](https://huggingface.co/ZTE-AIM/EmbodiedBrain-32B/tree/2b9fd71403fedf0d4313b867eb68850a28e62478) 10 月 30 日权重仓，四/十四分片。 |
+| 阿里达摩院 Photon | [2026-03-26 具名报告 2603.25155v1](https://arxiv.org/html/2603.25155v1)、[4 月 3 日 Stage 1 两原始分片](https://huggingface.co/Alibaba-DAMO-Academy/Photon-S1/tree/785376939e3d42a16a9aa523fef7471119901801)、[Stage 2 专项分支记录](https://huggingface.co/Alibaba-DAMO-Academy/Photon-S2/commit/9785ab0aee2836ba6f065952bfb6f85a7e17c71a) 同报告；Stage 2 默认分支未确认完整权重。 |
+| SK Telecom A.X 3.1 | [2025-07-11 7B](https://news.sktelecom.com/213795)、[7 月 24 日 34B](https://news.sktelecom.com/en/2035)，从头训练，[7B 三分片](https://huggingface.co/skt/A.X-3.1-Light/tree/9b41bb2406472634d8812c0b8931fa40fa9a6c3a)、[34B 十五分片](https://huggingface.co/skt/A.X-3.1/tree/1d994491339bc7087a7735796bb1dda40c2b0826)。 |
+| SK Telecom A.X 4.0 VL Light | [2025-07-29 官方公告](https://news.sktelecom.com/214055)、[原始四分片](https://huggingface.co/skt/A.X-4.0-VL-Light/tree/51c82ddd89f1ecf4e5e574bc73b38f64a8f5725b)，在 A.X 4.0 Light 基础上视觉训练。 |
+| Upstage SOLAR 10.7B | [2023-12-14 发布](https://www.upstage.ai/news/solar-10-7b-emerges-as-worlds-top-pre-trained-llm)、[原始 Base 五分片](https://huggingface.co/upstage/SOLAR-10.7B-v1.0/tree/5a06298f374dae1fb918d73fba72c7722ce71d36)、[2312.15166v1](https://arxiv.org/abs/2312.15166v1)，深度扩展后续训。 |
+| Upstage Solar Pro | [2024 年 9 月 Preview 与 12 月 AWS 正式服务](https://www.upstage.ai/news/solar-pro-aws)，22B 历史商业 API。 |
+| Upstage Solar Pro 2 / Pro 3 / Pro 4 | [2025-07-10 Pro 2](https://www.upstage.ai/news/solar-pro-2)、[2026-01-26 Pro 3、8 月 6 日 Pro 4 官方服务历史](https://console.upstage.ai/docs/models/history)，按服务版本区分，不推断权重可下载。 |
+| Upstage Solar Mini 4 / 4.5 | [官方历史记录](https://console.upstage.ai/docs/models/history)：2026-09-22 Mini 4、12 月 3 日 Mini 4.5，均为独立版本 API，不重复记别名。 |
+| Upstage Solar Open 2 | [2026-07-22 官方开放权重](https://www.upstage.ai/blog/en/solar-open-2)、[250B-A15B 94 原始 BF16 分片](https://huggingface.co/upstage/Solar-Open2-250B/tree/9190fbe63a2ad8e17fc766ccceb36de7c66f004b)、[技术报告 2607.20062](https://arxiv.org/abs/2607.20062)。 |
+| CyberAgent OpenCALM | [2023-05-17 官方发布](https://www.cyberagent.co.jp/news/detail/id=28817)、[7B 原始 PyTorch 双分片](https://huggingface.co/cyberagent/open-calm-7b/tree/276a5fb67510554e11ef191a2da44c919acccdf5)。 |
+| CyberAgentLM 2 | [2023-11-02 官方发布](https://www.cyberagent.co.jp/news/detail/id=29479)、[7B 原始双分片](https://huggingface.co/cyberagent/calm2-7b/tree/c4cff17063dc442f4d1a63d77071ad0314dae919)。 |
+| CyberAgentLM 3 | [2024-07-09 官方发布](https://www.cyberagent.co.jp/news/detail/id=30463)、[22.5B 原始十个分片](https://huggingface.co/cyberagent/calm3-22b-chat/tree/055922aa0f0fb1fbfbc97a2e31134532485ee99b)，从头训练系列。 |
+
+
 ## 2026-12-19：补录百度初代 ERNIE 和字节 12 月 API 发布
 
 - 百度 [ERNIE 1.0](https://arxiv.org/abs/1904.09223v1) 和 [ERNIE 2.0](https://arxiv.org/abs/1907.12412v1) 都有[飞桨官方原始权重发布记录](https://github.com/PaddlePaddle/ERNIE/blob/legacy/develop/README.zh.md#L110-L117)。ERNIE 2.0 初版与 [AAAI 正式发表版](https://ojs.aaai.org/index.php/AAAI/article/view/6428)署名一致，不重复计篇。
