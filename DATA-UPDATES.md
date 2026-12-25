@@ -326,6 +326,24 @@
 | Google Gemma 2 | [2024 年 6 月 27 日官方发布](https://blog.google/innovation-and-ai/technology/developers-tools/google-gemma-2)、[原始 9B 指令权重目录](https://huggingface.co/google/gemma-2-9b-it/tree/11c9b309abf73637e4b6f9a3fa1e92e615547819)（需接受许可条件）及[正式报告](https://arxiv.org/pdf/2408.00118v1)，首页明确指向完整作者名单，尚未核实角色。 |
 | Google Gemma 3 | [2025 年 3 月 12 日官方发布](https://blog.google/innovation-and-ai/technology/developers-tools/gemma-3/)、[原始 4B 指令权重目录](https://huggingface.co/google/gemma-3-4b-it/tree/093f9f388b31de276ce2de164bdc2081324b9767)（需接受许可条件）及[正式报告](https://arxiv.org/pdf/2503.19786v1)，首页明确指向完整作者名单，尚未核实角色。 |
 
+## 2026-12-25：补录 13 项官方发布来源（尚未计入榜单）
+
+| 模型或报告 | 发布来源 |
+| --- | --- |
+| 阿里 HappyShrimp 2.0 | [12 月 25 日百炼上架记录](https://help.aliyun.com/zh/model-studio/newly-released-models)及[音乐生成模型目录](https://help.aliyun.com/en/model-studio/model-list-music-generation/)，型号 `happyshrimp-2.0`；未核实权重或具名报告。 |
+| 阿里 Qwen-Audio-3.1-Live | [11 月 23 日百炼上架记录](https://help.aliyun.com/zh/model-studio/newly-released-models)、[实时语音对话模型文档](https://help.aliyun.com/zh/model-studio/qwen-audio-3-1-live)及[WebSocket API](https://help.aliyun.com/en/model-studio/qwen-audio-live-websocket-access)，型号 `qwen-audio-3.1-live`。与理解模型接口区分，未核实独立训练权重或具名报告。 |
+| 生数 Vidu I2.5 Fos / Solis | [12 月 2 日百炼上架记录](https://help.aliyun.com/zh/model-studio/newly-released-models)及[图像生成 API](https://help.aliyun.com/zh/model-studio/vidu-image-generation-api-reference)；同一图像模型家族，不与 Q4 视频预览重复。未核实权重或具名报告。 |
+| VAST Tripo H3.5 | [12 月官方更新日志](https://developers.tripo3d.ai/en/docs/changelog)和[模型版本 API](https://developers.tripo3d.ai/en/docs/models-and-versions)，版本 `v3.5-20261108`，版本后缀不是已核实的上线日期；未核实权重或具名报告。 |
+| Meta Llama 2 | [2023 年 7 月 18 日官方发布](https://ai.meta.com/blog/llama-2)及[正式研究报告](https://ai.meta.com/research/publications/llama-2-open-foundation-and-fine-tuned-chat-models/)，[原始 7B 权重目录](https://huggingface.co/meta-llama/Llama-2-7b-hf/tree/01c7f73d771dfac7d292323805ebc428287df4f9)需接受许可条件；未核实正式首页和同期身份。 |
+| Meta Llama 3 / 3.1 | [2024 年 4 月 18 日初版](https://ai.meta.com/blog/meta-llama-3/)与[7 月 23 日 3.1 发布](https://ai.meta.com/blog/meta-Llama-3-1/)，[共同报告](https://arxiv.org/pdf/2407.21783v1)首页团队署名，完整贡献名单不直接计个人分；[原始 3.1 8B 权重目录](https://huggingface.co/meta-llama/Llama-3.1-8B/tree/d04e592bb4f6aa9cfee91e2e20afa771667e1d4b)需接受许可条件。 |
+| Meta Llama 3.2 | [2024 年 9 月 25 日发布](https://ai.meta.com/blog/llama-3-2-connect-2024-vision-edge-mobile-devices)，[原始 11B Vision 权重目录](https://huggingface.co/meta-llama/Llama-3.2-11B-Vision/tree/3f2e93603aaa5dd142f27d34b06dfa2b6e97b8be)需接受许可条件，未核实独立具名报告。 |
+| Meta Llama 4 | [2025 年 4 月 5 日发布](https://ai.meta.com/blog/llama-4-multimodal-intelligence)，Scout/Maverick 同次发布，[Scout 原始 BF16 权重目录](https://huggingface.co/meta-llama/Llama-4-Scout-17B-16E/tree/14d516bdff6ac06cec40678529222f193386189c)（50 分片）需接受许可条件，未核实独立具名报告。 |
+| Cohere Command R / R+ | [2024 年 3 月 Command R 官方更新](https://docs.cohere.com/changelog/command-r-retrieval-augmented-generation-at-production-scale)与[4 月 4 日 R+ 发布](https://cohere.com/blog/command-r-plus-microsoft-azure)，原始 [R 权重目录](https://huggingface.co/CohereLabs/c4ai-command-r-v01/tree/760ddb6c203d87ebdbe3c9785b49570e1bf95585)、[R+ 权重目录](https://huggingface.co/CohereLabs/c4ai-command-r-plus/tree/3de12c88b4c6c882389a6f424cc2074383aa17d8)均有访问条件，尚未核实具名报告。 |
+| Cohere Command A / Command R7B | [2025 年 3 月 13 日 Command A 发布](https://docs.cohere.com/v2/changelog/command-a)，[原始 111B 模型权重目录](https://huggingface.co/CohereLabs/c4ai-command-a-03-2025/tree/066daaa11d57404b07cc650d1068936d31431979)（49 分片）有访问条件；[正式报告](https://arxiv.org/pdf/2504.00698v1)首页明确指向文末完整作者名单，未核实身份。 |
+| Cohere Aya Expanse | [2024 年 10 月 24 日团队发布博客](https://huggingface.co/blog/aya-expanse)与[正式具名报告](https://arxiv.org/pdf/2412.04261v1)，[原始 8B 权重目录](https://huggingface.co/CohereLabs/aya-expanse-8b/tree/5062468bf9bc0c6035fd64e06274333ec127d980)有访问条件；8/32B 同报告，尚未核实角色。 |
+| Cohere Command A Vision | [2025 年 7 月 31 日官方 API 发布](https://docs.cohere.com/changelog/2025-07-31-command-a-vision)，型号 `command-a-vision-07-2025`，尚未核实独立具名报告或原始权重。 |
+| Cohere Command A Reasoning | [2025 年 8 月 21 日 API 发布](https://docs.cohere.com/changelog/2025-08-21-command-a-reasoning)及[原始权重目录](https://huggingface.co/CohereLabs/command-a-reasoning-08-2025/tree/bd39aafe2c5e71a044d2f1674accfd9b384d3dbb)（49 分片）有访问条件；产品型号 `command-a-reasoning-08-2025`，未核实独立具名报告。 |
+
 ## 2026-12-19：补录百度初代 ERNIE 和字节 12 月 API 发布
 
 - 百度 [ERNIE 1.0](https://arxiv.org/abs/1904.09223v1) 和 [ERNIE 2.0](https://arxiv.org/abs/1907.12412v1) 都有[飞桨官方原始权重发布记录](https://github.com/PaddlePaddle/ERNIE/blob/legacy/develop/README.zh.md#L110-L117)。ERNIE 2.0 初版与 [AAAI 正式发表版](https://ojs.aaai.org/index.php/AAAI/article/view/6428)署名一致，不重复计篇。
