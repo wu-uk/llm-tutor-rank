@@ -420,6 +420,32 @@
 | Grok 4.6 | [8 月 12 日官方发布与训练说明](https://spacexsi.com/news/grok-4-6)，记录续训、SFT、RL 及产品/API 发布；无个人计分证据。 |
 | Grok 4.7 | [9 月 21 日官方发布](https://spacexsi.com/news/grok-4-7)与[官方 API](https://docs.grok.com/developers/rest-api-reference/inference/responses)，更换基座，Fast 合记。 |
 
+## 2026-12-25：补录视听模型及历史文心官方发布来源
+
+仅记录公开发布入口及原始模型证据，不改变教师排名；同系列升级、规格与派生格式合并。
+
+| 模型或报告 | 发布来源 |
+| --- | --- |
+| 快手 AudioMap | [8 月 10 日具名报告](https://arxiv.org/html/2608.09559v1)、[12 月 22 日原始 3B/7B 权重](https://huggingface.co/KlingTeam/AudioMap/tree/2ed0da997731c50ca5f0975c22bfb4d84e05b5d5)，音频时序描述专项模型，不是新基座。 |
+| 快手 VFRTok | [2025 年 5 月 17 日报告](https://arxiv.org/html/2505.12053v1)、[原始两种 tokenizer 权重](https://huggingface.co/KlingTeam/VFRTok/tree/dde756472e363c5b139d3d8f653aeede666cb890)；不作为视频生成基座。 |
+| 快手 HumanAesExpert | [2025 年 3 月 31 日报告](https://arxiv.org/html/2503.23907v1)、[项目实现](https://github.com/KlingAIResearch/HumanAesExpert)与[原始 8B 权重](https://huggingface.co/KlingTeam/HumanAesExpert-8B/tree/eb22b6fe291f26fe4aba285a8f0d3f35ce1d6e16)；美学评估模型，同系列规格合并。 |
+| 百度 ERNIE 3.0 Zeus | [2022 年 5 月 20 日发布](https://ai.baidu.com/support/news?action=detail&id=2911)及[同期官方 API 文档](https://ai.baidu.com/ai-doc/wenxin/gl3a2t2z6)，历史服务版本。 |
+| 百度文心 X1.1 | [2025 年 9 月 9 日发布及千帆 API](https://cloud.baidu.com/article/3558724)，X1 的迭代后训练版本。 |
+| 百度 ERNIE-4.5-21B-A3B-Thinking | [2025 年 9 月 9 日开源公告](https://cloud.baidu.com/article/3558724)及[原始模型卡](https://huggingface.co/baidu/ERNIE-4.5-21B-A3B-Thinking/blob/6450fa8e72184008c82484ea503dd2f744a8e7df/README.md)，沿用 4.5 报告，不另计署名。 |
+| MiniMax Hailuo 02 / 2.3 | [2025 年 6 月 18 日 Hailuo 02](https://www.minimax.io/news/minimax-hailuo-02)及[10 月 28 日 Hailuo 2.3](https://www.minimax.io/news/minimax-hailuo-23)，官方产品和 API；Fast 及分辨率规格不另计。 |
+| MiniMax H3 | [7 月 31 日发布](https://www.minimax.io/blog/minimax-h3)，[8 月 3 日开放权重公告](https://www.minimax.io/news/minimax-h3-open-source)与[原始 FL2VA/Ref2VA 模型](https://huggingface.co/MiniMaxAI/MiniMax-H3/tree/12253298adb81e36757eabebb81d2ba1c0cc70cc)；与 H3-Image 区分，合作方派生版本不另作 MiniMax 新基座。 |
+| MiniMax Music 3.0 | [8 月 13 日正式发布](https://www.minimax.io/blog/minimax-music-3-0-next-generation-open-weights-production-ready-versatile-music-model)与[原始权重目录](https://huggingface.co/MiniMaxAI/MiniMax-Music3/tree/46b1715d836d329819701fa92d78998bdfe1fb7f)；仅记录发布元数据。 |
+| Pika H3 Flex | [10 月 29 日官方发布](https://pika.art/blog/pika-h3-flex)与[研究说明](https://pika.art/blog/pika-h3-flex-research)、[原始训练适配器](https://huggingface.co/Pika-Labs/Pika-H3-Flex/tree/ca45d99f9b1d1859ffb9dc1cd6bfaaa994257f56)，基于 H3，非独立基座。 |
+| Pika 2.5 | [第一方模型 API](https://dev.pika.art/models/pika/pika-2.5/text-to-video)，初次发布日期未独立核实。 |
+| Lightricks LTX-Video | [官方项目历史发布记录](https://github.com/Lightricks/LTX-Video#news)，2024 年 11 月 21 日初版、2025 年 5 月 5 日 13B，按同一家族记录。 |
+| Lightricks LTX-2 | [1 月 5 日发布版本](https://github.com/Lightricks/LTX-2/blob/main/LICENSE-2)、[具名报告](https://arxiv.org/html/2601.03233v1)与[原始 19B 非量化权重](https://huggingface.co/Lightricks/LTX-2/blob/b8f994f36fc7347221cb987ff42fc4e042ba9342/ltx-2-19b-dev.safetensors)。 |
+| Lightricks LTX-2.3 / 2.5 | [3 月 5 日 API](https://docs.ltx.io/changelog/2026/3/5)与[原始 2.3 22B 模型](https://huggingface.co/Lightricks/LTX-2.3/blob/3c6a4e66e5d0a684231950b9c74dd4ded7b6fadc/ltx-2.3-22b-dev.safetensors)；[8 月 11 日 2.5 API](https://docs.ltx.io/changelog/2026/8/11)及[受限权重公开元数据](https://huggingface.co/Lightricks/LTX-2.5/tree/69ecadd4932572caf956135d41cbcdbd697aa442)，未接受许可或下载。 |
+| Adobe Firefly Video | [2025 年 2 月 12 日公开测试](https://news.adobe.com/news/2025/02/firefly-web-app-commercially-safe)，[4 月 24 日正式发布](https://blog.adobe.com/en/publish/2025/04/24/adobe-firefly-next-evolution-creative-ai-is-here)。 |
+| Adobe Firefly Image 4 / 5 | [2025 年 4 月 24 日 Image 4/Ultra 正式发布](https://blog.adobe.com/en/publish/2025/04/24/adobe-firefly-next-evolution-creative-ai-is-here)，[10 月 28 日 Image 5 公开测试](https://news.adobe.com/news/2025/10/adobe-max-2025-firefly)。 |
+| Suno v5 / v6 | [2025 年 9 月 23 日 v5](https://suno.com/release-notes/introducing-v5-the-world-s-best-music-model)、[3 月 26 日 v5.5](https://suno.com/release-notes/introducing-v5-5-voices-custom-models-and-my-taste)、[9 月 9 日 v6](https://suno.com/release-notes/introducing-v6)、[12 月 14 日 v6.1](https://suno.com/release-notes/v6-1-based-on-your-feedback)；仅官方产品发布记录。 |
+| Udio v1.5 | [2024 年 7 月 23 日发布](https://www.udio.com/blog/introducing-v1-5)及[2025 年 3 月 18 日 Allegro 更新](https://help.udio.com/en/articles/10748731-changelog-what-s-new-with-udio)；仅官方产品发布记录。 |
+
+
 ## 2026-12-19：补录百度初代 ERNIE 和字节 12 月 API 发布
 
 - 百度 [ERNIE 1.0](https://arxiv.org/abs/1904.09223v1) 和 [ERNIE 2.0](https://arxiv.org/abs/1907.12412v1) 都有[飞桨官方原始权重发布记录](https://github.com/PaddlePaddle/ERNIE/blob/legacy/develop/README.zh.md#L110-L117)。ERNIE 2.0 初版与 [AAAI 正式发表版](https://ojs.aaai.org/index.php/AAAI/article/view/6428)署名一致，不重复计篇。
