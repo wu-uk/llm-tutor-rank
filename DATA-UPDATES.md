@@ -395,6 +395,31 @@
 | Runway Gen-4.5 | [2025 年 12 月官方产品说明](https://runwayml.com/assets/runway-education-curriculum-packet-dec-2025.pdf#page=2)与[2026 年 2 月 10 日 API 型号](https://docs.dev.runwayml.com/guides/models/)，不混同首次产品与 API 开放日期。 |
 | Runway Aleph 2.0 | [官方模型目录](https://docs.dev.runwayml.com/guides/models/)列明 2026 年 6 月 2 日 API 型号 `aleph2`，视频编辑模型。 |
 
+## 2026-12-25：补录视觉、语音与国际基座模型官方来源
+
+仅收录核实的公开发布入口、报告和模型卡，不改变教师排名；同系列规格及量化转换不重复记录。
+
+| 模型或报告 | 发布来源 |
+| --- | --- |
+| 腾讯优图 Youtu-Parsing-Omni | [10 月 29 日技术报告](https://arxiv.org/html/2610.39301v1)及[原始模型权重](https://huggingface.co/tencent/Youtu-Parsing-Omni/tree/77d243bfd75c3e79b9e322f0668654ca22b8b187)；标题说明作者名单在正文末尾，暂未核实可计分的同期身份。 |
+| 字节 Seed SAIL-7B | [2025 年 4 月 14 日具名报告](https://arxiv.org/html/2504.10462v1)、[官方实现](https://github.com/bytedance/SAIL)及[原始 7B 权重](https://huggingface.co/ByteDance-Seed/SAIL-7B/tree/45d917ac926daf6f9c3e8633b5025dc226dd2ea8)。 |
+| 字节 Seed 与复旦联合 TaskMem | [5 月 29 日具名报告](https://arxiv.org/html/2605.31075v1)、[项目发布页](https://taskmem.github.io/)及[31B BF16 原始模型目录](https://huggingface.co/ByteDance-Seed/TaskMem/tree/b2b4dff145646e82646e4ee9d657442b75cd0ba3)，13 个完整分片；未核实其可计分身份，不将测试时适配器另计。 |
+| 面壁 MiniCPM-OCR 1.0 | [10 月 28 日项目发布](https://github.com/OpenBMB/MiniCPM-OCR)及[原始权重](https://huggingface.co/openbmb/MiniCPM-OCR-1.0/tree/883ca368d17335b9ce5aa6fef4d000ef0684fcaa)，OCR 专用模型，不把解码组件另计。 |
+| 面壁 MiniCPM-V 4.6 | [5 月 11 日原始模型](https://huggingface.co/openbmb/MiniCPM-V-4.6/tree/97328f3c2d70c4645b6a35594807eb6932068635)以及[5 月 17 日 API 更新](https://github.com/OpenBMB/MiniCPM-V/blob/main/docs/changelog_zh.md)，与后续 4.7 区分。 |
+| 面壁与清华联合 VoxCPM | [2025 年 9 月 29 日团队署名报告](https://arxiv.org/html/2509.24650v1)、[原始 0.5B 权重](https://huggingface.co/openbmb/VoxCPM-0.5B/tree/c4cc061e4d3cbde5b33ea7ee65608eb5ba6f2b10)；无可计分个人署名。 |
+| 面壁 VoxCPM1.5 | [2025 年 12 月官方发布日志](https://github.com/OpenBMB/VoxCPM#news)和[原始 0.6B 权重](https://huggingface.co/openbmb/VoxCPM1.5/tree/cdaae72f8ca2d51971c93f0a02430c4209016f6b)，区别于首代。 |
+| 面壁 VoxCPM2 | [4 月 6 日发布](https://github.com/OpenBMB/VoxCPM/releases)、[原始 2B 权重](https://huggingface.co/openbmb/VoxCPM2/tree/7936080b41163874f38610f46f438e2c0757f9fd)及[6 月 5 日团队报告](https://arxiv.org/html/2606.06928v1)，不计个人分。 |
+| NVIDIA Nemotron 3 Super | [3 月 11 日发布](https://developer.nvidia.com/blog/introducing-nemotron-3-super-an-open-hybrid-mamba-transformer-moe-for-agentic-reasoning)、[4 月 3 日团队报告](https://research.nvidia.com/labs/nemotron/files/NVIDIA-Nemotron-3-Super-Technical-Report.pdf)及[原始 120B Base BF16 权重](https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-Base-BF16/tree/b4cc202094ea3644bc4461c9fe58ec8b6a3695eb)，与 Nano 区分。 |
+| NVIDIA Nemotron 3.5 Super VL | [10 月 15 日发布](https://developer.nvidia.com/blog/nvidia-nemotron-3-5-super-vl-powers-specialized-agents-with-multimodal-reasoning)、[技术报告](https://research.nvidia.com/labs/nemotron/files/NVIDIA-Nemotron-3.5-Super-and-Lightning-Technical-Report.pdf)与[原始 VL Base BF16 权重](https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-Base-BF16/tree/5d80455a9bf1305b898a1088f8824b02ba451c93)，不另计量化版。 |
+| NVIDIA Cosmos Predict2 | [2025 年 6 月 11 日官方发布](https://blogs.nvidia.com/blog/autonomous-vehicle-ecosystem-ai-models-developer-tools/)与[原始 2B Video2World 权重目录](https://huggingface.co/nvidia/Cosmos-Predict2-2B-Video2World/tree/f50c09f5d8ab133a90cac3f4886a6471e9ba3f18)，访问受限，仅核验公开元数据；2B/14B 同系列。 |
+| Google Gemma 4 | [4 月 2 日官方发布](https://blog.google/innovation-and-ai/technology/developers-tools/gemma-4/)、[原始 31B IT 权重](https://huggingface.co/google/gemma-4-31B-it/tree/842da3794eaa0b77d5f08bae87a17459d91ff475)与[7 月技术报告](https://arxiv.org/pdf/2607.02770v1)，6 月 3 日 12B 同系列；暂未核实作者同期角色。 |
+| Google PaliGemma | [2024 年 5 月 14 日官方发布](https://developers.googleblog.com/gemma-family-and-toolkit-expansion-io-2024/)、[7 月具名报告](https://arxiv.org/abs/2407.07726v1)及[原始预训练权重目录](https://huggingface.co/google/paligemma-3b-pt-224/tree/35e4f46485b4d07967e7e9935bc3786aad50687c)，权重访问受限，仅核验公开元数据。 |
+| Google PaliGemma 2 | [2024 年 12 月 5 日发布](https://developers.googleblog.com/en/introducing-paligemma-2-powerful-vision-language-models-simple-fine-tuning/)、[具名报告](https://arxiv.org/abs/2412.03555v1)及[原始 3B 权重目录](https://huggingface.co/google/paligemma2-3b-pt-224/tree/96eeb174da13ca1a2b247e4d0867436296c36420)，权重访问受限，3/10/28B 同系列。 |
+| xAI Grok 4 | [2025 年 8 月 20 日更新的官方模型卡](https://data.x.ai/2025-08-20-grok-4-model-card.pdf#page=1)，记录 API 和产品版；日期为模型卡更新时间。 |
+| xAI Grok 4.1 | [2025 年 11 月 17 日官方模型卡](https://data.x.ai/2025-11-17-grok-4-1-model-card.pdf#page=1)，记录网页及移动端产品，推理模式合记。 |
+| Grok 4.6 | [8 月 12 日官方发布与训练说明](https://spacexsi.com/news/grok-4-6)，记录续训、SFT、RL 及产品/API 发布；无个人计分证据。 |
+| Grok 4.7 | [9 月 21 日官方发布](https://spacexsi.com/news/grok-4-7)与[官方 API](https://docs.grok.com/developers/rest-api-reference/inference/responses)，更换基座，Fast 合记。 |
+
 ## 2026-12-19：补录百度初代 ERNIE 和字节 12 月 API 发布
 
 - 百度 [ERNIE 1.0](https://arxiv.org/abs/1904.09223v1) 和 [ERNIE 2.0](https://arxiv.org/abs/1907.12412v1) 都有[飞桨官方原始权重发布记录](https://github.com/PaddlePaddle/ERNIE/blob/legacy/develop/README.zh.md#L110-L117)。ERNIE 2.0 初版与 [AAAI 正式发表版](https://ojs.aaai.org/index.php/AAAI/article/view/6428)署名一致，不重复计篇。
