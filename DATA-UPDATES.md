@@ -344,6 +344,30 @@
 | Cohere Command A Vision | [2025 年 7 月 31 日官方 API 发布](https://docs.cohere.com/changelog/2025-07-31-command-a-vision)，型号 `command-a-vision-07-2025`，尚未核实独立具名报告或原始权重。 |
 | Cohere Command A Reasoning | [2025 年 8 月 21 日 API 发布](https://docs.cohere.com/changelog/2025-08-21-command-a-reasoning)及[原始权重目录](https://huggingface.co/CohereLabs/command-a-reasoning-08-2025/tree/bd39aafe2c5e71a044d2f1674accfd9b384d3dbb)（49 分片）有访问条件；产品型号 `command-a-reasoning-08-2025`，未核实独立具名报告。 |
 
+## 2026-12-25：补录电商、语音、医学与国际模型的官方来源
+
+以下只核实发布或技术报告，不改变排名；同一系列内的规格、蒸馏、转换和 API 别名不重复计入。
+
+| 模型或报告 | 发布来源 |
+| --- | --- |
+| 腾讯 LIVoice-Simul | [12 月 16 日具名技术报告](https://arxiv.org/html/2612.26159v1)、[官方实现](https://github.com/Tencent/LIVoice-Simul)与[原始权重目录](https://huggingface.co/tencent/LIVoice-Simul-4B/tree/a132ea1882f9787da1471b8dc01e9df801d59fed)（公开元数据可核实，权重访问受限）；未核实可计分的同期身份。 |
+| 腾讯 WeMM-Ecom | [11 月 23 日技术报告](https://arxiv.org/html/2611.30662v1)和[官方 35B-A3B 权重](https://huggingface.co/tencent/WeMM-Ecom-35B-A3B/tree/058c4781edb4885f4ff4e47dd84b4248e0ca035e)，33 个原始分片，基于 Qwen3.5 继续训练；未核实可计分的同期身份。 |
+| 阿里达摩院 ClinFusion | [7 月 27 日具名报告](https://arxiv.org/html/2607.24743v1)及[官方 32B 权重](https://huggingface.co/Alibaba-DAMO-Academy/ClinFusion-32B/tree/63f772743b0d9d6e84ffb86fb24537bad4e96be9)，16 个原始分片，8B 同报告；大学身份尚未核实。 |
+| 淘宝天猫 WearAct | [12 月 8 日具名报告](https://arxiv.org/html/2612.13700v1)、[12 月 9 日官方发布记录](https://github.com/TaobaoTmall-AlgorithmProducts/WearAct)及[原始 480p 权重](https://huggingface.co/TaobaoTmall-AlgorithmProducts/WearAct-480p/tree/d2548274eb0c05e4fd96fc7572f617a56b3de994)，Wan2.2 基础上另行训练；不把演示分辨率作为独立版本。 |
+| Black Forest Labs FLUX.1 | [2024 年 8 月 1 日官方发布](https://bfl.ai/blog/24-08-01-bfl)和[原始 Schnell 权重目录](https://huggingface.co/black-forest-labs/FLUX.1-schnell/tree/fd312c8c0074a8fe804635ef37de89f8158e43c6)，访问受限，仅核对公开文件元数据；Pro、Dev、Schnell 同系列。 |
+| Black Forest Labs FLUX.1.1 Pro | [2024 年 10 月 2 日官方发布与 API](https://bfl.ai/blog/24-10-02-flux)，区别于同日 FLUX.1 Pro 的速度更新。 |
+| Black Forest Labs FLUX.1 Kontext | [2025 年 5 月 29 日产品发布](https://bfl.ai/blog/flux-1-kontext)和[官方 API](https://docs.us.bfl.ai/kontext/kontext_overview)，Pro、Max 同系列；发布当日 Dev 仍是私测。 |
+| Black Forest Labs FLUX.2 | [2025 年 11 月 25 日官方发布](https://bfl.ai/blog/flux-2)和[官方 API](https://docs.bfl.ai/flux_2/flux2_overview)，Dev、Pro、Flex 同系列。 |
+| Black Forest Labs FLUX.2 Klein | [2026 年 1 月 15 日官方发布](https://bfl.ai/blog/flux2-klein-towards-interactive-visual-intelligence)与[原始 4B Base 权重](https://huggingface.co/black-forest-labs/FLUX.2-klein-base-4B/tree/a3b4f4849157f664bdbc776fd7453c2783562f4d)，4B、9B 同系列，蒸馏及转换不另计。 |
+| Black Forest Labs FLUX 3 Video | [8 月 4 日官方视频 API 发布](https://bfl.ai/blog/flux-3-video)与[训练架构说明](https://bfl.ai/blog/flux-3)，支持带音频的视频生成。 |
+| Black Forest Labs FLUX 3.1 | [12 月 3 日图像发布](https://bfl.ai/blog/flux-3-1)与[视频 API 发布说明](https://bfl.ai/blog/flux-3-1-video)，两种模态合并记录，不推定为独立预训练模型。 |
+| Amazon Nova 2.5 Sonic | [10 月 5 日 GA 公告](https://aws.amazon.com/about-aws/whats-new/2026/10/amazon-nova-2.5-Sonic/)与[官方模型卡](https://docs.aws.amazon.com/us_en/bedrock/latest/userguide/model-card-amazon-nova-2-5-sonic.html)，型号 `amazon.nova-2-5-sonic`。 |
+| Amazon Nova 2 Lite | [2025 年 12 月 2 日模型卡](https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-nova-2-lite.html)，型号 `amazon.nova-2-lite-v1:0`。 |
+| Amazon Nova 2 Sonic | [2025 年 12 月 2 日官方模型卡](https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-nova-2-sonic.html)，与 2.5 Sonic 区分。 |
+| Amazon Nova Multimodal Embeddings | [2025 年 10 月 28 日官方 Bedrock 发布](https://aws.amazon.com/blogs/aws/amazon-nova-multimodal-embeddings-now-available-in-amazon-bedrock/)，多模态嵌入模型。 |
+| 亮源科技 LightNav-0 | [9 月 1 日官方发布](https://www.lightorigins.com/en/blog/lightnav-0)和[原始权重](https://huggingface.co/LightOriginsHQ/LightNav-0/tree/35dc5337259e0f793c19e9c30a62ec01d35bc5d4)，具身导航训练模型，未核实具名报告。 |
+| 亮源科技 LightNav-0.5 | [12 月 22 日发布公告与云 API](https://www.lightorigins.com/news/lightnav-0.5-flash)、[原始 4B 权重](https://huggingface.co/LightOriginsHQ/LightNav-0.5/tree/2f5524f492214654855180ee17fdc7bd86ec6180)；同日宣布的 Flash 端侧模型暂未独立核实权重或接口，不另计。 |
+
 ## 2026-12-19：补录百度初代 ERNIE 和字节 12 月 API 发布
 
 - 百度 [ERNIE 1.0](https://arxiv.org/abs/1904.09223v1) 和 [ERNIE 2.0](https://arxiv.org/abs/1907.12412v1) 都有[飞桨官方原始权重发布记录](https://github.com/PaddlePaddle/ERNIE/blob/legacy/develop/README.zh.md#L110-L117)。ERNIE 2.0 初版与 [AAAI 正式发表版](https://ojs.aaai.org/index.php/AAAI/article/view/6428)署名一致，不重复计篇。
