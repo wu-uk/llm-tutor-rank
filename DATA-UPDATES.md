@@ -509,6 +509,39 @@
 | Apple Foundation Models 初代及二代 | [2024 年初代官方介绍](https://machinelearning.apple.com/research/introducing-apple-foundation-models)、[2025 年报告](https://machinelearning.apple.com/research/apple-foundation-models-tech-report-2025)与[开发者设备端框架](https://machinelearning.apple.com/research/apple-foundation-models-2025-updates)，不推断三代可用日期或个人身份。 |
 
 
+## 2026-12-26：补录运营商、讯飞及 Google、Meta 专项模型发布
+
+仅收录官方公开来源；不同规格、镜像、蒸馏或后训练版本不重复计分。
+
+| 模型或报告 | 发布来源 |
+| --- | --- |
+| 中国电信 TeleChat2 | [2024 年官方发布记录](https://huggingface.co/Tele-AI/TeleChat2-3B)：9 月 20 日 115B、10 月 18 日 35B、11 月 8 日 3B/7B 与函数调用版本，[原始 115B 五十分片](https://huggingface.co/Tele-AI/TeleChat2-115B/tree/8be654fe28bfe60fca4cd483297167a6e570f93b)。 |
+| 中国电信 TeleChat2.5 / T1 | [2025 年 5 月 13 日 35B 原始上传](https://huggingface.co/Tele-AI/TeleChat2.5-35B/tree/a7401a7114736462210f04e964405adbd003440a)、[115B 五十九分片](https://huggingface.co/Tele-AI/TeleChat2.5-115B/tree/915138c07275e81e0d90b71123c3180c0d40ebdd)与[原始 T1-35B](https://huggingface.co/Tele-AI/T1-35B/tree/12f94a5316c7140f1df9cdc18939c9c635a34722)，同一[7 月 24 日报告](https://arxiv.org/abs/2507.18013v1)。 |
+| 中国电信 TeleChat3 | [2025 年 12 月 23 日模型卡](https://huggingface.co/Tele-AI/TeleChat3-36B-Thinking)、[12 月 30 日训练报告](https://arxiv.org/abs/2512.24157v1)及[原始 36B 二十分片](https://huggingface.co/Tele-AI/TeleChat3-36B-Thinking/tree/390dc4199efb24736b72204e32b831f7d1c23d38)。 |
+| 中国电信 TeleChat3-Coder | [1 月 30 日发布及原始 36B 二十分片](https://huggingface.co/Tele-AI/TeleChat3-Coder-36B-Thinking/tree/1138da178efd902990e2af884976aef406e31265)，代码继续预训练，不另计同报告。 |
+| 中国电信 TeleStyle / TeleStyleV2 | [1 月 28 日初代原始模型](https://huggingface.co/Tele-AI/TeleStyle/tree/bfb01ed0f1a815ae18fc1e2ffaf85d02d522d0af)、[初代报告](https://arxiv.org/abs/2601.20175v1)，[6 月 10 日二代发布和训练适配器](https://huggingface.co/Tele-AI/TeleStyleV2/tree/b66cbbe11aac35c8c40cd9e80be00c196cb45dd6)、[6 月 16 日报告](https://arxiv.org/abs/2606.20709v1)，不作为上游 Qwen 基座。 |
+| 中国移动 JT-Coder-8B | [2025 年 7 月 26 日九天 3.0 发布](https://www.10086.cn/aboutus/news/groupnews/index_detail_53246.html)及[原始 Base 四分片](https://huggingface.co/JT-LM/JT-Coder-8B-Base/tree/bf8197b9060dd5ff75be363b8fb418d062e909d0)，Base/Instruct 合记。 |
+| 中国移动 JT-Math-8B | [九天发布](https://www.10086.cn/aboutus/news/groupnews/index_detail_53246.html)、[数学继续预训练报告](https://arxiv.org/abs/2507.19748v1)及[Instruct 原始四分片](https://huggingface.co/JT-LM/JT-Math-8B-Instruct/tree/ca376c0e483f74098d1729ec846dc1d77df7fea2)，Base/Instruct/Thinking 合记。 |
+| 中国移动 JT-DA-8B | [2025 年 6 月报告](https://arxiv.org/abs/2506.18421v1)与[表格数据专项训练原始四分片](https://huggingface.co/JT-LM/JT-DA-8B/tree/8bd5bb1a76305dcc777786b65c239b362cee808e)。 |
+| 讯飞星火 V4.0 | [2024 年 6 月 27 日发布](https://edu.iflytek.com/about-us/news/company-news/1095)及[历史 API 型号记录](https://www.xfyun.cn/doc/spark/Web.html)，不推断历史型号现行订阅可用。 |
+| 讯飞星火 X1 / X1.5 | [2025 年 11 月 6 日 X1.5 MoE 发布](https://edu.iflytek.com/about-us/news/company-news/2535)及[x1 批处理 API](https://www.xfyun.cn/doc/spark/BatchAPI.html)，深度推理模型家族。 |
+| Google Imagen 2 / 3 | [Imagen 2 发布](https://blog.google/innovation-and-ai/products/google-imagen-2/)、[2024 年 5 月 14 日 Imagen 3 预览](https://blog.google/innovation-and-ai/products/google-generative-ai-veo-imagen-3/)及[Vertex AI 更新日志](https://docs.cloud.google.com/vertex-ai/generative-ai/docs/release-notes)：7 月 31 日批准用户 GA、12 月 10 日一般用户 GA。 |
+| Google Imagen 4 | [2025 年 5 月 20 日宣布](https://blog.google/innovation-and-ai/products/generative-media-models-io-2025/)及[8 月 14 日 Vertex API GA](https://docs.cloud.google.com/vertex-ai/generative-ai/docs/release-notes)，Generate/Fast/Ultra 合记。 |
+| Google Veo / Veo 2 | [2024 年 5 月 14 日初代预览](https://blog.google/innovation-and-ai/products/google-generative-ai-veo-imagen-3/)及[12 月 Veo 2 发布](https://blog.google/innovation-and-ai/models-and-research/google-labs/video-image-generation-update-december-2024/)。 |
+| Google Veo 3 / 3.1 | [Vertex API 历史](https://docs.cloud.google.com/vertex-ai/generative-ai/docs/release-notes)：2025 年 5 月 20 日 Veo 3 许可用户预览、7 月 29 日 GA；10 月 15 日 3.1 预览、11 月 17 日 GA；[3.1 API](https://blog.google/innovation-and-ai/technology/developers-tools/veo-3-1-gemini-api/)。 |
+| Google Chirp 2 / 3 | [Speech-to-Text 发布历史](https://docs.cloud.google.com/speech-to-text/docs/release-notes)：2024 年 10 月 7 日 Chirp 2 GA 更新；2025 年 4 月 11 日 Chirp 3 私有预览、8 月 29 日公开预览、10 月 13 日 GA。 |
+| Google Lyria 2 / RealTime | [2025 年 5 月 20 日 Vertex 服务发布](https://docs.cloud.google.com/vertex-ai/generative-ai/docs/release-notes)和[RealTime API 发布](https://blog.google/innovation-and-ai/products/generative-media-models-io-2025/)，仅历史模型发布元数据。 |
+| Meta V-JEPA | [2024 年 2 月研究发布](https://ai.meta.com/blog/v-jepa-yann-lecun-ai-model-video-joint-embedding-predictive-architecture/)及[原始检查点目录](https://github.com/facebookresearch/jepa/blob/main/README.md)。 |
+| Meta V-JEPA 2 / 2.1 | [2025 年 6 月 11 日发布](https://ai.meta.com/blog/v-jepa-2-world-model-benchmarks/)、[报告](https://arxiv.org/abs/2506.09985v1)和[原始模型](https://huggingface.co/facebook/vjepa2-vitg-fpc64-256/tree/875c192b7b704b87d1e1d99345769632dd5f739a)；[3 月 15 日 2.1 报告](https://arxiv.org/abs/2603.14482v1)及[原始检查点目录](https://github.com/facebookresearch/vjepa2#v-jepa-21-pretrained-checkpoints)。 |
+| Meta SAM / SAM 2 / 2.1 | [2023 年 4 月 5 日初代发布](https://github.com/facebookresearch/segment-anything)、[2024 年 7 月 29 日二代及 9 月 30 日 2.1 原始检查点历史](https://github.com/facebookresearch/sam2/blob/main/RELEASE_NOTES.md)，[二代报告](https://arxiv.org/abs/2408.00714v1)。 |
+| Meta SAM 3 / 3.1 | [2025 年 11 月 19 日发布](https://github.com/facebookresearch/sam3)、[受限权重公开元数据](https://huggingface.co/facebook/sam3/tree/3c879f39826c281e95690f02c7821c4de09afae7)及[3 月 27 日 3.1 版本记录](https://github.com/facebookresearch/sam3/blob/main/RELEASE_SAM3p1.md)，未申请许可或下载。 |
+| Meta SAM 3D Objects / Body | [2025 年 11 月 19 日发布](https://ai.meta.com/blog/sam-3d)及[原始实现](https://github.com/facebookresearch/sam-3d-objects)，仅发布记录，当前权重元数据未能独立核实。 |
+| Meta SAM Audio | [2025 年 12 月 17 日发布](https://ai.meta.com/blog/sam-audio/)、[检查点目录](https://github.com/facebookresearch/sam-audio)和[受限权重公开元数据](https://huggingface.co/facebook/sam-audio-large/tree/5f2cd3a9471a08c7282c06036be6893e18de8b70)，未申请许可或下载。 |
+| Meta DINOv3 | [2025 年 8 月 14 日报告](https://ai.meta.com/research/publications/dinov3/)及[官方检查点说明](https://github.com/facebookresearch/dinov3)，权重需许可，未下载。 |
+| Meta Perception Encoder / Language Model | [2025 年 4 月 17 日官方模型和检查点目录](https://github.com/facebookresearch/perception_models)，7 月同家族规格更新合记。 |
+| Meta Omnilingual ASR | [2025 年 11 月 10 日报告](https://ai.meta.com/research/publications/omnilingual-asr-open-source-multilingual-speech-recognition-for-1600-languages)及[原始模型目录](https://github.com/facebookresearch/omnilingual-asr)，12 月 v2 和长音频版本合记。 |
+
+
 ## 2026-12-19：补录百度初代 ERNIE 和字节 12 月 API 发布
 
 - 百度 [ERNIE 1.0](https://arxiv.org/abs/1904.09223v1) 和 [ERNIE 2.0](https://arxiv.org/abs/1907.12412v1) 都有[飞桨官方原始权重发布记录](https://github.com/PaddlePaddle/ERNIE/blob/legacy/develop/README.zh.md#L110-L117)。ERNIE 2.0 初版与 [AAAI 正式发表版](https://ojs.aaai.org/index.php/AAAI/article/view/6428)署名一致，不重复计篇。
