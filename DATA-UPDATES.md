@@ -368,6 +368,33 @@
 | 亮源科技 LightNav-0 | [9 月 1 日官方发布](https://www.lightorigins.com/en/blog/lightnav-0)和[原始权重](https://huggingface.co/LightOriginsHQ/LightNav-0/tree/35dc5337259e0f793c19e9c30a62ec01d35bc5d4)，具身导航训练模型，未核实具名报告。 |
 | 亮源科技 LightNav-0.5 | [12 月 22 日发布公告与云 API](https://www.lightorigins.com/news/lightnav-0.5-flash)、[原始 4B 权重](https://huggingface.co/LightOriginsHQ/LightNav-0.5/tree/2f5524f492214654855180ee17fdc7bd86ec6180)；同日宣布的 Flash 端侧模型暂未独立核实权重或接口，不另计。 |
 
+## 2026-12-25：补录多模态、语音、检索与视频模型官方来源
+
+以下仅整理已核实的公开发布入口、报告及模型卡，不改变教师排名；同系列规格、推理模式和转换不重复记录。
+
+| 模型或报告 | 发布来源 |
+| --- | --- |
+| 字节跳动与高校联合 SAMTok-v2 | [12 月 9 日团队署名报告](https://arxiv.org/html/2612.14240v1)，[作者项目](https://github.com/Multimedia-Semantic-Analytics-Lab/SAMTok-v2)及[原始 4B 权重](https://huggingface.co/MSALabPKU/SAMTok-v2-4B/tree/a146e5048bfab4f652bbd82a6ae3d540b0ae8d94)，0.8B 至 27B 同报告，不计个人分。 |
+| 阿里 Qwen3.7 Text Embedding | [7 月 15 日上架及 9 月 1 日 Flash 记录](https://help.aliyun.com/zh/model-studio/newly-released-models)与[官方 API](https://help.aliyun.com/zh/model-studio/qwen3-7-text-embedding)。 |
+| 阿里 Qwen3.7 Text Rerank | [9 月 1 日官方上架记录](https://help.aliyun.com/zh/model-studio/newly-released-models)及[检索重排 API](https://help.aliyun.com/zh/model-studio/embedding-rerank-model/)，与向量模型的训练目标不同。 |
+| 阿里 Qwen-MT-Uni | [9 月 16 日上线记录](https://help.aliyun.com/zh/model-studio/newly-released-models)及[多模态翻译 API](https://help.aliyun.com/zh/model-studio/qwen-mt-uni-api)，不推定为独立预训练模型。 |
+| 阿里 Qwen-Audio-3.1-TTS | [官方语音合成目录](https://help.aliyun.com/zh/model-studio/tts-model)及[Plus API](https://help.aliyun.com/zh/model-studio/qwen-audio-3-1-tts-plus)，9 月 18 日 Flash、9 月 21 日 Next、10 月 21 日 Plus，同任务系列。 |
+| 阿里 Qwen-Audio-3.1-Realtime | [官方实时语音 API](https://help.aliyun.com/zh/model-studio/voice-conversation-api-references)及[Plus 型号](https://help.aliyun.com/zh/model-studio/qwen-audio-3-1-realtime-plus)，9 月 20 日 Plus、10 月 27 日 Flash，同系列；区别于 Live 任务委派接口，不推定独立训练。 |
+| 阿里 Qwen-Audio-3.1-ASR | [9 月 21 日上架记录](https://help.aliyun.com/zh/model-studio/newly-released-models)及[识别 API](https://help.aliyun.com/zh/model-studio/qwen-audio-3-1-asr-flash)，Flash、Message、Streaming、Filetrans 同任务系列。 |
+| ElevenLabs Eleven v3 | [2025 年 8 月 20 日 Alpha API 发布](https://elevenlabs.io/blog/eleven-v3-alpha-now-available-in-the-api)与[官方模型目录](https://elevenlabs.io/docs/overview/models)，多说话人与情绪控制不重复计入。 |
+| ElevenLabs Eleven v4 | [2026 年 9 月 28 日官方发布](https://elevenlabs.io/blog/eleven-v4)及[当日 API 更新](https://elevenlabs.io/docs/changelog/2026/9/28)，Turbo 合记。 |
+| ElevenLabs Scribe v2 | [2026 年 1 月 9 日 API 发布](https://elevenlabs.io/blog/introducing-scribe-v2)，批量与实时模式合记。 |
+| ElevenLabs Scribe v3 | [2026 年 11 月 10 日官方发布](https://elevenlabs.io/blog/scribe-v3)与[11 月 9 日 API 更新](https://elevenlabs.io/docs/changelog/2026/11/9)，`scribe_v3` 与 `scribe_v3_live` 同系列。 |
+| Luma Ray2 | [2025 年 1 月 15 日官方发布及 API](https://lumalabs.ai/changelog/introducing-ray2)。 |
+| Luma Ray3 | [2025 年 9 月 18 日产品发布](https://lumalabs.ai/news/ray3)，Dream Machine 与 Adobe Firefly 可用，当时未公开 API。 |
+| Luma Ray3.2 | [2026 年 6 月 9 日官方发布](https://lumalabs.ai/news/introducing-ray-3-2)和[官方 API 目录](https://docs.agents.lumalabs.ai/guides/model/)，型号 `ray-3.2`。 |
+| Luma Uni-1.1 | [2026 年 5 月 5 日 API 发布](https://lumalabs.ai/news/uni-1-1-api)及[官方训练材料说明](https://lumalabs.ai/legal/training-content-summary-uni)，统一文字与图像自回归模型，`uni-1-max` 同系列。 |
+| Stability AI Stable Diffusion 3.5 | [2024 年 10 月 22 日发布](https://stability.ai/news-updates/introducing-stable-diffusion-3-5)与[Large 原始权重目录](https://huggingface.co/stabilityai/stable-diffusion-3.5-large/tree/371acb7e6e7999a3f8b9e17e4582105f3633a0ef)，访问受限，仅核验公开文件元数据；Medium、Turbo 同系列。 |
+| Stability AI Stable Audio 3.0 | [5 月 18 日具名报告](https://arxiv.org/html/2605.17991v1)、[5 月 20 日官方发布](https://stability.ai/news-updates/meet-stable-audio-3-the-model-family-built-for-artistic-experimentation-with-open-weight-models)、[原始 Medium Base 权重](https://huggingface.co/stabilityai/stable-audio-3-medium-base/tree/c397d9a6912dc8b1f71a80e7b9673f4d307e7f8c)，Small、Medium 和 API Large 同报告，未核实可计分身份。 |
+| Runway Gen-4 Turbo | [官方模型目录](https://docs.dev.runwayml.com/guides/models/)列明 2025 年 4 月 4 日 API 型号 `gen4_turbo`。 |
+| Runway Gen-4.5 | [2025 年 12 月官方产品说明](https://runwayml.com/assets/runway-education-curriculum-packet-dec-2025.pdf#page=2)与[2026 年 2 月 10 日 API 型号](https://docs.dev.runwayml.com/guides/models/)，不混同首次产品与 API 开放日期。 |
+| Runway Aleph 2.0 | [官方模型目录](https://docs.dev.runwayml.com/guides/models/)列明 2026 年 6 月 2 日 API 型号 `aleph2`，视频编辑模型。 |
+
 ## 2026-12-19：补录百度初代 ERNIE 和字节 12 月 API 发布
 
 - 百度 [ERNIE 1.0](https://arxiv.org/abs/1904.09223v1) 和 [ERNIE 2.0](https://arxiv.org/abs/1907.12412v1) 都有[飞桨官方原始权重发布记录](https://github.com/PaddlePaddle/ERNIE/blob/legacy/develop/README.zh.md#L110-L117)。ERNIE 2.0 初版与 [AAAI 正式发表版](https://ojs.aaai.org/index.php/AAAI/article/view/6428)署名一致，不重复计篇。
