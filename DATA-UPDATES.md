@@ -292,6 +292,22 @@
 | Rakuten AI 2.0 | [2025 年 2 月 12 日官方公告](https://global.rakuten.com/corp/news/press/2025/0212_02.html)与原始 [mini 1.5B](https://huggingface.co/Rakuten/RakutenAI-2.0-mini/tree/3740b0473010eb05d59143858408358bead777ba)、[8×7B MoE Instruct](https://huggingface.co/Rakuten/RakutenAI-2.0-8x7B-instruct/tree/66c35f6ad0e4446b2f06de22a63702688f928565)（八专家权重）；同一系列发布记录，未核实正式具名报告。 |
 | SB Intuitions Sarashina 2.2 | [2025 年 3 月 3 日官方权重上传记录](https://huggingface.co/sbintuitions/sarashina2.2-3b/commits/main)及[原始 3B 权重](https://huggingface.co/sbintuitions/sarashina2.2-3b/tree/9a06e768a2156c21bccb96cf4c99ae4b98755577)（两分片），尚未核实具名报告。 |
 
+## 2026-12-25：补录国内外 11 项原厂模型发布来源（尚未计入榜单）
+
+| 模型或报告 | 发布来源 |
+| --- | --- |
+| 字节 Doubao-Seed-World-1.0 Preview | [12 月 16 日火山引擎发布记录](https://docs.volcengine.com/docs/force/02-efficiency-growth-agent-foundation?lang=zh)及[世界模型 API 文档](https://docs.volcengine.com/docs/ark/seed-world-1-0?lang=zh)，型号 `doubao-seed-world-1-0-preview-261215`；邀测版不是全面开放，未核实公开权重或具名报告。 |
+| 字节 Doubao-Seed-TTS-3.0 | [2026 年 11 月官方产品动态](https://docs.volcengine.com/docs/doubao-voice/product-dynamics-1?lang=zh)和[流式合成 API](https://docs.volcengine.com/docs/doubao-voice/seed-tts-3-0-http-streaming?lang=zh)，与 SeedAudio 1.5 不同；未核实公开权重或具名报告。 |
+| APUS Reflex4-10M | [12 月 21 日原始模型卡和固定权重](https://huggingface.co/apus-ailab/APUS-Reflex4-10M/tree/7a2e01a7e2890bed58b5df9c2fb73ca9a603f3c2)（33 个分片）；基于 Qwen4-35B-A3B 训练决策投影和稀疏记忆选择模块，非量化转换；未核实正式具名报告。 |
+| Hugging Face SmolVLM / SmolVLM2 | [2024 年 11 月 26 日发布](https://huggingface.co/blog/smolvlm)、[2025 年 2 月 20 日发布](https://huggingface.co/blog/smolvlm2)，原始 [SmolVLM-Instruct](https://huggingface.co/HuggingFaceTB/SmolVLM-Instruct/tree/bb436dc36521da6d8cf80a8fdeb12e6b2e323f81)与 [SmolVLM2-2.2B](https://huggingface.co/HuggingFaceTB/SmolVLM2-2.2B-Instruct/tree/be92141c8d0ceb98596a923c308ac2bbb4a7c466)；[同一具名报告](https://arxiv.org/pdf/2504.05299v1)，尚未核实师生身份。 |
+| Hugging Face Idefics2 | [2024 年 4 月 15 日正式发布](https://huggingface.co/blog/idefics2)、[原始 8B 权重](https://huggingface.co/HuggingFaceM4/idefics2-8b/tree/2c42686c57fe21cf0348c9ce1077d094b72e7698)（7 分片）、[5 月 3 日具名报告](https://arxiv.org/pdf/2405.02246v1)，尚未核实师生身份。 |
+| Hugging Face Idefics3 | [官方模型文档](https://huggingface.co/docs/transformers/v5.5.0/en/model_doc/idefics3)、[2024 年 8 月 22 日具名报告](https://arxiv.org/pdf/2408.12637v1)及[原始 8B Llama3 权重](https://huggingface.co/HuggingFaceM4/Idefics3-8B-Llama3/tree/fddb4ff79181e55a994674777e06cd5456ce3dc3)（4 分片），尚未核实师生身份。 |
+| Hugging Face SmolLM | [2024 年 7 月 16 日发布记录](https://huggingface.co/blog/smollm)及[原始 1.7B 权重](https://huggingface.co/HuggingFaceTB/SmolLM-1.7B/tree/d7449ff7241c863f3e8accc475155f0f97afa011)（2 分片），与后续 SmolLM2/3 区分；未核实正式具名报告。 |
+| NAVER HyperCLOVA X SEED Vision Instruct 3B | [2025 年 4 月原厂上传记录](https://huggingface.co/naver-hyperclovax/HyperCLOVAX-SEED-Vision-Instruct-3B/commits/main)及[原始多模态权重](https://huggingface.co/naver-hyperclovax/HyperCLOVAX-SEED-Vision-Instruct-3B/tree/a78900bdac94cabc4648fe42c9ed31c3f4d522bd)（3 分片），未核实同版本具名正式报告。 |
+| NAVER HyperCLOVA X SEED Think 14B | [2025 年 6 月 27 日团队署名报告](https://arxiv.org/pdf/2506.22403v1)、[7 月 21 日原厂模型卡](https://huggingface.co/naver-hyperclovax/HyperCLOVAX-SEED-Think-14B)和[原始权重](https://huggingface.co/naver-hyperclovax/HyperCLOVAX-SEED-Think-14B/tree/9b74e35d4c7e4ffec489f4171273caca8948a2b9)（12 分片），不计个人分。 |
+| NAVER HyperCLOVA X SEED Think 32B | [2025 年 12 月 28 日原厂上传](https://huggingface.co/naver-hyperclovax/HyperCLOVAX-SEED-Think-32B/commits/main)、[原始权重](https://huggingface.co/naver-hyperclovax/HyperCLOVAX-SEED-Think-32B/tree/3c2b6338613c4e5ede30788d868363125a262934)（14 分片）及[2026 年 1 月 3 日团队署名报告](https://arxiv.org/html/2601.03286v1)；正式署名为团队，贡献者名单不计个人分。 |
+| NAVER HyperCLOVA X SEED Omni 8B | [2025 年 12 月 31 日原厂上传](https://huggingface.co/naver-hyperclovax/HyperCLOVAX-SEED-Omni-8B/commits/main)、[完整原生权重](https://huggingface.co/naver-hyperclovax/HyperCLOVAX-SEED-Omni-8B/tree/f1240321d60576b3917ad5a64e363f3555d1a4b8)（主模型及解码器）和[2026 年 1 月 5 日报告](https://arxiv.org/abs/2601.01792v1)，未核实可计分具名作者。 |
+
 ## 2026-12-19：补录百度初代 ERNIE 和字节 12 月 API 发布
 
 - 百度 [ERNIE 1.0](https://arxiv.org/abs/1904.09223v1) 和 [ERNIE 2.0](https://arxiv.org/abs/1907.12412v1) 都有[飞桨官方原始权重发布记录](https://github.com/PaddlePaddle/ERNIE/blob/legacy/develop/README.zh.md#L110-L117)。ERNIE 2.0 初版与 [AAAI 正式发表版](https://ojs.aaai.org/index.php/AAAI/article/view/6428)署名一致，不重复计篇。
