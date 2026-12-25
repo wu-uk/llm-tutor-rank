@@ -542,6 +542,31 @@
 | Meta Omnilingual ASR | [2025 年 11 月 10 日报告](https://ai.meta.com/research/publications/omnilingual-asr-open-source-multilingual-speech-recognition-for-1600-languages)及[原始模型目录](https://github.com/facebookresearch/omnilingual-asr)，12 月 v2 和长音频版本合记。 |
 
 
+## 2026-12-26：补录 360、OPPO、Kakao、SK Telecom 与 Preferred Networks 模型
+
+以下为官方发布、原始权重或实际服务来源；不根据团队名单、适配器或模型卡推断个人计分。日期区分公告、报告与权重仓建立。
+
+| 模型或报告 | 发布来源 |
+| --- | --- |
+| 360 智脑初代 | [2024-04-12 官方发布](https://github.com/Qihoo360/360zhinao)，[原始 7B Base 八分片](https://huggingface.co/qihoo360/360Zhinao-7B-Base/tree/8c3ea4e52a4fe31f3c11de0a21f3ae21dad21dc6)；[2405.13386v1](https://arxiv.org/html/2405.13386v1) 首页为团队署名。 |
+| 360 智脑 2 | [2024-11-18 官方仓库](https://github.com/Qihoo360/360zhinao2)、[7B Base 四原始分片](https://huggingface.co/qihoo360/360Zhinao2-7B-Base/tree/8f623abe6a6d5ffe9fffc597945fbc0ebdef248d)。 |
+| 360 智脑 3 | [2025-04-14 官方仓库](https://github.com/Qihoo360/360zhinao3)、[7B 四分片](https://huggingface.co/qihoo360/360Zhinao3-7B/tree/3f293b9167a82b90d62274ca41356faa3676e4da)，续训及同系列变体分别标注。 |
+| 360 智脑 Search | [2024-05-23 官方仓库公告](https://github.com/Qihoo360/360zhinao)、[原始检索模型](https://huggingface.co/qihoo360/360Zhinao-search/tree/52ab8b6677baaaac355ac30daefeb0c77e5c4cae)，专项模型而非独立基模。 |
+| OPPO CuteTTS | [2026-08-09 具名报告 2608.08638v1](https://arxiv.org/html/2608.08638v1)、[官方项目](https://github.com/OPPO-Mente-Lab/CuteTTS)、[8 月 24 日权重三个组件](https://huggingface.co/OPPOer/CuteTTS/tree/1527d1674a8903d43cd92bb8fed7cc11f773f4d5)；同报告蒸馏不重复，后续 v2 署名不回填到原始发布。 |
+| OPPO X2I | [2025-03-08 报告](https://arxiv.org/abs/2503.06134v1)、[官方项目](https://github.com/OPPO-Mente-Lab/X2I)、[3 月原始适配器](https://huggingface.co/OPPOer/X2I/tree/31c671c37f5cd87e69cb36d9f047e4901e2eb94e)，非独立基模。 |
+| OPPO X2Edit | [2025 年 8 月报告](https://arxiv.org/abs/2508.07607)、[官方适配模型及组件](https://huggingface.co/OPPOer/X2Edit/tree/27955c25973368ce14ab86736ca9145ab3bcef13)，非独立基模。 |
+| Kakao Kanana 初代 | [2025-02-27 官方发布](https://github.com/kakao/kanana)、[2.1B 原始权重](https://huggingface.co/kakaocorp/kanana-nano-2.1b-base/tree/3d1ace1214dbebf52b9d2cd6f18b78857194d72b)、[2502.18934v1](https://arxiv.org/html/2502.18934v1) 首页团队署名。 |
+| Kakao Kanana 1.5 | [2025-05-23 官方发布及 7 月 MoE](https://github.com/kakao/kanana)、[8B 四分片](https://huggingface.co/kakaocorp/kanana-1.5-8b-base/tree/5a5aad571a4e651a916d0bc74a768bb9f9ef05f3)、[15.7B-A3B 七分片](https://huggingface.co/kakaocorp/kanana-1.5-15.7b-a3b-base/tree/c9f2bbfb47eb89351edef7631793fdd6197a2bdd)。 |
+| Kakao Kanana 2 | [2025-12-19 官方发布](https://github.com/kakao/kanana-2)、[30B-A3B Base 十三分片](https://huggingface.co/kakaocorp/kanana-2-30b-a3b-base/tree/c88f896db0ffd69ba4eeb406db9da83afaa59f90)，2026 年 1 月更新不作重复计分。 |
+| SK Telecom A.X 4.0 | [2025-04-30 官方发布记录](https://github.com/SKT-AI/A.X-4.0)、[7 月 72B 三十分片](https://huggingface.co/skt/A.X-4.0/tree/a3393fd67bf09a34a85e66dfd2c2da61c4497b67)，以 Qwen2.5 续训/对齐。 |
+| SK Telecom A.X K2 | [2026-07-29 官方公告](https://news.sktelecom.com/en/3204)、[688B 发行 FP8 三百四十六分片](https://huggingface.co/skt/A.X-K2/tree/52db6630c21d47cee9abdf126d121d4d3abefb33)，[技术报告](https://github.com/SKT-AI/A.X-K2/blob/main/A_X_K2_Tech_Report.pdf) 暂不据此计分。 |
+| Preferred Networks PLaMo 初代 | [2023-09-28 官方公告](https://www.preferred.jp/en/news/pr20230928)、[13B 三原始分片](https://huggingface.co/pfnet/plamo-13b/tree/7f9b5577fa24b59f00afeafcd8078a9ab19ca9f7)。 |
+| Preferred Networks PLaMo 2 8B | [2025-02-25 官方权重发布](https://www.preferred.jp/ja/blog/tech/plamo-community-license)、[16 分片元数据（需许可）](https://huggingface.co/pfnet/plamo-2-8b/tree/82c58b98b8eb3cc0a8d005b63e76f5962e2e65f5)，不读取受限权重。 |
+| Preferred Networks PLaMo 2 Translate | [2025-05-27 官方发布](https://www.preferred.jp/en/news/pr20250527)、[四原始分片](https://huggingface.co/pfnet/plamo-2-translate/tree/7546b474fc8eba5e8354d4634770130428e9dd68)。 |
+| Preferred Networks PLaMo 3 Translate | [2026-11-05 官方发布](https://www.preferred.jp/en/news/pr20261105)、[8B 四原始分片](https://huggingface.co/pfnet/plamo-3-translate-8b/tree/b9cbd27457f21d0097a073e451df41964f6500d3)，[12 月 API](https://www.preferred.jp/ja/news/pr20261208) 同模型。 |
+| Preferred Networks PLaMo Prime、2.1 Prime 与 3.1 Prime | [2024 年 12 月初代 API](https://www.preferred.jp/en/news/pr20250513)、[2025-10-08 2.1 Prime](https://www.preferred.jp/en/news/pr20251007-2)、[2026-10-27 3.1 Prime 官方服务](https://www.preferred.jp/ja/blog/tech/plamo-3-1-prime-release)，系列不同版本的商业 API 发布证据，不推断下载权重。 |
+
+
 ## 2026-12-19：补录百度初代 ERNIE 和字节 12 月 API 发布
 
 - 百度 [ERNIE 1.0](https://arxiv.org/abs/1904.09223v1) 和 [ERNIE 2.0](https://arxiv.org/abs/1907.12412v1) 都有[飞桨官方原始权重发布记录](https://github.com/PaddlePaddle/ERNIE/blob/legacy/develop/README.zh.md#L110-L117)。ERNIE 2.0 初版与 [AAAI 正式发表版](https://ojs.aaai.org/index.php/AAAI/article/view/6428)署名一致，不重复计篇。
