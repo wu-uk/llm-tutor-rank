@@ -308,6 +308,24 @@
 | NAVER HyperCLOVA X SEED Think 32B | [2025 年 12 月 28 日原厂上传](https://huggingface.co/naver-hyperclovax/HyperCLOVAX-SEED-Think-32B/commits/main)、[原始权重](https://huggingface.co/naver-hyperclovax/HyperCLOVAX-SEED-Think-32B/tree/3c2b6338613c4e5ede30788d868363125a262934)（14 分片）及[2026 年 1 月 3 日团队署名报告](https://arxiv.org/html/2601.03286v1)；正式署名为团队，贡献者名单不计个人分。 |
 | NAVER HyperCLOVA X SEED Omni 8B | [2025 年 12 月 31 日原厂上传](https://huggingface.co/naver-hyperclovax/HyperCLOVAX-SEED-Omni-8B/commits/main)、[完整原生权重](https://huggingface.co/naver-hyperclovax/HyperCLOVAX-SEED-Omni-8B/tree/f1240321d60576b3917ad5a64e363f3555d1a4b8)（主模型及解码器）和[2026 年 1 月 5 日报告](https://arxiv.org/abs/2601.01792v1)，未核实可计分具名作者。 |
 
+## 2026-12-25：补录 13 项官方模型发布来源（尚未计入榜单）
+
+| 模型或报告 | 发布来源 |
+| --- | --- |
+| 生数科技 Vidu Q4 Preview | [2026 年 10 月 30 日官方更新记录](https://platform.vidu.com/news/joint/joint-event-wavespeed-2026)及[原厂 API](https://platform.vidu.com/docs/reference-to-video)，型号 `viduq4-preview`；12 月 3 日亦列入[百炼模型目录](https://help.aliyun.com/zh/model-studio/newly-released-models)，按同一 Preview 家族记录，未核实原始权重或具名报告。 |
+| 数美万物 Hi3D v1.0 | [2026 年 10 月 23 日原始权重](https://huggingface.co/hi3d-official/Hi3Dv1.0/tree/705fc0901c5d896cdcbf1dbf1feaa173e62bdd3a)（3 个 safetensors）及[官方技术报告](https://github.com/hi3d-official/Hi3Dv1.0/blob/main/docs/Hi3D_v1.0_Technical_Report.pdf)；几何细化模型，未核实具名同期身份，不继承 SparC3D 作者分数。 |
+| 数美万物 Hi3D v2.1 | [2026 年 4 月 17 日原厂 API 变更日志](https://docs.hi3d.ai/en/api/api-reference/changelog)记录 `hitem3dv2.1` 和 `scene-portraitv2.1`，同一版本家族；未核实原始权重或具名报告。 |
+| 数美万物 Hi3D v3.0 / Flash | [2026 年 8 月 19 日原厂 API 上线](https://docs.hi3d.ai/en/api/api-reference/changelog)，型号 `hi3dv3.0`；[12 月 8 日 Flash 官方技术发布](https://www.hi3d.ai/zh/blog/hi3d-v3-0-flash)描述少步蒸馏版本，对应 12 月 1 日新增的 2048flash 接口规格。同一版本家族记录，未核实具名报告。 |
+| Reka 初代 Core / Flash / Edge | [2024 年 4 月 15 日 Core 原厂发布](https://publications.reka.ai/reka-core-press-release.pdf)、[Flash/Edge 测试发布](https://reka.ai/news/reka-flash-efficient-and-capable-multimodal-language-models)及[4 月 18 日具名报告](https://arxiv.org/pdf/2404.12387v1)，同一报告家族；未核实同期师生角色。 |
+| Reka Flash 3 | [2025 年 3 月 10 日原厂发布](https://reka.ai/news/introducing-reka-flash)、[3 月 11 日原始 21B BF16 权重](https://huggingface.co/RekaAI/reka-flash-3/tree/9168f15d2cad28b3ab0ca6f01d8c2f05e1f41b96)（5 分片），独立版本，未核实具名报告。 |
+| Reka Flash 3.1 | [2025 年 7 月 10 日发布](https://reka.ai/news/reka-flash-3-1-and-reka-quant)及[原始强化学习续训权重](https://huggingface.co/RekaAI/reka-flash-3.1/tree/dcf8d6ee3219ca177b519cab47777d42864b54bd)（9 分片），与量化版本区分；未核实具名报告。 |
+| RWKV-7 G1n | [RWKV-7 具名架构报告](https://arxiv.org/pdf/2503.14456v1)及[2026 年 12 月 12 日 G1n 原始 PTH 权重](https://huggingface.co/BlinkDL/rwkv7-g1/tree/96d92e2a983931af2240fe145cb1f24805f2d63d)，此训练家族四个规格（1.5/2.9/7.2/13.3B）归并；未核实 G1n 具体版本具名报告及同期角色，不继承架构报告计分。 |
+| state-spaces Mamba2 | [2024 年 5 月 28 日原始发布](https://huggingface.co/state-spaces/mamba2-2.7b/commits/main)、[2.7B 原始权重](https://huggingface.co/state-spaces/mamba2-2.7b/tree/99b226cc377d131cccc610ed4346db564f381f1e)与[5 月 31 日具名报告](https://arxiv.org/pdf/2405.21060v1)；学术研究发布，未核实角色，不视作独立公司。 |
+| Jina AI Embeddings v4 | [2025 年 6 月 24 日官方模型发布](https://jina.ai/news/jina-embeddings-v4-universal-embeddings-for-multimodal-multilingual-retrieval)、[6 月 23 日具名报告](https://arxiv.org/pdf/2506.18902v1)，[原始 3.8B 多模态向量权重](https://huggingface.co/jinaai/jina-embeddings-v4/tree/853c867b65b749f3c3c72a06868140d842e04f06)（2 主分片及任务适配器），仅向量检索模型来源记录，未核实角色。 |
+| Google Gemma | [2024 年 2 月 21 日官方发布](https://blog.google/innovation-and-ai/technology/developers-tools/gemma-open-models)、[原始 7B 指令权重目录](https://huggingface.co/google/gemma-7b-it/tree/9c5798d27f588501ce1e108079d2a19e4c3a2353)（需接受许可条件）和[正式报告](https://arxiv.org/pdf/2403.08295v1)；报告首页明确指向完整作者名单，尚未核实角色。 |
+| Google Gemma 2 | [2024 年 6 月 27 日官方发布](https://blog.google/innovation-and-ai/technology/developers-tools/google-gemma-2)、[原始 9B 指令权重目录](https://huggingface.co/google/gemma-2-9b-it/tree/11c9b309abf73637e4b6f9a3fa1e92e615547819)（需接受许可条件）及[正式报告](https://arxiv.org/pdf/2408.00118v1)，首页明确指向完整作者名单，尚未核实角色。 |
+| Google Gemma 3 | [2025 年 3 月 12 日官方发布](https://blog.google/innovation-and-ai/technology/developers-tools/gemma-3/)、[原始 4B 指令权重目录](https://huggingface.co/google/gemma-3-4b-it/tree/093f9f388b31de276ce2de164bdc2081324b9767)（需接受许可条件）及[正式报告](https://arxiv.org/pdf/2503.19786v1)，首页明确指向完整作者名单，尚未核实角色。 |
+
 ## 2026-12-19：补录百度初代 ERNIE 和字节 12 月 API 发布
 
 - 百度 [ERNIE 1.0](https://arxiv.org/abs/1904.09223v1) 和 [ERNIE 2.0](https://arxiv.org/abs/1907.12412v1) 都有[飞桨官方原始权重发布记录](https://github.com/PaddlePaddle/ERNIE/blob/legacy/develop/README.zh.md#L110-L117)。ERNIE 2.0 初版与 [AAAI 正式发表版](https://ojs.aaai.org/index.php/AAAI/article/view/6428)署名一致，不重复计篇。
