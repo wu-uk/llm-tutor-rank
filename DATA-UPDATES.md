@@ -919,6 +919,36 @@
 
 本批仅补发布来源，不更改榜单；同模型不同端点、同家族规格不重复计分。
 
+## 2026-12-27：补录网易、千寻智能、Arcee、WRITER、Nomic 与 Kyutai 等模型发布
+
+| 模型或报告 | 发布来源 |
+| --- | --- |
+| 网易伏羲 YuYan 700M / 11B / Dialogue | [2022 年 12 月 21 日原始 700M](https://huggingface.co/FUXI/yuyan-700m/tree/54a369131944499fa6ace8cf1b0d88e1dc86c196)、[12 月 26 日 11B 三分片](https://huggingface.co/FUXI/yuyan-11b/tree/8d7288dcde0a38aad46ce24f1f4f984e8a07ba82)及[对话 SFT](https://huggingface.co/FUXI/yuyan-dialogue/tree/7a8fd9d0e37d0b12bcf4b731629c04f95b555226)。EET 推理框架论文不是该模型报告。 |
+| 网易伏羲 YuYan-10B NLU | [2023 年 7 月 30 日原始模型库](https://huggingface.co/FUXI/yuyan-10b/tree/88ce94bb090e4255540b7e4f99b8704dbafb6360)，独立 NLU 训练模型，未核实同版本报告。 |
+| 网易伏羲 Multi-modal_10B_CN | [2023 年 9 月 22 日原始模型](https://huggingface.co/FUXI/Multi-modal_10B_CN/tree/d3dbda0a5894678c1dd2a8818b798fa766927d56)，LLaVA 基础上两个完整六分片训练产物。 |
+| 千寻智能 Spirit-v1.5 | [2026 年 1 月 11 日原始模型库](https://huggingface.co/Spirit-AI-robotics/Spirit-v1.5/tree/9886fa7552de70b097c4214b7e40e66ff937a6fd)及[官方项目](https://github.com/Spirit-AI-Team/spirit-v1.5)，21.60 GB，团队引用。 |
+| 千寻智能 Spirit-v1.8 | [2026 年 12 月 7 日原始 Moz1](https://huggingface.co/Spirit-AI-robotics/Spirit-v1.8-Moz1/tree/791c0bd621ce37769d1f4bf67e4966edc7e80019)及[Franka](https://huggingface.co/Spirit-AI-robotics/Spirit-v1.8-Franka/tree/73b8da7f3606247f6b4b5a3c47e1d7a67a2dec8d)，[官方项目](https://github.com/Spirit-AI-Tech/spirit-v1.8)，同家族机器人适配不重复。 |
+| 小米 XR-0 | [2026 年 2 月 10 日原始预训练权重](https://huggingface.co/XiaomiRobotics/Xiaomi-Robotics-0-Pretrain/tree/50276c277f7d5c9b1a52fcecdea79045568c6916)、[官方项目](https://robotics.xiaomi.com/xiaomi-robotics-0.html)及[报告 2602.12684v1](https://arxiv.org/abs/2602.12684v1)，题首页明确指向完整作者列表，未核实同期身份。 |
+| OPPO PPCL | [2025 年 10 月 30 日原始 10B 模型库](https://huggingface.co/OPPOer/Qwen-Image-10B/tree/2ac97994c03f1b8cf155c097e981c1bf4334c153)及[具名报告 2511.16156v1](https://arxiv.org/abs/2511.16156v1)，训练式剪枝蒸馏，非独立基模、非量化。 |
+| 网易有道 Qwen-7B-QAnything | [2024 年 1 月原始微调模型](https://huggingface.co/netease-youdao/Qwen-7B-QAnything/tree/fc9626a41ae90557a0bb9fedccf8ab5c902efc87)及[官方发布记录](https://github.com/netease-youdao/QAnything/releases)，专业问答微调，RAG 框架不重复。 |
+| Arcee AFM-4.5B | [2025 年 7 月 29 日正式发布](https://www.arcee.ai/blog/announcing-the-official-launch-of-afm-4-5b)及[原始 Base 双分片](https://huggingface.co/arcee-ai/AFM-4.5B-Base/tree/dab7922f9c868d479b365410304f466b007b1c5a)，Base/Instruct 同组。 |
+| Arcee Trinity Nano / Mini / Large | [2025 年 12 月 1 日 Nano/Mini 发布](https://www.arcee.ai/blog/the-trinity-manifesto)、[Mini 原始 11 分片](https://huggingface.co/arcee-ai/Trinity-Mini/tree/e7fa016763d03089ab547c9ee19044980073669b)；[2026 年 1 月 27 日 Large 发布](https://www.arcee.ai/blog/trinity-large)与[Base 原始 31 分片](https://huggingface.co/arcee-ai/Trinity-Large-Base/tree/b2a665b40e5d67b05fb164205cf63155f7958e2a)。共同[技术报告 2602.17004](https://arxiv.org/abs/2602.17004v1)，未核实同期身份。 |
+| Arcee Trinity Large Thinking | [2026 年 4 月 1 日官方发布](https://www.arcee.ai/blog/trinity-large-thinking)与[原始 31 分片](https://huggingface.co/arcee-ai/Trinity-Large-Thinking/tree/6d0ca02131d134c9a94d8964ed57b6d088e9e655)，Base 上另行 SFT/RL。 |
+| WRITER Palmyra 初代 | [2023 年 3 月 2 日官方发布/API](https://writer.com/blog/palmyra/)，Small/Base/Large 同组。 |
+| WRITER Palmyra-Med / Fin | [2024 年 7 月 31 日官方发布及 API](https://writer.com/blog/introducing-palmyra-med-and-palmyra-fin/)；[Med-70B 原始模型元数据](https://huggingface.co/Writer/palmyra-med-70b/tree/786a293786729bcaa2aa3c693747400fa957b523)受许可限制；Fin 只记录官方发布。 |
+| WRITER Palmyra X4 | [2024 年 10 月 9 日官方发布](https://writer.com/blog/actions-with-palmyra-x4/)及[Amazon Bedrock 可用性确认](https://new.writer.com/blog/long-context-palmyra-x5-press-release/)，独立工具调用模型。 |
+| WRITER Palmyra X5 | [2025 年 4 月 28 日官方发布/API](https://new.writer.com/blog/long-context-palmyra-x5-press-release/)及[技术资料](https://writer.com/blog/long-context-palmyra-x5/)。 |
+| WRITER Palmyra X6 | [2026 年 8 月 13 日官方发布/API](https://writer.com/blog/palmyra-x6-major-harness-release/)，仅记录模型发布，不为 Harness 计分。 |
+| Nomic Embed Text v1 / v1.5 | [2024 年 2 月 1 日正式 API/模型发布](https://www.nomic.ai/news/nomic-embed-text-v1)、[具名报告 2402.01613v1](https://arxiv.org/abs/2402.01613v1)、[原始 v1](https://huggingface.co/nomic-ai/nomic-embed-text-v1/tree/3ac47f125a41961d13b397d0332866be2f9152e1)、[2 月 14 日 v1.5 训练](https://www.nomic.ai/news/nomic-embed-matryoshka)及[原始 v1.5](https://huggingface.co/nomic-ai/nomic-embed-text-v1.5/tree/e9b6763023c676ca8431644204f50c2b100d9aab)，等价格式不重复。 |
+| Nomic Embed Vision v1 | [2024 年 6 月 5 日官方发布](https://www.nomic.ai/news/nomic-embed-vision)及[原始权重](https://huggingface.co/nomic-ai/nomic-embed-vision-v1/tree/d4a4adac9b70520c0729ae361ef6eef7286153c2)，单独训练图像编码器。 |
+| Kyutai Moshi | [2024 年 9 月 18 日开源发布记录](https://kyutai.org/blog/)、[官方项目](https://github.com/kyutai-labs/moshi)、[具名报告 2410.00037v1](https://arxiv.org/abs/2410.00037v1)及[原始 BF16 模型及 Mimi](https://huggingface.co/kyutai/moshiko-pytorch-bf16/tree/2bfc9ae6e89079a5cc7ed2a68436010d91a3d289)。 |
+| Kyutai Helium-1 | [2025 年 1 月 13 日 Preview、4 月 30 日正式项目](https://kyutai.org/blog/)及[原始 2B preview](https://huggingface.co/kyutai/helium-1-preview-2b/tree/645c94758493d06ba1b4706c5674d6510e3a84cb)，仅验证 preview 全权重。 |
+| Kyutai Hibiki | [2025 年 2 月 10 日官方发布记录](https://kyutai.org/blog/)、[具名报告 2502.03382v1](https://arxiv.org/abs/2502.03382v1)及[原始 2B BF16 与 Mimi](https://huggingface.co/kyutai/hibiki-2b-pytorch-bf16/tree/bd71144c96f26040612f6414716f5f48ee4fce69)。 |
+| Kyutai STT / TTS 1.6B | [2025 年 6 月 19 日 STT、7 月 3 日 TTS 开源发布记录](https://kyutai.org/blog/)、[STT 1B 原始权重](https://huggingface.co/kyutai/stt-1b-en_fr/tree/1c34c6b4f7e9299bb61985f145052ff131005dde)及[TTS 1.6B 原始权重](https://huggingface.co/kyutai/tts-1.6b-en_fr/tree/f65439609986c392cb12df63938abcc550c3fb15)。Unmute 系统不重复计。 |
+| Kyutai Pocket TTS | [2026 年 1 月 13 日官方发布](https://kyutai.org/blog/)、[官方项目](https://github.com/kyutai-labs/pocket-tts)及[原始模型公开元数据](https://huggingface.co/kyutai/pocket-tts/tree/64d365c78d353ddeadadf12dd2a2baaeeb7ae602)，许可限制，未下载。 |
+
+本批仅补原始模型与官方 API 发布来源；同家族、等价格式及框架不重复计分。未核实同期师生身份，不改变榜单。
+
 ## 2026-12-19：补录百度初代 ERNIE 和字节 12 月 API 发布
 
 - 百度 [ERNIE 1.0](https://arxiv.org/abs/1904.09223v1) 和 [ERNIE 2.0](https://arxiv.org/abs/1907.12412v1) 都有[飞桨官方原始权重发布记录](https://github.com/PaddlePaddle/ERNIE/blob/legacy/develop/README.zh.md#L110-L117)。ERNIE 2.0 初版与 [AAAI 正式发表版](https://ojs.aaai.org/index.php/AAAI/article/view/6428)署名一致，不重复计篇。
