@@ -691,6 +691,41 @@
 | SCB 10X Typhoon OCR | [2025-11-14 官方 API 记录](https://docs.opentyphoon.ai/en/models/)，2B 文档解析模型。 |
 | SCB 10X Typhoon ASR Realtime | [2025-09-08 官方 API 记录](https://docs.opentyphoon.ai/en/models/)，114M 流式语音识别模型。 |
 
+
+## 2026-12-26：补录网易有道、百炼新型号和海外语音模型发布
+
+以下仅记录官方原始权重或已上线 API，不把同系列端点、同模型区域服务或历史下线版本重复计入师生榜单。
+
+| 模型或报告 | 发布来源 |
+| --- | --- |
+| 网易有道 Confucius-o1-14B | [2025 年 1 月官方模型卡及原始八分片](https://huggingface.co/netease-youdao/Confucius-o1-14B/tree/e6c64e53adbcbbdff9e2114b4f61bd4f2aa1602c)。 |
+| 网易有道 Confucius3-Math | [2025-06-23 具名报告 2506.18330v1](https://arxiv.org/abs/2506.18330v1)、[官方仓库](https://github.com/netease-youdao/Confucius3-Math)、[原始 14B 八分片](https://huggingface.co/netease-youdao/Confucius3-Math/tree/62621490d5dccf5fea997be9df62dd8dc017f777)。 |
+| 网易有道 Confucius4 | [2026 年 5 月官方 27B 原始十二分片](https://huggingface.co/netease-youdao/Confucius4/tree/3855e60bc90d070dcc79abea59792a78fb8b93e9)，基于 Qwen3.5 后训练，不是镜像。 |
+| 网易有道 Confucius4-T3PO | [2026-12-22 具名报告 2612.36232v1](https://arxiv.org/abs/2612.36232v1)、[原始同时翻译 14B 八分片](https://huggingface.co/netease-youdao/Confucius4-T3PO/tree/070c30dfbca9944f9bef52e0968334090e55e2b5)，报告日期与权重发布分开。 |
+| 阿里 Qwen3.7 Max / Plus / Flash | [官方百炼上线记录](https://help.aliyun.com/zh/model-studio/newly-released-models)：2026-05-21 Max、06-01 Plus、07-21 Flash，生成模型与已有文本 embedding/rerank 分开。 |
+| 阿里 Qwen-Image-3.0 | [官方百炼上线记录](https://help.aliyun.com/zh/model-studio/newly-released-models)：2026-07-20 Pro、08-04 标准版，同系列合记。 |
+| 阿里 Qwen-MT-Image-2.0 | [2026-08-28 百炼正式 API](https://help.aliyun.com/zh/model-studio/newly-released-models)，图像文字翻译型号。 |
+| 阿里 Fun-ASR-Flash-8k-Realtime | [2026-02-12 百炼正式 API](https://help.aliyun.com/zh/model-studio/newly-released-models)，01-28 snapshot 的上线日。 |
+| PixVerse V6 / V6-Max | [2026-03-30 V6 官方发布](https://pixverse.ai/en/blog/pixverse-launches-v6-advancing-ai-video-generation)、[11-18 V6-Max 百炼 API](https://help.aliyun.com/zh/model-studio/newly-released-models)，同型号生成模式合记。 |
+| 阿里 Wan2.7 Image | [2026-04-01 百炼上线记录](https://help.aliyun.com/zh/model-studio/newly-released-models)、[图像 API](https://help.aliyun.com/zh/model-studio/wan2-7-image)。 |
+| 阿里 Wan2.7 Video | [2026-04-03 百炼实际 API](https://help.aliyun.com/zh/model-studio/newly-released-models)，文/图/参考视频生成和编辑合记，不与图像型号混同。 |
+| 阿里 Wan3.0 Video | [2026-08-06、08-20 官方模型上线](https://help.aliyun.com/zh/model-studio/newly-released-models)，含 prime 型号，不另计同系列模式。 |
+| HappyHorse 1.0 / 1.1 | [百炼官方上线记录](https://help.aliyun.com/zh/model-studio/newly-released-models)：2026-04-22/26 1.0、06-16 1.1，记录实际可调用视频生成型号。 |
+| Cartesia René v0.1 | [2024-08-28 官方发布](https://www.cartesia.ai/blog/on-device)、[原始 1.3B 权重](https://huggingface.co/cartesia-ai/Rene-v0.1-1.3b-pytorch/tree/a5fd9d3b77837a7112189ac508b3e6fcb66330f3)，独立训练，模型卡引述的 Mamba2 论文不是本模型报告。 |
+| Cartesia Sonic | [2024-05-31 官方发布](https://www.cartesia.ai/blog/sonic/)。 |
+| Cartesia Sonic 2 | [2025-03-11 官方发布](https://www.cartesia.ai/blog/series-a)，原 full/turbo 服务合记。 |
+| Cartesia Sonic 3 | [2025-10-27 snapshot、2026-01-12 stable 官方记录](https://www.cartesia.ai/learn/cartesia-sonic)。 |
+| Cartesia Sonic 3.5 | [2026-05-04 官方型号记录](https://www.cartesia.ai/learn/cartesia-sonic)。 |
+| Cartesia Sonic 3.6 | [2026-08-27 正式 TTS 模型 ID](https://docs.cartesia.ai/build-with-cartesia/tts-models/latest)。 |
+| Cartesia Ink 2 | [2026-10-13 稳定版 ASR、11-17 多语预览官方 API](https://docs.cartesia.ai/build-with-cartesia/stt/latest)，仅记录上线时间。 |
+| Deepgram Nova-3 | [2025-02-12 官方 API](https://developers.deepgram.com/changelog/2025/2/12)。 |
+| Deepgram Aura-2 | [2025-05-14 官方 TTS API](https://developers.deepgram.com/changelog/2025/5/14)。 |
+| Deepgram Flux STT / 1.5 | [2025-10-02 官方 API](https://developers.deepgram.com/changelog/2025/10/2)、[2026-12-17 更新](https://developers.deepgram.com/changelog/2026/12/17)，同识别系列。 |
+| Deepgram Flux TTS | [2026-08-12 官方 TTS 发布](https://deepgram.com/blog/introducing-flux-tts-conversation-native-text-to-speech-for-real-time-voice-agents)，不是 STT 同一模型。 |
+| AssemblyAI STT 3.7 | [2026-11-18 官方 API](https://www.assemblyai.com/blog/introducing-assemblyai-stt-3-7)，同系列端点合记。 |
+| Speechmatics Melia 1 | [2026-06-17 官方批处理生产预览](https://www.speechmatics.com/company/articles-and-news/introducing-melia-multilingual-speech-to-text-model)，不将预览写为全面商用。 |
+| Gladia Solaria-3 | [2026-06-10 官方 API](https://www.gladia.io/blog/solaria-3-speech-to-text-model-for-european-languages)。 |
+
 ## 2026-12-19：补录百度初代 ERNIE 和字节 12 月 API 发布
 
 - 百度 [ERNIE 1.0](https://arxiv.org/abs/1904.09223v1) 和 [ERNIE 2.0](https://arxiv.org/abs/1907.12412v1) 都有[飞桨官方原始权重发布记录](https://github.com/PaddlePaddle/ERNIE/blob/legacy/develop/README.zh.md#L110-L117)。ERNIE 2.0 初版与 [AAAI 正式发表版](https://ojs.aaai.org/index.php/AAAI/article/view/6428)署名一致，不重复计篇。
