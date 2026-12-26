@@ -798,6 +798,47 @@
 
 仅补录核实的官方发布来源，未核实新的同期师生共同署名，不改变榜单。
 
+
+## 2026-12-26：补录 Mistral、联发科、思必驰和面壁智能发布来源
+
+| 模型或报告 | 发布来源 |
+| --- | --- |
+| Mistral Large 初代 | [2024 年 2 月 26 日官方发布](https://mistral.ai/news/mistral-large/)，La Plateforme 与 Azure 上线。 |
+| Mistral Large 2 | [2024 年 7 月 24 日官方 API 发布](https://docs.mistral.ai/resources/release-notes/2024-07-24-mistral-large-2-release)，123B。 |
+| Mistral Large 3 / Ministral 3 | [2025 年 12 月 2 日官方发布](https://docs.mistral.ai/resources/release-notes/2025-12-02-mistral-large-3-and-ministral-3-release)，旗舰 MoE 与小型模型家族同次发布。 |
+| Mistral Large 4 | [2026 年 10 月 6 日官方开放权重与 API 公测](https://docs.mistral.ai/resources/release-notes/2026-10-06-mistral-large-4-public-preview)，不写作全面商用。 |
+| Mistral 5 Nano / Flash | [2026 年 12 月 17 日官方开放权重与 API 公测](https://docs.mistral.ai/resources/release-notes/2026-12-17-mistral-5-nano-and-flash-public-preview/)。 |
+| Mistral Small 4 | [2026 年 3 月 16 日官方 API 发布](https://docs.mistral.ai/resources/release-notes/2026-03-16-mistral-small-4-release)，mistral-small-2603。 |
+| Mistral Medium 3.5 | [2026 年 4 月 28 日官方 API 发布](https://docs.mistral.ai/resources/release-notes/2026-04-28-mistral-medium-3-5-release)。 |
+| Mistral Codestral 初代 | [2024 年 5 月 29 日官方 API 与权重发布](https://mistral.ai/news/codestral/)及[原始 BF16 22B 权重](https://huggingface.co/mistralai/Codestral-22B-v0.1/tree/28b1c1a51dabe9d86ca8c41420ada1984632498f)，九分片和整合格式不另计。 |
+| Mistral Codestral Mamba | [2024 年 7 月 16 日官方发布](https://mistral.ai/news/codestral-mamba/)，7B 独立 Mamba2 架构。 |
+| Mistral Mathstral | [2024 年 7 月 16 日官方发布](https://mistral.ai/news/mathstral/)及[原始 7B 权重](https://huggingface.co/mistralai/Mathstral-7B-v0.1/tree/ec3a48484ef241dfe03282edcb0f25e564923823)，单文件与分片格式合记。 |
+| Mistral Devstral 2 / Small 2 | [2025 年 12 月 9 日官方权重及 API 发布](https://docs.mistral.ai/resources/release-notes/2025-12-09-devstral-2-and-devstral-small-2-release)。 |
+| Mistral Voxtral 3 | [2026 年 10 月 20 日官方语音 API 公测](https://docs.mistral.ai/resources/release-notes/2026-10-20-voxtral-3-audio-family-release)，STT/TTS 四种型号合记一个发布组。 |
+| Mistral Voxtral 3.1 | [2026 年 12 月 21 日官方语音 API 公测](https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family)，四种型号合记。 |
+| Mistral Mixtral 8x22B | [2024 年 4 月 17 日官方发布](https://docs.mistral.ai/resources/release-notes/2024-04-17-mixtral-8x22b-release)，141B/39B，与 8x7B 不同。 |
+| Mistral Medium 3 / 3.1 | [2025 年 5 月 7 日 Medium 3](https://docs.mistral.ai/resources/release-notes/2025-05-07-mistral-medium-3-release)及[8 月 12 日 3.1](https://docs.mistral.ai/resources/release-notes/2025-08-12-mistral-medium-3-1-release)官方 API 记录。 |
+| Mistral Voxtral 2 | [2026 年 2 月 4 日 Mini Transcribe 2 和 Realtime 发布](https://docs.mistral.ai/resources/release-notes/2026-02-04-voxtral-mini-transcribe-2-and-realtime)。 |
+| Mistral OCR 4 / 4.1 | [2026 年 6 月 23 日 OCR 4](https://docs.mistral.ai/resources/release-notes/2026-06-23-ocr-4-and-block-extraction-api)及[7 月 16 日 4.1](https://docs.mistral.ai/resources/release-notes/2026-07-16-ocr-4-1-release)官方 API。 |
+| Mistral Codestral 25.08 | [2025 年 7 月 30 日官方新版本发布](https://docs.mistral.ai/resources/release-notes/2025-07-30-codestral-2508-release)。 |
+| 思必驰 ASR-1206 | [2026 年 12 月 7 日官方完整模型上传](https://huggingface.co/AISpeech/aispeech-ASR-1206-hf/tree/39b01beffffe49f1c86a214d0d05341d6fbb903a)，含全参训练及合并权重，不重复计算 ASR-pro 集成。 |
+| 联发科 Breeze-7B | [2024 年 3 月 5 日团队署名报告](https://arxiv.org/pdf/2403.02712v1#page=1)及[原始 Instruct 四分片](https://huggingface.co/MediaTek-Research/Breeze-7B-Instruct-v1_0/tree/60d4fa07ae4ddd4174864b257be0563f1806cd6d)。 |
+| 联发科 Breexe-8x7B | [2024 年 2 月 11 日创建的原始权重目录](https://huggingface.co/MediaTek-Research/Breexe-8x7B-Instruct-v0_1/tree/d11e7140ec5556f04c24da15add84feb6549af9a)，19 分片，未核实首发日。 |
+| 联发科 Breeze2 | [2025 年 1 月 23 日团队技术报告](https://arxiv.org/pdf/2501.13921v1#page=1)与[原始 8B 四分片权重](https://huggingface.co/MediaTek-Research/Llama-Breeze2-8B-Instruct/tree/724cdce8e4d49bc7b4de33db4c9b988bcb3c5256)，3B/8B 同家族。 |
+| 联发科 Breeze-ASR-25 | [2025 年 6 月 6 日官方原始权重](https://huggingface.co/MediaTek-Research/Breeze-ASR-25/tree/cffe7ccb404d025296a00758d0a33468bec3a9d0)，转换、训练状态文件不另计。 |
+| 联发科 Breeze-ASR-26 | [2025 年 11 月 28 日官方原始两分片](https://huggingface.co/MediaTek-Research/Breeze-ASR-26/tree/7b992682e7f5ceedd0a41ebec240f01ba469d19e)。 |
+| 联发科 Breeze Guard 26 | [2026 年 3 月 17 日官方原始四分片](https://huggingface.co/MediaTek-Research/Breeze-Guard-26/tree/db4f493e1cd541cc6915e48c62e8dea6aead115e)，另行训练的安全分类模型。 |
+| 联发科 BreezyVoice | [2025 年 1 月 29 日具名报告](https://arxiv.org/pdf/2501.17790v1#page=1)及[1 月 21 日原始 TTS 模型组件](https://huggingface.co/MediaTek-Research/BreezyVoice/tree/e33b502e0ac21c16b0ee0d00df66ac3fa737393d)。 |
+| 联发科 TASTE | [2025 年 4 月 9 日具名报告](https://arxiv.org/pdf/2504.07053v1#page=1)与[3 月 25 日原始语音语言模型两分片](https://huggingface.co/MediaTek-Research/Llama-1B-TASTE-V0/tree/9900518e84d634f5d40d8bd753d3ec6c45b8ff2e)。 |
+| 面壁 MiniCPM5-1B | [2026 年 5 月官方仓库发布](https://github.com/OpenBMB/MiniCPM)及[5 月 21 日创建的 1B 原始权重](https://huggingface.co/openbmb/MiniCPM5-1B/tree/ac83f813ba7da263c51a9f3ec37c2072597e54af)，同系列较小原生规格并非量化。 |
+| 面壁 MiniCPM 初代 | [2024 年 4 月 9 日具名报告](https://arxiv.org/pdf/2404.06395v1#page=1)与[1 月 30 日原始 2B SFT 权重](https://huggingface.co/openbmb/MiniCPM-2B-sft-bf16/tree/4ec16344ac13e6ef5010aeecaa533369ac8eb53c)，补早期发布来源，不重复收录同报告。 |
+| 面壁 MiniCPM3-4B | [2024 年 9 月 3 日官方原始权重](https://huggingface.co/openbmb/MiniCPM3-4B/tree/d6b14ddaefdb11c624dd75c3c779549bc90b08cb)。 |
+| 面壁 MiniCPM4 | [2025 年 6 月 6 日官方发布](https://github.com/OpenBMB/MiniCPM)、[团队署名报告](https://arxiv.org/pdf/2506.07900v1#page=1)与[原始 8B 四分片](https://huggingface.co/openbmb/MiniCPM4-8B/tree/bb2ae14cf59d4ca769c4e42ece54cc3b82a58ef7)，补既有报告来源。 |
+| 面壁 MiniCPM4.1 | [2025 年 9 月 2 日官方原始四分片](https://huggingface.co/openbmb/MiniCPM4.1-8B/tree/3a8dfed9c79a45e07dbff95bcd49d792343fa1a3)，可训练稀疏混合推理，非量化。 |
+| 面壁 MiniCPM-V 4.5 | [2025 年 8 月 25 日原始四分片](https://huggingface.co/openbmb/MiniCPM-V-4_5/tree/14a2004908140699317e2109e90573c1e6323c36)及[9 月 16 日具名报告](https://arxiv.org/pdf/2509.18154v1#page=1)，补发布来源。 |
+
+本批仅补发布来源，不改变榜单；同报告、同模型格式及不同地区端点不重复计分。
+
 ## 2026-12-19：补录百度初代 ERNIE 和字节 12 月 API 发布
 
 - 百度 [ERNIE 1.0](https://arxiv.org/abs/1904.09223v1) 和 [ERNIE 2.0](https://arxiv.org/abs/1907.12412v1) 都有[飞桨官方原始权重发布记录](https://github.com/PaddlePaddle/ERNIE/blob/legacy/develop/README.zh.md#L110-L117)。ERNIE 2.0 初版与 [AAAI 正式发表版](https://ojs.aaai.org/index.php/AAAI/article/view/6428)署名一致，不重复计篇。
