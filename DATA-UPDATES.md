@@ -883,6 +883,42 @@
 
 本批仅补原始发布或 API 出处，不改变榜单；同报告、同型号的格式和服务端点不重复计分。
 
+
+## 2026-12-27：补录 AI2、Stability AI、小红书与模思智能模型发布
+
+| 模型或报告 | 发布来源 |
+| --- | --- |
+| AI2 MolmoWeb2 | [2026 年 12 月 2 日官方发布](https://allenai.org/blog/molmoweb2)、[原始 4B 权重](https://huggingface.co/allenai/molmoweb2_4B/tree/d2fd3bf1a985ace0d35bfbe87ee5d27f6b5bf96d)及[报告](https://arxiv.org/abs/2612.27067)，后续 2B 同家族。 |
+| AI2 DR Tulu2 | [2026 年 12 月 1 日官方发布](https://allenai.org/blog/dr-tulu2)与[原始 4B 两分片](https://huggingface.co/allenai/DR-Tulu2-4B/tree/bde87918a2252548660c1ed7cdb46bc87fc341d9)。 |
+| AI2 Olmicro | [2026 年 11 月 30 日官方发布](https://allenai.org/blog/olmicro)及[原始 2.7B Base](https://huggingface.co/allenai/olmicro-2.7b-base/tree/7a7826f1f95306b8e8f11da69a4ae6905dceab89)，不同尺寸合记。 |
+| AI2 Olmo Hybrid | [2026 年 3 月 5 日官方发布](https://allenai.org/blog/olmohybrid)与[原始 7B 权重](https://huggingface.co/allenai/Olmo-Hybrid-7B/tree/4f1cc566f9fdf3ce68da2ab6a788a83d89896dcf)，独立架构。 |
+| AI2 DR Tulu | [2025 年 11 月 18 日官方发布](https://allenai.org/blog/dr-tulu)、[报告](https://arxiv.org/abs/2511.19399)与[原始 8B 四分片](https://huggingface.co/rl-research/DR-Tulu-8B/tree/80181f15805fe8532efe24ec233717678fd66588)，11 月 25 日改进同家族。 |
+| AI2 olmOCR 初代 | [2025 年 2 月 25 日官方发布](https://allenai.org/blog/olmocr)及[原始 7B Preview 四分片](https://huggingface.co/allenai/olmOCR-7B-0225-preview/tree/6f102f3807c44450e4ea1ec3eae775e9e68927cb)，区别于 olmOCR2。 |
+| AI2 Bolmo | [2025 年 12 月 15 日官方发布](https://allenai.org/blog/bolmo)、[报告](https://arxiv.org/abs/2512.15586)及[原始 7B 七分片模型](https://huggingface.co/allenai/Bolmo-7B/tree/11586e083d5f02977045893f3a0f38e41fba1d0a)，1B/7B 字节化训练同家族。 |
+| AI2 MolmoBot | [2026 年 3 月 11 日官方发布](https://allenai.org/blog/molmobot-robot-manipulation)和[原始 Pi0-DROID 模型权重](https://huggingface.co/allenai/MolmoBot-Pi0-DROID/tree/48c8e2fc1868fd34dba1dd059278e7a2430a5383)，另行训练的机器人策略。 |
+| AI2 OlmoEarth v1 | [2025 年 11 月 4 日官方发布](https://allenai.org/blog/olmoearth-models)及[原始遥感 Base 权重](https://huggingface.co/allenai/OlmoEarth-v1-Base/tree/4bd1392a4539404d2c74276c39f3cb4cfff466cc)，遥感专用基础模型。 |
+| AI2 OlmoEarth v1.1/v1.2 | [2026 年 5 月 19 日 v1.1 公告](https://allenai.org/blog/olmoearth-v1-1)，[原始 v1.1](https://huggingface.co/allenai/OlmoEarth-v1_1-Base/tree/4ef31d45f80c1d4fcce18f9cde40c1b5e4d96cf4)及[后续 v1.2](https://huggingface.co/allenai/OlmoEarth-v1_2-Base/tree/2e99a734a30e9aeb993aaa39946c6dcf554739e0)，同系列来源记录。 |
+| AI2 OlmoEarth v1.3 | [2026 年 10 月 22 日官方发布](https://allenai.org/blog/olmoearth-v1-3)及[原始权重](https://huggingface.co/allenai/OlmoEarth-v1_3-Base/tree/9e9e918a369701c105dde7ef56789b0ff1d47f50)。 |
+| Stability AI Stable Diffusion 2.0/2.1 | [官方历史 API 日志](https://docs.stability.ai/release-notes)记录 2022 年 11 月 25 日及 12 月 7 日，非现行可用性保证。 |
+| Stability AI SDXL 0.9/1.0 | [官方历史 API 日志](https://docs.stability.ai/release-notes)记录 2023 年 6 月 27 日、7 月 26 日。 |
+| Stability AI Stable Video Diffusion 初代 | [2023 年 12 月 20 日官方 API Alpha 与 2024 年 2 月 5 日更新](https://docs.stability.ai/release-notes)，历史发布记录。 |
+| Stability AI Stable Audio 2.0 | [2024 年官方产品发布](https://stability.ai/news-updates/stable-audio-2-0)及[2025 年 3 月 21 日 API 发布记录](https://docs.stability.ai/release-notes)。 |
+| Stability AI SPAR3D | [2025 年 1 月 8 日官方 API 预览](https://docs.stability.ai/release-notes)，不写作全面商用。 |
+| 小红书 FireRedTTS 初代 | [2024 年 9 月 20 日官方原始模型](https://huggingface.co/FireRedTeam/FireRedTTS/tree/2447325dc4dade22b945c22284e8db0223125a07)及[报告](https://arxiv.org/pdf/2409.03283v1#page=1)，首页团队署名附具名 Authors 脚注，未核实同期角色。 |
+| 小红书 FireRedTTS-1S | [2025 年 3 月 25 日具名报告](https://arxiv.org/pdf/2503.20499v1#page=1)、[官方项目](https://github.com/FireRedTeam/FireRedTTS/blob/fireredtts-1s/README.md)与[原始预训练模型包](https://huggingface.co/FireRedTeam/FireRedTTS-1S/tree/90535251252d2f22c1f947595ca9ed76e07a3480)，未确认首发日。 |
+| 小红书 FireRedTTS2 | [2025 年 9 月 8 日官方发布](https://github.com/FireRedTeam/FireRedTTS2)、[具名报告](https://arxiv.org/pdf/2509.02020v1#page=1)及[原始三组件](https://huggingface.co/FireRedTeam/FireRedTTS2/tree/4af3f5cc4963373b86b52d750220d4de85261f05)。 |
+| 小红书 FireRedTTS3 | [2026 年 8 月 13 日官方发布](https://github.com/FireRedTeam/FireRedTTS3)、[具名报告](https://arxiv.org/pdf/2608.17492v1#page=1)及[原始 Base/Instruct 与组件](https://huggingface.co/FireRedTeam/FireRedTTS3/tree/dcf1bdcd1b8b25b382fa84c3e34eb82e3054a610)，合记一组。 |
+| 小红书 FireRedAudio | [2026 年 8 月 21 日官方发布](https://github.com/FireRedTeam/FireRedAudio)与[9B 原始五分片及组件](https://huggingface.co/FireRedTeam/FireRedAudio/tree/3abf43d7539a2fc05991b9f89295c892f0a034f0)，同版本报告未核实。 |
+| 小红书 FireRed-Image-Edit | [2026 年 2 月 14 日 1.0 和 3 月 3 日 1.1 官方记录](https://github.com/FireRedTeam/FireRed-Image-Edit)，[原始 1.0](https://huggingface.co/FireRedTeam/FireRed-Image-Edit-1.0/tree/0aea9d520c801c9f4b691cc92f736a7a8628e6a2)、[另行后训练 1.1](https://huggingface.co/FireRedTeam/FireRed-Image-Edit-1.1/tree/3bc3f2a12722fd9883eb6357500de191d56baaf5)，[报告](https://arxiv.org/html/2602.13344v1)首页团队署名。 |
+| 小红书 FireRed-OCR | [2026 年 2 月 28 日官方发布](https://github.com/FireRedTeam/FireRed-OCR)、[原始 2B 权重](https://huggingface.co/FireRedTeam/FireRed-OCR/tree/7bf5e9d91d3bb6bf91a3b6bc66d163096b696e50)及[3 月 2 日报告](https://arxiv.org/html/2603.01840v1)，首页团队署名。 |
+| 模思智能 MOSS-TTSD v1 / VoiceGenerator | [2026 年 2 月 10 日官方 MOSS 家族发布](https://github.com/OpenMOSS/MOSS-TTS)，[TTSD 原始四分片](https://huggingface.co/OpenMOSS-Team/MOSS-TTSD-v1.0/tree/0afd55a6da1d3c8207da93ca2769298d5b202ddc)、[VoiceGenerator 原始权重](https://huggingface.co/OpenMOSS-Team/MOSS-VoiceGenerator/tree/702ec467e43d4eb8c1ab48acc1de2f4c6455305c)；各自报告 [2603.19739](https://arxiv.org/abs/2603.19739) 和 [2603.28086](https://arxiv.org/abs/2603.28086)，这里只补发布。 |
+| 模思智能 MOSS-SoundEffect / TTS-Realtime | [2026 年 2 月 10 日官方 MOSS 家族发布](https://github.com/OpenMOSS/MOSS-TTS)与原始模型：[SoundEffect](https://huggingface.co/OpenMOSS-Team/MOSS-SoundEffect/tree/acd97461405ace5d04ea804769e8d23ba13d08f9)、[TTS-Realtime](https://huggingface.co/OpenMOSS-Team/MOSS-TTS-Realtime/tree/42e27c5722254347ee2f0fc72bc9ef35fa14cc6f)。 |
+| 模思智能 MOSS-SoundEffect v2.0 | [2026 年 5 月 26 日官方发布](https://github.com/OpenMOSS/MOSS-TTS)及[原始模型组件](https://huggingface.co/OpenMOSS-Team/MOSS-SoundEffect-v2.0/tree/517659da401f2702565ddafda9379efc7ccfc6ab)，另行训练 DiT/flow。 |
+| 模思智能 MOSS-TTS v1.5 | [2026 年 5 月 26 日 v1.5 和 6 月 18 日 Local Transformer 发布](https://github.com/OpenMOSS/MOSS-TTS)，[原始四分片](https://huggingface.co/OpenMOSS-Team/MOSS-TTS-v1.5/tree/e67c3af90c539c7cd018ea9d11563b93126a5423)与[原始 Local Transformer](https://huggingface.co/OpenMOSS-Team/MOSS-TTS-Local-Transformer-v1.5/tree/d6c6076c164060c822fbc6ef9fce409cb5f99cc6)，合记版本。 |
+| 模思智能 MOSS-TTS-Nano | [2026 年 4 月 10 日独立项目发布记录](https://github.com/OpenMOSS/MOSS-TTS-Nano)和[4 月 13 日家族更新记录](https://github.com/OpenMOSS/MOSS-TTS)，[原始 100M 权重](https://huggingface.co/OpenMOSS-Team/MOSS-TTS-Nano-100M/tree/06763950eac213fec40672af7aed85b025716a59)。 |
+
+本批仅补发布来源，不更改榜单；同模型不同端点、同家族规格不重复计分。
+
 ## 2026-12-19：补录百度初代 ERNIE 和字节 12 月 API 发布
 
 - 百度 [ERNIE 1.0](https://arxiv.org/abs/1904.09223v1) 和 [ERNIE 2.0](https://arxiv.org/abs/1907.12412v1) 都有[飞桨官方原始权重发布记录](https://github.com/PaddlePaddle/ERNIE/blob/legacy/develop/README.zh.md#L110-L117)。ERNIE 2.0 初版与 [AAAI 正式发表版](https://ojs.aaai.org/index.php/AAAI/article/view/6428)署名一致，不重复计篇。
