@@ -949,6 +949,37 @@
 
 本批仅补原始模型与官方 API 发布来源；同家族、等价格式及框架不重复计分。未核实同期师生身份，不改变榜单。
 
+## 2026-12-27：补录字节跳动、Inworld、Hume 与 Physical Intelligence 模型发布
+
+| 模型或报告 | 发布来源 |
+| --- | --- |
+| 字节跳动 BFS-Prover-V2 7B / 32B | [2025 年 9 月 30 日原始 32B](https://huggingface.co/ByteDance-Seed/BFS-Prover-V2-32B/tree/02f4d82b6fb5c2100ee9405b1f6689e5afbf20b5)、[10 月 6 日原始 7B](https://huggingface.co/ByteDance-Seed/BFS-Prover-V2-7B/tree/533d59fc6b5e04ae6e2c25f1d88cf921061169d0)、[官方项目](https://github.com/ByteDance-Seed/BFS-Prover-V2)及[报告 2509.06493](https://arxiv.org/abs/2509.06493)，两规格同报告。 |
+| 字节跳动 Bernini / Bernini-R | [2026 年 6 月 1 日原始 R 渲染权重](https://huggingface.co/ByteDance/Bernini-R/tree/bcede06da86c6c0f6e22f977b5eb6a09d5d9f77d)、[8 月 13 日 Diffusers-v2](https://huggingface.co/ByteDance/Bernini-Diffusers-v2/tree/399cf6a18a4c523b367b2b1ac25a2a61009e7df3)、[官方项目](https://github.com/bytedance/Bernini)与[报告 2605.22344](https://arxiv.org/abs/2605.22344)。 |
+| 字节跳动 UniVR-34B | [2026 年 7 月 13 日原始权重](https://huggingface.co/ByteDance/UniVR-34B-Planning/tree/fb7e2417750de57f3b20af24f89b65dc712471a6)、[官方项目](https://github.com/bytedance/UniVR)与[报告 2607.12800](https://arxiv.org/abs/2607.12800)，Emu3.5 强化学习训练。 |
+| 字节跳动 EvoQuality | [2026 年 6 月 10 日原始四分片权重](https://huggingface.co/ByteDance/EvoQuality/tree/ea11986a5d933ab4cd1929ee9514e420f88f5155)，无参考图像质量评估训练模型，[报告 2509.25787](https://arxiv.org/abs/2509.25787)。 |
+| 字节跳动 Dolphin / Dolphin-1.5 / Dolphin-v2 | [2025 年 10 月 17 日原始 1.5 模型库](https://huggingface.co/ByteDance/Dolphin-1.5/tree/0fe42a93fa2a8f7b537606710ea45ad8b2b0f349)、[12 月 1 日原始 v2 模型库](https://huggingface.co/ByteDance/Dolphin-v2/tree/c37c62768c644bb594da4283149c627765aa80f3)及[官方项目发布日志](https://github.com/bytedance/Dolphin)，2025 年 5 月 20 日初代、10 月 16 日 1.5、12 月 12 日 v2，初代[报告 2505.14059](https://arxiv.org/abs/2505.14059)。 |
+| 字节跳动 BindWeave | [2025 年 11 月 4 日原始 14B 权重](https://huggingface.co/ByteDance/BindWeave/tree/7ef594013dae91052dce54cafe9f450e6eba10bc)、[官方项目](https://github.com/bytedance/BindWeave)与[报告 2510.00438](https://arxiv.org/abs/2510.00438)。 |
+| 字节跳动 Ouro | [2025 年 10 月 28 日原始 2.6B 权重](https://huggingface.co/ByteDance/Ouro-2.6B/tree/1ed04250da1a9936042725d302e81c8fa2ab5abd)与[报告 2510.25741](https://arxiv.org/abs/2510.25741)，循环语言模型；1.4B、Thinking 同组，腾讯后续 SelfLoop 为不同训练产物。 |
+| Inworld TTS-1 / Max | [2025 年 8 月 15 日官方 API 发布](https://inworld.ai/blog/introducing-inworld-tts)及[报告 2507.21138v1](https://arxiv.org/abs/2507.21138v1)，1.6B/8.8B 同组；实际首页仅厂商署名。 |
+| Inworld TTS-1.5 | [2026 年 1 月 21 日官方 API 发布](https://inworld.ai/blog/introducing-inworld-tts-1-5)及[发布日志](https://docs.inworld.ai/release-notes/tts)，Max/Mini 同组。 |
+| Inworld Realtime TTS-2 | [2026 年 5 月 5 日官方 API、8 月 9 日 Flash 发布日志](https://docs.inworld.ai/release-notes/tts)及[官方模型说明](https://inworld.ai/blog/realtime-tts-2)，Flash 同家族。 |
+| Inworld STT-1.5 | [2026 年 12 月 17 日官方 API 发布](https://docs.inworld.ai/release-notes/stt)，专用语音识别。 |
+| Hume EVI 2 | [2024 年 9 月 11 日官方发布](https://www.hume.ai/blog/introducing-evi2)，语音到语音训练；[API 退役记录](https://dev.hume.ai/home/support/retired-voice-apis)。 |
+| Hume EVI 3 | [2025 年 7 月 17 日官方 API 发布](https://www.hume.ai/blog/announcing-evi-3-api)，同模型生成语言和语音，API 已退役。 |
+| Hume Octave TTS | [2025 年 2 月 26 日官方发布](https://www.hume.ai/blog/octave-the-first-text-to-speech-model-that-understands-what-its-saying)，2024 年 12 月研究预览同组。 |
+| Hume Octave 2 | [2025 年 10 月 1 日官方预览](https://www.hume.ai/blog/octave-2-launch)及[历史 API 退役记录](https://dev.hume.ai/home/support/retired-voice-apis)，EVI 4 mini 为 Octave 2 与外部 LLM 组合，不独立计。 |
+| Hume Audio Decisions v1 / v1.1 | [2026 年 11 月 2 日首代音频原生决策模型 API](https://www.hume.ai/blog/introducing-hume-audio-decision-api)、[12 月 15 日 v1.1 API 切换](https://dev.hume.ai/audio-decisions/changelog/2026/12/14)及[12 月 22 日正式说明](https://www.hume.ai/blog/hume-audio-decisions-v1-1)。 |
+| Physical Intelligence π0 | [2024 年 10 月 31 日模型介绍](https://www.pi.website/blog/pi0)、[2025 年 2 月 4 日权重发布](https://www.pi.website/blog/openpi)与[官方原始 Base 检查点说明](https://github.com/Physical-Intelligence/openpi#model-checkpoints)，具名论文，未核实同期身份。 |
+| Physical Intelligence π0-FAST | [2025 年 1 月 16 日研究](https://www.pi.website/research/fast)、[2 月 4 日权重发布](https://www.pi.website/blog/openpi)及[官方检查点说明](https://github.com/Physical-Intelligence/openpi#model-checkpoints)，独立自回归训练，不只是 tokenizer。 |
+| Physical Intelligence π0.5 | [2025 年 4 月 22 日报告介绍](https://www.pi.website/blog/pi05)、[2025 年 9 月官方仓库发布记录](https://github.com/Physical-Intelligence/openpi#updates)及[Base 检查点说明](https://github.com/Physical-Intelligence/openpi#model-checkpoints)，任务微调合记。 |
+| Physical Intelligence π1 | [2026 年 12 月 16 日官方发布及合作方 API](https://www.pi.website/blog/pi1)与[官方报告](https://www.pi.website/download/pi1.pdf#page=1)，不声称普遍开放或全权重公开。 |
+| 字节跳动 Sa2VA-Qwen3-VL-4B-SAM3 | [2026 年 6 月 10 日原始五分片](https://huggingface.co/ByteDance/Sa2VA-Qwen3-VL-4B-SAM3/tree/3f2bec126b22761a4607eec674781c138f9f9cca)及[官方项目](https://github.com/bytedance/Sa2VA)，视觉定位与跟踪，未将旧报告署名套用新版本。 |
+| 字节跳动 Video-As-Prompt | [2025 年 10 月 22 日原始 Wan2.1-14B 权重](https://huggingface.co/ByteDance/Video-As-Prompt-Wan2.1-14B/tree/f0d6ab4750283dc87befcb8d69f2c487c53305df)、[官方项目](https://github.com/bytedance/Video-As-Prompt)及[报告 2510.20888](https://arxiv.org/abs/2510.20888)，CogVideoX 变体同报告。 |
+| 字节跳动 FaceCLIP | [2025 年 10 月 13 日原始检查点](https://huggingface.co/ByteDance/FaceCLIP/tree/6c887fa00d4b76bedbe235668768f21f226003da)、[官方项目](https://github.com/bytedance/FaceCLIP)及[报告 2504.14202](https://arxiv.org/abs/2504.14202)，完整 DiT 和面部编码器。 |
+| 字节跳动 AFM / CAFM | [2025 年 12 月 2 日原始检查点模型库](https://huggingface.co/ByteDance-Seed/Adversarial-Flow-Models/tree/25a54fd06eca8af647b081e95736a4a629e603a2)、[官方项目](https://github.com/ByteDance-Seed/Adversarial-Flow-Models)及[AFM 报告 2511.22475](https://arxiv.org/abs/2511.22475)、[CAFM 报告 2604.11521](https://arxiv.org/abs/2604.11521)，原始训练检查点含不同规格与 CAFM，同家族合记。 |
+
+本批仅补官方发布及原始权重出处，部分历史机器人检查点仅核实官方发布说明；未核实同期师生身份，不改变榜单。
+
 ## 2026-12-19：补录百度初代 ERNIE 和字节 12 月 API 发布
 
 - 百度 [ERNIE 1.0](https://arxiv.org/abs/1904.09223v1) 和 [ERNIE 2.0](https://arxiv.org/abs/1907.12412v1) 都有[飞桨官方原始权重发布记录](https://github.com/PaddlePaddle/ERNIE/blob/legacy/develop/README.zh.md#L110-L117)。ERNIE 2.0 初版与 [AAAI 正式发表版](https://ojs.aaai.org/index.php/AAAI/article/view/6428)署名一致，不重复计篇。
