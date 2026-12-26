@@ -626,6 +626,40 @@
 | AI Singapore SEA-LION v4 | [2025 年 8 月官方系列记录](https://github.com/aisingapore/sealion/blob/main/models/sea-lion-v4/sea-lion-v4.md)、[Gemma 27B 原始 12 分片](https://huggingface.co/aisingapore/Gemma-SEA-LION-v4-27B/tree/84691afa9c3dcabef162bbd042af3eca2ef0ddc5)，不同模型大小不重复计分。 |
 
 
+
+## 2026-12-26：补录昆仑万维及海外模型发布
+
+以下为独立发布来源，许可受限及产研联合模型只记录公开元数据；同系列尺寸、上游组件和等价文件格式不重复计分，尚未核实同期师生身份。
+
+| 模型或报告 | 发布来源 |
+| --- | --- |
+| 天工 SkyReels-V1 | [2025-02-18 官方发布](https://github.com/SkyworkAI/SkyReels-V1)、[原始 T2V 六分片](https://huggingface.co/Skywork/SkyReels-V1-Hunyuan-T2V/tree/b9085e5b3f96f09a1f5161848c5c3a8f69b254d4)，基于混元后训练，T2V/I2V 合记。 |
+| 天工 SkyReels-V2 | [2025-04-21 官方发布](https://github.com/SkyworkAI/SkyReels-V2)、[原始 DF-14B 十二分片](https://huggingface.co/Skywork/SkyReels-V2-DF-14B-540P/tree/46ed789be08760a3e68d96bc78ddfd8c70be4eee)、[2504.13074v1](https://arxiv.org/abs/2504.13074v1) 团队题首页署名。 |
+| 天工 SkyReels-V3 | [2026-01-29 官方发布](https://github.com/SkyworkAI/SkyReels-V3)、[原始 A2V-19B 四分片](https://huggingface.co/Skywork/SkyReels-V3-A2V-19B/tree/fdad4053f492aba389b5a8c3c6982118c6a1ecf3)、[2601.17323](https://arxiv.org/abs/2601.17323) 团队报告。 |
+| 天工 Matrix-Game 1.0 | [2025-05-12 官方发布](https://github.com/SkyworkAI/Matrix-Game/blob/main/README.md)、[原始七个 transformer 分片](https://huggingface.co/Skywork/Matrix-Game/tree/6de128116624c07e6ab3ca341978e3e582b67638)、[2506.18701v1](https://arxiv.org/abs/2506.18701v1)。 |
+| 天工 Matrix-Game 2.0 | [2025-08-12 官方发布](https://github.com/SkyworkAI/Matrix-Game/blob/main/README.md)、[原始 base 和蒸馏检查点](https://huggingface.co/Skywork/Matrix-Game-2.0/tree/08c42d1a99e57e79df60a964bb815618cdf460f8)。 |
+| 天工 Matrix-Game 3.0 | [2026-03-27 官方发布](https://github.com/SkyworkAI/Matrix-Game/blob/main/README.md)、[原始蒸馏及模型组件](https://huggingface.co/Skywork/Matrix-Game-3.0/tree/d4c84ef2b8e9028a00a5d58b6be2df04f1cb6042)。 |
+| 天工 Matrix-Game 4.0 | [2026-10-15 官方发布](https://github.com/SkyworkAI/Matrix-Game/blob/main/README.md)、[原始游戏模型及渲染组件](https://huggingface.co/Skywork/Matrix-Game-4.0/tree/2c53100457da7abcf0e966f75637c644d3423a63)、[2610.27999v1](https://arxiv.org/abs/2610.27999v1)。 |
+| 天工 Skywork-R1V | [2025-03-18 官方发布](https://github.com/SkyworkAI/Skywork-R1V)、[38B 原始十六分片](https://huggingface.co/Skywork/Skywork-R1V-38B/tree/363f7c8e12c537b1ef468193597f9e58f998eab9)、[2504.05599v1](https://arxiv.org/abs/2504.05599v1)。 |
+| 天工 Skywork-R1V2 | [2025-04-24 官方发布](https://github.com/SkyworkAI/Skywork-R1V)、[38B 原始十六分片](https://huggingface.co/Skywork/Skywork-R1V2-38B/tree/2230f5dc79bc55968a9cb9d1107f1f8cb80fd7b5)、[2504.16656v1](https://arxiv.org/abs/2504.16656v1)。 |
+| 天工 Skywork-R1V3 | [2025-07-09 原始 38B 权重](https://huggingface.co/Skywork/Skywork-R1V3-38B/tree/855366604ff082573eb348284b1515f37b8af786)、[2507.06167v1](https://arxiv.org/abs/2507.06167v1)。 |
+| 天工 UniPic-1 | [2025-07-30 官方发布](https://github.com/SkyworkAI/UniPic)、[原始 checkpoint](https://huggingface.co/Skywork/Skywork-UniPic-1.5B/tree/09991eabdf1cdcfa2209deeb890d8bcffbd80584)、[2508.03320](https://arxiv.org/abs/2508.03320)。 |
+| 天工 UniPic2 | [2025-08-13 官方发布](https://github.com/SkyworkAI/UniPic/blob/main/UniPic-2/README.md)、[Metaquery-9B 新训练组件](https://huggingface.co/Skywork/UniPic2-Metaquery-9B/tree/37a2f17d28578b89d38aebd79515ba5610e75cad)，依赖上游 Qwen2.5-VL，并非独立完整 9B。 |
+| 天工 Skywork-OR1 | [2025-05-13 官方最终权重公告](https://github.com/SkyworkAI/Skywork-OR1)、[7B 原始四分片](https://huggingface.co/Skywork/Skywork-OR1-7B/tree/5bd323a9cdea40b9412cb2a200ee284201e930ae)、[2505.22312v1](https://arxiv.org/abs/2505.22312v1)。 |
+| NII LLM-jp-3 172B | [2024-12-24 官方发布](https://llm-jp.nii.ac.jp/en/news/llm-jp-3-172b-released/)、[原始七十四分片元数据（需许可）](https://huggingface.co/llm-jp/llm-jp-3-172b/tree/ba6ed3f1afe3f57b00fbd243a9309d28e4351d31)。 |
+| NII LLM-jp-3 MoE | [2025-03-27 官方发布](https://llm-jp.nii.ac.jp/news/post-566/)、[8x13B 三十分片](https://huggingface.co/llm-jp/llm-jp-3-8x13b/tree/2bf474c9f01031e69ec9480f97661be321d917d3)，Drop-Upcycling 系列尺寸合记。 |
+| NII LLM-jp-3.1 | [官方续训公告](https://llm-jp.nii.ac.jp/en/news/release-of-llm-jp-3-1-series-instruct4/)、[2025-05-30 8x13B 原始三十分片版本](https://huggingface.co/llm-jp/llm-jp-3.1-8x13b/tree/0ea88ca99d811fb2e2ec7db29c99ab2b7e2460e3)，仅研究发布。 |
+| Swiss AI Apertus | [2025-09-02 ETH 官方发布](https://ethz.ch/en/news-and-events/eth-news/news/2025/09/press-release-apertus-a-fully-open-transparent-multilingual-language-model.html)、[原始 8B 四分片](https://huggingface.co/swiss-ai/Apertus-8B-2509/tree/3162c99675aa588097cecd4a24b9aa1f712af477)、[2509.14233](https://arxiv.org/abs/2509.14233)。 |
+| Swiss AI Apertus 1.5 | [2026-07-24 ETH 官方公告](https://ai.ethz.ch/news-and-events/ai-center-news/2026/07/apertus-15-building-the-next-generation-of-open-ai-infrastructure.html)、[后续原始 8B-base 主模型及多模态权重元数据（需许可）](https://huggingface.co/swiss-ai/Apertus-v1.5-8B-base/tree/1e28c426548b1853c11e9dbd386e27accbdad19f)、[2610.15542](https://arxiv.org/abs/2610.15542)。 |
+| EuroLLM 9B | [2024-12-02 官方博文](https://huggingface.co/blog/eurollm-team/eurollm-9b)、[原始权重元数据（需许可）](https://huggingface.co/utter-project/EuroLLM-9B/tree/1abc0071caf6ec97e963109ccad5867b7891452a)、[2506.04079](https://arxiv.org/abs/2506.04079)。 |
+| EuroLLM 22B | [2025-12-14 官方博文](https://huggingface.co/blog/eurollm-team/eurollm-22b)、[原始十分片元数据（需许可）](https://huggingface.co/utter-project/EuroLLM-22B-2512/tree/6487bf54882da6e05acfae85d9c81a125333b36d)、[2602.05879](https://arxiv.org/abs/2602.05879)。 |
+| TII Falcon 40B / 180B | [2023-05-25 40B 官方发布](https://www.tii.ae/news/uaes-technology-innovation-institute-launches-open-source-falcon-40b-large-language-model)、[40B 原始九分片](https://huggingface.co/tiiuae/falcon-40b/tree/05ab2ee8d6b593bdbab17d728de5c028a7a94d83)；[2023-09-06 180B](https://www.tii.ae/news/technology-innovation-institute-introduces-worlds-most-powerful-open-llm-falcon-180b)、[180B 八十一分片元数据（需许可）](https://huggingface.co/tiiuae/falcon-180B/tree/d2ea5531862d4fe907280234990e6380d2befd97)，同一[技术报告 2311.16867](https://arxiv.org/abs/2311.16867)。 |
+| OpenGPT-X Teuken-7B | [2024-11-26 Fraunhofer 官方发布](https://www.iais.fraunhofer.de/en/press-events/press-releases/press-release-241126.html)、[原始商业许可 instruct 四分片](https://huggingface.co/OpenGPT-X/Teuken-7B-instruct-commercial-v0.4/tree/e91cc26f0a5b1082c1375fd161ccb8cc0a05b291)。 |
+| AI Sweden GPT-SW3 | [2023-11-16 官方发布](https://www.ai.se/en/news/open-release-first-large-nordic-language-model-gpt-sw3)、[20B 九分片元数据（需许可）](https://huggingface.co/AI-Sweden-Models/gpt-sw3-20b/tree/61f454381148109c1972282c7d64c81ae88043c3)，等价 bin 不另计。 |
+| Sarvam 30B / 105B | [2026-03-06 官方发布及生产部署](https://www.sarvam.ai/blogs/sarvam-30b-105b)、[30B 原始二十六分片](https://huggingface.co/sarvamai/sarvam-30b/tree/c4565384b0c451d85d6edc1ec799d960210f97b7)、[105B 原始八十五分片](https://huggingface.co/sarvamai/sarvam-105b/tree/66c5bfe0392a25936ba9458924d72726b15d8f64)，同系列尺寸合记。 |
+| Sarvam 105B-1711 | [2026-11-22 官方更新](https://www.sarvam.ai/blogs/sarvam-105b-1711)、[API 记录](https://docs.sarvam.ai/changelog/2026/11/22)、[新增训练 BF16 原始四十三主分片](https://huggingface.co/sarvamai/sarvam-105b-1711-bf16/tree/1ae81d33d59f8ab7e02debf6b8694e954ddfa81d)，独立于旧版量化。 |
+| Sarvam Translate v1 | [2025-06-01 官方 API](https://docs.sarvam.ai/changelog/2025/6/1)、[原始双分片](https://huggingface.co/sarvamai/sarvam-translate/tree/e0a7a6bc21665b568c0c624986d422f6d7f58326)。 |
+
 ## 2026-12-19：补录百度初代 ERNIE 和字节 12 月 API 发布
 
 - 百度 [ERNIE 1.0](https://arxiv.org/abs/1904.09223v1) 和 [ERNIE 2.0](https://arxiv.org/abs/1907.12412v1) 都有[飞桨官方原始权重发布记录](https://github.com/PaddlePaddle/ERNIE/blob/legacy/develop/README.zh.md#L110-L117)。ERNIE 2.0 初版与 [AAAI 正式发表版](https://ojs.aaai.org/index.php/AAAI/article/view/6428)署名一致，不重复计篇。
