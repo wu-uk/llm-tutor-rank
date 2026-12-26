@@ -660,6 +660,37 @@
 | Sarvam 105B-1711 | [2026-11-22 官方更新](https://www.sarvam.ai/blogs/sarvam-105b-1711)、[API 记录](https://docs.sarvam.ai/changelog/2026/11/22)、[新增训练 BF16 原始四十三主分片](https://huggingface.co/sarvamai/sarvam-105b-1711-bf16/tree/1ae81d33d59f8ab7e02debf6b8694e954ddfa81d)，独立于旧版量化。 |
 | Sarvam Translate v1 | [2025-06-01 官方 API](https://docs.sarvam.ai/changelog/2025/6/1)、[原始双分片](https://huggingface.co/sarvamai/sarvam-translate/tree/e0a7a6bc21665b568c0c624986d422f6d7f58326)。 |
 
+
+## 2026-12-26：补录语音厂商及巴西、泰国模型发布
+
+只记录可核验的第一方发布、原始文件元数据或正式 API；同报告尺寸合记，不以团队名单或未核实的学生身份计分。
+
+| 模型或报告 | 发布来源 |
+| --- | --- |
+| 哔哩哔哩 IndexTTS 1.0 | [2025-03-25 官方发布](https://github.com/index-tts/index-tts/blob/main/README.md)、[原始 gpt.pth 等文件](https://huggingface.co/IndexTeam/Index-TTS/tree/146f5cbb46b9c98ba1075ecf9d4b6cc4ad6b7f18)、[2502.05512](https://arxiv.org/abs/2502.05512)。 |
+| 哔哩哔哩 IndexTTS 1.5 | [2025-05-14 官方发布](https://github.com/index-tts/index-tts/blob/main/README.md)、[原始训练检查点](https://huggingface.co/IndexTeam/IndexTTS-1.5/tree/25851a6036dfd3095bb70fb3c8f49217104672c3)。 |
+| 哔哩哔哩 IndexTTS 2 | [2025-09-08 官方发布](https://github.com/index-tts/index-tts/blob/main/README.md)、[原始 gpt.pth/s2mel 等](https://huggingface.co/IndexTeam/IndexTTS-2/tree/740dcaff396282ffb241903d150ac011cd4b1ede)、[2506.21619](https://arxiv.org/abs/2506.21619)。 |
+| 哔哩哔哩 IndexTTS 2.5 | [2026-08-10 官方发布](https://github.com/index-tts/index-tts/blob/main/README.md)、[原始模型组件](https://huggingface.co/IndexTeam/IndexTTS-2.5/tree/c39ce5ba981572cb187443877ff559dfb246ce63)，模型卡引用不自动等同本版正式报告。 |
+| 小红书 FireRedASR | [2025-01-24 AED、02-17 LLM 官方发布](https://github.com/FireRedTeam/FireRedASR)、[原始 AED-L model.pth.tar](https://huggingface.co/FireRedTeam/FireRedASR-AED-L/tree/e57f5960d03cff1071ff7acbb409314d1e70ed3d)、[2501.14350v1](https://arxiv.org/abs/2501.14350v1)。 |
+| 小红书 FireRedASR2S / LLM | [2026-02-12 AED、02-25 LLM 官方发布](https://github.com/FireRedTeam/FireRedASR)、[原始 AED model.pth.tar](https://huggingface.co/FireRedTeam/FireRedASR2-AED/tree/2304afed56eacfee6256dee5937ed22ffa0b64ec)、[2603.10420v1](https://arxiv.org/abs/2603.10420v1)。 |
+| Fish Audio S1 / S1-mini | [2025-11-20 官方产品及蒸馏版介绍](https://fish.audio/blog/introducing-s1/)、[mini 权重目录（需许可）](https://huggingface.co/fishaudio/s1-mini/tree/main)，仅记录已证实的产品日期。 |
+| Fish Audio S2-Pro | [2026-03-10 官方发布](https://github.com/FishAudio/fish-speech/releases)、[原始双分片及 codec](https://huggingface.co/fishaudio/s2-pro/tree/1de9996b6be38b745688de084d87a5633f714e4e)、[2603.08823](https://arxiv.org/abs/2603.08823)。 |
+| Fish Audio Drama 3 | [2026-10-13 官方 API 公告](https://fish.audio/blog/fish-audio-drama-3/)、[原始十五分片及 codec](https://huggingface.co/fishaudio/drama-3/tree/9718202c34c295af2c12a665b715f2669797a2c3)、[2610.18010](https://arxiv.org/abs/2610.18010)。 |
+| Fish Audio S3 Pro | [2026-12-02 官方 API 上线](https://fish.audio/blog/fish-audio-s3-pro/)（s3-pro），基于 Drama 3 架构的新语音版本。 |
+| Fish Audio Transcribe 2 | [2026-12-02 官方 API 上线](https://fish.audio/blog/fish-audio-transcribe-2/)，Stream 2 和 Pro 两端点同系列合记。 |
+| Fish Audio Live 3 | [2026-11-10 官方实时语音交互产品发布](https://fish.audio/blog/introducing-live-3/)，仅产品/API 来源，不与后续 Realtime1-Mini 权重合并或重复计分。 |
+| Maritaca Sabiá 初代 | [2023-04-16 报告 2304.07880](https://arxiv.org/abs/2304.07880)、[2023-11-08 原厂权重记录](https://huggingface.co/maritaca-ai/sabia-7b/commits/main)、[2024-02-24 三分片重存版本](https://huggingface.co/maritaca-ai/sabia-7b/tree/a082d7feed07a2659a38cc2ddd1952396820365b)，Llama 持续预训练研究模型。 |
+| Maritaca Sabiá-2 | [2024-03-26 报告 2403.09887v2](https://arxiv.org/abs/2403.09887v2) 明示 MariTalk 使用；[官方 API 历史](https://docs.maritaca.ai/en/models)保留已下线版本记录。 |
+| Maritaca Sabiá-3 / Sabiazinho-3 | [报告 2410.12049v4](https://arxiv.org/abs/2410.12049v4)、[历史 API 型号](https://docs.maritaca.ai/en/models)，2024-09-09 及 11-13 版本分别记录，统一报告。 |
+| Maritaca Sabiá-4 / Sabiazinho-4 | [2026-01-19 Sabiá-4 官方发布](https://www.maritaca.ai/blog/sabia-4/)、[01-05 Sabiazinho-4](https://www.maritaca.ai/blog/sabiazinho-4/)、[2603.10213v1](https://arxiv.org/abs/2603.10213v1)。 |
+| Maritaca S5 | [2026-11-03 官方正式 API 上线](https://www.maritaca.ai/en/blog/S5/)、[API 文档](https://docs.maritaca.ai/en/models)，BR-SP 仅同一模型的区域端点。 |
+| Maritaca S5-nano | [2026-11-02 原始 BF16 双分片](https://huggingface.co/maritaca-ai/S5-nano/tree/fe3a3581c33cb22917770ef1987b7c6e30929425)、[独立 API 型号](https://docs.maritaca.ai/en/models)，不是 S5 的量化文件。 |
+| SCB 10X Typhoon 2 | [2025-01-09 官方发布](https://opentyphoon.ai/model/typhoon-2)、[2412.13702](https://arxiv.org/abs/2412.13702)。 |
+| SCB 10X Typhoon 2.1 Gemma | [2025-05-05 官方发布](https://opentyphoon.ai/model/typhoon-2-1-gemma)、[12B 原始五分片](https://huggingface.co/typhoon-ai/typhoon2.1-gemma3-12b/tree/c7bf9b738f7181484dcaa02df8c73666ea2f636d)，4B 与 12B 合记。 |
+| SCB 10X Typhoon 2.5 | [2025-10-20 官方发布](https://opentyphoon.ai/model/typhoon2-5)、[原始 API 型号](https://docs.opentyphoon.ai/en/models/)，4B/30B-A3B 系列合记。 |
+| SCB 10X Typhoon OCR | [2025-11-14 官方 API 记录](https://docs.opentyphoon.ai/en/models/)，2B 文档解析模型。 |
+| SCB 10X Typhoon ASR Realtime | [2025-09-08 官方 API 记录](https://docs.opentyphoon.ai/en/models/)，114M 流式语音识别模型。 |
+
 ## 2026-12-19：补录百度初代 ERNIE 和字节 12 月 API 发布
 
 - 百度 [ERNIE 1.0](https://arxiv.org/abs/1904.09223v1) 和 [ERNIE 2.0](https://arxiv.org/abs/1907.12412v1) 都有[飞桨官方原始权重发布记录](https://github.com/PaddlePaddle/ERNIE/blob/legacy/develop/README.zh.md#L110-L117)。ERNIE 2.0 初版与 [AAAI 正式发表版](https://ojs.aaai.org/index.php/AAAI/article/view/6428)署名一致，不重复计篇。
