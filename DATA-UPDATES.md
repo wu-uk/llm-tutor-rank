@@ -839,6 +839,50 @@
 
 本批仅补发布来源，不改变榜单；同报告、同模型格式及不同地区端点不重复计分。
 
+
+## 2026-12-26：补录 DeepSeek、InternLM、InternVL、AI2 和 IBM 官方模型来源
+
+| 模型或报告 | 发布来源 |
+| --- | --- |
+| DeepSeek V2 / Coder-V2 | [官方 API 更新记录](https://api-docs.deepseek.com/updates/)：V2 2024 年 5 月 17 日、6 月 28 日，Coder-V2 6 月 14 日、7 月 24 日；补历史上线来源。 |
+| DeepSeek V2.5 | [官方 API 更新记录](https://api-docs.deepseek.com/updates/)，2024 年 9 月 5 日及 12 月 10 日 V2.5-1210，合并编程与对话能力。 |
+| DeepSeek V3 | [2024 年 12 月 26 日官方发布](https://api-docs.deepseek.com/news/news1226/)及[2025 年 3 月 24 日 V3-0324 API 更新](https://api-docs.deepseek.com/updates/)，同系列版本来源。 |
+| DeepSeek R1 | [2025 年 1 月 20 日发布与 5 月 28 日 R1-0528 官方 API 更新](https://api-docs.deepseek.com/updates/)，不重复计分既有报告。 |
+| DeepSeek V3.1 | [2025 年 8 月 21 日首发、9 月 22 日 Terminus 官方 API 更新](https://api-docs.deepseek.com/updates/)。 |
+| DeepSeek V3.2 | [2025 年 9 月 29 日 V3.2-Exp](https://api-docs.deepseek.com/updates/)及[12 月 1 日 V3.2 / Speciale 发布](https://api-docs.deepseek.com/news/news251201/)，后者曾为限时 API；不将端点重复计作报告。 |
+| DeepSeek V4 / V4.1 早期发布 | [官方 API 更新记录](https://api-docs.deepseek.com/updates/)：2026 年 4 月 24 日 V4 首发，7 月 31 日 Flash-0731 公测，8 月 13 日 Pro 正式，9 月 10 日 V4.1 Flash；与已记录的 1017/1214 修订区分。 |
+| DeepSeek Janus-Pro | [2025 年 1 月 27 日官方发布](https://github.com/deepseek-ai/Janus)、[具名报告](https://arxiv.org/pdf/2501.17811v1#page=1)和[原始 7B 两分片](https://huggingface.co/deepseek-ai/Janus-Pro-7B/tree/5c3eb3fb2a3b61094328465ba61fcd4272090d67)。 |
+| DeepSeek JanusFlow | [2024 年 11 月 13 日官方发布](https://github.com/deepseek-ai/Janus)及[原始 1.3B 权重](https://huggingface.co/deepseek-ai/JanusFlow-1.3B/tree/ba759449ee790649850a00d39caddb0acf1c9132)，独立生成模型。 |
+| DeepSeek VL2 | [2024 年 12 月 13 日官方发布](https://github.com/deepseek-ai/deepseek-vl2)、[具名报告](https://arxiv.org/pdf/2412.10302v1#page=1)及[原始 Small 四分片](https://huggingface.co/deepseek-ai/deepseek-vl2-small/tree/6033e16432a1d771cf9fe4a6f894ff5e5e1459af)，同系列尺寸合记。 |
+| DeepSeek OCR | [2025 年 10 月 20 日官方发布](https://github.com/deepseek-ai/DeepSeek-OCR)、[具名报告](https://arxiv.org/pdf/2510.18234v1#page=1)与[原始权重](https://huggingface.co/deepseek-ai/DeepSeek-OCR/tree/9f30c71f441d010e5429c532364a86705536c53a)。 |
+| DeepSeek OCR 2 | [2026 年 1 月 27 日官方发布](https://github.com/deepseek-ai/DeepSeek-OCR-2)、[具名报告](https://arxiv.org/pdf/2601.20552v1#page=1)与[原始权重](https://huggingface.co/deepseek-ai/DeepSeek-OCR-2/tree/aaa02f3811945a91062062994c5c4a3f4c0af2b0)。 |
+| 上海 AI Lab InternLM 初代 20B | [2023 年 9 月 20 日官方公告](https://github.com/InternLM/InternLM#news)与[原始五分片](https://huggingface.co/internlm/internlm-20b/tree/80729bcf52fbc4553d965926b27304ac5e156d98)。 |
+| 上海 AI Lab InternLM2 | [2024 年 1 月 17 日官方发布](https://github.com/InternLM/InternLM#news)，7B/20B 同系列，[原始 7B Base 两分片](https://huggingface.co/internlm/internlm2-base-7b/tree/4d75220a242b74e5ae832e9553446cb4c205ee28)。 |
+| 上海 AI Lab InternLM2-Math | [2024 年 1 月 23 日官方发布](https://github.com/InternLM/InternLM#news)与[原始 7B 模型八分片](https://huggingface.co/internlm/internlm2-math-7b/tree/2e9e07ca1436918bdd3183e76c1f4d0ea67e5aa0)，7B/20B 合记。 |
+| 上海 AI Lab InternLM2 Reward | [2024 年 7 月 19 日官方发布](https://github.com/InternLM/InternLM#news)，1.8B/7B/20B 家族及[原始 7B 八分片](https://huggingface.co/internlm/internlm2-7b-reward/tree/853c9e6e0f71862785dd0b8eefca9609f8e720cb)。 |
+| 上海 AI Lab InternLM2.5 | [2024 年 7 月 3 日官方发布](https://github.com/InternLM/InternLM#news)，7B/Chat/1M 及后续 1.8B、20B；[原始 7B 两分片](https://huggingface.co/internlm/internlm2_5-7b/tree/0481d88c24f938d97226eb8556cf1de89ba60772)。 |
+| 上海 AI Lab InternLM3 | [2025 年 1 月 15 日官方发布](https://github.com/InternLM/InternLM#news)与[原始 8B Instruct 两分片](https://huggingface.co/internlm/internlm3-8b-instruct/tree/28c99415adaf61767bd1c619f4f99f308fdfd223)。 |
+| 上海 AI Lab InternVL2 | [2024 年 7 月 4 日官方发布](https://github.com/OpenGVLab/InternVL#news-)与[原始 8B 四分片](https://huggingface.co/OpenGVLab/InternVL2-8B/tree/6fb9ad6924f69424e57fab2ab061d707688f0296)，补原有报告来源。 |
+| 上海 AI Lab InternVL2.5 | [2024 年 12 月 5 日官方发布](https://github.com/OpenGVLab/InternVL#news-)与[原始 8B 四分片](https://huggingface.co/OpenGVLab/InternVL2_5-8B/tree/e9e4c0dc1db56bfab10458671519b7fa3dd29463)。 |
+| 上海 AI Lab InternVL2.5 MPO | [2024 年 12 月 20 日官方发布](https://github.com/OpenGVLab/InternVL#news-)与[独立后训练 8B 四分片](https://huggingface.co/OpenGVLab/InternVL2_5-8B-MPO/tree/4e8ad56dfb972d22caa1bccb60d2c10b41253c89)。 |
+| 上海 AI Lab InternVL3 | [2025 年 4 月 11 日官方发布](https://github.com/OpenGVLab/InternVL#news-)和[原始 8B 四分片](https://huggingface.co/OpenGVLab/InternVL3-8B/tree/853e3a797a661694b1b8ece0cb72dc2b23e3dac9)。 |
+| 上海 AI Lab InternVL3.5 | [2025 年 8 月 26 日官方发布](https://github.com/OpenGVLab/InternVL#news-)及[原始 8B 四分片](https://huggingface.co/OpenGVLab/InternVL3_5-8B/tree/9bb6a56ad9cc69db95e2d4eeb15a52bbcac4ef79)。 |
+| AI2 OLMo 初代 | [2024 年 2 月 1 日官方发布](https://allenai.org/blog/olmo-open-language-model-87ccfc95f580)、[报告](https://arxiv.org/abs/2402.00838v1)及[原始 7B 权重](https://huggingface.co/allenai/OLMo-7B/tree/0f605aa2bf7f9585bcedfa9b419326f15b453ddd)，尺寸和格式合记。 |
+| AI2 Molmo2 | [2025 年 12 月 11 日官方发布](https://allenai.org/blog/molmo2)、[报告](https://arxiv.org/abs/2601.10611v1)及[后续 O-7B 原始七分片](https://huggingface.co/allenai/Molmo2-O-7B/tree/784410650d12be9bc086118fdefa32d2c3bced86)。 |
+| AI2 Molmo3 | [2026 年 12 月 3 日官方发布](https://allenai.org/blog/molmo3)、[具名报告](https://allenai.org/papers/molmo3)及[原始 8B 八分片](https://huggingface.co/allenai/Molmo3-8B/tree/41612eb8cacef77d4e635c7c4b934c659fd9e41b)。 |
+| AI2 MolmoPoint | [2026 年 3 月 18 日官方发布](https://allenai.org/blog/molmopoint)、[具名报告](https://arxiv.org/pdf/2603.28069v1#page=1)与[原始 8B 八分片](https://huggingface.co/allenai/MolmoPoint-8B/tree/188130f961c8e0888a34e11121a1423c461a01ba)。 |
+| AI2 MolmoAct | [2025 年 8 月 12 日官方发布](https://allenai.org/blog/MolmoAct)、[报告](https://arxiv.org/abs/2508.07917v1)及[原始 7B 七分片](https://huggingface.co/allenai/MolmoAct-7B-D-0812/tree/936bcc40a2d9bda45cab41d11a06fbe2782ae360)，包含其他组件。 |
+| AI2 MolmoAct2 | [2026 年 5 月 5 日官方发布](https://allenai.org/blog/molmoact2)、[报告](https://arxiv.org/abs/2605.02881)及[原始五分片](https://huggingface.co/allenai/MolmoAct2/tree/e432d85f6e039edca44afb93c262f3084ab72a9c)。 |
+| AI2 MolmoWeb | [2026 年 3 月 24 日官方发布](https://allenai.org/blog/molmoweb)、[报告](https://arxiv.org/abs/2604.08516v1)与[原始 8B 八分片](https://huggingface.co/allenai/MolmoWeb-8B/tree/cc2e8462f0ebac3ae85cf762ba531d26de07b97e)。 |
+| AI2 MolmoMotion | [2026 年 6 月 17 日官方发布](https://allenai.org/blog/molmo-motion)、[报告](https://arxiv.org/abs/2606.18558v1)及[原始 4B H3 F30 权重](https://huggingface.co/allenai/MolmoMotion-4B-H3-F30/tree/3f5e790a511ff2cdf21c8d2a14cb4d8409c94629)。 |
+| AI2 olmOCR 2 | [2025 年 10 月 22 日官方发布](https://allenai.org/blog/olmocr-2)、[具名报告](https://arxiv.org/pdf/2510.19817v1#page=1)与[原始 7B BF16 四分片](https://huggingface.co/allenai/olmOCR-2-7B-1025/tree/7c6fa1611328bd17dbf5f3a07509d2b6fa2eba4e)。 |
+| IBM Granite 3.1 | [2024 年 12 月 18 日官方模型卡](https://huggingface.co/ibm-granite/granite-3.1-8b-instruct)、[发布公告](https://www.ibm.com/new/announcements/ibm-granite-3-1-powerful-performance-long-context-and-more)与[原始 8B Base 四分片](https://huggingface.co/ibm-granite/granite-3.1-8b-base/tree/39975ba909950a1bad8fa1cb6981d4d048b75553)。 |
+| IBM Granite 3.2 | [2025 年 2 月 26 日官方发布](https://www.ibm.com/new/announcements/ibm-granite-3-2-open-source-reasoning-and-vision)与[原始 8B 四分片](https://huggingface.co/ibm-granite/granite-3.2-8b-instruct/tree/610d8c6ee9c84ce51f6dfd7bc5c0215d95d49695)。 |
+| IBM Granite 3.3 | [2025 年 4 月 16 日官方发布](https://www.ibm.com/new/announcements/ibm-granite-3-3-speech-recognition-refined-reasoning-rag-loras)与[原始 8B Base 四分片](https://huggingface.co/ibm-granite/granite-3.3-8b-base/tree/cfb7adb44a974653cbb2ff883653971c54dba578)。 |
+| IBM Granite 4.1 | [2026 年 4 月 29 日官方发布](https://research.ibm.com/blog/granite-4-1-ai-foundation-models)及[原始 8B 四分片](https://huggingface.co/ibm-granite/granite-4.1-8b/tree/1504002f650e656a0a3789d99574df12e3e94ed0)，3/8/30B 同次发布。 |
+
+本批仅补原始发布或 API 出处，不改变榜单；同报告、同型号的格式和服务端点不重复计分。
+
 ## 2026-12-19：补录百度初代 ERNIE 和字节 12 月 API 发布
 
 - 百度 [ERNIE 1.0](https://arxiv.org/abs/1904.09223v1) 和 [ERNIE 2.0](https://arxiv.org/abs/1907.12412v1) 都有[飞桨官方原始权重发布记录](https://github.com/PaddlePaddle/ERNIE/blob/legacy/develop/README.zh.md#L110-L117)。ERNIE 2.0 初版与 [AAAI 正式发表版](https://ojs.aaai.org/index.php/AAAI/article/view/6428)署名一致，不重复计篇。
