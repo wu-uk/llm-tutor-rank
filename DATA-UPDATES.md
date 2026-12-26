@@ -594,6 +594,38 @@
 | CyberAgentLM 3 | [2024-07-09 官方发布](https://www.cyberagent.co.jp/news/detail/id=30463)、[22.5B 原始十个分片](https://huggingface.co/cyberagent/calm3-22b-chat/tree/055922aa0f0fb1fbfbc97a2e31134532485ee99b)，从头训练系列。 |
 
 
+## 2026-12-26：补录宇树、智元、星海图及日本、新加坡模型发布
+
+仅列第一方发布或原始文件元数据；同报告权重变体、专用后训练和许可受限记录均不自动增加个人计分。
+
+| 模型或报告 | 发布来源 |
+| --- | --- |
+| 宇树 UnifoLM-VLA-0 | [2026-01-29 官方发布记录](https://huggingface.co/unitreerobotics/UnifoLM-VLA-Libero/blob/1777d9bd607b545d43810e3743a59a369b94dcf3/README.md)、[Libero 原始权重](https://huggingface.co/unitreerobotics/UnifoLM-VLA-Libero/tree/f86b8c27ad4ad046f61de8e10d1388202735d719)，VLA/VLM/任务版本合记。 |
+| 宇树 UnifoLM-ER-1 / ER-Flow | [2026-09-11 官方发布](https://github.com/unitreerobotics/unifolm-wla/blob/main/README.md)、[ER-1 双分片](https://huggingface.co/unitreerobotics/UnifoLM-ER-1/tree/dfb321b4317a011ce80622b9305b5dbb6513241b)、[ER-Flow 双分片](https://huggingface.co/unitreerobotics/UnifoLM-ER-Flow/tree/f6dea62ca3fb42a633723b80d7f4b38b321f010e)。 |
+| 宇树 UnifoLM-WMA-0 | [2025-09-15 官方发布](https://github.com/unitreerobotics/unifolm-world-model-action/blob/main/README.md)、[原始 ckpt 文件元数据（需许可）](https://huggingface.co/unitreerobotics/UnifoLM-WMA-0-Base/tree/b7bb75323e8c614fb9b0d25905d07a0fc11e1793)，不下载受限权重。 |
+| 宇树 UnifoLM-WLA-1.0 | [2026-09-28 官方发布](https://github.com/unitreerobotics/unifolm-wla/blob/main/README.md)、[原始 Base 权重](https://huggingface.co/unitreerobotics/UnifoLM-WLA-1.0-Base/tree/dedc0612c4a921446db3a8cb0864bb7f7433329e)。 |
+| 智元 GO-1 | [2025-03-09 报告 2503.06669](https://arxiv.org/abs/2503.06669v1)、[9 月 4 日首次上传及双原始分片](https://huggingface.co/agibot-world/GO-1/tree/0bc37be9caa20b5b3d4a569ec462409072d3e244)，团队署名的详细名单暂不据此计分。 |
+| 智元 Genie-Envisioner | [2025-08-07 具名报告 2508.05635v1](https://arxiv.org/abs/2508.05635v1)、[8 月 8 日官方项目](https://github.com/AgibotTech/Genie-Envisioner-V1)、[原始快/慢权重](https://huggingface.co/agibot-world/Genie-Envisioner-v1.0/tree/797c0676521df1c9e6ff7f78d7e96b1d0a2b44c5)。 |
+| 智元 Genie-Envisioner-Sim 2.0 | [2026-05-26 2605.27491v1](https://arxiv.org/abs/2605.27491v1)、[6 月 24 日原始训练/蒸馏检查点](https://huggingface.co/agibot-world/Genie-Envisioner-Sim-v2.0/tree/65bce46a20966507be85e4d33359e5cc3c7d7751)，同报告变体合记。 |
+| 智元 EnerVerse-AC | [2025-05-14 具名报告 2505.09723v1](https://arxiv.org/abs/2505.09723v1)、[5 月 15 日原始检查点](https://huggingface.co/agibot-world/EnerVerse-AC/tree/ca05e55b9602666796d6591a981c7ec50d27fc58)；暂未核实符合条件的同期学生。 |
+| 智元 EgoCraft-4B-Base | [2026 年 12 月官方原始 safetensors](https://huggingface.co/agibot-world/EgoCraft-4B-Base/tree/d3e41e7437c20d124cf6ac7aa08057c38c8fed5c)，仓建立 12 月 15 日，未推断正式报告或个人分。 |
+| 星海图 Galaxea G0 / G0Plus | [2025-08-30 报告 2509.00576v1](https://arxiv.org/abs/2509.00576v1)、[9 月 9 日原始发布与后续 G0Plus](https://github.com/OpenGalaxea/GalaxeaVLA)、[原始及同系列后训练文件](https://huggingface.co/OpenGalaxea/G0-VLA/tree/d24d4d154e43e3c1f87a0633438729005b2bcc31)。 |
+| 星海图 Galaxea G0.5 | [2026 年 6 月原始模型元数据（需许可）](https://huggingface.co/OpenGalaxea/G05/tree/e312be81e90c56a55bcb26b57429bd39a335b449)、[官方许可与发布记录](https://github.com/OpenGalaxea/GalaxeaVLA/blob/main/LICENSE-G0.5)，仓建立 6 月 16 日，与 G0Plus 不混同。 |
+| Upstage Solar Open 100B | [2025-12-31 原始上传记录](https://huggingface.co/upstage/Solar-Open-100B/commits/main)、[102B 原始 42 分片](https://huggingface.co/upstage/Solar-Open-100B/tree/1f591439b14055004d1a5d1a975608953a022fea)，从头训练；不推断 Pro 3 是否另行训练。 |
+| ELYZA Japanese Llama 2 | [2023-08-29 7B 双分片](https://huggingface.co/elyza/ELYZA-japanese-Llama-2-7b/tree/976887c5891284db204320860bb84b71d598063e)、[12 月 27 日 13B 三分片](https://huggingface.co/elyza/ELYZA-japanese-Llama-2-13b/tree/24be61d31af8ac3e8c57d924c749ca3cf5f681ba)，日语续训系列。 |
+| ELYZA Japanese CodeLlama 7B | [2023-11-15 官方原始三分片](https://huggingface.co/elyza/ELYZA-japanese-CodeLlama-7b/tree/aea8bec46b107dced34d567937741d992e059ef3)，代码模型续训。 |
+| ELYZA Japanese Llama 3 | [2024-06-26 官方 8B 原始四分片](https://huggingface.co/elyza/Llama-3-ELYZA-JP-8B/tree/e6c316496ee7d9a11710c50229e8cb39b6b0a4a3)，不将 70B 演示视作开放权重。 |
+| ELYZA Thinking 1.0 Qwen 32B | [2025-05-01 官方原始 14 分片](https://huggingface.co/elyza/ELYZA-Thinking-1.0-Qwen-32B/tree/9388f7a04c30e16a430a9d2d941c40664eabe8f9)，推理后训练、Shortcut 同系列。 |
+| ELYZA Thinking 1.0 LLM-jp 4 | [2026-10-02 官方公告](https://elyza.ai/news/2026/10/02/rsiresearch)、[33B 双分片](https://huggingface.co/elyza/ELYZA-Thinking-1.0-llm-jp-4-33b/tree/6ca556b2ddc4642580752b3a1ae2d7e7681106fc) 与 [32B-A3B 双分片](https://huggingface.co/elyza/ELYZA-Thinking-1.0-llm-jp-4-32b-a3b/tree/5260ecc249f32ef5005ef940c78f41f130d9c468)，同系列训练。 |
+| rinna Bilingual GPT-NeoX 4B | [2023-07-31 官方原始权重](https://huggingface.co/rinna/bilingual-gpt-neox-4b/tree/803fb7671ac30766ffc6d21139d809b549ee26a3)、[报告 2404.01657](https://arxiv.org/abs/2404.01657)，实际 3.8B 从头训练，两个格式不重复。 |
+| Stockmark LLM 100B | [2024-05-16 官方公告](https://stockmark.co.jp/r-and-d/topics/20240516/)、[从头训练原始 40 分片](https://huggingface.co/stockmark/stockmark-100b/tree/903505384c90865b255f57cba93bf1d47b583900)。 |
+| Stockmark 2 100B | [2025-03-18 官方 beta 公告](https://stockmark.co.jp/r-and-d/topics/20250318/)、[beta 40 分片](https://huggingface.co/stockmark/stockmark-2-100b-instruct-beta/tree/4ae0ef52c6c304b4aa5bf54eecb93b3d89ff4cb5)、[7 月正式原始 40 分片](https://huggingface.co/stockmark/stockmark-2-100b-instruct/tree/98e959a472d0fcaf0c8b6576af19fe3cba7ca4ab)，第二代从头训练，同系列发行。 |
+| AI Singapore SEA-LION v1 | [2023 年 12 月官方项目](https://github.com/aisingapore/sealion/blob/main/models/sea-lion-v1/sea-lion-v1.md)、[7B 原始双分片](https://huggingface.co/aisingapore/sea-lion-7b/tree/786e4cdeecadaf6c0232ad7eca83d023de5f655d)，3B/7B 从头训练系列。 |
+| AI Singapore SEA-LION v2 | [2024 年 7 月官方项目](https://github.com/aisingapore/sealion/blob/main/models/sea-lion-v2/sea-lion-v2.md)、[Llama3 8B 续训原始四分片](https://huggingface.co/aisingapore/Llama-SEA-LION-v2-8B/tree/d318ba8db24b95287b9e080a6e667aaacf31e466)。 |
+| AI Singapore SEA-LION v3 | [2024 年 12 月官方项目及原始 8B 四分片](https://huggingface.co/aisingapore/Llama-SEA-LION-v3-8B/tree/60a1eb5e1715c1ddab28718c8659defa6d1c6397)。 |
+| AI Singapore SEA-LION v4 | [2025 年 8 月官方系列记录](https://github.com/aisingapore/sealion/blob/main/models/sea-lion-v4/sea-lion-v4.md)、[Gemma 27B 原始 12 分片](https://huggingface.co/aisingapore/Gemma-SEA-LION-v4-27B/tree/84691afa9c3dcabef162bbd042af3eca2ef0ddc5)，不同模型大小不重复计分。 |
+
+
 ## 2026-12-19：补录百度初代 ERNIE 和字节 12 月 API 发布
 
 - 百度 [ERNIE 1.0](https://arxiv.org/abs/1904.09223v1) 和 [ERNIE 2.0](https://arxiv.org/abs/1907.12412v1) 都有[飞桨官方原始权重发布记录](https://github.com/PaddlePaddle/ERNIE/blob/legacy/develop/README.zh.md#L110-L117)。ERNIE 2.0 初版与 [AAAI 正式发表版](https://ojs.aaai.org/index.php/AAAI/article/view/6428)署名一致，不重复计篇。
