@@ -726,6 +726,41 @@
 | Speechmatics Melia 1 | [2026-06-17 官方批处理生产预览](https://www.speechmatics.com/company/articles-and-news/introducing-melia-multilingual-speech-to-text-model)，不将预览写为全面商用。 |
 | Gladia Solaria-3 | [2026-06-10 官方 API](https://www.gladia.io/blog/solaria-3-speech-to-text-model-for-european-languages)。 |
 
+
+## 2026-12-26：补录 AI21、xAI、Cohere 和昆仑万维模型发布
+
+| 模型或报告 | 发布来源 |
+| --- | --- |
+| AI21 Jamba 1.5 Mini / Large | [2024 年 8 月 22 日官方发布](https://www.ai21.com/blog/announcing-jamba-model-family/)及[API 历史型号](https://docs.ai21.com/docs/jamba-foundation-models)；[报告首页](https://arxiv.org/pdf/2408.12570v1#page=1)仅团队署名。 |
+| AI21 Jamba 1.6 Mini / Large | [2025 年 3 月 6 日官方发布](https://www.ai21.com/blog/introducing-jamba-1-6/)和[API 型号](https://docs.ai21.com/docs/jamba-foundation-models)，两个规格合记。 |
+| AI21 Jamba 1.7 | [2025 年 7/8 月 API 型号目录](https://docs.ai21.com/docs/jamba-foundation-models)，Large 与 Mini 合记，未核实同版本具名报告。 |
+| AI21 Jamba 2 | [2026 年 1 月 8 日官方发布](https://www.ai21.com/blog/introducing-jamba2/)和[Mini API](https://docs.ai21.com/docs/jamba-foundation-models)，3B 与 Mini 52B 合记。 |
+| xAI Grok 2 文本与视觉 | [2024 年 12 月 14 日官方 API 日志](https://docs.grok.com/developers/release-notes)，grok-2-1212 与 grok-2-vision-1212 合记。 |
+| xAI Grok 3 | [2025 年 4 月 3 日 API 正式发布](https://docs.grok.com/developers/release-notes)。 |
+| xAI Grok 4.20 | [2026 年 3 月 10 日 API 发布](https://docs.grok.com/developers/release-notes)，单 Agent 与多 Agent 型号合记。 |
+| xAI Grok 4.5 | [2026 年 7 月 8 日 API 发布](https://docs.grok.com/developers/release-notes)，后续地区开放不另计。 |
+| xAI Grok Voice 1/2/3 | [官方 API 日志](https://docs.grok.com/developers/release-notes)分别记录 2026 年 4 月 23 日、7 月 29 日、10 月 14 日版本；同一语音产品家族。 |
+| xAI Grok Voice Transcribe 2.0 | [2026 年 9 月 17 日官方 API 日志](https://docs.grok.com/developers/release-notes)，独立语音转写型号。 |
+| Cohere Aya Vision | [2025 年 3 月 4 日官方公告](https://docs.cohere.com/changelog/aya-vision-announcement)、[8B/32B API](https://docs.cohere.com/docs/aya-vision)及[技术报告](https://arxiv.org/pdf/2505.08751v1)。 |
+| Cohere Tiny Aya | [2026 年 2 月 17 日官方发布](https://cohere.com/blog/cohere-labs-tiny-aya)、[模型文档](https://docs.cohere.com/docs/tiny-aya)及[具名报告](https://arxiv.org/pdf/2603.11510v1#page=1)，多语言变体合记。 |
+| Cohere Command A+ | [2026 年 5 月 20 日官方 API 发布](https://docs.cohere.com/v2/changelog/command-a-plus-05-2026)，218B/25B MoE。 |
+| Cohere North Mini Code | [2026 年 6 月 9 日官方发布](https://docs.cohere.com/changelog/north-mini-code-1-0)，30B/3B 型号。 |
+| Cohere North Small Translate | [2026 年 9 月 9 日官方 API 日志](https://docs.cohere.com/v2/changelog)，型号 north-small-translate-1.0。 |
+| Cohere Parse 5.0/5.1 | [2026 年 8 月 27 日、12 月 16 日官方 API 日志](https://docs.cohere.com/v2/changelog)，同一文档解析模型家族。 |
+| Cohere Transcribe 2 / 2 Nano | [2026 年 12 月 7 日官方 API 日志](https://docs.cohere.com/v2/changelog)，2B 与 450M 两规格合记。 |
+| Cohere Transcribe Arabic | [2026 年 7 月 7 日官方 API 日志](https://docs.cohere.com/v2/changelog)，单独训练的阿拉伯语转写型号。 |
+| 昆仑万维 Skywork Reward v1 | [2024 年 9 月 5 日原生模型上传及官方仓库](https://github.com/SkyworkAI/Skywork-Reward)、[原始 4 分片权重](https://huggingface.co/Skywork/Skywork-Reward-Llama-3.1-8B/tree/c2a90b9e673a425aba7089029be99f16bf5782ee)和[10 月 24 日报告](https://arxiv.org/abs/2410.18451v1)。 |
+| 昆仑万维 Skywork o1 Open | [2024 年 11 月原始 4 分片权重及模型卡](https://huggingface.co/Skywork/Skywork-o1-Open-Llama-3.1-8B/tree/9ce70157acc0dd956d344206f5b221b28a6ee7c9)，与后续 OR1 不同；11 月 26 日为仓库创建日。 |
+| 昆仑万维 Skywork MindLink | [2025 年 8 月 1 日创建的原始 32B 权重库](https://huggingface.co/Skywork/MindLink-32B-0801/tree/1c102e4027b8f9788bec9587c4a78da8150639ba)，32B/72B 同家族，14 分片；基于第三方基座另行训练。 |
+| 昆仑万维 Skywork SWE-32B | [2025 年 6 月 24 日具名报告](https://arxiv.org/abs/2506.19290v1)与[原始 14 分片权重](https://huggingface.co/Skywork/Skywork-SWE-32B/tree/f39ff4903266ec098e7336a82caac134f7a67355)。 |
+| 昆仑万维 Skywork VL-Reward | [2025 年 4 月 24 日模型卡](https://huggingface.co/Skywork/Skywork-VL-Reward-7B/tree/cfc6496e451f4e636d7e78ce6249a4ee0efb89a1)和[5 月 12 日报告](https://arxiv.org/abs/2505.07263v1)，原始权重目录有访问条件。 |
+| 昆仑万维 Skywork Reward v2 | [2025 年 7 月 2 日报告](https://arxiv.org/abs/2507.01352v1)及[原始 4 分片 Qwen3-8B 权重](https://huggingface.co/Skywork/Skywork-Reward-V2-Qwen3-8B/tree/6f19fdefb933293d4898bdb59a96f7223d998659)。 |
+| 昆仑万维 UniPic3 | [2026 年 1 月团队署名报告](https://arxiv.org/abs/2601.15664v1)与[原始生成器、文本编码器、VAE 权重](https://huggingface.co/Skywork/Unipic3/tree/c1f8544efa4cfcb0e1f937c51053d477c8171a57)，1 月 28 日补齐文件，与 UniPic2 不同。 |
+| 昆仑万维 Matrix-3D | [2025 年 8 月报告](https://arxiv.org/abs/2508.08086)与[原始模型文件](https://huggingface.co/Skywork/Matrix-3D/tree/9f23eda5300f2a44d1256ecaf54a7808e69d7daa)，5 个权重文件，目录有访问条件，未核实首发日期。 |
+| 昆仑万维 SkyworkVL-38B | [2025 年 3 月 16 日原始权重上传](https://huggingface.co/Skywork/SkyworkVL-38B/tree/32b5221ef761630fd64eb0dd3d5d3a3767233f27)，16 分片，基于 InternVL2.5 另行训练。 |
+
+本批为发布来源补录，均未新增经核实的同期师生共同署名，不改变排名。
+
 ## 2026-12-19：补录百度初代 ERNIE 和字节 12 月 API 发布
 
 - 百度 [ERNIE 1.0](https://arxiv.org/abs/1904.09223v1) 和 [ERNIE 2.0](https://arxiv.org/abs/1907.12412v1) 都有[飞桨官方原始权重发布记录](https://github.com/PaddlePaddle/ERNIE/blob/legacy/develop/README.zh.md#L110-L117)。ERNIE 2.0 初版与 [AAAI 正式发表版](https://ojs.aaai.org/index.php/AAAI/article/view/6428)署名一致，不重复计篇。
