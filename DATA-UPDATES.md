@@ -761,6 +761,43 @@
 
 本批为发布来源补录，均未新增经核实的同期师生共同署名，不改变排名。
 
+
+## 2026-12-26：补录地平线、小鹏、昆仑万维及海外模型发布
+
+| 模型或报告 | 发布来源 |
+| --- | --- |
+| 昆仑万维 Skywork 初代 13B | [2023 年 10 月 30 日官方发布](https://github.com/SkyworkAI/Skywork)、[报告](https://arxiv.org/abs/2310.19341v1)与原始 [Base](https://huggingface.co/Skywork/Skywork-13B-base/tree/bc35915066fbbf15b77a1a4a74e9b574ab167816)、[Math](https://huggingface.co/Skywork/Skywork-13B-Math/tree/70d1740208c8ba39f9ba250b22117ec25311ab33) 权重目录，同系列规格合记。 |
+| 昆仑万维 Skywork-MoE | [2024 年 6 月 3 日官方发布](https://github.com/SkyworkAI/Skywork-MoE)、[报告](https://arxiv.org/abs/2406.06563v1)与[146B/22B 原始权重](https://huggingface.co/Skywork/Skywork-MoE-Base/tree/ede88fda5d824769b73ca29e0a49de0e695de9d4)。 |
+| 昆仑万维 SkyReels-A1 | [2025 年 2 月 18 日模型卡](https://huggingface.co/Skywork/SkyReels-A1/tree/6cee256d5ea38dbbe87ff026566c95b6401d3124)与[具名报告](https://arxiv.org/pdf/2502.10841v1#page=1)，权重含训练模型及评估组件，区别于 V1。 |
+| 昆仑万维 SkyReels-A2 | [2025 年 4 月 3 日官方发布](https://github.com/SkyworkAI/SkyReels-A2)、[具名报告](https://arxiv.org/abs/2504.02436v1)与[原始模型及组件](https://huggingface.co/Skywork/SkyReels-A2/tree/38317fafad89206ac051deaaf1db58e68bdc61fb)。 |
+| 昆仑万维 Skywork-Critic | [2024 年 9 月官方模型卡与 8B 原始权重](https://huggingface.co/Skywork/Skywork-Critic-Llama-3.1-8B/tree/825f34599593c0145be91644be233d5c634b2380)，生成式判别模型，区别于标量 Reward；所引 Meta 方法不是本模型报告。 |
+| BigCode StarCoder / StarCoderBase | [2023 年 5 月 4 日官方发布](https://huggingface.co/blog/starcoder)、[具名报告](https://arxiv.org/pdf/2305.06161v1#page=1)与[原始权重目录](https://huggingface.co/bigcode/starcoder/tree/827cd7721231872c152e3faef5cae1b22964ed58)，模型访问有条件。 |
+| BigCode StarCoder2 | [2024 年 2 月 28 日官方发布](https://huggingface.co/blog/starcoder2)、[具名报告](https://arxiv.org/pdf/2402.19173v1#page=1)与[NVIDIA 15B 原始权重](https://huggingface.co/bigcode/starcoder2-15b/tree/46d44742909c03ac8cee08eb03fdebce02e193ec)，ServiceNow 3B、HF 7B 同家族。 |
+| Microsoft Phi-1 / Phi-1.5 | 2023 年[初代报告](https://www.microsoft.com/en-us/research/publication/textbooks-are-all-you-need/)、[1.5 报告](https://www.microsoft.com/en-us/research/publication/textbooks-are-all-you-need-ii-phi-1-5-technical-report/)与[1.5 原始权重](https://huggingface.co/microsoft/phi-1_5/tree/77aa61eeac94fbf33d492b9f2744c98b42d5b5eb)，分别训练，作同系列早期来源记录。 |
+| Microsoft Phi-2 | [2023 年 12 月 12 日 Azure 模型发布](https://www.microsoft.com/en-us/research/blog/phi-2-the-surprising-power-of-small-language-models/)及[原始两分片权重](https://huggingface.co/microsoft/phi-2/tree/810d367871c1d460086d9f82db8696f2e0a0fcd0)。 |
+| Microsoft Phi-3.5 | [2024 年 8 月官方发布](https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/discover-the-new-multi-lingual-high-quality-phi-3-5-slms/4225280/)与[原始 MoE 17 分片](https://huggingface.co/microsoft/Phi-3.5-MoE-instruct/tree/43688451b462a3351d8580625ebe1931adb3986d)，非 Phi-3 的量化版本。 |
+| NVIDIA Nemotron 3 Ultra | [2026 年 6 月 4 日官方发布](https://developer.nvidia.com/blog/nvidia-nemotron-3-ultra-powers-faster-more-efficient-reasoning-for-long-running-agents/)、[技术报告](https://research.nvidia.com/labs/nemotron/files/NVIDIA-Nemotron-3-Ultra-Technical-Report.pdf)及[550B/A55B Base BF16 225 分片](https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-Base-BF16/tree/9f5b80e4845884eb8da03353b0b176503631e034)。 |
+| NVIDIA Nemotron 3 Nano Omni | [2026 年 4 月 28 日官方发布](https://developer.nvidia.com/blog/nvidia-nemotron-3-nano-omni-powers-multimodal-agent-reasoning-in-a-single-efficient-open-model/)、[团队署名报告](https://arxiv.org/pdf/2604.24954v1#page=1)和[原始 BF16 17 分片](https://huggingface.co/nvidia/Nemotron-3-Nano-Omni-30B-A3B-Reasoning-BF16/tree/e5e9932441de940c9a62185c870ea5bcd4cd24e2)。 |
+| NVIDIA Nemotron Nano 2 VL | [2025 年 10 月 28 日官方发布](https://developer.nvidia.com/blog/develop-specialized-ai-agents-with-new-nvidia-nemotron-vision-rag-and-guardrail-models)与[12B 原始 BF16 七分片](https://huggingface.co/nvidia/NVIDIA-Nemotron-Nano-12B-v2-VL-BF16/tree/ca9543b126e8bf3176916d3d305ccc415f89fd4d)。 |
+| Aleph Alpha Pharia 1 | [2024 年 8 月 26 日官方发布](https://aleph-alpha.com/en/blog/introducing-pharia-1-llm-transparent-and-compliant/)及[7B control 原始权重](https://huggingface.co/Aleph-Alpha/Pharia-1-LLM-7B-control/tree/da14cc4984b8d0bacbed1f034d6187b56449749a)，control、aligned 同家族。 |
+| Aleph Alpha Bienenelfe 1 | [2026 年 10 月 3 日官方发布](https://aleph-alpha.com/en/blog/bienenelfe-has-landed-a-sovereign-open-weight-model/)与[78B/3B 权重目录](https://huggingface.co/Aleph-Alpha/Bienenelfe-1/tree/7576af3f70ffc13a1c2e75e7b370ac709c16eb6d)；未公开的 Origin 不计。 |
+| Aleph Alpha Bienenelfe 1.1 | [2026 年 11 月 23 日官方发布](https://aleph-alpha.com/en/blog/bienenelfe-1-1/)及[官方 FP8 31 分片](https://huggingface.co/Aleph-Alpha/Bienenelfe-1.1/tree/240734afff498ddbb37064bd4f37e98cde4dd2bf)，75B 版改变稀疏注意力架构，不仅是量化。 |
+| Aleph Alpha Bienenelfe Mini | [2026 年 12 月 12 日官方发布](https://aleph-alpha.com/en/blog/bienenelfe-mini/)、[报告](https://aleph-alpha.com/downloads/bienenelfe_mini_-_tech_report.pdf#page=1)及[原始 BF16 分支五分片](https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini/tree/50bf0e920e5d51d3b10271a9c9a91c3381ac1e09)，另行预训练的 11.9B/0.65B 模型。 |
+| Hugging Face H4 Zephyr 7B | [2023 年 10 月 25 日具名报告](https://arxiv.org/pdf/2310.16944v1#page=1)及[原始 Beta 权重](https://huggingface.co/HuggingFaceH4/zephyr-7b-beta/tree/892b3d7a7b1cf10c7a701c60881cd93df615734c)，基于 Mistral 独立后训练，alpha/beta 合记，区别于 StableLM Zephyr。 |
+| 地平线 WAX | [2026 年 12 月 3 日具名报告](https://arxiv.org/pdf/2612.06185v1#page=1)与[12 月 21 日两套原始任务权重](https://huggingface.co/HorizonRobotics/WAX/tree/2117ca4cee879976a5956f16ae0dc1d304ec0366)，未核实同期师生身份。 |
+| 地平线 3D-Fixer | [2026 年 3 月 23 日原始模型目录](https://huggingface.co/HorizonRobotics/3D-Fixer/tree/cc14c1c6412301854f1a1d519fa1eb66596dd97d)、[开发仓库](https://github.com/HorizonRobotics/3D-Fixer)及[具名报告](https://arxiv.org/pdf/2604.04406v1#page=1)，同权重不同格式不另计。 |
+| 地平线 IGGT4D | [2026 年 7 月具名报告](https://arxiv.org/pdf/2607.19228v1#page=1)和[8 月 31 日创建的原始模型目录](https://huggingface.co/HorizonRobotics/IGGT4D/tree/8c9ab333126ba99ed02be38464c2a05c30b135c1)，访问有条件，未核实首发日。 |
+| 地平线 RoboTransfer | [2025 年 5 月具名报告](https://arxiv.org/pdf/2505.23171v1#page=1)及[7 月 18 日原始模型目录](https://huggingface.co/HorizonRobotics/RoboTransfer/tree/dc3ee427487e0f1c98e14314826226476932f32d)，五个权重文件。 |
+| 地平线 Aux-Think | [2025 年 5 月具名报告](https://arxiv.org/pdf/2505.11886v1#page=1)及[8 月 4 日起上传的原始权重](https://huggingface.co/HorizonRobotics/Aux-Think/tree/96003c16fd69cbcdc7d2cc0dbfa1f8811b142535)，含 LLM 四分片和其他组件。 |
+| 地平线 FineGrasp | [2025 年 7 月具名报告](https://arxiv.org/pdf/2507.05978v1#page=1)和[7 月 14/15 日原始真实/模拟模型](https://huggingface.co/HorizonRobotics/FineGrasp/tree/f09bb0ec25a883617e01552ae14b6f720b71572a)，后续格式转换不另计。 |
+| 小鹏 DIAL | [2026 年 3 月 31 日具名报告](https://arxiv.org/pdf/2603.29844v1#page=1)、[3 月 30 日原始 3B few/full 权重](https://huggingface.co/xpeng-robotics/DIAL_checkpoints/tree/a8d8d69350281dd54ff62e1a50f817789384ac01)和[官方仓库](https://github.com/xpeng-robotics/DIAL)，两个训练规格合记。 |
+| 地平线 Progress-Think | [2025 年 11 月 21 日具名报告](https://arxiv.org/abs/2511.17097v1)及[2026 年 3 月 13 日原始动作与进度模型](https://huggingface.co/HorizonRobotics/Progress-Think/tree/77c763b4c242f28fe6d0421aa3820d22f348035e)。 |
+| 地平线 MonoDream | [AAAI 具名论文](https://ojs.aaai.org/index.php/AAAI/article/download/37974/41936#page=1)与[2025 年 11 月 26 日原始模型](https://huggingface.co/HorizonRobotics/MonoDream/tree/4991b990207d703e9da242722a177a0b5171717f)，四个权重文件。 |
+| 地平线 HoloMotion-1 | [2026 年 4 月初始模型发布](https://github.com/HorizonRobotics/HoloMotion)、[5 月 14 日报告](https://arxiv.org/abs/2605.15336v1)及[原始动作追踪模型目录](https://huggingface.co/HorizonRobotics/HoloMotion_models/tree/0ce5f784d80280a2c6c5e1793a3107fd502f5503)，[HoloMotion-1.5](https://arxiv.org/pdf/2611.41643v1#page=1) 的 0.4B MoE 原始政策权重于 12 月 1 日发布，作为同一 1.x 系列，导出格式不另计。 |
+| 地平线 HoloMotion-2 | [2026 年 12 月 24 日 v2.1 原始跟踪政策及教师 Actor](https://huggingface.co/HorizonRobotics/HoloMotion_models/tree/0ce5f784d80280a2c6c5e1793a3107fd502f5503/HoloMotion_motion_tracking_model_v2.1.0)，10 月 v2.0 与同版本 ONNX 导出合记。 |
+
+仅补录核实的官方发布来源，未核实新的同期师生共同署名，不改变榜单。
+
 ## 2026-12-19：补录百度初代 ERNIE 和字节 12 月 API 发布
 
 - 百度 [ERNIE 1.0](https://arxiv.org/abs/1904.09223v1) 和 [ERNIE 2.0](https://arxiv.org/abs/1907.12412v1) 都有[飞桨官方原始权重发布记录](https://github.com/PaddlePaddle/ERNIE/blob/legacy/develop/README.zh.md#L110-L117)。ERNIE 2.0 初版与 [AAAI 正式发表版](https://ojs.aaai.org/index.php/AAAI/article/view/6428)署名一致，不重复计篇。
