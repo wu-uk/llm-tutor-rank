@@ -980,6 +980,40 @@
 
 本批仅补官方发布及原始权重出处，部分历史机器人检查点仅核实官方发布说明；未核实同期师生身份，不改变榜单。
 
+## 2026-12-27：补录腾讯、商汤、Recraft、Ideogram、Genmo 与 Resemble AI 模型发布
+
+| 模型或报告 | 发布来源 |
+| --- | --- |
+| 腾讯 OmniEVIE-4B | [2026 年 11 月 24 日原始模型库](https://huggingface.co/tencent/OmniEVIE-4B/tree/5a23e3fef7af4c5938bb181eb5c6fbc7bf17e7b2)及[报告 2611.32203](https://arxiv.org/abs/2611.32203)，多模态多向量检索。 |
+| 腾讯 WeVisOne-VL | [2026 年 10 月 22 日原始 4B 模型库](https://huggingface.co/tencent/WeVisOne-VL-4B/tree/6b44a45873b4bbc7dca383922504430dc60eca23)及[报告 2610.31329](https://arxiv.org/abs/2610.31329)，完整模型与 mask decoder。 |
+| 腾讯 WeVisDoc | [2026 年 9 月 16 日原始 4B 模型库](https://huggingface.co/tencent/WeVisDoc-4B/tree/1754bfa79ba1a6e24aacc001da2e7bb39b9fbc34)及[报告 2609.20423](https://arxiv.org/abs/2609.20423)，文档解析继续训练。 |
+| 腾讯 ContextPilot-14B | [2026 年 8 月 27 日原始六分片](https://huggingface.co/tencent/ContextPilot-14B/tree/8eafd8356c5c5e713e92e623c8f1d346de6d0f95)及[报告 2608.28476](https://arxiv.org/abs/2608.28476)，Agent 上下文管理。 |
+| 腾讯 R3-embedding | [2026 年 7 月 8 日原始 0.6B 模型库](https://huggingface.co/tencent/R3-embedding-0.6b/tree/9df7e112330d858f4fd0a9d1aa5e1def15d5d25a)及[报告 2606.03565](https://arxiv.org/abs/2606.03565)。 |
+| Recraft V2 | [2024 年 3 月 13 日官方从头训练模型发布](https://www.recraft.ai/blog/recraft-v2)及[官方 API 文档](https://www.recraft.ai/docs)。 |
+| Recraft V3 | [2024 年 10 月 30 日官方发布](https://www.recraft.ai/blog/recraft-introduces-a-revolutionary-ai-model-that-thinks-in-design-language)及[11 月 8 日 API 公告](https://www.recraft.ai/blog/discover-the-power-of-recrafts-image-generation-api)，图像及原生矢量同组。 |
+| Recraft V4 | [2026 年 2 月 17 日官方发布/API](https://www.recraft.ai/blog/introducing-recraft-v4-design-taste-meets-image-generation)，Standard/Pro/Vector 同组。 |
+| Recraft V4.1 | [2026 年 5 月 14 日官方 API 发布](https://www.recraft.ai/blog/recraft-v4-1-more-beautiful-by-nature)及[11 月 13 日 Flash V2 更新](https://feedback.recraft.ai/announcements/recraft-v41-flash-v2-the-fastest-model-just-got-better)，同代合记。 |
+| Ideogram 0.1 | [2023 年 8 月 29 日从头训练的初代模型公开发布](https://ideogram.ai/publicly-available)及[官方发布历史](https://ideogram.ai/features/about/)。 |
+| Ideogram 3.0 | [2025 年 3 月 26 日官方发布历史](https://ideogram.ai/features/about/)及[API](https://developer.ideogram.ai/v1/api-reference)，原生图像生成。 |
+| Ideogram 4.0 | [2026 年 6 月 3 日官方发布历史](https://ideogram.ai/features/about/)、[技术博客](https://ideogram.ai/blog/ideogram-4.0/)及[API](https://developer.ideogram.ai/v1/api-reference)，量化格式不独立。 |
+| Ideogram 4.6 | [2026 年 11 月 19 日官方发布](https://ideogram.ai/features/about/)、[API](https://developer.ideogram.ai/ideogram-api/models)及[12 月 9 日原始 Dev 模型公开元数据](https://huggingface.co/ideogram-ai/Ideogram-4.6-dev/tree/3293483fef40536b15b2edbb9696ecb870432493)，许可限制。 |
+| Ideogram Vector | [2026 年 10 月 22 日官方发布历史](https://ideogram.ai/features/about/)，SVG 生成，训练细节待核。 |
+| Genmo Mochi1 | [2024 年 10 月 22 日官方发布](https://www.genmo.ai/blog/mochi-1-a-new-sota-in-open-text-to-video)，10B AsymmDiT；仅核实官方发布公告，权重元数据访问受限。 |
+| Resemble Chatterbox v3 | [2026 年 6 月 10 日官方发布](https://www.resemble.ai/resources/chatterbox-multilingual-v3-tts-with-embedded-watermarking-for-25-languages)，水印多语言语音，模型权重和 NIM 发布说明。 |
+| Resemble Chatterbox Nano / Flash | [2026 年 7 月 6 日官方发布](https://www.resemble.ai/resources/chatterbox-nano-and-flash-speed-at-the-edge-throughput-at-scale)、[Nano 原始权重](https://huggingface.co/ResembleAI/chatterbox-nano/tree/71ccd1d0081b430592cea481f4307e764e07bc64)及[Flash 官方模型](https://huggingface.co/ResembleAI/chatterbox-flash)，端侧与扩散式训练模型，历史商用服务已退役。 |
+| Resemble Chatterbox Turbo | [2025 年 12 月 2 日原始 350M 模型库](https://huggingface.co/ResembleAI/chatterbox-turbo/tree/749d1c1a46eb10492095d68fbcf55691ccf137cd)及[官方项目](https://github.com/resemble-ai/chatterbox)，蒸馏训练模型。 |
+| 腾讯 KaLM-Embedding Gemma3-12B | [2025 年 11 月 4 日原始五分片模型库](https://huggingface.co/tencent/KaLM-Embedding-Gemma3-12B-2511/tree/abc75fb06c81986159d6b226281ca3453726250e)，[系列报告 2501.01028](https://arxiv.org/abs/2501.01028)及[2506.20923](https://arxiv.org/abs/2506.20923)，未将旧报告认作该版正式作者。 |
+| 腾讯 Youtu-HiChunk | [2026 年 2 月 3 日原始模型库](https://huggingface.co/tencent/Youtu-HiChunk/tree/a0a9d5049460f1b2cd2027b085a1c184b945781c)、[官方项目](https://github.com/TencentCloudADP/hichunk)及[报告 2509.11552](https://arxiv.org/abs/2509.11552)，层次文本切分训练。 |
+| 腾讯 TCAndon-Router | [2026 年 1 月 7 日原始双分片](https://huggingface.co/tencent/TCAndon-Router/tree/14c2f8fdd32e4383bfbca22593f16723ccbacc01)及[报告 2601.04544](https://arxiv.org/abs/2601.04544)，企业 Agent 路由 SFT 与 DAPO 训练。 |
+| 腾讯 SongPrep-7B | [2025 年 9 月 19 日原始模型库](https://huggingface.co/tencent/SongPrep-7B/tree/6edc795084e2c564d721a5317bc17fea1226785b)及[报告 2509.17404](https://arxiv.org/abs/2509.17404)，音频结构与转录训练模型。 |
+| 商汤 NavInOne-8B | [2026 年 12 月 17 日原始四分片](https://huggingface.co/sensenova/NavInOne-8B/tree/2815c17af925ff3933cef438a595404aa9b32c2a)及[报告 2612.37792](https://arxiv.org/abs/2612.37792)，导航训练模型。 |
+| 商汤 SenseNova-Vision-7B-MoT | [2026 年 6 月 29 日原始模型库](https://huggingface.co/sensenova/SenseNova-Vision-7B-MoT/tree/79548fcc5b954598799b9317f8d3ec5e347d5c0e)及[报告 2607.06560](https://arxiv.org/abs/2607.06560)，视觉指令训练，非商业许可。 |
+| 商汤 SenseNova-MARS | [2026 年 1 月 29 日原始 32B 十四分片](https://huggingface.co/sensenova/SenseNova-MARS-32B/tree/729cf1343eea0f6f1640e54bccddb6c7162c6022)及[报告 2512.24330](https://arxiv.org/abs/2512.24330)，8B/32B 同组视觉 Agent。 |
+| 商汤 InteractiveOmni | [2025 年 11 月 29 日原始 8B 五分片](https://huggingface.co/sensenova/InteractiveOmni-8B/tree/56f0e4740341c111965d82354d56739d6ee90a93)及[报告 2510.13747](https://arxiv.org/abs/2510.13747)，4B/8B 同组。 |
+| 商汤 ConsistCompose | [2026 年 2 月 25 日原始模型库](https://huggingface.co/sensenova/ConsistCompose-BAGEL-7B-MoT/tree/6419fdace5a4a2837214e3f8ce1868420f3f73d0)及[报告 2511.18333](https://arxiv.org/abs/2511.18333)，基于 BAGEL 的布局生成。 |
+
+本批只补官方模型发布、模型库创建记录与原始权重元数据，不将版本、格式或报告直接折算为师生共同署名分数。
+
 ## 2026-12-19：补录百度初代 ERNIE 和字节 12 月 API 发布
 
 - 百度 [ERNIE 1.0](https://arxiv.org/abs/1904.09223v1) 和 [ERNIE 2.0](https://arxiv.org/abs/1907.12412v1) 都有[飞桨官方原始权重发布记录](https://github.com/PaddlePaddle/ERNIE/blob/legacy/develop/README.zh.md#L110-L117)。ERNIE 2.0 初版与 [AAAI 正式发表版](https://ojs.aaai.org/index.php/AAAI/article/view/6428)署名一致，不重复计篇。
