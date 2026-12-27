@@ -1078,6 +1078,37 @@
 以上均未完成同版具名高校教师和同期学生身份核实，不增加计分。历史 API 及受访问条款限制的权重不宣称可直接调用或下载。
 
 
+## 2026-12-27：智源、零一万物、Together、Nous 和 Zyphra 模型来源补录
+
+以下 21 组仅补充已核实的公开发布来源，不改变教师排名。
+
+| 模型或报告 | 发布来源 |
+| --- | --- |
+| 零一万物 Yi-Coder | [2024 年 9 月 5 日官方发布](https://github.com/01-ai/Yi-Coder)，[原始 9B 权重](https://huggingface.co/01-ai/Yi-Coder-9B/tree/bc6e63fd26a654ee42dba737a553310bfa01dc5d)。Base/Chat、1.5B/9B 合记；模型卡引用初代 Yi 报告，不作为本版本具名报告。 |
+| 智源 Emu 初代 | [2023 年 7 月项目发布](https://github.com/baaivision/Emu/blob/main/Emu1/README.md)与[具名报告](https://arxiv.org/abs/2307.05222v1)，[原始预训练及指令权重目录](https://huggingface.co/BAAI/Emu/tree/6843a5895e03827c2f95424afd46dea62e92ff4e)；8 月 3 日原始组件上传不等同项目首次发布。 |
+| 智源 Emu2 | [2023 年 12 月官方项目发布](https://github.com/baaivision/Emu)、[具名报告](https://arxiv.org/abs/2312.13286v1)及[原始 15 分片](https://huggingface.co/BAAI/Emu2/tree/fa835ec101e52da5e081695107e1ddd3c7c4d88a)。 |
+| 智源 Emu3 | [2024 年 9 月项目发布](https://github.com/baaivision/Emu3)、[具名报告](https://arxiv.org/abs/2409.18869v1)与 10 月原始 [Stage1 七分片](https://huggingface.co/BAAI/Emu3-Stage1/tree/083e245ab5a4a3de4992d6da04238c96958ec141)。同系列训练阶段合记。 |
+| 智源 Emu3.5 | [2025 年 11 月 28 日产品体验开放记录](https://github.com/baaivision/Emu3.5)、[报告](https://arxiv.org/abs/2510.26583v1)及[原生 15 分片](https://huggingface.co/BAAI/Emu3.5/tree/ef6e632f2cbda5269f766b04e443bbf116cd093e)，图像分支不另计。 |
+| 智源 Aquila 初代 | [2023 年 8 月 15 日官方历史更新](https://github.com/FlagAI-Open/FlagAI/blob/master/examples/Aquila/README.md)明确此前 7B 已发布，[原始两分片](https://huggingface.co/BAAI/Aquila-7B/tree/24caff099d1ed30850b0e8e3a40250af73f93346)；不将历史更新日期视为首发日。 |
+| 智源 AquilaCode | [2023 年 8 月 15 日官方 v1.0 发布](https://github.com/FlagAI-Open/FlagAI/blob/master/examples/Aquila/README.md)及[代码续训原始权重](https://huggingface.co/BAAI/AquilaCode-multi/tree/fa5b695f492757daf7e58bb7c13110b46e5973fc)，multi/py 合记。 |
+| 智源 Aquila2 | [2023 年 10 月 12 日官方发布](https://github.com/FlagAI-Open/Aquila2)和[原始 7B 文件](https://huggingface.co/BAAI/Aquila2-7B/tree/e7d475d460ab0e655f66e8bb0607f0f13371c89c)；后续 34B v1.2/70B 实验版同系列合记。 |
+| 智源 BGE 初代 / v1.5 | [2023 年 8 月 2 日初代发布记录及后续升级](https://github.com/FlagOpen/FlagEmbedding/blob/master/README.md)、[报告](https://arxiv.org/abs/2309.07597v1)及[v1.5 原始权重](https://huggingface.co/BAAI/bge-large-en-v1.5/tree/d4aa6901d3a41ba39fb536a557fa166f842b0e09)，规格与权重格式合记。 |
+| 智源 BGE-M3 | [2024 年 1 月 30 日官方发布记录](https://github.com/FlagOpen/FlagEmbedding/blob/master/README.md)、[具名报告](https://arxiv.org/abs/2402.03216v1)与[原始模型文件](https://huggingface.co/BAAI/bge-m3/tree/5617a9f61b028005a4858fdac845db406aefb181)，仅补检索嵌入模型来源。 |
+| 智源 LLM-Embedder | [2023 年 10 月 12 日官方发布记录](https://github.com/FlagOpen/FlagEmbedding/blob/master/README.md)、[具名报告](https://arxiv.org/abs/2310.07554v1)及[原始权重](https://huggingface.co/BAAI/llm-embedder/tree/c3e8ac86ff4859012570d6b59341fe67b88e55ad)，格式转换不另计。 |
+| Together RedPajama-INCITE | [2023 年 5 月 5 日模型发布](https://www.together.ai/blog/redpajama-models-v1)、[7B 完成版官方文章](https://www.together.ai/blog/redpajama-7b)与[原始两分片 13.8 GB](https://huggingface.co/togethercomputer/RedPajama-INCITE-7B-Base/tree/78f7e482443971f4873ba3239f0ac810a367833b)，3B/7B 同家族，中间 checkpoint 不另计。 |
+| Nous DeepHermes-3 Preview | [2025 年 2 月 14 日官方发布目录](https://nousresearch.com/releases)和[原始 8B 四分片](https://huggingface.co/NousResearch/DeepHermes-3-Llama-3-8B-Preview/tree/53d902c7dcfa4c749a3b455149064f82af2e2549)。 |
+| Nous Hermes-3 | [2024 年 8 月官方发布](https://nousresearch.com/freedom-at-the-frontier-hermes-3)、[8 月 14 日具名报告](https://arxiv.org/abs/2408.11857v1)与[原始 8B 四分片](https://huggingface.co/NousResearch/Hermes-3-Llama-3.1-8B/tree/896ea440e5a9e6070e3d8a2774daf2b481ab425b)，不同尺寸合记；与自动驾驶 HERMES 区分。 |
+| Nous Hermes-4 | [2025 年 8 月 26 日官方发布目录](https://nousresearch.com/releases)、[具名报告](https://arxiv.org/abs/2508.18255v1)和[原始 14B 六分片](https://huggingface.co/NousResearch/Hermes-4-14B/tree/d6ce765c8b83f847357b98254be079afa0c6ca76)，14B/70B/405B 合记。 |
+| Zyphra Zamba-7B 初代 | [2024 年 4 月 16 日官方发布](https://zyphra.com/our-work/zamba)、[后续具名报告](https://arxiv.org/abs/2405.16712v1)及[原始权重目录](https://huggingface.co/Zyphra/Zamba-7B-v1/tree/b8c9e7ede2f60ef36c21328bcf578932318db771)，同权重格式不另计。 |
+| Zyphra Zamba2 | [2024 年 8 月 27 日小型模型发布](https://zyphra.com/our-work/zamba2-small)，10 月 14 日[1.2B](https://zyphra.com/our-work/zamba2-mini)及[7B](https://zyphra.com/our-work/zamba2-7b)；[原始 1.2B 文件](https://huggingface.co/Zyphra/Zamba2-1.2B/tree/6b05bf29d1bb4ca71a36d12f7da4d3120dcde7fe)，同一家族合记。 |
+| Zyphra ZAYA1-8B | [2026 年 5 月 6 日官方发布](https://zyphra.com/our-work/zaya1-8b)、[具名报告](https://arxiv.org/abs/2605.05365v1)及[原始四分片](https://huggingface.co/Zyphra/ZAYA1-8B/tree/67d34da515b30409ee8daa67c3605c4402d03f6f)，区别后续 ZAYA1.5 Diffusion。 |
+| Zyphra ZAYA1-VL-8B | [2026 年 5 月 8 日官方发布](https://zyphra.com/our-work/zaya1-vl-8b)、[具名报告](https://arxiv.org/abs/2605.08560v1)及[原始四分片](https://huggingface.co/Zyphra/ZAYA1-VL-8B/tree/2967258fbdfdf8c9358dc52b3451db24fe45dfcd)，独立视觉语言训练。 |
+| Zyphra ZONOS2 | [2026 年 6 月 12 日官方发布页](https://www.zyphra.com/our-work/zonos2)、[具名报告](https://arxiv.org/abs/2606.24320v1)与[原生 15.3 GB 权重](https://huggingface.co/Zyphra/ZONOS2/tree/65f1e80f94b599d474bb6af9094a803dc52f60bd)，另有托管 API。 |
+| Zyphra ZONOS3-Small | [2026 年 12 月 22 日官方发布与托管 API 说明](https://www.zyphra.com/our-work/zonos3-small)，[原始模型及组件文件目录](https://huggingface.co/Zyphra/ZONOS3-Small/tree/39209811e793187767dc8cd633aee2314c5b44ae)；GGUF 不另计。 |
+
+以上均未完成同版正式署名和同期师生身份核实，不增加个人计分。原始权重仅核验文件元数据，不下载大文件或宣称历史 API 当前仍可用。
+
+
 ## 2026-12-19：补录百度初代 ERNIE 和字节 12 月 API 发布
 
 - 百度 [ERNIE 1.0](https://arxiv.org/abs/1904.09223v1) 和 [ERNIE 2.0](https://arxiv.org/abs/1907.12412v1) 都有[飞桨官方原始权重发布记录](https://github.com/PaddlePaddle/ERNIE/blob/legacy/develop/README.zh.md#L110-L117)。ERNIE 2.0 初版与 [AAAI 正式发表版](https://ojs.aaai.org/index.php/AAAI/article/view/6428)署名一致，不重复计篇。
