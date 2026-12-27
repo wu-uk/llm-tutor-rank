@@ -1014,6 +1014,41 @@
 
 本批只补官方模型发布、模型库创建记录与原始权重元数据，不将版本、格式或报告直接折算为师生共同署名分数。
 
+## 2026-12-27：历史混元 API、中文预训练模型和机器人模型发布来源
+
+以下 19 组仅补充独立核实的公开发布记录，不作为个人计分依据。
+
+### 署名身份复核
+
+复核 [ReWorld v2](https://arxiv.org/pdf/2606.27504v2#page=15) 发现论文作者 Guang Chen 的作者简介为密苏里大学博士、小米汽车算法工程师，与[同济大学陈广教授的公开履历](https://faculty.tongji.edu.cn/chenguang/zh_CN/index.htm)不一致。另有 [DriveVA](https://arxiv.org/pdf/2604.04198v1)、[UNIVERSE](https://arxiv.org/pdf/2607.05133v1)、[UniDriveVLA](https://arxiv.org/abs/2604.02190v1) 和 [MiMo-Embodied](https://arxiv.org/abs/2511.16518v1) 尚无可独立核验的同济教职身份关联；[OneVL](https://arxiv.org/abs/2604.18486v1) 为团队署名。暂撤同济陈广的 21 对历史计分，保留论文来源及其余现有教师记录；重算并列后榜单为 348 位教师、1,701 对去重共同署名、386 篇计分论文。其他条目不变。未能从公开汇总还原全局唯一学生人数，本次快照的该字段置空，待逐条复核后再计算。
+
+### 官方发布来源
+
+| 模型或报告 | 发布来源 |
+| --- | --- |
+| 腾讯 Hunyuan-Turbo | [2024 年 9 月 5 日腾讯云发布记录](https://cloud.tencent.com/product/events/detail/5934)，[腾讯年报](https://static.www.tencent.com/uploads/2025/09/16/ec455a8989ba1c03aa2bafe97de0618d.pdf#page=227)确认 9 月推出。历史 API，不宣称仍可调用。 |
+| 腾讯 Hunyuan-TurboS | [2025 年 2 月 26 日 API 发布](https://cloud.tencent.com/product/events/detail/6706)、[3 月 13 日底座升级](https://cloud.tencent.com/product/events/detail/6705)与[技术报告](https://arxiv.org/html/2505.15431v1)。同一系列升级合记；报告首页为团队署名。 |
+| 腾讯 Hunyuan-T1 | [2025 年 3 月 21 日正式 API](https://cloud.tencent.com/product/events/detail/6702)和[固定版发布](https://cloud.tencent.com/product/events/detail/6703)。基于 TurboS 进行推理训练，非单纯 API 别名。 |
+| 腾讯 HY 2.0 Think / Instruct | [2025 年 12 月 5 日发布记录](https://cloud.tencent.com/developer/article/2598835)、[腾讯官方材料](https://static.www.tencent.com/uploads/2025/12/22/de2e3dc92e14893f5d7b9d1565845a7f.pdf#page=8)和[历史 API 型号及下线公告](https://cloud.tencent.com/announce/detail/2301)。两个后训练版本合记，非当前可用性声明。 |
+| 腾讯 Hunyuan-Turbo-Vision | [2024 年 11 月 26 日腾讯云多模态 API 发布](https://cloud.tencent.com/product/events/detail/6719)。与文本 Turbo 区分。 |
+| 百度 ERNIE-Health / eHealth | [2021 年 10 月 14 日具名报告](https://arxiv.org/abs/2110.07244v1)，[PaddleNLP v2.3.0](https://github.com/PaddlePaddle/PaddleNLP/releases/tag/v2.3.0)于 2022 年 5 月 16 日发布，[固定版模型说明](https://github.com/PaddlePaddle/PaddleNLP/blob/v2.3.0/model_zoo/ernie-health/README.md)列出原始中文医疗预训练参数。 |
+| 华为 NEZHA | [2019 年 9 月 1 日具名报告](https://arxiv.org/abs/1909.00204v1)和[官方历史预训练权重说明](https://github.com/huawei-noah/Pretrained-Language-Model/blob/master/NEZHA-TensorFlow/README.md)。中文及多语种规格合记；第三方下载链接仍可用性未核实。 |
+| 华为 PMLM | [2020 年 4 月 24 日具名报告](https://arxiv.org/abs/2004.11579v1)和[官方原始模型权重说明](https://github.com/huawei-noah/Pretrained-Language-Model/blob/master/PMLM/README.md)，u-PMLM-R/A 合记，后续 WikiText-103 微调不另计。 |
+| 华为 NEZHA-Gen | [2020 年 7 月 22 日官方 Chinese GPT 权重发布及 9 月 24 日乐府更新](https://github.com/huawei-noah/Pretrained-Language-Model/blob/master/NEZHA-Gen-TensorFlow/README.md)。生成模型与 NEZHA encoder 区分；历史外部下载未核实。 |
+| NVIDIA GR00T N1 | [2025 年 3 月官方模型卡](https://huggingface.co/nvidia/GR00T-N1-2B)及[原始 4.38 GB 权重](https://huggingface.co/nvidia/GR00T-N1-2B/tree/c4af21696b121f233cea5f7628a9759bb8184c0c)，[团队署名报告](https://arxiv.org/html/2503.14734v1)附贡献名单，不计个人分。 |
+| NVIDIA GR00T N1.5 | [2025 年 6 月正式发布](https://blogs.nvidia.com/blog/automatica-robotics-2025/)及[原始三分片 5.45 GB](https://huggingface.co/nvidia/GR00T-N1.5-3B/tree/869830fc749c35f34771aa5209f923ac57e4564e)。 |
+| NVIDIA GR00T N1.6 | [2025 年 12 月原始两分片 6.57 GB](https://huggingface.co/nvidia/GR00T-N1.6-3B/tree/d0814e7ecb19202e7c8468b46098b0b7ef3a6d61)及[官方代码发布记录](https://github.com/NVIDIA/Isaac-GR00T/actions/runs/20252546543)。 |
+| NVIDIA GR00T N1.7 | [2026 年 4 月 17 日 Early Access](https://huggingface.co/blog/nvidia/gr00t-n1-7)与[官方项目](https://github.com/NVIDIA/Isaac-GR00T)、[原始两分片 6.91 GB](https://huggingface.co/nvidia/GR00T-N1.7-3B/tree/373d34e2723d928870157d07dc216a19a624b5bb)。 |
+| 原力灵机 Dexmal DM0.5 | [2026 年 7 月 9 日官方发布记录](https://github.com/dexmal/opendm#-news)及[原始 11.66 GB 基础模型](https://huggingface.co/Dexmal/DM05/tree/5cd18734814abb075a9ccfd9ad6d16777b5cf10e)。任务微调和格式转换不另计。 |
+| 原力灵机 Dexmal DW0.5 | [2026 年 7 月官方发布](https://github.com/dexmal/OpenDW#latest-updates)，[原始 Base 模型目录](https://huggingface.co/Dexmal/DW05-Base/tree/0f9e8bc1e1352211cf260f80c7455d147b38baec)列原生 12.04 GB 主模型及文本编码器、VAE；尚待更新的 Value expert 不计。 |
+| 1X World Model Challenge 初代 | [2024 年 9 月 17 日官方公告](https://www.1x.tech/discover/1x-world-model)及原始 [GENIE 210M](https://huggingface.co/1x-technologies/GENIE_210M_v0/tree/cf890f8d523f3d23a6d15b153aa97aec4d25879e)、[Llama 1B baseline](https://huggingface.co/1x-technologies/Llama_1B_v0)。同一挑战基线合记，不等同后续 Redwood。 |
+| NVIDIA Cosmos Reason2 | [2026 年 1 月 5 日官方发布](https://blogs.nvidia.com/blog/open-models-data-tools-accelerate-ai/)及[2B 原始文件目录](https://huggingface.co/nvidia/Cosmos-Reason2-2B/tree/9ce19a195e423419c349abfc86fd07178b230561)。基于 Qwen3-VL 后训练，2B/32B 合记；权重需接受访问条款，只核验公开文件元数据。 |
+| NVIDIA Cosmos Transfer2.5 | [2025 年 10 月 28 日官方发布](https://blogs.nvidia.com/blog/open-models-data-ai/)及[原始 2B 条件模型文件目录](https://huggingface.co/nvidia/Cosmos-Transfer2.5-2B/tree/ce8440327c632d8313c3bde69db13b627ba5cae1)。不同条件模型合记，访问条款未代为接受。 |
+| NVIDIA Cosmos Predict2.5 | [2025 年 10 月 28 日官方发布](https://blogs.nvidia.com/blog/open-models-data-ai/)及[原生预训练文件目录](https://huggingface.co/nvidia/Cosmos-Predict2.5-2B/tree/85f8ae7bfe8f5525c8d103429524dcf12f98bf7b)。与 Predict2 区分，文本/图像/视频条件合记；只核对受限文件的公开元数据。 |
+
+以上 19 组仅作发布来源记录；未完成同版具名署名及同期师生身份的核实，不增加个人计分。历史 API、第三方存储、受访问条款限制的权重均不宣称当前可直接下载。
+
+
 ## 2026-12-19：补录百度初代 ERNIE 和字节 12 月 API 发布
 
 - 百度 [ERNIE 1.0](https://arxiv.org/abs/1904.09223v1) 和 [ERNIE 2.0](https://arxiv.org/abs/1907.12412v1) 都有[飞桨官方原始权重发布记录](https://github.com/PaddlePaddle/ERNIE/blob/legacy/develop/README.zh.md#L110-L117)。ERNIE 2.0 初版与 [AAAI 正式发表版](https://ojs.aaai.org/index.php/AAAI/article/view/6428)署名一致，不重复计篇。

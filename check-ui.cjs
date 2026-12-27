@@ -119,11 +119,11 @@ for(const [query,expectedNames] of [
   ['复旦 Prism',['吴祖煊','姜育刚']],
   ['浙大 OmniWeaving',['唐四亮']],
   ['清华 XEmbodied',['杨殿阁','江昆']],
-  ['同济 OneVL',['陈广']],
-  ['同济 UniDriveVLA',['陈广']],
-  ['同济 ReWorld',['陈广']],
-  ['同济 DriveVA',['陈广']],
-  ['同济 UNIVERSE',['陈广']],
+  ['同济 OneVL',[]],
+  ['同济 UniDriveVLA',[]],
+  ['同济 ReWorld',[]],
+  ['同济 DriveVA',[]],
+  ['同济 UNIVERSE',[]],
   ['华科 UniDriveVLA',['刘文予','王兴刚']],
   ['清华 MiMo-Embodied',['丁文伯']],
   ['Qwen-CUA',['余涛']],
@@ -252,7 +252,7 @@ get('clear').onclick();all();
 
 // Provider labels are not substitutes for Xiaomi/Microsoft evidence names.
 for(const [q, expected, firstTitle] of [
-  ['MiMo',['陈广','丁文伯','董谨豪','孔令鹏','刘琦','杨仝','穗志方']],
+  ['MiMo',['丁文伯','董谨豪','孔令鹏','刘琦','杨仝','穗志方']],
   ['华中科技大学 MiMo',[]],
   ['华中科技大学 小米',Array.from(facts.filter(t=>t.org==='华中科技大学'&&t.vendors.includes('小米')),t=>t.name)],
   ['华中科技大学 MindDrive',['白翔'],/MindDrive/],
@@ -680,6 +680,8 @@ get('clear').onclick();search.value='香港科技大学 StyleMaster';search.onin
 assert.deepEqual(renderedNames(),['罗文寒']);
 get('clear').onclick();all();
 assert.ok(facts.every(t=>t.evidence.every(e=>!['2512.20156','2506.09349'].includes(e.id))));
+// Unverified same-name faculty identity must not contribute to rankings.
+assert.ok(facts.every(t=>!(t.name==='陈广' && t.org==='同济大学')));
 assert.ok(facts.every(t=>t.evidence.every(e=>!['2407.05407','2412.10117','2505.17589','2608.11650'].includes(e.id))));
 assert.ok(facts.every(t=>t.evidence.every(e=>!['2612.11484','2612.07395','2612.09588','2609.13356','2612.09708'].includes(e.id))));
 assert.ok(facts.every(t=>t.evidence.every(e=>!['2612.16864','minimax-m31-flash-20261019'].includes(e.id))));
