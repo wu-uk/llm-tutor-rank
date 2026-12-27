@@ -1049,6 +1049,35 @@
 以上 19 组仅作发布来源记录；未完成同版具名署名及同期师生身份的核实，不增加个人计分。历史 API、第三方存储、受访问条款限制的权重均不宣称当前可直接下载。
 
 
+## 2026-12-27：语音、视频、中文基座和开放视觉模型发布补录
+
+以下 19 组仅补充经核实的公开发布来源，不改变教师排名。
+
+| 模型或报告 | 发布来源 |
+| --- | --- |
+| ElevenLabs 初代 Monolingual / Multilingual v1 | [2023 年 4 月 27 日多语种产品 Beta 发布](https://elevenlabs.io/blog/eleven-multilingual-v1)与[历史 API 型号下线记录](https://elevenlabs.io/docs/changelog/2026/6/8)；两个初代型号合记，不宣称仍可调用。 |
+| ElevenLabs Multilingual v2 | [2023 年 8 月 22 日发布](https://elevenlabs.io/blog/eleven-multilingual-v2)，[官方 API 模型目录](https://elevenlabs.io/docs/overview/models)列 `eleven_multilingual_v2`。 |
+| ElevenLabs Turbo v2 / 2.5 | [2024 年 7 月 19 日 Turbo v2.5 发布](https://elevenlabs.io/blog/introducing-turbo-v25)及[官方 API 目录](https://elevenlabs.io/docs/overview/models)，同系列两个版本合记；与 Flash 区分。 |
+| ElevenLabs Flash v2 / 2.5 | [2024 年 12 月 18 日正式 API 发布](https://elevenlabs.io/blog/meet-flash)，`eleven_flash_v2` 与 `eleven_flash_v2_5` 同系列合记。 |
+| ElevenLabs Scribe v1 | [2025 年 2 月 26 日 ASR API 发布](https://elevenlabs.io/blog/meet-scribe)；[4 月 7 日实验版](https://elevenlabs.io/docs/changelog/2025/4/7)按同系列记录。 |
+| PixVerse C1 | [2026 年 4 月 7 日模型发布](https://pixverse.ai/en/blog/pixverse-introduces-c1-ai-video-model-for-film-production)与[官方 API 日志](https://docs.platform.pixverse.ai/changelog-2394996m0)，型号 `c1`。 |
+| PixVerse R1 | [2026 年 1 月 12 日官方发布](https://pixverse.ai/en/blog/pixverse-launches-r1-real-time-world-model)，说明在线生成和面向合资格企业的 API。 |
+| PixVerse R2 | [2026 年 9 月 22 日发布](https://pixverse.ai/en/blog/pixverse-introduces-r2-real-time-world-model)、[官方技术说明](https://pixverse.ai/en/blog/pixverse-r2-scaling-real-time-omni-world-models)及[官方平台](https://platform.pixverse.ai/)；与 R1 区分，不宣称所有账号均开放 API。 |
+| Runway Gen-3 Alpha / Turbo | [2024 年 6 月 17 日技术发布](https://runway.com/research/introducing-gen-3-alpha)及[官方产品/API 更新日志](https://runway.com/changelog)，Alpha 7 月开放，Turbo 8 月开放，后续 API 同系列合记。现为[历史退役型号](https://help.runwayml.com/hc/en-us/articles/30266515017875-Creating-with-Gen-3-Alpha-and-Gen-3-Alpha-Turbo)。 |
+| Runway Gen-4 Image | [2025 年 5 月 16 日正式图像 API](https://runway.com/news/introducing-runway-api-for-gen-4-images)及[8 月 19 日 Turbo 产品更新](https://runway.com/changelog)，图片两个规格合记，与 Gen-4 视频区分。 |
+| Bria FIBO / 1.5 / 2.0 | [2025 年 11 月 10 日具名报告](https://arxiv.org/abs/2511.06876v1)、[11 月 12 日官方试用记录](https://bria.ai/blog/bria-is-live-on-deepinfra)和同系列原始文件：[FIBO](https://huggingface.co/briaai/FIBO/tree/5fdf2226af6ef9efae2d600eea252d796395196b)、[1.5](https://huggingface.co/briaai/Fibo-1.5/tree/2d622a3f63f9f50cbaf265924324868fddf99157)、[2.0-dev](https://huggingface.co/briaai/Fibo-2.0-dev/tree/b01e5a34a0a9540c65f585c2c281535deabac16d)，[2.0 API](https://docs.bria.ai/whats-new/fibo-2)。后两模型库于 2026 年 7 月和 10 月建立，非权重公开日期。仅核对受限文件公开元数据，不代为接受访问条款。 |
+| 快手 RLEP | [2025 年 7 月 10 日具名报告](https://arxiv.org/abs/2507.07451v1)及[官方原始七分片权重](https://huggingface.co/Kwai-Klear/qwen2.5-math-rlep/tree/4ea904669b10c708963a39a71ee9f1248fa32e29)，独立 RL 后训练，与 Klear-Reasoner 区分；7 月 18 日为模型库更新，不当作首次发布日。 |
+| 澜舟 Mengzi 初代 | [2021 年 10 月 13 日具名报告](https://arxiv.org/abs/2110.06696v1)、[官方项目](https://github.com/Langboat/Mengzi)及 [BERT](https://huggingface.co/Langboat/mengzi-bert-base/tree/a685cb1101fb1ea116e8432b2e14042194e4738b)、[T5 原始权重](https://huggingface.co/Langboat/mengzi-t5-base/tree/6616a21ba6f42867e2c14ef4c84ef44e22af3248)，同一初代报告多规格合记。 |
+| 澜舟 Mengzi-T5-base-MT | [2022 年 8 月 18 日官方项目发布记录](https://github.com/Langboat/Mengzi)及[原始多任务续训权重](https://huggingface.co/Langboat/mengzi-t5-base-mt/tree/f0f5e9e39862778bc6b7dd8b919037942243b47c)。 |
+| 澜舟 Mengzi-GPT-Neo | [2022 年 8 月 29 日从头训练版本发布记录](https://github.com/Langboat/Mengzi)及[原始 125M 权重](https://huggingface.co/Langboat/mengzi-gpt-neo-base/tree/4d9849b08905c48e396fe4b0c1b2a7bf5a7f89aa)。 |
+| 澜舟 ReGPT-125M-200G | [2022 年 10 月 13 日发布记录](https://github.com/Langboat/Mengzi)及[原始检索增强语言模型权重](https://huggingface.co/Langboat/ReGPT-125M-200G/tree/81b7b62ecad84227c1a707392f51c132df1fa811)，不将优化器等训练状态另计。 |
+| 百度 SKEP | [2020 年 7 月 ACL 具名论文](https://aclanthology.org/2020.acl-main.374/)及[2022 年 5 月 16 日 PaddleNLP v2.3.0 固定版本的原始权重 URL](https://github.com/PaddlePaddle/PaddleNLP/blob/v2.3.0/paddlenlp/transformers/skep/modeling.py)，三种中英文预训练规格合记；不宣称历史文件仍可下载。 |
+| IDEA Grounding DINO 初代 | [2023 年 3 月 9 日具名报告](https://arxiv.org/abs/2303.05499v1)、[3 月 21 日原始 checkpoint 发布](https://github.com/IDEA-Research/GroundingDINO/releases/tag/v0.1.0-alpha)。开放词汇视觉检测基础模型，仅补研发机构来源。 |
+| IDEA Grounding DINO 1.5 | [2024 年 5 月 16 日具名报告](https://arxiv.org/abs/2405.10300v1)与[官方 Pro/Edge 托管 API](https://github.com/IDEA-Research/Grounding-DINO-1.5-API)。同一版本两个规格合记，不宣称公开原始权重。 |
+
+以上均未完成同版具名高校教师和同期学生身份核实，不增加计分。历史 API 及受访问条款限制的权重不宣称可直接调用或下载。
+
+
 ## 2026-12-19：补录百度初代 ERNIE 和字节 12 月 API 发布
 
 - 百度 [ERNIE 1.0](https://arxiv.org/abs/1904.09223v1) 和 [ERNIE 2.0](https://arxiv.org/abs/1907.12412v1) 都有[飞桨官方原始权重发布记录](https://github.com/PaddlePaddle/ERNIE/blob/legacy/develop/README.zh.md#L110-L117)。ERNIE 2.0 初版与 [AAAI 正式发表版](https://ojs.aaai.org/index.php/AAAI/article/view/6428)署名一致，不重复计篇。
