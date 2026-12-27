@@ -1109,6 +1109,37 @@
 以上均未完成同版正式署名和同期师生身份核实，不增加个人计分。原始权重仅核验文件元数据，不下载大文件或宣称历史 API 当前仍可用。
 
 
+## 2026-12-27：补录视频模型与早期开放语言模型发布来源（尚未计入榜单）
+
+| 模型或报告 | 发布来源 |
+| --- | --- |
+| 上海人工智能实验室 InternVideo 初代 | [官方发布历史](https://github.com/OpenGVLab/InternVideo/blob/main/InternVideo1/README.md)（2023 年 1 月代码模型、3 月 8 日完整预训练权重），[报告 2212.03191](https://arxiv.org/abs/2212.03191)，[原厂固定版本文件清单](https://huggingface.co/OpenGVLab/InternVideo1.0/tree/90ae56bfb45ddb31388b744970e7a5ece34aaf3a)可列原始 checkpoint，下载受许可条件限制，未接受条款。 |
+| 上海人工智能实验室 InternVideo2 | [官方发布历史](https://github.com/OpenGVLab/InternVideo)（2024 年 3 月报告、4 月模型发布），[报告 2403.15377](https://arxiv.org/abs/2403.15377)，[Stage2-6B 原始权重](https://huggingface.co/OpenGVLab/InternVideo2-Stage2_6B-224p-f4/tree/38fe58c2098138e6bb544ab670e4b5eebbb7666f)约 29.4GB；8B 和其他阶段归同代。 |
+| 上海人工智能实验室 InternVideo2.5 | [2025 年 1 月 23 日发布](https://github.com/OpenGVLab/InternVideo/blob/main/InternVideo2.5/README.md)、[报告 2501.12386](https://arxiv.org/abs/2501.12386)及 [Chat 8B 原始四分片](https://huggingface.co/OpenGVLab/InternVideo2_5_Chat_8B/tree/87680fe232af8681b55322f68541679b91f99df1)；独立视频后训练。 |
+| 上海人工智能实验室 InternVideo-Next | [2025 年 12 月 1 日官方发布](https://github.com/OpenGVLab/InternVideo/blob/main/InternVideo-Next/README.md)、[报告 2512.01342](https://arxiv.org/abs/2512.01342)及[官方集合指定的作者原始权重](https://huggingface.co/revliter/internvideo_next_large_p14_res224_f16/tree/4b3c527e61b8be17d712aacdbefc4fe516b1b875)。 |
+| 上海人工智能实验室 InternVideo3 | [2026 年 6 月官方项目记录](https://github.com/OpenGVLab/InternVideo)、[报告 2606.12195](https://arxiv.org/abs/2606.12195)与[项目指定作者 8B Instruct 原始分片](https://huggingface.co/yanziang/InternVideo3-8B-Instruct/tree/c4602918b65225650d152db2850fe34e01d21fcd)。 |
+| 上海人工智能实验室 InternVL 初代 | [2023 年 12 月报告](https://arxiv.org/abs/2312.14238)、[2024 年 1 月 24 日 Chat 1.1 官方记录](https://github.com/OpenGVLab/InternVL)与 [14B 原始三分片](https://huggingface.co/OpenGVLab/InternVL-14B-224px/tree/c72300cb8a7ffa62130b54c3deed814acc9d2a61)，同一模型的 bin 与 safetensors 不重复。 |
+| 上海人工智能实验室 InternVL 1.5 | [2024 年 4 月 18 日官方发布](https://github.com/OpenGVLab/InternVL)、[报告 2404.16821](https://arxiv.org/abs/2404.16821)及[固定版本 Chat 权重](https://huggingface.co/OpenGVLab/InternVL-Chat-V1-5/tree/5fde09e092da1be5a86ffdae196913570f81c5ad)。 |
+| 上海人工智能实验室 Mini-InternVL | [2024 年 10 月 21 日发布](https://github.com/OpenGVLab/InternVL)、[报告 2410.16261](https://arxiv.org/abs/2410.16261)与[原始 4B 两分片](https://huggingface.co/OpenGVLab/Mini-InternVL-Chat-4B-V1-5/tree/f02cd5d5871b945aeff11103c3b4271302f74d67)，训练的小尺寸蒸馏模型，非量化。 |
+| 潞晨科技 Open-Sora 1.0 | [2024 年 3 月 18 日项目发布记录](https://github.com/hpcaitech/Open-Sora)、[原始三个 checkpoint](https://huggingface.co/hpcai-tech/Open-Sora/tree/b7e034189c6ac2d868bc8c672b7cdbd9c6b7ba96)，分辨率不另计。 |
+| 潞晨科技 Open-Sora 1.1 | [2024 年 4 月 25 日发布](https://github.com/hpcaitech/Open-Sora)、[原始 Stage3 3.07GB 权重](https://huggingface.co/hpcai-tech/OpenSora-STDiT-v2-stage3/tree/3074d7cc95aca24ae12b685e07fab7d3e2570667)。 |
+| 潞晨科技 Open-Sora 1.2 | [2024 年 6 月 17 日发布](https://github.com/hpcaitech/Open-Sora)、[报告 2412.20404](https://arxiv.org/abs/2412.20404)及[原始 4.84GB 权重](https://huggingface.co/hpcai-tech/OpenSora-STDiT-v3/tree/9a8583918505ee93bd9fae8dd5ce32e1f9334c71)。 |
+| 潞晨科技 Open-Sora 1.3 | [2025 年 2 月 20 日发布](https://github.com/hpcaitech/Open-Sora)与[固定版本 4.84GB 权重](https://huggingface.co/hpcai-tech/OpenSora-STDiT-v4/tree/98574c0e2911b3f051febe710d91399befed6f5d)；按主分支日期，不采纳历史 README 的年份笔误。 |
+| 潞晨科技 Open-Sora 2.0 | [2025 年 3 月 12 日官方发布](https://github.com/hpcaitech/Open-Sora)、[报告 2503.09642](https://arxiv.org/abs/2503.09642)、[原始 11B 权重](https://huggingface.co/hpcai-tech/Open-Sora-v2/tree/5dd4b85059c49be387828d833060d80036cb160d)约 23.8GB；不将同库第三方编码器与 VAE 算为原生权重。 |
+| H2O Danube 1.8B | [2024 年 1 月模型目录](https://h2o.ai/products/open-models)、[报告 2401.16818](https://arxiv.org/abs/2401.16818)、[原始 3.66GB Base 权重](https://huggingface.co/h2oai/h2o-danube-1.8b-base/tree/9f9de98d6afb833c23c16a74e88cb4c68825c9a5)。 |
+| H2O Danube2 | [2024 年 4 月 23 日官方发布](https://h2o.ai/blog/2024/announcing-h2o-danube2/)与[原始 1.8B Base 权重](https://huggingface.co/h2oai/h2o-danube2-1.8b-base/tree/a038fb5d19a0373b5158f3c014d37ca9f82882ba)。 |
+| H2O Danube3 | [2024 年 7 月 17 日官方发布](https://h2o.ai/company/press-media/2024/h2o-announces-the-launch-of-danube3-series/)、[报告 2407.09276](https://arxiv.org/abs/2407.09276)和[原始 4B 两分片](https://huggingface.co/h2oai/h2o-danube3-4b-base/tree/6bdf2f1e317143c998b88d9e9d72facc621a863f)，500M 同代。 |
+| H2O H2OVL Mississippi | [2024 年 10 月 17 日多模态发布](https://h2o.ai/company/press-media/2024/h2o-ai-launches-new-multimodal-foundation-models/)及[原始 2B 权重](https://huggingface.co/h2oai/h2ovl-mississippi-2b/tree/50fe0c0661b595aaf709a8a6b92fc5c207a681e4)，0.8B 同代。 |
+| Cerebras GPT | [2023 年 3 月 28 日官方发布](https://www.cerebras.ai/press-release/cerebras-systems-releases-seven-new-gpt-models-trained-on-cs-2-wafer-scale-systems)与[报告 2304.03208](https://arxiv.org/abs/2304.03208)，七规格同代；本轮模型仓库元数据 HTTP 401，仅记历史发布公告。 |
+| Cerebras / OpenTensor BTLM-3B-8K | [2023 年 7 月 24 日官方发布](https://www.cerebras.ai/blog/btlm-3b-8k-7b-performance-in-a-3-billion-parameter-model)及[报告 2309.11568](https://arxiv.org/abs/2309.11568)；模型仓库元数据 HTTP 401，仅记官方历史公告。 |
+| MosaicML MPT-30B | [2023 年 6 月 22 日官方发布](https://www.databricks.com/blog/mpt-30b)，独立训练的 30B 模型；模型仓库元数据 HTTP 401，仅记历史公告。 |
+| Replit Code v1 3B | [2023 年 4 月 25 日官方发布](https://replit.com/blog/replit-developer-day-recap)及[原始 checkpoint](https://huggingface.co/replit/replit-code-v1-3b/tree/cc0a4f17a8d72b71d62ea53cb0e23e4dac352067)。 |
+| Replit Code v1.5 3B | [2023 年 10 月 10 日官方发布](https://replit.com/blog/replit-code-v1_5)及[原始 6.64GB checkpoint](https://huggingface.co/replit/replit-code-v1_5-3b/tree/b85a5dd28ef6053ad095bf5113dd740a86a67597)，新训练代码模型。 |
+| SambaNova SambaLingo | [2024 年 2 月 26 日官方发布](https://sambanova.ai/blog/sambalingo-open-source-language-experts)、[报告 2404.05829](https://arxiv.org/abs/2404.05829)与[Japanese Base 原始三分片](https://huggingface.co/sambanovasystems/SambaLingo-Japanese-Base/tree/92a460def1249cd6c2364fb6d5aacc22392a87be)，语种与尺寸合记，不将路由现成模型的产品另计。 |
+
+以上为 23 组第一方发布来源，固定版本仅核验模型目录元数据，不下载权重；三组历史公告及一组需许可模型按实际可验证范围记录。未确认同期师生关系，不改变榜单。
+
+
 ## 2026-12-19：补录百度初代 ERNIE 和字节 12 月 API 发布
 
 - 百度 [ERNIE 1.0](https://arxiv.org/abs/1904.09223v1) 和 [ERNIE 2.0](https://arxiv.org/abs/1907.12412v1) 都有[飞桨官方原始权重发布记录](https://github.com/PaddlePaddle/ERNIE/blob/legacy/develop/README.zh.md#L110-L117)。ERNIE 2.0 初版与 [AAAI 正式发表版](https://ojs.aaai.org/index.php/AAAI/article/view/6428)署名一致，不重复计篇。
