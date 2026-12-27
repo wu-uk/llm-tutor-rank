@@ -1239,6 +1239,30 @@
 以上 15 组为第一方发布来源，固定版本仅核验公开目录元数据，不下载权重；没有新增已核实的同期师生共同署名，不改变榜单。
 
 
+## 2026-12-27：补录百度、京东、日本韩国及欧洲模型发布来源（尚未计入榜单）
+
+| 模型或报告 | 发布来源 |
+| --- | --- |
+| 百度 Beers（Base/CPT/SFT） | [2026 年 11 月 30 日原始发布](https://huggingface.co/ernie-research/Beers-base/commit/83852326571865e7c6709b640a8a9c7a152b7abc)、[12 月 2 日具名报告](https://arxiv.org/abs/2612.03216v1)、[官方权重目录](https://github.com/ernie-research/Beers#model-weights)，三个训练阶段归同一报告；[固定 Base](https://huggingface.co/ernie-research/Beers-base/tree/3647bdceafa30067108340ddb0e15764c941bb03)。 |
+| 百度 HiUni | [2026 年 11 月 19 日报告](https://arxiv.org/abs/2611.26107v1)为团队署名；[11 月 22 日固定原始权重](https://huggingface.co/ernie-research/HiUni/tree/73c8b37ee4a8f4f33974e24a732af682da5d5b6c)，Base 与正式版同报告。 |
+| 百度 CoVisco-L-14 | [2026 年 9 月 30 日具名报告](https://arxiv.org/abs/2609.39924v1)、[10 月 7 日原始上传](https://huggingface.co/ernie-research/CoVisco-L-14/commit/41127b10f2bbf9e9b2bb5b3c685d12be918f52f1)，[固定视觉编码器权重](https://huggingface.co/ernie-research/CoVisco-L-14/tree/8fd8cd4e5f57c789cc5036923bc49bd54499fb9a)，非完整视觉语言模型。 |
+| 百度 AVIOT | [2026 年 8 月 20 日具名报告](https://arxiv.org/abs/2608.20473v1)、[8 月 25 日原始发布](https://huggingface.co/ernie-research/AVIOT/commit/a9ca4947a94d65868fc290de7134e4a69c758d58)，[固定四分片模型](https://huggingface.co/ernie-research/AVIOT/tree/09f8c9a5e9d89da3816af0fad29544754de909a2)。 |
+| 百度 PixelGPT / MonoGPT / DualGPT | [2024 年 4 月 16 日具名报告](https://arxiv.org/abs/2404.10710v1)、[5 月 31 日 PixelGPT 原始上传](https://huggingface.co/ernie-research/PixelGPT/commit/56139f25922a9313c192265651f8ce10e2f6fe3d)，[固定 PixelGPT](https://huggingface.co/ernie-research/PixelGPT/tree/52d1db8715b7222ad5f23d937c3c4bd4b7c7a23b)，同报告的三个模型。 |
+| 百度 Themis-7B | [2023 年 10 月 2 日具名报告](https://arxiv.org/abs/2310.01045v1)、[ICLR 2024 正式版](https://proceedings.iclr.cc/paper_files/paper/2024/file/4eb7f0abf16d08e50ed42beb1e22e782-Paper-Conference.pdf)、[2024 年 2 月 10 日原始上传](https://huggingface.co/ernie-research/Themis-7b/commit/c7646c62b9149c755f411af2b58ae045fca4aece)，工具增强奖励模型，非新基座。 |
+| 京东 JSL-JoySafety-v1 | [2025 年 9 月 24 日官方原始权重及模型卡](https://huggingface.co/jdopensource/JSL-joysafety-v1/tree/918fd62353939b1f3c15c87b122822f0793b494a)，基于 gpt-oss-20b 训练的安全审核模型。 |
+| 京东 JSL-JoySafety-v2 | [2025 年 10 月 27 日官方新版权重及模型卡](https://huggingface.co/jdopensource/JSL-joysafety-v2/tree/96df672dacff920825a0b61540a24978d8d7d8ee)，新版安全审核训练，未找到同版具名报告。 |
+| NTT tsuzumi / tsuzumi 2 | [2024 年 3 月商业发布记录](https://group.ntt/en/ir/library/annual/pdf/integrated_report_25e.pdf#page=72)、[2025 年 10 月 20 日 tsuzumi 2 商业发布](https://group.ntt/en/newsrelease/2025/10/20/251020a.html)、[2026 年 5 月 19 日图像功能逐步上线](https://group.ntt/en/newsrelease/2026/05/19/260519a.html)。 |
+| NEC cotomi Pro / Light | [2024 年 4 月 24 日官方发布](https://www.nec.com/en/press/202404/global_20240424_01.html)、[11 月 27 日 v2 官方增强](https://www.nec.com/en/press/202411/global_20241127_02.html)、[日语 API 服务](https://uk.nec.com/en_GB/press/PR/20240927171135_12310.html)。 |
+| NCSoft VARCO / Llama-VARCO 8B | [2023 年 8 月 16 日官方商业发布](https://about.ncsoft.com/en/news/article/news-update-230816)、[2024 年 9 月 26 日新版发布](https://about.ncsoft.com/en/news/article/news_update_240926)，[原始四分片后训练模型](https://huggingface.co/NCSOFT/Llama-VARCO-8B-Instruct/tree/fe2d9358a2d35451c04e4589b47e361cfacd350d)。 |
+| KT Mi:dm 2.0 | [2025 年 7 月 4 日官方项目](https://github.com/K-intelligence-Midm/Midm-2.0)、[固定五分片 Base-Instruct](https://huggingface.co/K-intelligence/Midm-2.0-Base-Instruct/tree/35479c5fc9a18a5db7cc6dbadcf1db68db7beab0)、[2026 年 1 月报告](https://arxiv.org/abs/2601.09066v1)，Mini 为同家族蒸馏。 |
+| Sakana Namazu | [2026 年 8 月 3 日官方 API](https://sakana.ai/namazu-api/)，以 Kimi K2.6 进行日语后训练，不视为独立从零基座。 |
+| Sakana TinySwallow 1.5B | [2025 年 1 月 30 日官方发布](https://sakana.ai/taid-jp/)、[原始 Instruct 权重](https://huggingface.co/SakanaAI/TinySwallow-1.5B-Instruct/tree/91e9fcc30f56d224aea84356c4d850cc4c5a3260)，TAID 蒸馏方法，模型与论文归属待进一步核查。 |
+| LightOn Alfred 40B 1023 | [官方版本介绍](https://lighton.ai/lighton-blogs/introducing-alfred-40b-1023)、[2023 年 11 月固定九分片模型](https://huggingface.co/lightonai/alfred-40b-1023/tree/cff69f1b8969f6a9bc085f85a51fc2b6516fb14c)，Falcon 40B 后训练及上下文扩展版本。 |
+| Answer.AI / LightOn ModernBERT | [2024 年 12 月 19 日官方发布](https://lighton.ai/lighton-blogs/finally-a-replacement-for-bert)、[具名报告](https://arxiv.org/abs/2412.13663v1)、[固定 Base 原始权重](https://huggingface.co/answerdotai/ModernBERT-base/tree/8949b909ec900327062f0ebf497f51aef5e6f0c8)，Base/Large 同编码器系列。 |
+
+以上 16 组为第一方公开发布来源，区分基座、后训练及编码器／奖励模型等不同类型。仅核验公开发布与元数据，未下载模型权重，未确认新增同期师生共同署名，榜单维持不变。
+
+
 ## 2026-12-19：补录百度初代 ERNIE 和字节 12 月 API 发布
 
 - 百度 [ERNIE 1.0](https://arxiv.org/abs/1904.09223v1) 和 [ERNIE 2.0](https://arxiv.org/abs/1907.12412v1) 都有[飞桨官方原始权重发布记录](https://github.com/PaddlePaddle/ERNIE/blob/legacy/develop/README.zh.md#L110-L117)。ERNIE 2.0 初版与 [AAAI 正式发表版](https://ojs.aaai.org/index.php/AAAI/article/view/6428)署名一致，不重复计篇。
