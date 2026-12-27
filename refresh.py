@@ -780,8 +780,38 @@ def scan_model_cards(now):
         )
     return list(unique.values()),failures
 
+def github_release_rate_limited(error):
+    if not isinstance(error, HTTPError):
+        return False
+    if error.code == 429:
+        return True
+    if error.code != 403:
+        return False
+    headers = error.headers or {}
+    return (str(headers.get('X-RateLimit-Remaining', '')).strip() == '0'
+            or bool(headers.get('Retry-After'))
+            or 'rate limit' in str(error.reason).casefold())
+
+
 def scan_model_releases(now):
-    return scan_sources(GITHUB_REPOS,load_releases,select_releases,now,'GitHub model release')
+    # All seven release feeds share api.github.com. Stop this run on an
+    # explicit shared rate limit rather than sending more requests to it.
+    cards, failures = [], []
+    repos = list(GITHUB_REPOS)
+    for i, (vendor, repo) in enumerate(repos):
+        try:
+            feed = load_releases(repo)
+            cards.extend(select_releases(feed, vendor, repo, now))
+        except (OSError, ValueError) as error:
+            print(f'::warning::GitHub model release feed unavailable for {repo}: {str(error)[:150]}')
+            failures.append(repo)
+            if github_release_rate_limited(error):
+                skipped = [name for _, name in repos[i+1:]]
+                failures.extend(skipped)
+                if skipped:
+                    print(f'::warning::Skipped {len(skipped)} remaining GitHub model release feeds after rate limit')
+                break
+    return cards, failures
 
 def load_day(day):
     q=urlencode(dict(date=day,p=0,limit=100,sort='publishedAt'))

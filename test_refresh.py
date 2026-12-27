@@ -1127,6 +1127,33 @@ class DiscoveryTests(unittest.TestCase):
         self.assertEqual(len(cards), len(crawler.GITHUB_REPOS)-1)
         self.assertEqual(failures,["Tencent-Hunyuan/Hy3"])
 
+    def test_github_release_rate_limit_stops_remaining_requests(self):
+        repos = [('腾讯', 'Tencent-Hunyuan/Hy3'),
+                 ('美团', 'meituan-longcat/LongCat-2.0'),
+                 ('小米', 'XiaomiMiMo/MiMo-V2-Flash')]
+        row = {'tag_name': 'v1', 'html_url': 'https://github.com/Tencent-Hunyuan/Hy3/releases/tag/v1',
+               'published_at': '2026-12-01T00:00:00Z'}
+        errors = [HTTPError('https://api.github.com', 403, 'rate limit exceeded', None, None),
+                  HTTPError('https://api.github.com', 403, 'Forbidden', {'X-RateLimit-Remaining': '0'}, None),
+                  HTTPError('https://api.github.com', 403, 'Forbidden', {'Retry-After': '60'}, None),
+                  HTTPError('https://api.github.com', 429, 'Too Many Requests', None, None)]
+        for error in errors:
+            with self.subTest(error=error):
+                with patch.object(crawler,'GITHUB_REPOS',repos), patch.object(crawler,'load_releases',side_effect=[[row],error]) as load:
+                    cards, failures = crawler.scan_model_releases(NOW)
+                self.assertEqual(load.call_count,2)
+                self.assertEqual(len(cards),1)
+                self.assertEqual(failures,[repo for _,repo in repos[1:]])
+
+    def test_github_release_plain_forbidden_is_repository_specific(self):
+        repos = [('腾讯', 'Tencent-Hunyuan/Hy3'), ('美团','meituan-longcat/LongCat-2.0')]
+        forbidden = HTTPError('https://api.github.com',403,'Forbidden',None,None)
+        with patch.object(crawler,'GITHUB_REPOS',repos), patch.object(crawler,'load_releases',side_effect=[forbidden,[]]) as load:
+            cards, failures = crawler.scan_model_releases(NOW)
+        self.assertEqual(load.call_count,2)
+        self.assertEqual(cards,[])
+        self.assertEqual(failures,[repos[0][1]])
+
     def test_shared_namespace_loaded_once_and_attribution_stays_separate(self):
         sources=[('华为','Team-ACE','toolace'),('腾讯','Team-ACE','envace'),
                  ('微软研究院','microsoft','mage')]
