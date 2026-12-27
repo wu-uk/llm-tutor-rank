@@ -1140,6 +1140,47 @@
 以上为 23 组第一方发布来源，固定版本仅核验模型目录元数据，不下载权重；三组历史公告及一组需许可模型按实际可验证范围记录。未确认同期师生关系，不改变榜单。
 
 
+## 2026-12-27：补录视觉、生成模型与早期代码语言模型发布来源（尚未计入榜单）
+
+| 模型或报告 | 发布来源 |
+| --- | --- |
+| HiDream I1 | [2025 年 4 月 7 日官方发布](https://github.com/HiDream-ai/HiDream-I1)、[报告 2505.22705](https://arxiv.org/abs/2505.22705)及 [Full 原始 transformer 七分片](https://huggingface.co/HiDream-ai/HiDream-I1-Full/tree/72ca8a6e761b95bacaa6e0aa52466d039e5dd3cc/transformer)约 34.2GB；Dev/Fast 同组。 |
+| HiDream E1 / E1.1 | [2025 年 4 月 28 日和 7 月 16 日官方编辑模型发布](https://github.com/HiDream-ai/HiDream-E1)，[E1 Full](https://huggingface.co/HiDream-ai/HiDream-E1-Full/tree/f0e31c59213ec0e6ac6ecb9d058a1c7e44c468dd/transformer)、[E1.1](https://huggingface.co/HiDream-ai/HiDream-E1-1/tree/54c2d9226e2c7074e891e1839e439807667c783b/transformer)各完整七分片；不重复计算 I1 报告。 |
+| HiDream O1-Image | [2026 年 5 月 8 日发布](https://github.com/HiDream-ai/HiDream-O1-Image)、[报告 2605.11061](https://arxiv.org/abs/2605.11061v1)及[原始八分片](https://huggingface.co/HiDream-ai/HiDream-O1-Image/tree/0b0901d99f200389e138c61946af1185f5f49a13)约 35.2GB。 |
+| PixVerse V5 | [2025 年 8 月 29 日官方 API 更新](https://docs.platform.pixverse.ai/changelog-2394996m0)。 |
+| PixVerse V5.5 | [2025 年 12 月 2 日官方 API 更新](https://docs.platform.pixverse.ai/changelog-2394996m0)。 |
+| PixVerse V5.6 | [2026 年 1 月 26 日官方 API 更新](https://docs.platform.pixverse.ai/changelog-2394996m0)，2 月 Fusion 能力升级不另计。 |
+| 昆仑万维 SkyMusic / Mureka 初代 | [官方模型历史](https://www.mureka.ai/blog_en/what-is-mureka.html)记载 2024 年 2 月 beta、4 月双语版本产品发布，早期演进合记。 |
+| 昆仑万维 Mureka 6 | [2025 年 3 月官方版本历史](https://www.mureka.ai/blog_en/what-is-mureka.html)与[6 月 3 日 API 增强记录](https://platform.mureka.ai/docs/en/changelog.html)，MusiCoT。 |
+| 昆仑万维 Mureka 7 / 7.5 / 7.6 | [2025 年 7 月 29 日、9 月 25 日和 12 月 9 日 API 更新](https://platform.mureka.ai/docs/en/changelog.html)，同代版本合记。 |
+| 昆仑万维 Mureka O1 / O2 | [2025 年 7 月 29 日和 12 月 9 日的官方 API 日志](https://platform.mureka.ai/docs/en/changelog.html)，区别于普通生成模型系列，推理型号合记。 |
+| 昆仑万维 Mureka 8 | [2026 年 1 月官方版本历史](https://www.mureka.ai/blog_en/what-is-mureka.html)、[3 月 2 日增强记录](https://platform.mureka.ai/docs/en/changelog.html)。 |
+| 昆仑万维 Mureka 9 | [2026 年 3 月官方历史](https://www.mureka.ai/blog_en/what-is-mureka.html)与[4 月 9 日增强记录](https://platform.mureka.ai/docs/en/changelog.html)。 |
+| 昆仑万维 Mureka 9.5 | [2026 年 8 月 28 日增强版、11 月 12 日 Remix API 对所有用户开放](https://platform.mureka.ai/docs/en/changelog.html)；9.6 只有时长接口支持名称，暂不单列。 |
+| 生数科技 Vidu 初代 | [公司发布历史](https://www.genspi.com/en/news/series-a-plus-funding/)记载 2024 年 7 月商业产品上线，不将早期演示作完整发布。 |
+| 生数科技 Vidu 1.5 | [2024 年 11 月 13 日生数科技发布稿](https://www.prnewswire.com/news-releases/vidu-1-5-launch-marks-new-emergence-in-multimodal-ai-to-introduce-groundbreaking-consistency-controls-that-reshape-the-future-of-ai-video-production-302304364.html)。 |
+| 生数科技 Vidu 2.0 | [2025 年 1 月 15 日生数科技发布稿](https://www.prnewswire.com/news-releases/shengshu-technology-announces-vidu-2-0--offering-the-industrys-fastest-generative-video-302351677.html)。 |
+| 生数科技 Vidu Q1 | [2025 年 4 月 21 日公司全球发布稿](https://www.prnewswire.com/news-releases/vidu-q1-model-launches-globally-offering-unmatched-realistic-vfx-capabilities-from-generating-cinematic-transitions-to-high-fidelity-sound-effects-with-just-a-few-simple-inputs-302433278.html)。 |
+| 生数科技 Vidu Q2 | [2025 年 9 月 30 日公司公告](https://www.prnewswire.com/news-releases/starring-ai-vidu-q2-brings-performances-to-life-302570537.html)和[10 月 21 日 API 发布](https://www.prnewswire.com/news-releases/vidu-launches-q2-reference-to-video-pioneering-a-new-era-of-high-consistency-and-creative-control-302590002.html)。 |
+| 生数科技 Vidu Q3 | [2026 年 4 月 13 日公司正式 Reference-to-Video 发布](https://www.genspi.com/en/news/vidu-q3-reference-to-video/)并确认已有 Q3 基座和商业 API；不把参考功能更新另算一代。 |
+| Salesforce CodeGen 初代 | [2022 年 3 月官方发布记录](https://github.com/salesforce/CodeGen)、[报告 2203.13474](https://arxiv.org/abs/2203.13474)与[原始 16B 权重](https://huggingface.co/Salesforce/codegen-16B-mono/tree/88d4d599ddeb60b0320baaba7e868009efb3e1e2)。 |
+| Salesforce CodeGen2 | [2023 年 5 月官方项目记录](https://github.com/salesforce/CodeGen)、[报告 2305.02309](https://arxiv.org/abs/2305.02309)及[原始 7B 三分片](https://huggingface.co/Salesforce/codegen2-7B/tree/b3d2f281d860402d5e7acc3c2c466098ccc0b482)。 |
+| Salesforce CodeGen2.5 | [2023 年 7 月原厂新训练说明](https://github.com/salesforce/CodeGen/blob/main/codegen25/README.md)及[原始 7B Multi 三分片](https://huggingface.co/Salesforce/codegen25-7b-multi/tree/3cfb2194ec55e4a229f2d2184623b747fa24ab94)，共同引用 CodeGen2 报告，不重复论文计数。 |
+| Salesforce XGen-7B | [2023 年 6 月 28 日官方发布](https://www.salesforce.com/blog/xgen/)及[原始 8K Base 三分片](https://huggingface.co/Salesforce/xgen-7b-8k-base/tree/14ca1dadca23f5fb99d99c90b1638ecff2a52f9e)。 |
+| Salesforce XGen-MM (BLIP-3) | [2024 年 8 月 16 日报告](https://arxiv.org/abs/2408.08872)及[原厂完整四分片 Base](https://huggingface.co/Salesforce/xgen-mm-phi3-mini-base-r-v1/tree/0efdc7545ad7a742e2900baffe355c5436074dce)。 |
+| Salesforce CodeT5 | [2021 年 9 月官方项目](https://github.com/salesforce/CodeT5)、[报告 2109.00859](https://arxiv.org/abs/2109.00859)、[原始 Base](https://huggingface.co/Salesforce/codet5-base/tree/02cd2d31bb7c6d0e4d91156167b2de044989c733)。 |
+| Salesforce CodeT5+ | [2023 年 5 月官方网站及代码](https://github.com/salesforce/CodeT5/tree/main/CodeT5%2B)、[报告 2305.07922](https://arxiv.org/abs/2305.07922)及[原始 770M 权重](https://huggingface.co/Salesforce/codet5p-770m/tree/3f7cc6e80aee6612f41253b5ee28f09f86faa35f)。 |
+| Salesforce CTRL | [2019 年 9 月官方项目](https://github.com/salesforce/ctrl)、[报告 1909.05858](https://arxiv.org/abs/1909.05858)以及[原始权重的固定版本](https://huggingface.co/Salesforce/ctrl/tree/3ff4f697e86bb0b95f7a70e39822af96671727d9)。 |
+| Salesforce BLIP 初代 | [2022 年 1 月 28 日报告](https://arxiv.org/abs/2201.12086)及[官方原预训练模型发布目录](https://github.com/salesforce/BLIP)，[Captioning Base 固定版本](https://huggingface.co/Salesforce/blip-image-captioning-base/tree/82a37760796d32b1411fe092ab5d4e227313294b)为后训练模型；原预训练 GCS 文件未下载或验证。 |
+| Salesforce BLIP-2 | [2023 年 1 月官方项目](https://github.com/salesforce/LAVIS)、[报告 2301.12597](https://arxiv.org/abs/2301.12597)与[OPT2.7B 多模态完整模型文件](https://huggingface.co/Salesforce/blip2-opt-2.7b/tree/59a1ef6c1e5117b3f65523d1c6066825bcf315e3)，新训练 Q-Former，冻结原 LLM，格式不重复。 |
+| Salesforce InstructBLIP | [2023 年 5 月官方项目](https://github.com/salesforce/LAVIS)、[报告 2305.06500](https://arxiv.org/abs/2305.06500)及[Flan-T5-XL 多模态完整模型](https://huggingface.co/Salesforce/instructblip-flan-t5-xl/tree/bf9bd58cb3bb06e88c03b80f9cc346b90094bc6d)。 |
+| EleutherAI GPT-Neo | [2021 年 3 月 21 日原始项目](https://github.com/EleutherAI/gpt-neo/)与[官方 1.3B 权重](https://huggingface.co/EleutherAI/gpt-neo-1.3B/tree/dbe59a7f4a88d01d1ba9798d78dbe3fe038792c8)，同代 2.7B/转换格式不另计。 |
+| EleutherAI GPT-J | [2021 年 6 月 8 日原始训练仓库](https://github.com/kingoflolz/mesh-transformer-jax)与[官方 6B checkpoint](https://huggingface.co/EleutherAI/gpt-j-6b/tree/47e169305d2e8376be1d31e765533382721b2cc1)。 |
+| EleutherAI GPT-NeoX 20B | [2022 年 2 月 9 日官方发布](https://github.com/EleutherAI/gpt-neox)、[报告 2204.06745](https://arxiv.org/abs/2204.06745)、[固定版本 46 个 safetensors 分片](https://huggingface.co/EleutherAI/gpt-neox-20b/tree/c292233c833e336628618a88a648727eb3dff0a7)，另有等价 bin 格式。 |
+
+以上 33 组独立公开发布来源，权重仅查阅原厂固定版本元数据，不下载文件；商业 API 仅记官方公告，不推断内部权重或具名学生，不改变教师排名。
+
+
 ## 2026-12-19：补录百度初代 ERNIE 和字节 12 月 API 发布
 
 - 百度 [ERNIE 1.0](https://arxiv.org/abs/1904.09223v1) 和 [ERNIE 2.0](https://arxiv.org/abs/1907.12412v1) 都有[飞桨官方原始权重发布记录](https://github.com/PaddlePaddle/ERNIE/blob/legacy/develop/README.zh.md#L110-L117)。ERNIE 2.0 初版与 [AAAI 正式发表版](https://ojs.aaai.org/index.php/AAAI/article/view/6428)署名一致，不重复计篇。
