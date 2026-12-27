@@ -1263,6 +1263,33 @@
 以上 16 组为第一方公开发布来源，区分基座、后训练及编码器／奖励模型等不同类型。仅核验公开发布与元数据，未下载模型权重，未确认新增同期师生共同署名，榜单维持不变。
 
 
+## 2026-12-28：补录腾讯 ARC、韩国及其他欧洲与中东模型来源（尚未计入榜单）
+
+| 模型或报告 | 发布来源 |
+| --- | --- |
+| 腾讯 TimeLens | [2025 年 12 月 16 日具名报告](https://arxiv.org/abs/2512.14698v1)、[官方项目](https://github.com/TencentARC/TimeLens)、[12 月 16 日原始 8B 四分片](https://huggingface.co/TencentARC/TimeLens-8B/tree/4cb89bb5ef9f57f3967c9c54679ab5c3d8a10fd8)，视频时间定位后训练，7B/8B 同报告。 |
+| 腾讯 VerseCrafter | [2026 年 1 月 9 日官方发布](https://github.com/TencentARC/VerseCrafter)、[报告](https://arxiv.org/abs/2601.05138v1)、[固定四分片权重](https://huggingface.co/TencentARC/VerseCrafter/tree/457bc7982933d064b085c2263290fde44b953d2c)，基于冻结 Wan2.1 的 GeoAdapter 方案，不作为新基座。 |
+| 腾讯 AudioStory-3B | [2025 年 9 月 2 日官方权重发布](https://github.com/TencentARC/AudioStory)、[报告](https://arxiv.org/abs/2508.20088v1)、[固定原始权重](https://huggingface.co/TencentARC/AudioStory-3B/tree/41fc317272ab3c2537520dc31b66b334a0892c25)，含语言模型及音频解码器。 |
+| 腾讯 TokLIP | [2025 年 6 月 5 日模型发布、8 月 18 日 XL 更新](https://github.com/TencentARC/TokLIP)、[报告](https://arxiv.org/abs/2505.05422v1)、[固定原始权重](https://huggingface.co/TencentARC/TokLIP/tree/97b57d64921532a83d160cb79e1fee01f1223063)，不同规模 tokenizer 同报告。 |
+| 腾讯 GeometryCrafter | [2025 年 4 月 1 日官方发布](https://github.com/TencentARC/GeometryCrafter)、[报告](https://arxiv.org/abs/2504.01016v1)、[固定原始 VAE/UNet 权重](https://huggingface.co/TencentARC/GeometryCrafter/tree/2e8eeeecd205018f0937e05f711011505ab61573)。 |
+| 腾讯 GRPO-CARE | [2025 年 6 月 18 日训练权重发布](https://github.com/TencentARC/GRPO-CARE)、[报告](https://arxiv.org/abs/2506.16141v1)、[固定原始权重](https://huggingface.co/TencentARC/GRPO-CARE/tree/02db10167eb863e0c11d9152c0416e8a835497a3)，不同配置同一方法组。 |
+| 腾讯 StereoCrafter / StereoCrafter2 | [2024 年 12 月 27 日初代及 2026 年 5 月 20 日新版官方发布](https://github.com/TencentARC/StereoCrafter)、[初代报告](https://arxiv.org/abs/2409.07447v1)、[固定 2.0 原始模型](https://huggingface.co/TencentARC/StereoCrafter2/tree/7cc4b0f6d95b841cdee6da8a635a739cd23fa165)，新版同版具名报告待核。 |
+| 腾讯 Moto | [2024 年 12 月 3 日原始权重](https://huggingface.co/TencentARC/Moto/tree/2e054a8a85639d11bcc9a2740d1698257a37ae1f)、[12 月 5 日具名报告](https://arxiv.org/abs/2412.04445v1)、[官方项目](https://github.com/TencentARC/Moto)，运动 tokenizer 与 Moto-GPT 同报告。 |
+| 腾讯 AnimeGamer | [2025 年 4 月 1 日具名报告](https://arxiv.org/abs/2504.01014v1)、[官方项目](https://github.com/TencentARC/AnimeGamer)、[4 月 2 日原始模型权重](https://huggingface.co/TencentARC/AnimeGamer/tree/a9a2384ac0aae03d32df2b1c6ce6e9c3291baa26)，语言及解码器同项目。 |
+| 腾讯 ARC-Hunyuan-Video-7B / ARC-Qwen-Video-7B | [2025 年 7 月官方报告](https://arxiv.org/abs/2507.20939v1)、[官方博客](https://tencentarc.github.io/posts/arc-video-announcement/)、[7 月 24 日 Hunyuan 原始权重](https://huggingface.co/TencentARC/ARC-Hunyuan-Video-7B/tree/bd69a21469878a3b9491635524b65075ed7b532d)、[9 月 18 日 Qwen 原始权重](https://huggingface.co/TencentARC/ARC-Qwen-Video-7B/tree/57cc8c8e4f8f1b277149136f3930c4d58a2e7d84)及[9 月 19 日 Narrator](https://huggingface.co/TencentARC/ARC-Qwen-Video-7B-Narrator/tree/1b14d12fac795617d51cd972496c08d0a1d44133)，同报告不同变体。 |
+| LG EXAONE 3.0 | [2024 年 8 月 7 日官方发布](https://github.com/LG-AI-EXAONE/EXAONE-3.0)、[报告](https://arxiv.org/abs/2408.03541)、[固定 7.8B Instruct 七分片权重元数据](https://huggingface.co/LGAI-EXAONE/EXAONE-3.0-7.8B-Instruct/tree/7f15baedd46858153d817445aff032f4d6cf4939)，下载需仓库许可。 |
+| G42 / MBZUAI K2 Think | [2025 年 9 月 9 日官方发布](https://mbzuai.ac.ae/news-events/news/mbzuai-g42-launch-k2-think-leading-open-source-system-advanced-ai-reasoning)、[固定 32B 原始权重](https://huggingface.co/LLM360/K2-Think/tree/9e218ac1be727e8f9d1ee4ad68530913f01a9ab2)。 |
+| G42 / MBZUAI K2 Think V2 | [2026 年 1 月 27 日官方发布](https://mbzuai.ac.ae/news-events/news/mbzuai-launches-k2-think-v2-uaes-fully-sovereign-next-generation-reasoning-system)、[固定 70B 原始权重](https://huggingface.co/IFM/K2-Think-V2/tree/f86e5d11c501ad19d3b26e66b0ac550fc134c628)，基于独立 K2-V2。 |
+| LLM360 K2-65B | [2024 年官方训练项目](https://github.com/LLM360/k2-train)、[固定原始 27 分片权重](https://huggingface.co/LLM360/K2/tree/400af6cd7de09fc9349cc6b5b24db20f778d5b72)，2024 年 4 月建仓，与后续 K2-Horizon 区分。 |
+| IFM K2-V2 | [固定 70B 原始基座](https://huggingface.co/IFM/K2-V2/tree/0c2e25ad8b299fabf13d5d8daa9e08cac79c2d2c)，2025 年 12 月建仓；[2026 年 1 月官方 K2 Think V2 公告](https://mbzuai.ac.ae/news-events/news/mbzuai-launches-k2-think-v2-uaes-fully-sovereign-next-generation-reasoning-system)确认基座应用；具体公开日期不从建仓时间推断。 |
+| SpeakLeash Bielik 11B v3.1 | [2026 年 11 月官方发布](https://www.bielik.ai/en/blog/launching-bielik-11b-v31-dflash-and-the-bielik-one-family)、[固定五分片 Instruct 权重元数据](https://huggingface.co/speakleash/Bielik-11B-v3.1-Instruct/tree/4643bdc3da08d344ff2f1771bb752eeb156bb5c3)，下载需仓库许可。 |
+| SpeakLeash Bielik 11B v3.2 | [2026 年 11 月 24 日官方发布](https://www.bielik.ai/en/blog/bielik-11b-v32-reliable-tool-use-adjustable-reasoning-and-a-built-in-decision-model)、[报告](https://arxiv.org/abs/2612.10041)、[固定五分片 Instruct 权重元数据](https://huggingface.co/speakleash/Bielik-11B-v3.2-Instruct/tree/78a06592509370710e7b8ce1b429c7d5e7bc0487)。 |
+| PLLuM 初代 | 波兰数字化部的[2025 年公开发布记录](https://www.gov.pl/web/cyfryzacja/polska-buduje-wlasna-sztuczna-inteligencje--pllum-gotowy-do-dzialania)、[报告](https://arxiv.org/abs/2511.03823)、[固定 8B 原始权重](https://huggingface.co/CYFRAGOVPL/Llama-PLLuM-8B-base-2412/tree/5f6d2690f0011813f7b5ac445057dac0fb13fcfc)，公共研发联盟来源、非独立商业厂商。 |
+| PLLuM 第二代 | [官方模型卡及固定 8B 原始权重](https://huggingface.co/CYFRAGOVPL/Llama-PLLuM-8B-base-2512/tree/ff7e51df79fd620b51dc4123a8570c90552b1ee2)，模型卡记录 2025 年 7 月 v2.0、8 月 v2.1、12 月 v2.2；2026 年 1 月上传固定权重。公共研发联盟来源，单独留作发布覆盖。 |
+
+以上 19 组为第一方发布线索，区分新基座、后训练、组件及公共研发联盟；固定版本仅核验公开元数据，未下载权重或接受许可，不改变榜单。
+
+
 ## 2026-12-19：补录百度初代 ERNIE 和字节 12 月 API 发布
 
 - 百度 [ERNIE 1.0](https://arxiv.org/abs/1904.09223v1) 和 [ERNIE 2.0](https://arxiv.org/abs/1907.12412v1) 都有[飞桨官方原始权重发布记录](https://github.com/PaddlePaddle/ERNIE/blob/legacy/develop/README.zh.md#L110-L117)。ERNIE 2.0 初版与 [AAAI 正式发表版](https://ojs.aaai.org/index.php/AAAI/article/view/6428)署名一致，不重复计篇。
