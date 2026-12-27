@@ -1216,6 +1216,29 @@
 以上 27 组为第一方模型发布来源，仅核验公开元数据和发布记录，未下载模型权重。未确认新增同期师生共同署名，不改变榜单。
 
 
+## 2026-12-27：补录欧洲代码与语言模型、东南亚语言模型及中文音视频模型来源（尚未计入榜单）
+
+| 模型或报告 | 发布来源 |
+| --- | --- |
+| JetBrains Mellum 4B | [2025 年 4 月官方发布](https://blog.jetbrains.com/ai/2025/04/mellum-goes-open-source-a-purpose-built-llm-for-developers-now-on-hugging-face/)，[原始 Base 两分片](https://huggingface.co/JetBrains/Mellum-4b-base/tree/83cce2605fbdf6a3868627e9b0a5924e0072b94d)约 8.04GB；[7 月多语言 SFT](https://blog.jetbrains.com/ai/2025/07/whats-new-with-mellum-expanded-language-support-and-new-ways-to-use-it-locally/)及[原始全语言版](https://huggingface.co/JetBrains/Mellum-4b-sft-all/tree/8e9de7755bd4697efbfa7b3a6d1d7d94cf6ba2e9)同组。 |
+| JetBrains Mellum2 | [2026 年 6 月 1 日官方发布](https://huggingface.co/blog/jetbrains/mellum2-launch)，[报告 2605.31268](https://arxiv.org/abs/2605.31268)，[原始 12B-A2.5B Thinking 五分片](https://huggingface.co/JetBrains/Mellum2-12B-A2.5B-Thinking/tree/a7311550557e93cc706ab5dd3d879c1a11703ab4)约 24.3GB。 |
+| JetBrains Mellum2.1 | [2026 年 10 月官方 Thinking 发布](https://blog.jetbrains.com/ai/2026/10/mellum2-1-gets-to-work-a-fast-open-model-for-coding-agents/)，[原始五分片](https://huggingface.co/JetBrains/Mellum2.1-12B-A2.5B-Thinking/tree/92ddae9fc7665e9f801d141d2e5a6b2caf2460c4)；[11 月 Instruct](https://blog.jetbrains.com/ai/2026/11/mellum2-1-instruct-is-out-bringing-faster-answers-for-coding-agents/)及[原始五分片](https://huggingface.co/JetBrains/Mellum2.1-12B-A2.5B-Instruct/tree/f9626ec67e04619c0a7af7db7ee6c4aa576440a2)同组。 |
+| Silo AI Poro 34B | [2024 年 2 月 20 日 AMD 官方发布材料](https://www.amd.com/en/blogs/2024/europes-open-language-model-poro-a-milestone-for-european-ai-and-low-resource-languages.html)，[报告 2404.01856](https://arxiv.org/abs/2404.01856)，[LumiOpen 原始 14 分片](https://huggingface.co/LumiOpen/Poro-34B/tree/14d8824c28d782fcd1cd9579ac06644f60e62450)约 68.4GB。 |
+| Silo AI Viking | [2024 年 5 月 15 日 7B](https://www.amd.com/en/blogs/2024/viking-7b-the-first-open-llm-for-the-nordic-languages.html)及[10 月 30 日 33B](https://www.amd.com/en/blogs/2024/viking-33b-scaling-performance-of-open-nordic-ai-models.html)第一方发布材料，[原始 33B 14 分片](https://huggingface.co/LumiOpen/Viking-33B/tree/c602e48643e379ae31c2158acb44c956d9d311c0)约 66.2GB，同系列合组。 |
+| 阿里达摩院 SeaLLM v2 | [2024 年 2 月 2 日官方发布记录](https://github.com/DAMO-NLP-SG/DAMO-SeaLLMs)，[原始 7B 单文件](https://huggingface.co/SeaLLMs/SeaLLM-7B-v2/tree/04d5d6102eb0865f4a0ca55fe8d12478605748f8)约 14.8GB。 |
+| 阿里达摩院 SeaLLM v2.5 | [2024 年 4 月 12 日官方发布记录](https://github.com/DAMO-NLP-SG/DAMO-SeaLLMs)，[原始 Gemma 续训版四分片](https://huggingface.co/SeaLLMs/SeaLLM-7B-v2.5/tree/a961daf713dcb31e3253ebe40d43ea5fb7a84099)约 17.1GB，非量化变体。 |
+| Sea AI Lab Sailor | [2024 年 4 月报告 2404.03608](https://arxiv.org/abs/2404.03608)，[官方项目](https://github.com/sail-sg/sailor-llm)、[5 月 1 日发布介绍](https://sea-sailor.github.io/blog/)，[原始 7B 单文件](https://huggingface.co/sail/Sailor-7B/tree/b8b49a0f02073e58db2e42e5811955dfe87ca970)约 15.4GB。 |
+| Sea AI Lab Sailor2 | [2024 年 12 月 2 日官方发布](https://sea-sailor.github.io/blog/sailor2/)，[报告 2502.12982](https://arxiv.org/abs/2502.12982)及[原始 20B 十分片](https://huggingface.co/sail/Sailor2-20B/tree/e83f558c7e38407daf740565629538d4f312f6b9)约 38.3GB。 |
+| 哔哩哔哩 Index-Translate 系列 | [官方发布记录](https://github.com/bilibili/Index-Translate/blob/main/README.md)及[报告 2609.40181](https://arxiv.org/abs/2609.40181)。2026 年 9 月 30 日原始文本模型 [9B](https://huggingface.co/IndexTeam/Index-Translate-9B/tree/4e06279e62352dab96bbeb6fa0579bca5e822d75)，10 月 4 日 API；11 月 5 日 [Omni 35B](https://huggingface.co/IndexTeam/Index-Translate-omni-35B/tree/e0e0cfce284aab293dc6d8c557eb1d9be6e7ca49)，11 月 13 日 [Index-Nailong-9B](https://huggingface.co/IndexTeam/Index-Nailong-9B/tree/b1eb976718173316d254756d73d5eb1a7d87ab61)更新；[Echo S2ST 9B](https://huggingface.co/IndexTeam/Index-Echo-S2ST-9B/tree/71baf9657268d85049409c857c4a977196ec8bfd)同系列。保留各模型的原始链接，不重复计同一报告。 |
+| 阿里 ThinkSound | [2025 年 6 月报告 2506.21448](https://arxiv.org/abs/2506.21448)，[7 月 1 日官方模型发布、7 月 8 日轻量版本](https://github.com/QwenAudio/ThinkSound)，[原始模型组件](https://huggingface.co/FunAudioLLM/ThinkSound/tree/7f152d1a088f91b21307337060216f0dec8d4a8f)。 |
+| 阿里 PrismAudio | [2025 年 11 月报告 2511.18833](https://arxiv.org/abs/2511.18833)，[2026 年 3 月 24 日官方原生权重发布](https://github.com/QwenAudio/ThinkSound/tree/prismaudio)，[原始模型组件](https://huggingface.co/FunAudioLLM/PrismAudio/tree/d1a33add3f936ba35bf1bd6a86d34ef991ba604f)。 |
+| 阿里 FunCineForge | [2026 年 1 月报告 2601.14777](https://arxiv.org/abs/2601.14777)，[3 月 16 日官方研究检查点发布](https://github.com/QwenAudio/FunCineForge)，[原始模型目录](https://huggingface.co/FunAudioLLM/Fun-CineForge/tree/b57d93ef30188df5086dd74f26bb768b1b8776b4)，不声称开放商业服务。 |
+| 阿里 Fun-ASR-Nano / MLT 2512 | [2025 年 9 月报告 2509.12508](https://arxiv.org/abs/2509.12508)，[官方项目](https://github.com/QwenAudio/Fun-ASR)，[12 月原始 Nano 权重](https://huggingface.co/FunAudioLLM/Fun-ASR-Nano-2512/tree/272c57b82523ada6fd87095e955f8e29100979ab)，同代同报告合组。 |
+| 阿里 Qwen-Audio-Jev | [2026 年 10 月 15 日报告 2610.21614v1](https://arxiv.org/abs/2610.21614v1)，[官方项目](https://github.com/QwenAudio/Qwen-Audio-Jev)及原始 [Tiny](https://huggingface.co/FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny/tree/63057b786f90c0faf5a98ffaa285e05c9bb76a5d)、[完整模型](https://huggingface.co/FunAudioLLM/Qwen-Audio-3.1-Jev/tree/eb184b5cf478f39c204b59305214e53b51c8f920)；训练语音决策模型，同组。 |
+
+以上 15 组为第一方发布来源，固定版本仅核验公开目录元数据，不下载权重；没有新增已核实的同期师生共同署名，不改变榜单。
+
+
 ## 2026-12-19：补录百度初代 ERNIE 和字节 12 月 API 发布
 
 - 百度 [ERNIE 1.0](https://arxiv.org/abs/1904.09223v1) 和 [ERNIE 2.0](https://arxiv.org/abs/1907.12412v1) 都有[飞桨官方原始权重发布记录](https://github.com/PaddlePaddle/ERNIE/blob/legacy/develop/README.zh.md#L110-L117)。ERNIE 2.0 初版与 [AAAI 正式发表版](https://ojs.aaai.org/index.php/AAAI/article/view/6428)署名一致，不重复计篇。
