@@ -1290,6 +1290,33 @@
 以上 19 组为第一方发布线索，区分新基座、后训练、组件及公共研发联盟；固定版本仅核验公开元数据，未下载权重或接受许可，不改变榜单。
 
 
+## 2026-12-28：补录阿里 DAMO、字节视频模型及语音和三维模型发布来源（尚未计入榜单）
+
+| 模型或报告 | 发布来源 |
+| --- | --- |
+| 阿里 DAMO VideoLLaMA2 / 2.1-AV | [2024 年 6 月 11 日具名报告](https://arxiv.org/abs/2406.07476v1)、[官方项目](https://github.com/DAMO-NLP-SG/VideoLLaMA2)、[固定原始 7B](https://huggingface.co/DAMO-NLP-SG/VideoLLaMA2-7B/tree/b39f289a67cf0aacd935d646de3bc945e63c3a0f)及[10 月 22 日 2.1-AV 原始权重](https://huggingface.co/DAMO-NLP-SG/VideoLLaMA2.1-7B-AV/tree/d944d4298cb0188c3d5406eff42929cb67731361)，同报告。 |
+| 阿里 DAMO VideoLLaMA3 | [2025 年 1 月 21 日官方项目](https://github.com/DAMO-NLP-SG/VideoLLaMA3)、[1 月 22 日具名报告](https://arxiv.org/abs/2501.13106v1)、[固定 7B 四分片原始权重](https://huggingface.co/DAMO-NLP-SG/VideoLLaMA3-7B/tree/d5b763e368861e7f5096e7ff1b49f92fbccf8ae6)。 |
+| 阿里 DAMO VideoRefer | [2024 年 12 月 31 日具名报告](https://arxiv.org/abs/2501.00599v1)、[同日原始 7B 权重](https://huggingface.co/DAMO-NLP-SG/VideoRefer-7B/tree/a664c74f6e3e87ceb925b47b6487c24cfafcdbd1)，浙江大学与 DAMO 合作，未核实同期角色。 |
+| 阿里 DAMO LongPO | [2025 年 2 月 17 日原始权重](https://huggingface.co/DAMO-NLP-SG/Qwen2.5-7B-LongPO-128K/tree/ff6e189a497f3ab2fcb326f526db5f1368a96701)、[2 月 19 日具名报告](https://arxiv.org/abs/2502.13922v1)，长上下文后训练。 |
+| 阿里 DAMO CLEX | [2023 年 10 月 25 日官方发布及后续扩展](https://github.com/DAMO-NLP-SG/CLEX)、[具名报告](https://arxiv.org/abs/2310.16450v1)、[固定 64K 原始模型](https://huggingface.co/DAMO-NLP-SG/CLEX-LLaMA-2-7B-64K/tree/97c8cec6cd2fd1219b41256bb239b58861aba432)。 |
+| 字节 Vidi / Vidi 1.5 | [2025 年 4 月 22 日报告](https://arxiv.org/abs/2504.15681v1)首页团队署名；[11 月 21 日原始 7B](https://huggingface.co/bytedance-research/Vidi-7B/tree/ae9773d38b5de119724477781bb9ce144e0a1029)及[2026 年 1 月 22 日 1.5 原始 9B](https://huggingface.co/bytedance-research/Vidi1.5-9B/tree/b95e82e94c30bd793ee779cf01b9c6f6a035ff8b)同报告引用。 |
+| 字节 MammothModa2 Preview / Dev | [2025 年 10 月 Preview、12 月 10 日 Dev 官方公告](https://github.com/bytedance/mammothmoda)、[11 月 23 日报告](https://arxiv.org/abs/2511.18262v1)首页团队署名；[固定 Preview](https://huggingface.co/bytedance-research/MammothModa2-Preview/tree/ef5a5e41dbf0de1ef6275586b7580f0d4248b4c6)和[12 月 30 日 Dev 原始权重](https://huggingface.co/bytedance-research/MammothModa2-Dev/tree/461ad0d7d846bd5fa944619b08213a936eee2e30)同报告。 |
+| 字节／清华 ChatTS | [2024 年 12 月 4 日具名联合报告](https://arxiv.org/abs/2412.03104v1)、[官方项目](https://github.com/NetmanAIOps/ChatTS)、[12 月 23 日原始 14B](https://huggingface.co/bytedance-research/ChatTS-14B/tree/6344c1f5d030cd3444b668ab6acfc2ea7d765dea)及[2025 年 11 月 3 日原始 8B](https://huggingface.co/bytedance-research/ChatTS-8B/tree/7216a84034063c2d394901fe45d20a1e8d773a1f)，并非字节独立项目。 |
+| 字节 HuMo | [2025 年 9 月具名报告](https://arxiv.org/abs/2509.08519v1)、[官方项目](https://phantom-video.github.io/HuMo/)和[固定原始 17B／1.7B 权重](https://huggingface.co/bytedance-research/HuMo/tree/3a4a1610d399a5cbb932d54dc229944029803ff7)，分别 9 月 10 日、16 日，同报告。 |
+| 字节 OneReward | [2025 年 8 月 28 日具名报告](https://arxiv.org/abs/2508.21066v1)、[官方项目](https://github.com/bytedance/OneReward)、[9 月 4 日原始 transformer 权重](https://huggingface.co/bytedance-research/OneReward/tree/13f35c0ddf9a9fe24a19c19be1a5f5845791e974)，Flux.1 后训练及动态变体，不另计新独立基座。 |
+| Kotoba Technologies Kotoba-Whisper | [2024 年 4 月 14 日 v1.0 原始权重](https://huggingface.co/kotoba-tech/kotoba-whisper-v1.0/tree/f116c5b1ac613f3e3e8d49ee7e31aa8fbf819a41)、[9 月 17 日 v2.0 原始权重](https://huggingface.co/kotoba-tech/kotoba-whisper-v2.0/tree/7eb575277d18909a4af8a24e3ae8cce2e99794ae)、[9 月 27 日双语模型](https://huggingface.co/kotoba-tech/kotoba-whisper-bilingual-v1.0/tree/5b2c01ec5bc234cd784e9187e74bc86582ed5944)，日语识别蒸馏和英日识别／翻译适配，同发布系列。 |
+| Kotoba Technologies Kotoba-Speech v0.1 | [2024 年 3 月 14 日原始权重上传](https://huggingface.co/kotoba-tech/kotoba-speech-v0.1/commits/main)、[固定 1.2B 三组件](https://huggingface.co/kotoba-tech/kotoba-speech-v0.1/tree/c8f3ce36fabbf1315a9f3979e9dcdc890c44005a)，日语语音合成。 |
+| Kotoba Technologies Kotomamba 2.8B | [2024 年 2 月 7 日原始 PyTorch 权重及模型卡](https://huggingface.co/kotoba-tech/kotomamba-2.8B-v1.0/tree/399c741bb23584bf4eb93805991c1cdb0dc0368a)，与东北大学、东京工业大学共同研究，双语预训练同系列。 |
+| NVIDIA Canary-1B | [2024 年 2 月 8 日原始 NeMo 权重](https://huggingface.co/nvidia/canary-1b/tree/1698acf1700ed316ffce1cb42d79437c7e360cfa)。 |
+| NVIDIA Canary-1B-v2 | [2025 年 8 月 8 日原始 NeMo 权重及模型卡](https://huggingface.co/nvidia/canary-1b-v2/tree/d455706339a6b32e1aa40f82c713a482a0c938e2)，后续格式转换不另记。 |
+| NVIDIA Canary-Qwen2.5B | [2025 年 7 月 17 日发布及固定原始权重](https://huggingface.co/nvidia/canary-qwen-2.5b/tree/b1469e1bba1cfe140205529c79c434ca47180960)，Canary 编码器与 Qwen 专项识别适配，不作新通用基座。 |
+| Meshy 5 | [2025 年 4 月 29 日上线、8 月 13 日稳定版 API 记录](https://docs.meshy.ai/en/api/changelog)，历史模型接口，不宣称仍可用。 |
+| Meshy 6 | [2025 年 9 月 16 日图像预览、2026 年 1 月 19 日默认稳定版及 1 月 26 日多视图 API 记录](https://docs.meshy.ai/en/api/changelog)。 |
+| Meshy 7 / 7.1 / 7.5 | [2026 年 8 月 12 日图像／多视图、8 月 13 日文本生成，9 月 18 日及 12 月 4 日后续 API 记录](https://docs.meshy.ai/en/api/changelog)，[官方模型接口参数](https://docs.meshy.ai/en/api/models)，仅模型发布来源。 |
+
+以上 19 组为第一方可核实发布来源，区分模型训练、适配及历史 API；未下载权重或接受许可，暂不计榜单分数。
+
+
 ## 2026-12-19：补录百度初代 ERNIE 和字节 12 月 API 发布
 
 - 百度 [ERNIE 1.0](https://arxiv.org/abs/1904.09223v1) 和 [ERNIE 2.0](https://arxiv.org/abs/1907.12412v1) 都有[飞桨官方原始权重发布记录](https://github.com/PaddlePaddle/ERNIE/blob/legacy/develop/README.zh.md#L110-L117)。ERNIE 2.0 初版与 [AAAI 正式发表版](https://ojs.aaai.org/index.php/AAAI/article/view/6428)署名一致，不重复计篇。
