@@ -1181,6 +1181,41 @@
 以上 33 组独立公开发布来源，权重仅查阅原厂固定版本元数据，不下载文件；商业 API 仅记官方公告，不推断内部权重或具名学生，不改变教师排名。
 
 
+## 2026-12-27：补录腾讯优图、蚂蚁推理、语音 API 与机器人模型发布来源（尚未计入榜单）
+
+| 模型或报告 | 发布来源 |
+| --- | --- |
+| 腾讯 Youtu-LLM-2B | [2025 年 12 月报告 2512.24618](https://arxiv.org/abs/2512.24618)，[官方项目](https://github.com/TencentCloudADP/youtu-tip/blob/master/youtu-llm/README.md)、[Base](https://huggingface.co/tencent/Youtu-LLM-2B-Base/tree/7b32c99715f9459c8b9ed2ba44dea5af507ae264)、[Instruct](https://huggingface.co/tencent/Youtu-LLM-2B/tree/d69af0fc88814aafe7528eda55b63283c7790931)原始权重各约 3.92GB；从头训练，同组，报告署团队。 |
+| 腾讯 POINTS-Seeker | [2026 年 4 月 16 日官方发布](https://github.com/Tencent/POINTS-Seeker)，[报告 2604.14029](https://arxiv.org/abs/2604.14029)，[原始四分片](https://huggingface.co/tencent/POINTS-Seeker/tree/5f75451978c6ee0c139aadcd127b1a9aabc7b7b7)约 17.8GB。 |
+| 腾讯 POINTS-Reader | [2025 年 8 月 26 日官方权重发布](https://github.com/Tencent/POINTS-Reader)，[报告 2509.01215](https://arxiv.org/abs/2509.01215)，[原始两分片](https://huggingface.co/tencent/POINTS-Reader/tree/42fbe5b5499fe3e30c275cbb00748eda22391621)约 8.22GB。 |
+| 腾讯 HiLS-Attention-7B | [2026 年 7 月报告 2607.02980](https://arxiv.org/abs/2607.02980)，[官方原始模型目录](https://huggingface.co/tencent/HiLS-Attention-7B/tree/837293e2aa5ae551439ebbd05783bddb92401853)，继续训练 50B tokens；目录中的 baseline 检查点不另记。 |
+| 腾讯 DepthCrafter | [2024 年 9 月 14 日初版、11 月 26 日 v1.0.1 官方发布](https://github.com/Tencent/DepthCrafter)，[报告 2409.02095](https://arxiv.org/abs/2409.02095)，[原始模型目录](https://huggingface.co/tencent/DepthCrafter/tree/f2207fa67e799d3cac41b0a051bb051401137a5b)，研究权重，非商业 API。 |
+| 蚂蚁 GroveMoE | [2025 年 8 月报告 2508.07785](https://arxiv.org/abs/2508.07785)，[官方项目](https://github.com/inclusionAI/GroveMoE)，[原始 Base 31 分片](https://huggingface.co/inclusionAI/GroveMoE-Base/tree/10deadd10d42d19fd2e1d13bac77eba47169c2b6)约 131.8GB，Base/Inst 合组。 |
+| 蚂蚁 GUI-G2 | [2025 年 7 月报告 2507.15846](https://arxiv.org/abs/2507.15846)，[官方 7B 原始四分片](https://huggingface.co/inclusionAI/GUI-G2-7B/tree/82329e21a0326feaede71822966ca02aef88b69f)约 16.6GB，3B/7B 合组。 |
+| 蚂蚁 ASearcher | [2025 年 8 月报告 2508.07976](https://arxiv.org/abs/2508.07976)，[官方 Web-7B 原始两分片](https://huggingface.co/inclusionAI/ASearcher-Web-7B/tree/7a29918fd2bdb1fe63eacea917c62017d79e6055)约 15.2GB，local/web 系列同报告合组。 |
+| 蚂蚁 ViLaSR | [2025 年 6 月报告 2506.09965](https://arxiv.org/abs/2506.09965)，[官方项目](https://github.com/AntResearchNLP/ViLaSR)、[原始四分片](https://huggingface.co/inclusionAI/ViLaSR/tree/89f84f291ac5a3a18acfddf65ec6b3ccda523db8)约 16.6GB，空间视觉推理模型。 |
+| 蚂蚁 M2-Reasoning | [2025 年 7 月 11 日原始模型发布](https://huggingface.co/inclusionAI/M2-Reasoning/tree/bed6ae896e7023762055fa2d9e3e3fcf8508a40b)，四分片约 16.7GB，[报告 2507.08306](https://arxiv.org/abs/2507.08306)署团队。 |
+| 蚂蚁 Rubicon-Preview | [2025 年 8 月 18 日报告 2508.12790](https://arxiv.org/abs/2508.12790)，[原始 30B-A3B 模型](https://huggingface.co/inclusionAI/Rubicon-Preview/tree/ebcbc03b2d1e777433753ce70ba42e9f44c68c86)13 分片约 61.1GB，强化学习后训练。 |
+| 蚂蚁 AReaL boba / boba² | [官方项目 2025 年 3 月 31 日 v0.2、6 月 3 日 v0.3](https://github.com/AReaL-Project/AReaL)，[报告 2505.24298](https://arxiv.org/abs/2505.24298)，[原始 boba² 8B 四分片](https://huggingface.co/inclusionAI/AReaL-boba-2-8B/tree/88ba93ee3a784c91cc1c2f1377f150393bd381d3)约 16.4GB；计发布模型来源，不将框架或规模变体另算。 |
+| Soniox v3 | [2025 年 10 月 21 日官方发布](https://soniox.com/blog/2025-10-21-soniox-v3)，实时及异步两种语音识别 API 同组。 |
+| Soniox v4 | [2026 年 1 月 29 日异步](https://soniox.com/blog/2026-01-29-soniox-v4-async)和[2 月 5 日实时模型](https://soniox.com/blog/2026-02-05-soniox-v4-real-time)官方发布，同组。 |
+| Soniox v5 | [2026 年 6 月 11 日异步](https://soniox.com/blog/soniox-v5-async)和[6 月 16 日实时模型](https://soniox.com/blog/soniox-v5-real-time)，[官方 API 型号目录](https://docs.soniox.com/stt/models)。 |
+| Rime Mist v1 / v2 | [2025 年 3 月 6 日官方 Mist](https://www.rime.ai/resources/introducing-mist-next-gen-conversational-voice-synthesis)及[Mist v2](https://www.rime.ai/resources/introducing-mist-v2)发布记录，合组。 |
+| Rime Arcana v1 | [2025 年 5 月 9 日正式 API 发布](https://www.rime.ai/resources/introducing-arcana)。 |
+| Rime Arcana v2 | [2025 年 8 月 20 日官方模型更新](https://www.rime.ai/resources/arcana-v2)。 |
+| Rime Arcana v3 | [2026 年 2 月 4 日官方模型更新](https://www.rime.ai/resources/arcana-v3)。 |
+| Rime Coda | [2026 年 5 月 19 日 v1](https://www.rime.ai/resources/coda-tts)与[10 月 23 日 v2 发音模型](https://www.rime.ai/resources/coda-v2-phonemes)，同组。 |
+| Rime Prism | [2026 年 10 月 28 日语音到语音模型](https://www.rime.ai/resources/prism-first-speech-to-speech-for-enterprise)及[官方 API 产品](https://www.rime.ai/prism)，[12 月 20 日本地版记录](https://docs.rime.ai/docs/changelog)同组。 |
+| Sesame CSM-1B | [2025 年 3 月 13 日官方发布](https://github.com/SesameAILabs/csm)，[研究公告](https://www.sesame.com/journal/crossing-the-uncanny-valley-of-voice)，[固定原始模型目录](https://huggingface.co/sesame/csm-1b/tree/c92a71e1c419772e25be7dc14d952c2521a740ab)需许可；仅核验公开元数据。 |
+| Google RT-1 | [2022 年 12 月 13 日官方发布](https://research.google/blog/rt-1-robotics-transformer-for-real-world-control-at-scale/)，[报告 2212.06817](https://arxiv.org/abs/2212.06817)，[官方 SavedModel 检查点目录](https://github.com/google-research/robotics_transformer/tree/master/trained_checkpoints)。 |
+| Google DeepMind RT-1-X | [2023 年 10 月 3 日官方发布](https://deepmind.google/blog/scaling-up-learning-across-many-different-robot-types/)，[报告 2310.08864](https://arxiv.org/abs/2310.08864)，[官方 TF/JAX 原始检查点入口](https://github.com/google-deepmind/open_x_embodiment)，不将 RT-2-X 视为已开放权重。 |
+| Gemini Robotics ER 1.5 | [2025 年 9 月 25 日官方发布](https://deepmind.google/blog/gemini-robotics-15-brings-ai-agents-into-the-physical-world/)，ER 模型通过 Gemini API/AI Studio 提供；VLA 合作伙伴访问不等于公开权重。 |
+| Gemini Robotics ER 1.6 | [2026 年 4 月 14 日官方 API 发布](https://deepmind.google/blog/gemini-robotics-er-1-6/)。 |
+| Gemini Robotics ER 2 | [2026 年 7 月 30 日官方发布](https://deepmind.google/blog/gemini-robotics-2-brings-whole-body-intelligence-to-robots/)，ER 进入 AI Studio，VLA 和端侧模型为合作伙伴早期访问；同组。 |
+
+以上 27 组为第一方模型发布来源，仅核验公开元数据和发布记录，未下载模型权重。未确认新增同期师生共同署名，不改变榜单。
+
+
 ## 2026-12-19：补录百度初代 ERNIE 和字节 12 月 API 发布
 
 - 百度 [ERNIE 1.0](https://arxiv.org/abs/1904.09223v1) 和 [ERNIE 2.0](https://arxiv.org/abs/1907.12412v1) 都有[飞桨官方原始权重发布记录](https://github.com/PaddlePaddle/ERNIE/blob/legacy/develop/README.zh.md#L110-L117)。ERNIE 2.0 初版与 [AAAI 正式发表版](https://ojs.aaai.org/index.php/AAAI/article/view/6428)署名一致，不重复计篇。
