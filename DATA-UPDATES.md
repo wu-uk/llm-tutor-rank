@@ -1362,6 +1362,32 @@
 以上 16 组仅补公开发布来源，不修改教师排名；未下载权重或接受许可。
 
 
+## 2026-12-31：补录讯飞联合实验室、OPPO、中电信及日本厂商模型来源
+
+本轮核实以下模型发布记录与原始权重或 API 入口。联合研究、专项后训练及适配器分别标记；同一报告、模型家族的不同规格合并。未新增经验证的教师学生共同署名，不调整排名。
+
+| 模型或报告 | 发布来源 |
+| --- | --- |
+| 哈工大讯飞联合实验室 CINO | [2022 年 2 月 28 日报告](https://arxiv.org/abs/2202.13558v1)、[官方实现](https://github.com/iflytek/cino)、[v2 原始模型权重](https://huggingface.co/hfl/cino-large-v2/tree/39af3c16b2256141ad3306fc2be6841f6cc76aec)，同家族版本合记。 |
+| 哈工大讯飞联合实验室 MacBERT / ELECTRA / XLNet | [联合实验室模型目录](https://github.com/iflytek/HFL-Anthology)、[2020 年报告](https://arxiv.org/abs/2004.13922v1)及原始模型入口：[MacBERT](https://huggingface.co/hfl/chinese-macbert-base/tree/a986e004d2a7f2a1c2f5a3edef4e20604a974ed1)、[ELECTRA](https://huggingface.co/hfl/chinese-electra-base-discriminator/tree/44c5a47c42df39b11e9841ed602b2d49cdddd1af)、[XLNet](https://huggingface.co/hfl/chinese-xlnet-base/tree/34b827684078f956411389834966eb55588f5254)。同一报告不重复计数，所链权重目录包含后续格式转换。 |
+| 哈工大讯飞联合实验室 LERT | [2022 年 11 月 10 日报告](https://arxiv.org/abs/2211.05344v1)、[官方模型目录](https://github.com/iflytek/HFL-Anthology)与[小型原始模型权重](https://huggingface.co/hfl/chinese-lert-small/tree/69e3e69ba258be5b301b26937e5b55a076c90460)。 |
+| 哈工大讯飞联合实验室 Chinese BERT-wwm-ext | [2019 年报告](https://arxiv.org/abs/1906.08101v1)、[模型目录](https://github.com/iflytek/HFL-Anthology)和[2021 年 5 月转换后的 PyTorch 权重目录](https://huggingface.co/hfl/chinese-bert-wwm-ext/tree/2a995a880017c60e4683869e817130d8af548486)。与同一研究后续报告关联，不重复计分。 |
+| OPPO Qwen-Image-Pruning | [官方实现](https://github.com/OPPO-Mente-Lab/Qwen-Image-Pruning)、[2025 年 11 月 21 日模型卡对应权重](https://huggingface.co/OPPOer/Qwen-Image-Pruning/tree/194478f6b84bc76d63b85db7ed84c7de968f91a1)。剪枝与蒸馏模型，不作为新基座计分。 |
+| OPPO PEA-Diffusion / MultilingualFLUX.1 | [官方实现](https://github.com/OPPO-Mente-Lab/PEA-Diffusion)、[2024 年 10 月模型卡及适配器](https://huggingface.co/OPPOer/MultilingualFLUX.1-adapter/tree/b06ac0151d5dbed07fd831186ee1a0109493f9a8)，依赖 FLUX 基模，非独立基座。 |
+| 富士通 / Cohere Takane | [2024 年 9 月 30 日官方发布](https://info.archives.global.fujitsu/global/about/resources/news/press-releases/2024/0930-01.html)及 [Cohere 联合开发说明](https://cohere.com/blog/fujitsu-partnership)，基于 Command R+ 的日语企业服务，不另作从零训练基座。 |
+| Fugaku-LLM 13B | [2024 年 5 月 10 日富士通联合发布](https://info.archives.global.fujitsu/global/about/resources/news/press-releases/2024/0510-01.html)、[Tokyo Tech 联合公告](https://www.titech.ac.jp/english/news/2024/069223)及[原始权重目录](https://huggingface.co/Fugaku-LLM/Fugaku-LLM-13B/tree/bab6ad12cfa4bb3638e61c3c8ab12f436f132cca)，六分片元数据可见但需许可访问权重；Base/Instruct 同组，联合研发不可归单一厂商。 |
+| 富士通 Fujitsu-LLM-KG-8x7B | [2024 年官方项目说明](https://info.archives.global.fujitsu/global/about/resources/news/press-releases/2024/0517-01.html)、[2025 年 2 月 10 日 CPT 模型卡及权重目录](https://huggingface.co/Fujitsu-LLM-KG/Fujitsu-LLM-KG-8x7B_cpt/tree/0f85774c8ee3360e41c4449e2fb6973d9facaa0d)，39 分片元数据可见；Mixtral 续训及下游生成/推理变体合记，权重受许可限制。 |
+| CyberAgent LLaVA-CALM2-SigLIP | [2024 年 6 月官方发布](https://www.cyberagent.co.jp/news/detail/id=30344)与[完整三分片版本](https://huggingface.co/cyberagent/llava-calm2-siglip/tree/1bda9d944e3ff55dbab3c4a3d6428873a907986d)，基于 CALM2 的多模态模型。 |
+| CyberAgent CAT-Translate | [2026 年 2 月 26 日 7B 上传历史](https://huggingface.co/cyberagent/CAT-Translate-7b/commits/main)、[6 月 19 日单作者报告](https://arxiv.org/abs/2606.21413v1)及[7B 四分片](https://huggingface.co/cyberagent/CAT-Translate-7b/tree/e36edfc6858a9a6ba41f8d9fa34427f3d8461eca)，多规格和 beta 合记。 |
+| CyberAgent CAT-Thinking / CAT-Paws | [2026 年 7 月 11 日单作者报告](https://arxiv.org/abs/2607.10114v1)、[Thinking 原始四分片](https://huggingface.co/cyberagent/CAT-Thinking-8B/tree/0337f7bcf8d5e6dc08610e205bfe01d566e17669)及[Paws 模型卡](https://huggingface.co/cyberagent/CAT-Paws-8B)，共同报告下日语推理/工具调用专项后训练，不拆分报告。 |
+| CyberAgent Mistral-NeMo Japanese Instruct | [2024 年 8 月 30 日模型卡及 12B 五分片](https://huggingface.co/cyberagent/Mistral-Nemo-Japanese-Instruct-2408/tree/8591f78522a5d651209fc9f354c848508db7a3eb)，日语后训练，不作为 Mistral 原始基座。 |
+| CyberAgent DeepSeek-R1-Distill-Qwen Japanese | [2025 年 1 月 27 日 32B 十四分片](https://huggingface.co/cyberagent/DeepSeek-R1-Distill-Qwen-32B-Japanese/tree/32c4a6155dcc093944b58e0a3d5b29ed96907564)与[14B 同系列](https://huggingface.co/cyberagent/DeepSeek-R1-Distill-Qwen-14B-Japanese)，日语专项后训练，不复用 DeepSeek 原报告作者。 |
+| CyberAgent Llama-3.1-70B Japanese Instruct | [2024 年 7 月 26 日模型卡及原始 30 分片](https://huggingface.co/cyberagent/Llama-3.1-70B-Japanese-Instruct-2407/tree/e3e40a345c4e633f0ce9aa8645a46d9616b86833)，日语专项模型，不作为 Meta 基座新发。 |
+| 中电信 Xing4.0-29B-A4B | [2026 年 11 月 24 日模型卡与原始 12 分片](https://huggingface.co/XingChen-AGI/Xing4.0-29B-A4B/tree/5da69480f442c90d452124f821a36c5ffe5f7fc8)、[Intent 同系列 41 分片](https://huggingface.co/XingChen-AGI/Xing4.0-29B-Intent/tree/31d805f8fb17209049a049ffdc7df44fc5adc617)。文本 MoE、意图模型同组，不与 ASR 混淆。 |
+| Sakana Fugu / Fugu Ultra | [2026 年 6 月 22 日正式 API 发布](https://sakana.ai/fugu-release/)及[6 月 23 日具名技术报告](https://arxiv.org/abs/2606.21228v2)，训练模型编排多个 Agent，不将其调用的第三方基座作者计入。 |
+| Sakana Fugu Max / Ultra v2 / Max v2 | [2026 年 9 月 11 日 Max 与 Ultra v2 API](https://sakana.ai/fugu-max-release/)及[12 月 15 日 Max v2 API](https://sakana.ai/sakana-code-release/)，后续模型训练迭代；Sakana Code 工具框架不另计模型。 |
+| Shisa V2.1 | [2025 年 12 月 9 日官方发布](https://shisa.ai/ja/news/shisa-v2-1-release/)与[原厂训练说明](https://blog.shisa.ai/posts/shisa-v2.1/)，1.2–70B 多规格，专项后训练和部分模型融合；[官方 API 模型目录](https://platform.shisa.ai/en/solutions/llm/)，不拆分量化或底座模型。 |
+
 ## 2026-12-19：补录百度初代 ERNIE 和字节 12 月 API 发布
 
 - 百度 [ERNIE 1.0](https://arxiv.org/abs/1904.09223v1) 和 [ERNIE 2.0](https://arxiv.org/abs/1907.12412v1) 都有[飞桨官方原始权重发布记录](https://github.com/PaddlePaddle/ERNIE/blob/legacy/develop/README.zh.md#L110-L117)。ERNIE 2.0 初版与 [AAAI 正式发表版](https://ojs.aaai.org/index.php/AAAI/article/view/6428)署名一致，不重复计篇。
