@@ -1338,6 +1338,30 @@
 以上 13 组仅补充独立公开发布来源；另补充已收录的 MiniCPM-o 5.5 权重及 Kimi K3.2 Flash API 上线凭证，不重复计模型。未下载权重、接受许可或修改教师排名。
 
 
+## 2026-12-31：补录实时多模态、语音及地区模型发布来源（尚未计入榜单）
+
+| 模型或报告 | 发布来源 |
+| --- | --- |
+| 腾讯 Joi C1 Avatar | [12 月 21 日初版、28 日 v2 报告](https://arxiv.org/abs/2612.35768v2)及[12 月 30 日固定权重树](https://huggingface.co/tencent/Joi-C1-Avatar/tree/2602f28186087a1f5569ed9ff3ddf270ee051013)。Turbo H3 的量化感知训练、层剪与蒸馏版本，不将其视为原始完整基座，也不推断未公开的其他版本。 |
+| 腾讯 WeMM-Decision-27B | [官方模型卡及 12 月 21 日固定树](https://huggingface.co/tencent/WeMM-Decision-27B/tree/8186817e45a479c4d10e3933e35efdb7f12a3220)，基于 Qwen3.5-27B 的专项分类、校准决策模型；受限权重仅核实公开元数据，不计分。 |
+| 蚂蚁 LLaDA3.0-Air-Preview | [12 月 30 日官方模型卡及原始 24 分片权重](https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview/tree/153b6250295304060e8cd0087d092165ed7e0101)，Ling3.2-Air 124B-A5.5B 混合扩散／自回归续训，区别 LLaDA3.0-Live；未核实同版本具名报告。 |
+| 蚂蚁 LingSante-Pulse-RefineICL-2 | [12 月 28 日具名报告](https://arxiv.org/pdf/2612.44248v1)及[固定分类／回归权重](https://huggingface.co/inclusionAI/LingSante-Pulse-RefineICL-2/tree/51d5a61239a517c86d9d3b1cba2ffd7441b2e1f5)，同一报告合记，未核实同期共同署名。 |
+| 快手 MetaView | [7 月 13 日具名报告](https://arxiv.org/html/2607.12000v1)、[官方实现](https://github.com/KlingAIResearch/MetaView)及[固定权重](https://huggingface.co/Kwai-Kolors/MetaView/tree/736635dc18423b4944bb3d0b5dd83dd3cdc1aa34)；报告说明冻结预训练骨干，仅训练新增投影与注意力模块，研究适配模型，不计分。 |
+| 快手 3DTrajMaster | [2024 年 12 月 10 日报告／官方项目](https://github.com/KlingAIResearch/3DTrajMaster)、[2025 年 1 月 22 日固定公开 CogVideoX-5B 适配树](https://huggingface.co/KlingTeam/3DTrajMaster/tree/d38a0c8fe2bdcf0ae0dfc98d1fff3bd0be5bd102)，LoRA 和 injector 公开版区别未发布的自有训练模型；受限权重仅核公开元数据。 |
+| 百度 DCore | [10 月 18 日 v1 报告](https://arxiv.org/html/2610.24993v1)，10 月 21 日 [Budget16](https://huggingface.co/ernie-research/DCore-Qwen3-8B-Budget16/tree/828660bfb9834c3bca64dbbc43c1613aab701b73) 与 [Budget8](https://huggingface.co/ernie-research/DCore-Qwen3-8B-Budget8/tree/7dc0a3af6c457939e83d3cfa60947d4648aec0fa) 草稿权重，同报告，依赖 Qwen3-8B 的推理加速组件。 |
+| 百度 Memento | [6 月 12 日具名报告](https://arxiv.org/abs/2606.14667v1)、[官方实现](https://github.com/ernie-research/Memento)及[固定高噪／低噪权重](https://huggingface.co/ernie-research/Memento/tree/dabf8120ab2969be8fc2deb3f5d8681c2e80d0cb)，Wan2.2-I2V-A14B 的 LoRA 记忆适配，不作为独立基座。 |
+| YandexGPT 5 Lite／Pro | [2025 年 2 月 25 日官方 API 公告](https://yandex.cloud/ru/blog/posts/2025/02/yandex-gpt-5-0)，Lite [2 月原始预训练权重](https://huggingface.co/yandex/YandexGPT-5-Lite-8B-pretrain/tree/f4aec3abf522c57354f0000e3e30719b3e65bda3)、[3 月 Instruct 权重](https://huggingface.co/yandex/YandexGPT-5-Lite-8B-instruct/tree/b556811768376b46c69caab60c4d1b69df9faaa1)，Pro 托管端点；版本区别，不推断具名报告。 |
+| GoTo／Indosat Sahabat-AI V1 | [2024 年 11 月 14 日官方发布](https://www.gotocompany.com/en/news/press/goto-launches-sahabat-ai-enhancing-its-leadership-in-indonesias-technology-sector)，[原始 8B](https://huggingface.co/GoToCompany/llama3-8b-cpt-sahabatai-v1-base/tree/9df4d2013237d52ec7e54d3dcefdfb8836663d2a) 与 [9B](https://huggingface.co/GoToCompany/gemma2-9b-cpt-sahabatai-v1-base/tree/8495eff56570ab18e171e8f066dafa532313a43f) 地区语言续训，同组；高校参与不作具名共同署名证据。 |
+| GoTo／Indosat Sahabat-AI V2 70B | [2025 年 6 月 2 日正式发布](https://www.gotocompany.com/en/news/press/sahabat-ai-gets-smarter-indosat-and-goto-launch-new-70-billion-parameter-model-with-multilingual-chat-service)及[原始 30 分片 70B](https://huggingface.co/GoToCompany/Llama-Sahabat-AI-v2-70B-IT/tree/38543f187fd730e34e0f599150a2c242e0cac56a)，区别 V1，无同版本具名报告。 |
+| Ola Krutrim-1 | [2025 年 2 月 3–4 日对外上传的固定原始 Instruct 权重](https://huggingface.co/krutrim-ai-labs/Krutrim-1-instruct/tree/ef1e55353589e1b53f3c79b9526666ac8901df11)，官方卡注明自主预训练／SFT；模型卡推荐引用不代表正式报告首页。 |
+| Ola Krutrim-2 | [2025 年 2 月建立的原始 Instruct 权重及固定树](https://huggingface.co/krutrim-ai-labs/Krutrim-2-instruct/tree/b2f4411404153b4afe4b8c721bd5ca5dc3481b89)，Mistral-NeMo 12B 续训，区别初代；不把机构署名或模型卡作者当正式具名报告。 |
+| VinAI PhoGPT | [2023 年 11 月 6 日 7B5 v1](https://arxiv.org/abs/2311.02945v1)、[2024 年 2 月 5 日 4B v2](https://arxiv.org/abs/2311.02945v2)、[3 月具名 v3](https://arxiv.org/pdf/2311.02945v3)、[官方项目](https://github.com/VinAIResearch/PhoGPT)与固定 [7B5](https://huggingface.co/vinai/PhoGPT-7B5/tree/387027b17688427098629b81102b50c877883e17)、[4B](https://huggingface.co/vinai/PhoGPT-4B/tree/e5dd0ad1a5eed58e077c1b799f1d54790b40a507)、[4B Chat](https://huggingface.co/vinai/PhoGPT-4B-Chat/tree/3b11fad96d853b78f2fecc76f13aedb381b02d5a)；同报告不同版本分别保留，不拼接署名；受限权重仅核公开元数据。 |
+| Sarvam OpenHathi 7B Hindi v0.1 | [2023 年 12 月 13 日原始发布记录](https://huggingface.co/sarvamai/OpenHathi-7B-Hi-v0.1-Base/commits/main)及[固定模型树](https://huggingface.co/sarvamai/OpenHathi-7B-Hi-v0.1-Base/tree/2cb5807b852028defa07c56c96a7ff5c11f8df0e)，Llama2 印地语续训，随后 GGUF 量化不另计。 |
+| Sber／GigaChat GigaAM | [原厂语音模型发布及版本记录](https://github.com/salute-developers/GigaAM/blob/main/README.md#latest-news)（2024 年 v1／v2、2025 年 11 月 v3、2026 年 11 月 v4）、[公开报告](https://arxiv.org/abs/2506.01192)及[多语报告](https://arxiv.org/abs/2607.10371)、[固定 v4 原始语音模型](https://huggingface.co/ai-sage/GigaAM-v4/tree/180301a192bb45bc2b2ca122e0d4aab24ffe7a96)；版本和多语扩展分开保留证据，不借用旧署名给 v4 加分。 |
+
+以上 16 组仅补公开发布来源，不修改教师排名；未下载权重或接受许可。
+
+
 ## 2026-12-19：补录百度初代 ERNIE 和字节 12 月 API 发布
 
 - 百度 [ERNIE 1.0](https://arxiv.org/abs/1904.09223v1) 和 [ERNIE 2.0](https://arxiv.org/abs/1907.12412v1) 都有[飞桨官方原始权重发布记录](https://github.com/PaddlePaddle/ERNIE/blob/legacy/develop/README.zh.md#L110-L117)。ERNIE 2.0 初版与 [AAAI 正式发表版](https://ojs.aaai.org/index.php/AAAI/article/view/6428)署名一致，不重复计篇。
