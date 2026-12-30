@@ -225,7 +225,7 @@
 | EleutherAI Pythia | [2023 年 4 月 3 日官方新版发布](https://github.com/EleutherAI/pythia)、[同日具名报告](https://arxiv.org/pdf/2304.01373v1)及[原始 12B 固定权重](https://huggingface.co/EleutherAI/pythia-12b/tree/bb1e3e710cdf6b524461d543cfb5ba773f0a81b6)。研究用途，尺寸、去重语料和训练中间检查点按同报告合记；未核实同期共同署名，不计分。 |
 | 商汤 SenseNova-Decision-4B | [2026 年 12 月 23 日官方发布](https://huggingface.co/sensenova/SenseNova-Decision-4B)及[原始 BF16 权重](https://huggingface.co/sensenova/SenseNova-Decision-4B/blob/81410d55851015d5d546ddbfcacb0a6ed2e506ce/model.safetensors)。结构化预测、时空定位的多模态决策模型，12 月 24 日 Q4/Q8 GGUF 同版量化不另计；未核实同期具名报告，不计分。 |
 | 阿里云 HappyOyster 1.5 Adventure | [2026 年 12 月 22 日百炼正式上架](https://www.alibabacloud.com/help/zh/model-studio/newly-released-models)、[官方集成指南](https://docs.modelstudio.console.alibabacloud.com/en/model-studio/happyoyster-integration-flow)。独立实时交互世界模型托管端点，区别于 1.0；未核实开放权重与同期具名报告，不计分。 |
-| 月之暗面 Kimi K3.2 Flash | [官方产品发布](https://www.kimi.com/en/blog/kimi-k3-2-flash)及[通用 API 状态](https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart)。已在 Kimi Work、Kimi Code、网页与移动应用上线；截至 2026 年 12 月 24 日通用 API 未开放、开放权重尚待核实；未核实具名报告，不计分。 |
+| 月之暗面 Kimi K3.2 Flash | [官方产品发布](https://www.kimi.com/en/blog/kimi-k3-2-flash)及[通用 API 状态](https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart)。已在 Kimi Work、Kimi Code、网页与移动应用上线；12 月 29 日 [官方计费说明](https://www.kimi.com/resources/kimi-k3-2-flash-pricing)及[模型目录](https://platform.kimi.ai/docs/models)确认通用 API 型号 `kimi-k3.2-flash`，开放权重尚待核实；未核实具名报告，不计分。 |
 | 中国电信 Xing-VL2.0-Decision | [2026 年 12 月 8 日版官方上传](https://huggingface.co/XingChen-AGI/Xing-VL2.0-Decision-20261208/commit/264ea65cb45d6d3bbcfc9d96966f4f7ef9ecf62b)、[原生 11 分片与 readout 权重](https://huggingface.co/XingChen-AGI/Xing-VL2.0-Decision-20261208/tree/264ea65cb45d6d3bbcfc9d96966f4f7ef9ecf62b)及[12 月 15 日同系列版本](https://huggingface.co/XingChen-AGI/Xing-VL2.0-Decision-20261215/tree/e988c4ec47e2fba30c7171f57e43dbf0f5753fed)。Qwen3.8-27B 后训练的非生成多模态分类决策模型，两个版本合记、第三方 OCR 不另计；未核实具名报告，不计分。 |
 | 蚂蚁灵波 LingBot-Touch | [2026 年 11 月 9 日原始 Tiny 编码器权重](https://huggingface.co/robbyant/lingbot-touch-tiny/tree/b149dfa8a9c6e6647ff059cd476fbf7e368cf321)、[同日技术报告](https://arxiv.org/abs/2611.12806v1)与[官方代码](https://github.com/Robbyant/lingbot-touch)。JEPA 触觉表征基座，Tiny/Small 同报告，发布的是编码器而非完整机器人策略；暂未核实正式首页及同期共同署名，不计分。 |
 | 小米 HyperAI ProactiveMobile | [2026 年 2 月 25 日具名报告](https://arxiv.org/pdf/2602.21858v1)、[10 月 27 日官方上传](https://huggingface.co/xiaomi-research/ProactiveMobile-Qwen2.5-VL-7B/commit/91ce2707392d3288df0cd03d93475c2a8b0474a8)及[4 分片原始微调权重](https://huggingface.co/xiaomi-research/ProactiveMobile-Qwen2.5-VL-7B/tree/91ce2707392d3288df0cd03d93475c2a8b0474a8)。基于 Qwen2.5-VL-7B-Instruct 的移动端主动推荐与函数调用模型，区别于评测数据集；未核实同期共同署名，不计分。 |
@@ -280,7 +280,7 @@
 | 模型或报告 | 发布来源 |
 | --- | --- |
 | 腾讯 Hy World 3 | [12 月 21 日首发、12 月 23 日更新的具名 v2 报告](https://arxiv.org/html/2612.34622v2)链接[项目页](https://3d-models.hunyuan.tencent.com/world/)及[线上产品](https://3d.hunyuan.tencent.com/sceneTo3D)；v1 与 v2 归同一报告，未核实独立权重或 API 及同期共同署名身份。 |
-| 面壁 MiniCPM-o 5.5 | [官方 12 月 23 日 API 发布记录](https://github.com/OpenBMB/MiniCPM-o)和[官方接口指南](https://platform.modelbest.ai/console/docs/api/o5_5)；35B-A3B 实时全双工全模态模型，未核实同版本权重或具名报告，不继承 4.5 版分数。 |
+| 面壁 MiniCPM-o 5.5 | [官方 12 月 23 日 API 发布记录](https://github.com/OpenBMB/MiniCPM-o)和[官方接口指南](https://platform.modelbest.ai/console/docs/api/o5_5)；35B-A3B 实时全双工全模态模型；12 月 28–30 日[原始权重上传及模型卡](https://huggingface.co/openbmb/MiniCPM-o-5_5/tree/360ce87c6f5b6d88a0744d1cf1c5e267f2ca91be)（约 73.2 GB），未核实同版本具名报告，不继承 4.5 版分数。 |
 | 蚂蚁 FineRich | [12 月 7 日具名报告](https://arxiv.org/html/2612.11339v1)、[原厂实现](https://github.com/inclusionAI/FineRich)及原始权重 [4B](https://huggingface.co/inclusionAI/finerich_4B/tree/5e2a41b8a98e63b5c06a9314942c691e9c0a0aef)、[8B](https://huggingface.co/inclusionAI/finerich_8B/tree/ee0971d4932f17284582c1344064e80615fde97f)、[27B](https://huggingface.co/inclusionAI/finerich_27B/tree/3935e863b1bd0f4c3822a194c966e5cbe5d6b1f3)（分别 2、4、12 个模型分片），按同一报告记录；未核实同期师生身份。 |
 | LG EXAONE 3.5 | [2024 年 12 月 9 日发布记录](https://github.com/LG-AI-EXAONE/EXAONE-3.5)、[7.8B Instruct 原始权重](https://huggingface.co/LGAI-EXAONE/EXAONE-3.5-7.8B-Instruct/tree/553ea250b9a5317231459279d5847d6cf955b9aa)（七分片）、[正式报告](https://arxiv.org/pdf/2412.04862v1)首页明确指向附录 A 完整作者名单；尚未核实角色。 |
 | LG EXAONE Deep | [2025 年 3 月 18 日发布](https://github.com/LG-AI-EXAONE/EXAONE-Deep)，[7.8B 原始推理续训权重](https://huggingface.co/LGAI-EXAONE/EXAONE-Deep-7.8B/tree/8a120673fc7309b55be2175a2e61f9a0839e4f61)（四分片）；[报告首页](https://arxiv.org/pdf/2503.12524v1)明确指向附录 A 作者名单，尚未核实角色。 |
@@ -1315,6 +1315,27 @@
 | Meshy 7 / 7.1 / 7.5 | [2026 年 8 月 12 日图像／多视图、8 月 13 日文本生成，9 月 18 日及 12 月 4 日后续 API 记录](https://docs.meshy.ai/en/api/changelog)，[官方模型接口参数](https://docs.meshy.ai/en/api/models)，仅模型发布来源。 |
 
 以上 19 组为第一方可核实发布来源，区分模型训练、适配及历史 API；未下载权重或接受许可，暂不计榜单分数。
+
+
+## 2026-12-30：补录近期模型发布来源（尚未计入榜单）
+
+| 模型或报告 | 发布来源 |
+| --- | --- |
+| 蚂蚁 LLaDA3.0-Live | [12 月 28 日具名报告](https://arxiv.org/abs/2612.44721v1)、[官方实现](https://github.com/inclusionAI/LLaDA3.0-Live)与[12 月 28–29 日固定原始权重](https://huggingface.co/inclusionAI/LLaDA3.0-Live/tree/b7a2ee167b7ef057a8708a5daf357c5baaa76d3f)（Thinker/Talker 两个 safetensors；约 22.1 GB）。首页具名，未核实同期教师／学生共同署名。 |
+| 蚂蚁 DT-OCR-1.0 | [12 月 28 日官方发布](https://github.com/ant-research/DT-OCR)及[同日固定权重](https://huggingface.co/inclusionAI/DT-OCR-1.0/tree/cee6d9c16fba1ee81d8701832f0c7605fcf469ef)；Qwen3.5 专项文档解析后训练，不推断为新通用基座。 |
+| 阿里 Qwen-Image-3.5 | [12 月 30 日官方发布](https://qwen.ai/blog?id=qwen-image-3.5)和[官方 API](https://www.alibabacloud.com/help/en/model-studio/qwen-image-3-5)列明生成及编辑一体模型；未核实同版本具名报告。 |
+| Sand AI MAGI-2 | [12 月 28 日原始权重记录](https://huggingface.co/sand-ai/MAGI-2/commits/main)、[固定 41 个权重分片及音频统计文件](https://huggingface.co/sand-ai/MAGI-2/tree/b2622a9d6c127c66ca73d28a73fdd7050f9e171c)、[官方实现](https://github.com/SandAI-org/MAGI-2)；482B 总参数、27B 激活，区别于早期 114B Preview，记录非商业授权模型来源。 |
+| Telegram TinyASR | [12 月 17 日原始发布记录](https://huggingface.co/TelegramMessenger/TinyASR/commits/main)、[固定模型树](https://huggingface.co/TelegramMessenger/TinyASR/tree/0b8ad96c026b90e3d47e20fa2b3d7b0c87a68239)及官方模型卡；自训练语音识别，float32 与 INT4 同组，12 月 29 日许可变更不另计。 |
+| NII／LLM-jp sci-llm-jp-4-8b-thinking | [12 月 28 日官方公告](https://llmc.nii.ac.jp/topics/20261228/)及[固定 4 分片模型](https://huggingface.co/llm-jp/sci-llm-jp-4-8b-thinking/tree/ca7fa5f09763406775ce1ab1263c9d5c53df878d)；学术续训、SFT、RL，研究组织发布来源。 |
+| NII／LLM-jp 4.2-8B Thinking | [12 月 25 日官方公告](https://llmc.nii.ac.jp/topics/llm-jp-4-2-8b/)及[固定原始权重](https://huggingface.co/llm-jp/llm-jp-4.2-8b-thinking/tree/505077473272386be3de44eea539cb3fbda72dc3)；后训练版本，FP8/GGUF/EAGLE3 不另计。 |
+| NII／LLM-jp Live v1 | [12 月 25 日官方公告](https://llmc.nii.ac.jp/topics/20261225-2/)及[固定模型](https://huggingface.co/llm-jp/llm-jp-live-v1/tree/1999173fbc64b0f017854d107ec3a9cf4c08bf2a)；基础 LLM 冻结、音频层及 LoRA 训练的全双工语音研究来源，不作独立基座计分。 |
+| Fortytwo Laser Blue | [官方产品页](https://laser.fortytwo.network/)的 12 月 23 日规格与价格、[官方接口目录](https://docs.fortytwo.network/docs/models)的 `fortytwo/laser-blue`；DeepSeek V4.1 Flash 1214 后训练版本，暂仅 API 来源。 |
+| Prime Intellect INTELLECT-4 | [12 月 21 日技术报告](https://arxiv.org/pdf/2612.35428v1)（首页团队署名）及[固定 BF16 44 分片模型](https://huggingface.co/PrimeIntellect/INTELLECT-4-BF16/tree/2264937319f630c661a1e436bf83df0b67bdf940)，SFT 与 RL 后训练，不将贡献名单当作正式具名首页。 |
+| Perplexity Hydra 1 Flash | [12 月 16 日 API 公告](https://docs.perplexity.ai/docs/resources/changelog)、[12 月 21 日具名报告](https://arxiv.org/abs/2612.35149v1)及[固定合并 FP8 权重](https://huggingface.co/perplexity-ai/hydra-1-flash/tree/02cce39a617fd3aff4d5dfe307e9d51d48fb88de)；模型卡说明 LoRA RL，按适配训练记录来源，不计分。 |
+| Google Gemini Helium | [12 月 18 日官方发布及 API](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/)；后续限定 cyber 变体不另计，未核实具名报告。 |
+| Google MedGemma 2 | [12 月 3 日官方发布](https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/)，两种原始规格 [26B-A4B](https://huggingface.co/google/medgemma-2-26B-A4B-it/tree/7b3cfd24a9016d61812993108993b225c840f38e) 与 [E4B](https://huggingface.co/google/medgemma-2-E4B-it/tree/394ee9f08c07a240872abc64a7b63e0bb8cbc13b)合记；Gemma 4 医疗专项后训练、受限权重仅核验公共元数据。 |
+
+以上 13 组仅补充独立公开发布来源；另补充已收录的 MiniCPM-o 5.5 权重及 Kimi K3.2 Flash API 上线凭证，不重复计模型。未下载权重、接受许可或修改教师排名。
 
 
 ## 2026-12-19：补录百度初代 ERNIE 和字节 12 月 API 发布
