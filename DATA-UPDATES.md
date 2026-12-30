@@ -1388,6 +1388,32 @@
 | Sakana Fugu Max / Ultra v2 / Max v2 | [2026 年 9 月 11 日 Max 与 Ultra v2 API](https://sakana.ai/fugu-max-release/)及[12 月 15 日 Max v2 API](https://sakana.ai/sakana-code-release/)，后续模型训练迭代；Sakana Code 工具框架不另计模型。 |
 | Shisa V2.1 | [2025 年 12 月 9 日官方发布](https://shisa.ai/ja/news/shisa-v2-1-release/)与[原厂训练说明](https://blog.shisa.ai/posts/shisa-v2.1/)，1.2–70B 多规格，专项后训练和部分模型融合；[官方 API 模型目录](https://platform.shisa.ai/en/solutions/llm/)，不拆分量化或底座模型。 |
 
+## 2026-12-31：补录腾讯 ARC 与日语、土耳其语、阿拉伯语模型来源
+
+本轮补充具名研究报告及第一方模型发布记录。适配器、专项后训练和同源规格单独说明；未核实新增可计分的师生共同署名，不改变排名。
+
+| 模型或报告 | 发布来源 |
+| --- | --- |
+| 腾讯 ARC WorldBind | [2026 年 12 月 29 日报告](https://arxiv.org/html/2612.47186v1)、[Base](https://huggingface.co/TencentARC/WorldBind-Base/tree/9fdf51c89056a9a9c658da067ae76ba315991f27)及[Fast](https://huggingface.co/TencentARC/WorldBind-Fast/tree/d42637f0a142c62581f5e32f05ef72a0fc8e94e7)原厂发布目录，12 月 30 日更新。报告 §4.1 描述在 WorldCrafter 上训练 LoRA 和 UCPE 分支，Fast 为蒸馏版本；不因合并的完整权重直接计为新基座。 |
+| 腾讯 ARC JiT-World | [2026 年 12 月 14 日报告](https://arxiv.org/abs/2612.22951v1)、[官方仓库](https://github.com/TencentARC/JiT-World)、[12 月 24 日模型目录](https://huggingface.co/TencentARC/JiT-World/tree/77d7ed325db4d4001c6f6512ff84622b0784a5a6)。MiniMax-H3 Ref2VA LoRA，非独立基座。 |
+| 腾讯 ARC WorldRender | [2026 年 12 月 7 日报告](https://arxiv.org/abs/2612.11702v1)、[官方仓库](https://github.com/TencentARC/WorldRender)及[12 月 8 日模型目录](https://huggingface.co/TencentARC/WorldRender/tree/51018f766ac07192fcc93ae057c4441e8c6383f6)，4.15GB 代理控制 LoRA，模型受许可限制，仅核实公开元数据。 |
+| 腾讯 ARC / 清华 Pixal3D | [2026 年 5 月 11 日报告](https://arxiv.org/abs/2605.10922v1)、[4 月 30 日原始七文件权重](https://huggingface.co/TencentARC/Pixal3D/tree/2bea032e224ccac9fd7ac9b98c84d805951b6b4e)。后续多视角更新合记；未完成同期角色核实。 |
+| 腾讯 ARC Sculpt4D | [2026 年 4 月 23 日报告](https://arxiv.org/abs/2604.21592v1)、[官方仓库](https://github.com/TencentARC/Sculpt4D)、[6 月 8 日原始 BF16 权重目录](https://huggingface.co/TencentARC/Sculpt4D/tree/8783aa31ea7574de21e22065b8f1a9a576d6e6ec)，基于 Hy3D2.1 的 4D 扩散研究。 |
+| 腾讯 ARC MotionCrafter | [2026 年 2 月 9 日报告](https://arxiv.org/abs/2602.08961v1)、[官方仓库](https://github.com/TencentARC/MotionCrafter)、[4 月 9 日模型目录](https://huggingface.co/TencentARC/MotionCrafter/tree/fc7b18d5657184607bf4501b02d64ada7540b4e3)，几何运动 VAE 和不同重建变体同组，多方联合研究。 |
+| KARAKURI LM 70B v0.1 | [2024 年 5 月 7 日模型卡更新](https://huggingface.co/karakuri-ai/models)、[原版 29 分片](https://huggingface.co/karakuri-ai/karakuri-lm-70b-v0.1/tree/865367febf6b8d07acd54872aa477d5ec7aec903)，Llama 2 日语训练，Base/Chat 同组。 |
+| KARAKURI LM 8x7B v0.1 | [2024 年 6 月 19 日 Instruct 更新记录](https://huggingface.co/karakuri-ai/karakuri-lm-8x7b-instruct-v0.1/commits/main)、[完整模型](https://huggingface.co/karakuri-ai/karakuri-lm-8x7b-instruct-v0.1/tree/b4e841800095bcca60adcdc8bc4b31506661f774)，基于 Swallow-MX 的日语专项训练，Chat/Instruct 同组。 |
+| KARAKURI LM 32B Thinking | [2025 年 1 月 23 日官方模型卡](https://huggingface.co/karakuri-ai/karakuri-lm-32b-thinking-2501-exp)及[权重](https://huggingface.co/karakuri-ai/karakuri-lm-32b-thinking-2501-exp/tree/e77c18c789a34806243f968e30dd783b919c8c39)，QwQ-32B-Preview 日语专项训练，实验版。 |
+| KARAKURI VL 32B | [2025 年 7 月 9 日 Instruct 权重](https://huggingface.co/karakuri-ai/karakuri-vl-32b-instruct-2507/tree/32e99b96fa1e582d5b1f38e9e61fc6ce3a137f1d)及[Thinking 模型卡](https://huggingface.co/karakuri-ai/karakuri-vl-32b-thinking-2507-exp)（同组），Qwen2.5-VL-32B-Instruct 后训练。 |
+| KARAKURI VL 2 8B | [2026 年 3 月 27 日模型卡及原始四分片](https://huggingface.co/karakuri-ai/karakuri-vl-2-8b-thinking-2603/tree/82cc2a87739794a9169bc52a111fa469dfb15bc5)，后续多模态专项模型。 |
+| Turkcell LLM 7B v1 | [2024 年 4 月 4 日原始权重上传](https://huggingface.co/TURKCELL/Turkcell-LLM-7b-v1/commits/main)与[官方模型](https://huggingface.co/TURKCELL/Turkcell-LLM-7b-v1/tree/c84d2a719b909041f3a0e9c54f5bc4b4955bb31a)，Mistral 土耳其语续训与 LoRA 指令微调，而非从零训练新基座。 |
+| Trendyol LLM 7B v0.1/v1 | [2024 年 3 月 11 日 v1.0 Base](https://huggingface.co/Trendyol/Trendyol-LLM-7b-base-v1.0/tree/327cfb054dd7613371c759456475c97eda59ab1a)及[初版](https://huggingface.co/Trendyol/Trendyol-LLM-7b-base-v0.1)，Mistral Base/SFT/DPO 同家族。 |
+| Trendyol Llama3 8B v2.0 | [2024 年 8 月 19 日权重版本](https://huggingface.co/Trendyol/Llama-3-Trendyol-LLM-8b-chat-v2.0/tree/b8c03e62b067571f0b50b9544a2091865e9632e4)，模型卡说明土耳其语继续预训练及对话后训练。 |
+| Trendyol LLM 8B-T1 | [2025 年 7 月 17 日官方模型](https://huggingface.co/Trendyol/Trendyol-LLM-8B-T1/tree/1aeda7229465d71662aacd26e6c6e8f167f683a7)，Qwen3-8B 土耳其语电商数据训练。 |
+| Trendyol Asure 12B | [2026 年 2 月 20 日官方模型](https://huggingface.co/Trendyol/Trendyol-LLM-Asure-12B/tree/df1164d37f47080ba5fbc1ff4defa0c7a1a218a5)，电商多模态专项模型。 |
+| Trendyol Vision Master/Flash | [2026 年 8 月 15 日 Master](https://huggingface.co/Trendyol/Trendyol-Vision-Master/tree/0e8a53099965b42ffccd2c4e50aad21eab67f5a6)及[Flash](https://huggingface.co/Trendyol/Trendyol-Vision-Flash)同组，Master 基于 Qwen3.5-27B 全参数 SFT，针对电商目录。 |
+| SILMA 9B Instruct | [2025 年 6 月 25 日模型卡更新](https://huggingface.co/silma-ai/models)与[完整权重](https://huggingface.co/silma-ai/SILMA-9B-Instruct-v1.0/tree/d8f4d2b11a71e10f4231d38f0a343ee49715f392)，阿拉伯语专项模型。 |
+| SILMA Kashif 2B | [2025 年 6 月 11 日模型卡更新](https://huggingface.co/silma-ai/models)及[原版双分片](https://huggingface.co/silma-ai/SILMA-Kashif-2B-Instruct-v1.0/tree/0947ffb9322cd00241da51a110009e363dcc5f59)，Gemma 基础的 RAG 专项训练，量化不另计。 |
+
 ## 2026-12-19：补录百度初代 ERNIE 和字节 12 月 API 发布
 
 - 百度 [ERNIE 1.0](https://arxiv.org/abs/1904.09223v1) 和 [ERNIE 2.0](https://arxiv.org/abs/1907.12412v1) 都有[飞桨官方原始权重发布记录](https://github.com/PaddlePaddle/ERNIE/blob/legacy/develop/README.zh.md#L110-L117)。ERNIE 2.0 初版与 [AAAI 正式发表版](https://ojs.aaai.org/index.php/AAAI/article/view/6428)署名一致，不重复计篇。
