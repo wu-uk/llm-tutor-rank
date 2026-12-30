@@ -1414,6 +1414,35 @@
 | SILMA 9B Instruct | [2025 年 6 月 25 日模型卡更新](https://huggingface.co/silma-ai/models)与[完整权重](https://huggingface.co/silma-ai/SILMA-9B-Instruct-v1.0/tree/d8f4d2b11a71e10f4231d38f0a343ee49715f392)，阿拉伯语专项模型。 |
 | SILMA Kashif 2B | [2025 年 6 月 11 日模型卡更新](https://huggingface.co/silma-ai/models)及[原版双分片](https://huggingface.co/silma-ai/SILMA-Kashif-2B-Instruct-v1.0/tree/0947ffb9322cd00241da51a110009e363dcc5f59)，Gemma 基础的 RAG 专项训练，量化不另计。 |
 
+## 2026-12-31：补录电信星辰 Flash、视觉生成与海外模型来源
+
+本轮补充第一方公开模型和报告入口；同一报告对应的多个规格不重复计分，专项模型、科研发布及适配器注明。未新增可计分的师生共同署名。
+
+| 模型或报告 | 发布来源 |
+| --- | --- |
+| 中电信 Xing4.1-Flash | [2026 年 12 月 30 日模型卡](https://huggingface.co/XingChen-AGI/Xing4.1-Flash/blob/a10e20b6a9dac89188a5c71feb858e659e0b8654/README.md)及[原始 46 分片](https://huggingface.co/XingChen-AGI/Xing4.1-Flash/tree/a10e20b6a9dac89188a5c71feb858e659e0b8654)。官方称 285B / 17B 激活、原生 1M 上下文；卡片指向已纳入的 [Xing4 系列报告](https://arxiv.org/abs/2611.22115v3)，只补新 Flash 发布入口，不重复计分，也不把 Preview API 当作 Flash API。 |
+| 腾讯 ARC Track4World | [2026 年 3 月 3 日报告](https://arxiv.org/abs/2603.02573v1)、[3 月 2 日权重上传历史](https://huggingface.co/TencentARC/Track4World/commits/main)和[3 月 5 日原始模型目录](https://huggingface.co/TencentARC/Track4World/tree/93ae34410efd05d1b7abfdb0f749bc93f7655404)，视频三维追踪研究，权重与评测数据分别记录。 |
+| 腾讯 ARC DSR Suite | [2025 年 12 月 23 日报告](https://arxiv.org/abs/2512.20557v1)与[12 月 26 日原始四分片目录](https://huggingface.co/TencentARC/DSR_Suite-Model/tree/d0df6d2adced373a4b4caa71015c03596032bcdf)，视觉超分辨率研究。 |
+| 腾讯 ARC ColorFlow | [2024 年 12 月 16 日报告](https://arxiv.org/abs/2412.11815v1)、[同日权重上传历史](https://huggingface.co/TencentARC/ColorFlow/commits/main)与[固定模型目录](https://huggingface.co/TencentARC/ColorFlow/tree/b63b88db1e71bd65a07cde903caba81f59211401)，多组件图像着色模型。 |
+| 腾讯 ARC OREO | [ECCV 2026 官方项目](https://github.com/TencentARC/OREO-RenderingEdittingOptimization)与[2026 年 11 月 4 日权重目录](https://huggingface.co/TencentARC/OREO/tree/ef6cca5478150cfa4f6c17e135635fea852ae91e)。既有 TRELLIS 生成器对齐优化，非新基座。 |
+| 腾讯 ARC / VAST / 清华 Assembler | [2025 年 6 月 20 日报告](https://arxiv.org/abs/2506.17074v1)与[10 月 16 日原始 checkpoint](https://huggingface.co/TencentARC/Assembler/tree/bf9868e85e7f8573c8dcf17542763c87760a024b)，联合三维研究，仅补来源。 |
+| 腾讯 ARC Open-MAGVIT2 | [2024 年 9 月 6 日报告](https://arxiv.org/abs/2409.04410v1)与[2025 年 1 月 2 日 AR-XL 权重版本](https://huggingface.co/TencentARC/Open-MAGVIT2-AR-XL-256-resolution/tree/ea65aa409e29c706996d9ce671578aa8f1364928)，独立训练的视觉自回归生成器，尺寸和 tokenizer 同研究家族合记。 |
+| 腾讯 ARC FreeSplatter | [2024 年 12 月 12 日报告](https://arxiv.org/abs/2412.09573v1)、[同日原始权重上传历史](https://huggingface.co/TencentARC/FreeSplatter/commits/main)及[三文件固定版本](https://huggingface.co/TencentARC/FreeSplatter/tree/728fad7e13bad72d7a47407be523fdb571832e08)，物体与场景变体合记。 |
+| 字节 Seed CryoFM1 / CryoFM2 | [CryoFM1 研究报告](https://arxiv.org/abs/2410.08631v1)、[CryoFM2 2025 年 12 月 29 日论文](https://doi.org/10.64898/2025.12.29.696802)与[官方研究说明](https://bytedance-seed.github.io/cryofm/blog/cryofm2/)，原版 [v1](https://huggingface.co/ByteDance-Seed/cryofm-v1/tree/4b5c5baba2d76bc5f0fc1cb2475dd43e3346895b) / [v2](https://huggingface.co/ByteDance-Seed/cryofm-v2/tree/4e308f7f028af46ca2c7ee5af81e29775bc370dd)；冷冻电镜密度生成科研模型，同研究家族，论文明确仅研究用途，不作商业落地证据。 |
+| 字节 Seed ConfRover | [2025 年 5 月 23 日报告](https://arxiv.org/abs/2505.17478v1)与[12 月 1 日原始基础权重](https://huggingface.co/ByteDance-Seed/ConfRover-base-20M-v1.0/tree/da63af8753f3df8da7d9d95a9e0cc09226e0479d)，蛋白质构象生成科研模型，非语言基座。 |
+| Trillion Labs Trillion-7B / Tri-7B | [2025 年 4 月 21 日初代报告](https://arxiv.org/abs/2504.15431v1)、[初代 Preview](https://huggingface.co/trillionlabs/Trillion-7B-preview)及[8 月 26 日 Base 权重版本](https://huggingface.co/trillionlabs/Tri-7B-Base/tree/21be06c0937ab390691a6049a66655b126978e22)，后续训练迭代合记。 |
+| Trillion Labs Tri-21B | [2025 年 7 月官方发布记录](https://trillionlabs.co/)及[2026 年 2 月 19 日模型目录](https://huggingface.co/trillionlabs/Tri-21B/tree/da0351221ef84d6e5e7aa56540db19c0f031be63)，[Think](https://huggingface.co/trillionlabs/Tri-21B-Think) 同组，权重需许可访问。 |
+| Trillion Labs Tri-70B Preview | [2025 年 8 月官方预览发布](https://trillionlabs.co/)及[2026 年 3 月 17 日 SFT 原版权重目录](https://huggingface.co/trillionlabs/Tri-70B-preview-SFT/tree/c5f36c948d5b4029f98964c424deb4f86136c32c)。 |
+| Trillion Labs Gravity-16B-A3B | [2026 年 4 月官方发布记录](https://trillionlabs.co/)、[原始 MoE Base](https://huggingface.co/trillionlabs/Gravity-16B-A3B-Base/tree/7b083f1032d524a4703d485741542b2dc2df9963)及[Preview](https://huggingface.co/trillionlabs/Gravity-16B-A3B-Preview)同组。 |
+| Trillion Labs Gravity-30B-A5B | [2026 年 9 月官方发布记录](https://trillionlabs.co/)及[9 月 10 日 Base 原始权重版本](https://huggingface.co/trillionlabs/Gravity-30B-A5B-Base/tree/ee52d6f6ff6572ed72851dbaac5a79ef982a74a4)，由 16B 扩展并继续预训练至 128K，不以致谢名单作具名计分。 |
+| Trillion Labs gWorld | [2026 年 2 月 2 日研究报告](https://arxiv.org/abs/2602.01576v1)、[官方项目](https://trillionlabs-gworld.github.io/)与[8B](https://huggingface.co/trillionlabs/gWorld-8B/tree/cf535ccd9b4228a23ec0773e8ab5aaaa26571a57) / [32B](https://huggingface.co/trillionlabs/gWorld-32B)原始模型，同组手机界面世界模型。 |
+| Trillion Labs GravityOCR | [2026 年 9 月 22 日具名报告](https://arxiv.org/abs/2609.26638v1)与[9 月 21 日原始 BF16 权重目录](https://huggingface.co/trillionlabs/GravityOCR/tree/bdbe9aba830dd899c397d982b8db688bc6db5a15)，GLM-OCR 训练派生的 block-diffusion 检查点，不作为原始 GLM 模型。 |
+| Trillion Labs Trida / Zoro | [官方扩散模型系列说明](https://trida.trillionlabs.co/diffusion/)列出 2026 年 1 月起 Trida-7B 续训及后续 Zoro，[Zoro-1 权重版本](https://huggingface.co/trillionlabs/Zoro-1/tree/bf1b76b9b4df03b05fcbb73444e1cd4db0f566da)为 11 月 16 日更新的 Qwen3.5 派生模型；量化不另计。 |
+| PleIAs Common Models | [2024 年 12 月官方训练公告](https://huggingface.co/blog/Pclanglais/common-models)、[原版 3B](https://huggingface.co/PleIAs/Pleias-3b-Preview/tree/aa2e23ecb6d251d668edb257e210f5e8a6701e07)及[其他规格](https://huggingface.co/collections/PleIAs/common-models)，Common Corpus 从零预训练，同组。 |
+| PleIAs Pleias-RAG | [2025 年 4 月官方 1B 模型](https://huggingface.co/PleIAs/Pleias-RAG-1B/tree/b8c3f1ab2c13e1d44305eee46662310cdbfd72a1)及[350M](https://huggingface.co/PleIAs/Pleias-RAG-350M)，专用推理和 RAG 后训练模型。 |
+| PleIAs Baguettotron | [2025 年 11 月 10 日模型卡记录](https://huggingface.co/PleIAs/Baguettotron/commit/e5fb4f6f6dfc65be2c13462d4dc208434fe4f14e)、[321M 固定原版目录](https://huggingface.co/PleIAs/Baguettotron/tree/504b4c11c8a48c168ce3cbae8afa4ed759eb5b25)，及后续 [2026 年 9 月 29 日具名报告](https://arxiv.org/abs/2609.37891v1)和 [13B-A1B MoE 权重](https://huggingface.co/PleIAs/Baguettotron-MoE/tree/624e76c44b187224214dd85015b447e3e7ed55dc)，研究家族合记，版本报告分别保留。 |
+| Jina Embeddings v3 | [2024 年 9 月官方发布](https://jina.ai/news/jina-embeddings-v3-a-frontier-multilingual-embedding-model)、[固定原始模型版本](https://huggingface.co/jinaai/jina-embeddings-v3/tree/ab036b023d30b4d1138c4c3bfa9f0c445ab455d6)，570M 多语言嵌入 backbone 与任务 LoRA，不重复计后续 v4。 |
+
 ## 2026-12-19：补录百度初代 ERNIE 和字节 12 月 API 发布
 
 - 百度 [ERNIE 1.0](https://arxiv.org/abs/1904.09223v1) 和 [ERNIE 2.0](https://arxiv.org/abs/1907.12412v1) 都有[飞桨官方原始权重发布记录](https://github.com/PaddlePaddle/ERNIE/blob/legacy/develop/README.zh.md#L110-L117)。ERNIE 2.0 初版与 [AAAI 正式发表版](https://ojs.aaai.org/index.php/AAAI/article/view/6428)署名一致，不重复计篇。
