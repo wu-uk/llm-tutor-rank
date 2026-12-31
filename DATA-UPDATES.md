@@ -1538,6 +1538,39 @@
 | LightOn ColGrep-Agent-2B | [2026 年 10 月 12 日原厂公告](https://huggingface.co/blog/lightonai/colgrep-agent)、[具名报告 2610.05099v1](https://arxiv.org/html/2610.05099v1)及[原生检查点](https://huggingface.co/lightonai/colgrep-agent-2B/tree/f798a61129c6decb5166864e0a3c98373e62c764)，MiniCPM5-2B 后训练、非独立预训练。 |
 
 
+## 2026-12-31：补录手机厂、检索模型与 Coding Agent 模型发布
+
+以下仅补公开发布和模型服务来源，不改变教师排名。同系列 API、速度规格和不同训练阶段不按独立论文重复计分。
+
+| 模型或报告 | 发布来源 |
+| --- | --- |
+| OPPO AndesGPT 初代 | [2023 年 11 月 16 日开发者大会官方发布](https://www.oppo.com/en/newsroom/press/2023-oppo-developers-conference-odc23/)、[2024 年 2 月 180B 模型说明](https://www.oppo.com/en/newsroom/press/oppo-establishes-ai-center/)及[7B 端侧应用说明](https://www.oppo.com/en/newsroom/press/oppo-make-ai-phones-accessible/)。与 AndesVL 区分，未核实独立具名报告。 |
+| vivo BlueLM 2024 模型体系 | [2024 年 10 月 10 日官方发布](https://www.vivo.com.cn/brand/news/detail?id=1271&type=1)，包括 3B 端侧模型及语音、图像和多模态体系；区别于 2023 年公开的 BlueLM-7B，未核实原始权重。 |
+| vivo BlueLM-Sign | [2026 年 9 月 16 日官方发布与应用](https://www.vivo.com.cn/brand/news/detail?id=1395&type=0)，多模态手语翻译与生成，未核实同版本具名报告或原始权重。 |
+| 百川 Baichuan-Text-Embedding | [官方 API 价目](https://platform.baichuan-ai.com/prices)，独立文本嵌入服务，未核实具名报告或开放权重。 |
+| 百川 Baichuan3-Turbo / 128K | [官方 API 文档](https://platform.baichuan-ai.com/docs-v2/api)及[模型服务页](https://platform.baichuan-ai.com/homePage)，同代不同上下文规格；首次发布日期及对应报告待核。 |
+| 百川 Baichuan4 / Turbo / Air | [官方模型服务目录](https://platform.baichuan-ai.com/homePage)及[价目](https://platform.baichuan-ai.com/prices)，按同代模型服务记录，未核实原始权重或具名报告。 |
+| 百川 Baichuan-Tongue | 截至 2026 年 12 月 31 日，[官方价目](https://platform.baichuan-ai.com/prices)列出该模型服务；首次发布日、训练与报告未核实。 |
+| 网易有道 BCEmbedding | [2024 年 1 月 3 日原厂发布](https://github.com/netease-youdao/BCEmbedding#-latest-updates)，原始 [Embedding](https://huggingface.co/maidalun1020/bce-embedding-base_v1/tree/9c0d82af44af61abe171ffae23fde5740c0ec1a8) 和 [Reranker](https://huggingface.co/maidalun1020/bce-reranker-base_v1/tree/eb7650fca1d81e2856fbd0d522488844aa502735)各含约 1.11 GB 原生权重，合记检索项目。 |
+| DMetaSoul Dmeta-embedding-zh | [原始训练模型卡与 2024 年 2 月 API 记录](https://huggingface.co/DMetaSoul/Dmeta-embedding-zh/tree/14e49db1dad087ecf9dec26d4f3a378422962c7f)及[small 蒸馏模型](https://huggingface.co/DMetaSoul/Dmeta-embedding-zh-small/tree/2050d3439a2f68999dd648c1697471acaac37a29)，同一中文嵌入系列，蒸馏不另计基座。 |
+| 澜舟科技 Mengzi3 | [官方项目](https://github.com/Langboat/Mengzi3)及 2024 年原厂 [13B Base 六分片](https://huggingface.co/Langboat/Mengzi3-13B-Base/tree/f39c69dbf5c54d1106e9f68f6a6848f9e1f62198)、[8B Base](https://huggingface.co/Langboat/Mengzi3-8B-Base/tree/9c87fa697aee6da005196364bacb054bdca3798c)（访问需许可），续训模型规格合记。 |
+| 澜舟科技 Guohua-Diffusion | [2022 年 11 月 10 日官方发布](https://github.com/Langboat/Mengzi#update-2022-11-10)及[原始模型目录](https://huggingface.co/Langboat/Guohua-Diffusion/tree/5f27a521c8d55bdcc9066d45475f2f703c5d3d78)，Stable Diffusion 国画微调模型，不新增基座计分。 |
+| 网易有道 Confucius4-R2T2 0.6B 补充 | [2026 年 12 月 14 日原厂模型卡与原始权重](https://huggingface.co/netease-youdao/Confucius4-R2T2-0.6B/tree/2b9b0422c8b76f855f3bc4c4ee3960288d720221)，与已记录的 [2611.06043v1](https://arxiv.org/abs/2611.06043v1) 同一报告；Qwen3-ASR 后训练，冻结音频编码器。 |
+| Windsurf SWE-1 系列 | [2025 年 5 月 15 日 Wave 9 官方版本日志](https://docs.devin.ai/desktop/changelog)，SWE-1、Lite、Mini 同组产品部署，未核实开放权重。 |
+| Cognition SWE-grep / mini | [2025 年 10 月 16 日官方发布与 Fast Context 部署](https://cognition.com/blog/swe-grep)，专项检索后训练模型，非独立预训练基座。 |
+| Cognition SWE-1.5 | [2025 年 10 月 29 日官方发布及 Windsurf 部署](https://cognition.com/blog/swe-1-5)，开源基座强化学习，未核实独立具名报告。 |
+| Cognition SWE-1.6 | [2026 年 3 月 1 日预览](https://cognition.com/blog/swe-1-6-preview)与[4 月 7 日正式发布](https://cognition.com/blog/swe-1-6)，速度档次同版本记录。 |
+| Cognition SWE-1.7 | [2026 年 7 月 8 日官方发布与 Devin 部署](https://cognition.com/blog/swe-1-7)，Kimi K2.7 基座强化学习，未核实开放权重。 |
+| Cognition SWE-2 | [2026 年 9 月 10 日官方发布](https://cognition.com/blog/swe-2)，Kimi K3 基座强化学习。 |
+| Cognition SWE-2 Flash | [2026 年 11 月 4 日官方发布及 Desktop/CLI 部署](https://cognition.com/blog/swe-2-flash)，Inkling-Small 276B-A12B 中训与强化学习，未公开原始权重。 |
+| Cognition SWE-2.1 | [2026 年 11 月 24 日官方发布](https://cognition.com/blog/swe-2-1)，Kimi K3 基座强化学习的后续版本，未核实具名报告。 |
+| Cognition / Stanford Kevin-32B | [2025 年 5 月 6 日具名技术发布](https://cognition.com/blog/kevin-32b)及[原始 29 个完整权重分片](https://huggingface.co/cognition-ai/Kevin-32B/tree/1498a34c1b037a953704a945e3ec99f246135c52)，QwQ-32B 多轮强化学习 CUDA 生成专项，不计独立基座。 |
+| Cursor Composer 初代 | [2025 年 10 月 29 日官方技术博客](https://cursor.com/blog/composer)和 [Cursor 2.0 发布](https://cursor.com/blog/2-0)，未核实公开原始权重。 |
+| Cursor Composer 1.5 | [2026 年 2 月 9 日官方发布](https://cursor.com/blog/composer-1-5)，独立产品版本，未核实同版本正式具名报告。 |
+| Cursor Composer 2 | [2026 年 3 月 19 日官方发布](https://cursor.com/blog/composer-2)及[3 月 25 日团队署名报告](https://arxiv.org/pdf/2603.24477v1#page=1)，续预训练及强化学习，团队贡献人员不直接计分。 |
+| Cursor Composer 2.5 | [2026 年 5 月 18 日官方发布](https://cursor.com/blog/composer-2-5)，与 Composer 2 同 Kimi K2.5 来源但另行强化学习；速度规格不另计。 |
+
+
 ## 2026-12-19：补录百度初代 ERNIE 和字节 12 月 API 发布
 
 - 百度 [ERNIE 1.0](https://arxiv.org/abs/1904.09223v1) 和 [ERNIE 2.0](https://arxiv.org/abs/1907.12412v1) 都有[飞桨官方原始权重发布记录](https://github.com/PaddlePaddle/ERNIE/blob/legacy/develop/README.zh.md#L110-L117)。ERNIE 2.0 初版与 [AAAI 正式发表版](https://ojs.aaai.org/index.php/AAAI/article/view/6428)署名一致，不重复计篇。
