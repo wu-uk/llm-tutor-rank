@@ -680,8 +680,40 @@ get('clear').onclick();search.value='香港科技大学 StyleMaster';search.onin
 assert.deepEqual(renderedNames(),['罗文寒']);
 get('clear').onclick();all();
 assert.ok(facts.every(t=>t.evidence.every(e=>!['2512.20156','2506.09349'].includes(e.id))));
-// Unverified same-name faculty identity must not contribute to rankings.
-assert.ok(facts.every(t=>!(t.name==='陈广' && t.org==='同济大学')));
+// Preserve the Dec 27 identity correction without excluding a faculty member
+// from every future independently verified report. These holds apply only to
+// the exact Tongji faculty record, not the same papers' other verified authors.
+const tongjiChenReportHolds=new Map([
+  ['2606.27504','identity conflict (ReWorld)'],
+  ['2604.04198','unverified identity (DriveVA)'],
+  ['2607.05133','unverified identity (UNIVERSE)'],
+  ['2604.02190','unverified identity (UniDriveVLA)'],
+  ['2511.16518','unverified identity (MiMo-Embodied)'],
+  ['2604.18486','team-only byline (OneVL)'],
+  ['2512.23421','unverified identity (DriveLaW; separate negative fixture)'],
+]);
+const anArxivID=id=>id.replace(/^(\d{4}\.\d{4,5})v\d+$/,'$1');
+const disputedTongjiEvidence=t=>t.name==='陈广' && t.org==='同济大学'
+  ? Array.from(t.evidence,e=>anArxivID(e.id)).filter(id=>tongjiChenReportHolds.has(id))
+  : [];
+for (const t of facts) {
+  const held=disputedTongjiEvidence(t);
+  assert.deepEqual(held,[],held.map(id=>id+': '+tongjiChenReportHolds.get(id)).join('; '));
+}
+// Synthetic fixtures: unrelated evidence may pass the scoped guard; both
+// bare and versioned disputed IDs must fail it without censoring other faculty.
+const tongjiFixture={name:'陈广',org:'同济大学'};
+assert.deepEqual(disputedTongjiEvidence({...tongjiFixture,evidence:[{id:'2612.99999'}]}),[]);
+for(const id of tongjiChenReportHolds.keys()){
+  assert.deepEqual(disputedTongjiEvidence({...tongjiFixture,evidence:[{id}]}),[id]);
+  assert.deepEqual(disputedTongjiEvidence({...tongjiFixture,evidence:[{id:id+'v2'}]}),[id]);
+  assert.deepEqual(disputedTongjiEvidence({name:'陈广',org:'其他学校',evidence:[{id:id+'v2'}]}),[]);
+  assert.deepEqual(disputedTongjiEvidence({name:'其他教师',org:'同济大学',evidence:[{id:id+'v2'}]}),[]);
+}
+for(const name of ['刘文予','王兴刚']){
+  const record=facts.find(t=>t.name===name && t.org==='华中科技大学');
+  assert.ok(record?.evidence.some(e=>anArxivID(e.id)==='2606.27504' && e.count>=2),'Preserve independently verified ReWorld evidence: '+name);
+}
 assert.ok(facts.every(t=>t.evidence.every(e=>!['2407.05407','2412.10117','2505.17589','2608.11650'].includes(e.id))));
 assert.ok(facts.every(t=>t.evidence.every(e=>!['2612.11484','2612.07395','2612.09588','2609.13356','2612.09708'].includes(e.id))));
 assert.ok(facts.every(t=>t.evidence.every(e=>!['2612.16864','minimax-m31-flash-20261019'].includes(e.id))));

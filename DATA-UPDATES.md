@@ -1443,6 +1443,36 @@
 | PleIAs Baguettotron | [2025 年 11 月 10 日模型卡记录](https://huggingface.co/PleIAs/Baguettotron/commit/e5fb4f6f6dfc65be2c13462d4dc208434fe4f14e)、[321M 固定原版目录](https://huggingface.co/PleIAs/Baguettotron/tree/504b4c11c8a48c168ce3cbae8afa4ed759eb5b25)，及后续 [2026 年 9 月 29 日具名报告](https://arxiv.org/abs/2609.37891v1)和 [13B-A1B MoE 权重](https://huggingface.co/PleIAs/Baguettotron-MoE/tree/624e76c44b187224214dd85015b447e3e7ed55dc)，研究家族合记，版本报告分别保留。 |
 | Jina Embeddings v3 | [2024 年 9 月官方发布](https://jina.ai/news/jina-embeddings-v3-a-frontier-multilingual-embedding-model)、[固定原始模型版本](https://huggingface.co/jinaai/jina-embeddings-v3/tree/ab036b023d30b4d1138c4c3bfa9f0c445ab455d6)，570M 多语言嵌入 backbone 与任务 LoRA，不重复计后续 v4。 |
 
+## 2026-12-31：补录语音、推理及检索模型来源
+
+本轮补充第一方可核验的模型发布和 API 记录。同一报告、模型系列多规格不重复计数；从已有基座派生的训练或组件注明，不新增教师计分。
+
+| 模型或报告 | 发布来源 |
+| --- | --- |
+| 字节 Seed M3-Agent | [2025 年 8 月 13 日具名报告](https://arxiv.org/abs/2508.09736v1)以及[8 月 14 日 Control 33B](https://huggingface.co/ByteDance-Seed/M3-Agent-Control/tree/b06d8a332f547b04add06b59f8687afc9c39e409)和[Memorization 9B](https://huggingface.co/ByteDance-Seed/M3-Agent-Memorization/tree/01480de764d07144bc4716c5610ef97684a27b58)原版权重，同一报告合记。 |
+| 字节 Seed cudaLLM-8B | [2025 年 8 月 3 日官方权重版本](https://huggingface.co/ByteDance-Seed/cudaLLM-8B/tree/69e35816de85d63167aa37b07e75513f47919836)，Qwen3-8B SFT/RL 专项训练。 |
+| 字节 Seed academic-ds-9B | [2025 年 4 月 9 日原厂四分片](https://huggingface.co/ByteDance-Seed/academic-ds-9B/tree/2a205727f616995ad4aba57806f8e2d0d2f28743)，基于 DeepSeek-v3 架构、使用 350B 以上开源 token 从零训练的研究模型。 |
+| 阶跃星辰 Step-Audio-AQAA | [2025 年 6 月报告](https://arxiv.org/abs/2506.08967v1)与[6 月 12 日原厂权重版本](https://huggingface.co/stepfun-ai/Step-Audio-AQAA/tree/34a727e86410053580e40f3c5ffab4fd36a46dd6)，端到端情感语音语言模型，SFT/DPO 合并，与初代 Step-Audio 区分。 |
+| 阶跃星辰 StepFun-Prover-Preview | [2025 年 8 月 13 日 32B](https://huggingface.co/stepfun-ai/StepFun-Prover-Preview-32B/tree/eee45bc5f560d14be1df12fec4a992bcc6d03d11)和[7B](https://huggingface.co/stepfun-ai/StepFun-Prover-Preview-7B/tree/d0af60a62be47e5c185fcefb9f5a4a0cde0b80a8)原厂权重，Lean4 专项证明模型，同系列后训练。 |
+| 阶跃星辰 Qwen2.5-32B-DialogueReason | [2025 年 5 月 15 日官方权重版本](https://huggingface.co/stepfun-ai/Qwen2.5-32B-DialogueReason/tree/709df9d0c2cca5a8217a6d5b0ee9c2be40120ba2)，Qwen2.5-32B-Base 规则强化学习后训练，非 Qwen 原始发布。 |
+| 中国电信 TeleSpeech-ASR1.0 | [2024 年 5 月 31 日官方模型目录](https://huggingface.co/Tele-AI/TeleSpeech-ASR1.0/tree/31e0429ef454190b2e348c0ecc080ecc9cf31f22)，方言语音识别预训练，Base/Large/KeSpeech 同家族。 |
+| 快手 Kolors-Inpainting | [2024 年 7 月 26 日官方权重版本](https://huggingface.co/Kwai-Kolors/Kolors-Inpainting/tree/3bb98b424c9aa02d11164bf78904a3e7fba17c09)，新增 UNet 通道以适配图像局部重绘训练，已有 Kolors 家族派生。 |
+| Jina Decision v1 | [2026 年 12 月 15 日模型与 API](https://jina.ai/models/jina-decision-v1/)及[官方文档](https://jina.ai/docs)，25.2B 结构化决策专项模型。 |
+| Jina OCR v1 | [2026 年 9 月 14 日 API](https://jina.ai/models/jina-ocr-v1)、[9 月 2 日具名报告](https://arxiv.org/abs/2609.03181v1)及[原厂权重](https://huggingface.co/jinaai/jina-ocr-v1/tree/6d994f9cfab2f2b3fe32e3c1e3e100474005c2c9)，在 DeepSeek-OCR 上后训练与 FastMTP，不视为原始 DeepSeek 发布。 |
+| Jina Embeddings v5.1 Omni | [2026 年 12 月 18 日官方模型目录](https://jina.ai/models)及[Small API](https://jina.ai/models/jina-embeddings-v5.1-omni-small/)，Nano/Small 同组，多任务连接器与 LoRA 更新，不作为独立从零训练基座。 |
+| Jina Embeddings v5 Omni | [2026 年 5 月 7 日官方目录](https://jina.ai/models)、[5 月 8 日报告](https://arxiv.org/abs/2605.08384v1)及[Small 权重](https://huggingface.co/jinaai/jina-embeddings-v5-omni-small/tree/9a5083e96379cd1feef0b99e9d91a671334030f1)，报告称仅训练连接器、主干及视觉/音频塔冻结，Nano/Small 同组。 |
+| Jina Embeddings v5 Text | [2026 年 2 月 18 日官方目录](https://jina.ai/models)、[2 月 17 日报告](https://arxiv.org/abs/2602.15547v1)及[Small 原厂权重](https://huggingface.co/jinaai/jina-embeddings-v5-text-small/tree/dd76d535f5447ca3897a9c893fb1e612ead98192)，任务专项蒸馏，Nano/Small 同组。 |
+| Jina Reranker v3 / v3.5 | [2025 年 10 月 1 日 v3、2026 年 7 月 27 日 v3.5 官方目录](https://jina.ai/models)，[v3 报告](https://arxiv.org/abs/2509.25085v1)/[权重](https://huggingface.co/jinaai/jina-reranker-v3/tree/d7d7e73b6ea138ced340b83865931b5dfb6c97aa)，[v3.5 报告](https://arxiv.org/abs/2607.18152v1)/[权重](https://huggingface.co/jinaai/jina-reranker-v3.5/tree/e8a93f33f0b22108f8c2364f8484ce3422552fbc)，列表式模型后续训练迭代，两报告分别保留。 |
+| Jina ReaderLM-v2 | [2025 年 1 月 16 日官方目录](https://jina.ai/models)、[具名报告](https://arxiv.org/abs/2503.01151v1)及[原厂权重](https://huggingface.co/jinaai/ReaderLM-v2/tree/1d07078459ee1e880a22d67387b5e683d50a6e4b)，Qwen2.5-1.5B-Instruct 长上下文继续训练及 HTML 格式转换。 |
+| Jina VLM | [2025 年 12 月 4 日官方目录](https://jina.ai/models)、[12 月 3 日报告](https://arxiv.org/abs/2512.04032v1)及[原厂三分片](https://huggingface.co/jinaai/jina-vlm/tree/ddfa80b180f87f59873fd1cea352dec51183ab88)。 |
+| Jina Code Embeddings | [2025 年 9 月 1 日官方目录](https://jina.ai/models)与[1.5B 权重版本](https://huggingface.co/jinaai/jina-code-embeddings-1.5b/tree/39aeb4fb9b60f930934c78ae5d749a46287c248a)，同组 0.5B/1.5B，代码检索专项。 |
+| Jina Reranker m0 | [2025 年 4 月 8 日官方目录](https://jina.ai/models)与[原厂权重](https://huggingface.co/jinaai/jina-reranker-m0/tree/94bfe0aeb2d4dd7978362699cddd5893d4e0adc8)，多模态重排模型。 |
+| Voyage 4 | [2026 年 1 月 15 日官方四规格发布](https://blog.voyageai.com/2026/01/15/voyage-4/)、[可用 API 与开源说明](https://blog.voyageai.com/2026/01/15/new-models-and-expanded-availability/)及[nano 原厂权重](https://huggingface.co/voyageai/voyage-4-nano/tree/587d8d6dcaec029a9779c2098d6af020e4a07c01)，共享嵌入空间同组，镜像不另计。 |
+| Voyage Context 4 | [2026 年 6 月 29 日正式发布](https://blog.voyageai.com/2026/06/29/voyage-context-4/)，新 MoE 上下文嵌入模型。 |
+| Voyage Code 4 | [2026 年 8 月 13 日正式发布](https://blog.voyageai.com/2026/08/13/voyage-code-4/)，编程 Agent 专项训练，非量化。 |
+| Voyage Multimodal 3.5 | [2026 年 1 月 15 日正式发布](https://blog.voyageai.com/2026/01/15/voyage-multimodal-3-5/)，共享文本/图像/视频编码器。 |
+| Voyage Rerank 3 | [2026 年 9 月 30 日正式发布](https://blog.voyageai.com/2026/09/30/rerank-3/)，3 与 3-lite 同组。 |
+
 ## 2026-12-19：补录百度初代 ERNIE 和字节 12 月 API 发布
 
 - 百度 [ERNIE 1.0](https://arxiv.org/abs/1904.09223v1) 和 [ERNIE 2.0](https://arxiv.org/abs/1907.12412v1) 都有[飞桨官方原始权重发布记录](https://github.com/PaddlePaddle/ERNIE/blob/legacy/develop/README.zh.md#L110-L117)。ERNIE 2.0 初版与 [AAAI 正式发表版](https://ojs.aaai.org/index.php/AAAI/article/view/6428)署名一致，不重复计篇。
