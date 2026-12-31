@@ -1118,6 +1118,23 @@ class DiscoveryTests(unittest.TestCase):
                 self.assertEqual({x['title'] for x in crawler.select_models(
                     rows, vendor, account, family, NOW)}, set(positives))
 
+    def test_dexmal_ubtech_native_routes(self):
+        cases = [
+            ('原力灵机 Dexmal', 'Dexmal', 'dexmal_dm1_flash_original',
+             ['DM1-Flash'], ['DM1-Flash-AWQ', 'DM1-Flash-LocoManiLab', 'DM1-Flash-Eval']),
+            ('优必选', 'UBTECH-Robotics', 'ubtech_thinker_original',
+             ['Thinker-WM', 'Thinker-4B'], ['Thinker-WM-GGUF', 'Thinker-4B-LoRA', 'Thinker-WM-Eval']),
+        ]
+        for vendor, account, family, positives, negatives in cases:
+            with self.subTest(family=family):
+                self.assertIn((vendor, account, family), crawler.ACCOUNTS)
+                self.assertIn(family, crawler.MODEL_CARD_ONLY)
+                rows = [dict(id=account+'/'+n, createdAt='2026-11-22T00:00:00Z')
+                        for n in positives + negatives]
+                rows += [dict(id='other/'+positives[0], createdAt='2026-11-23T00:00:00Z')]
+                self.assertEqual({x['title'] for x in crawler.select_models(
+                    rows, vendor, account, family, NOW)}, set(positives))
+
     def test_releases_reject_off_repo_and_nonpublished(self):
         repo = "Tencent-Hunyuan/Hy3"
         def release(tag, name=None, **extra):

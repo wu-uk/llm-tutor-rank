@@ -1571,6 +1571,38 @@
 | Cursor Composer 2.5 | [2026 年 5 月 18 日官方发布](https://cursor.com/blog/composer-2-5)，与 Composer 2 同 Kimi K2.5 来源但另行强化学习；速度规格不另计。 |
 
 
+## 2026-12-31：补录具身模型与国际语音模型发布
+
+以下仅登记已核实的公开发布、原始模型或 API 来源；不重复计算同一报告、派生权重或服务模式，不调整个人排名。
+
+| 模型或报告 | 发布来源 |
+| --- | --- |
+| 原力灵机 Dexmal DM1-Flash | [2026 年 12 月 28 日首版、12 月 30 日修订报告](https://arxiv.org/abs/2612.44337v2)及[原厂 5B 模型完整权重](https://huggingface.co/Dexmal/DM1-Flash/tree/9504e0202e776cf87a9fd5f4c2bf3cd263fd4eaf)，首页团队署名；LocoManiLab 专项微调不另计。 |
+| 优必选 Thinker-WM | [2026 年 10 月 13 日技术报告](https://arxiv.org/abs/2610.18447v1)和[原厂世界模型检查点](https://huggingface.co/UBTECH-Robotics/Thinker-WM/tree/daaa41944a9486e3f7be04cae353120b0f7f6e3c)，共享 RGB、深度与动作动态表示；首页团队署名，不计个人分。 |
+| 优必选 Thinker-4B | [官方项目](https://github.com/UBTECH-Robot/Thinker)及[2025 年 12 月原厂模型目录](https://huggingface.co/UBTECH-Robotics/Thinker-4B/tree/09025a80894a36f07d76d8517dd95bf928387a02)，Qwen3-VL-4B 多阶段后训练，区别于世界模型，不推断具名报告。 |
+| GigaAI GigaBrain-0 / 0.1 | [2025 年 10 月 22 日报告](https://arxiv.org/abs/2510.19430v1)与[原厂 3.5B 四分片模型](https://huggingface.co/open-gigaai/GigaBrain-0-3.5B-Base/tree/6b169fe5d01353a91974a0cf418de30bb04c9394)，同一报告系列记一组。 |
+| GigaAI GigaWorld-0 | [2025 年 11 月 25 日报告](https://arxiv.org/abs/2511.19861v1)及[原始 2B 视频预训练模型](https://huggingface.co/open-gigaai/GigaWorld-0-Video-Pretrain-2b/tree/605b89ff8fdacc8941444abcffa596aca92b8224)，同报告其他规格不另计。 |
+| GigaAI GigaBrain-0.7 | [2026 年 8 月 16 日报告](https://arxiv.org/abs/2608.15875v1)和[原厂 3.5B 模型目录](https://huggingface.co/open-gigaai/GigaBrain-0.7-3.5B-Base/tree/2936d6f263279a58d4f9153b2efa597812c194cb)，具身续训模型，未核实同期身份。 |
+| GigaAI GigaBrain-WBC-0.5 | [2026 年 8 月 18 日报告](https://arxiv.org/abs/2608.18234v1)及[原厂部署与训练检查点目录](https://huggingface.co/open-gigaai/GigaBrain-WBC-0.5/tree/2aba857fc8bb0415aee2433d292c5b7cd8055cdd)。全身控制专项，部署 ONNX 不另计基座。 |
+| GigaAI GigaWorld-1 | [官方项目](https://github.com/open-gigaai/giga-world-1)及[2026 年 7 月第一阶段模型目录](https://huggingface.co/open-gigaai/Giga-World-1/tree/1ece4913704187329d4fbcfd928166287d0ebc3f)，仅记录已发布的 Nano/Pro 专项世界模型，不推断后续阶段发布。 |
+| GigaAI GigaWorld-Policy-0.5 | [2026 年 7 月 15 日报告](https://arxiv.org/abs/2607.13960v1)、[官方项目](https://github.com/open-gigaai/giga-world-policy)及[原厂三分片权重](https://huggingface.co/open-gigaai/Giga-World-Policy-0.5/tree/b130a71b01ceff08aba8c43f7f6ef5e0d4f4d368)，独立世界动作训练模型。 |
+| Deepgram Nova 初代 | [2023 年 4 月 13 日官方发布](https://deepgram.com/blog/nova-speech-to-text-whisper-api)、[6 月 30 日官方 API 记录](https://developers.deepgram.com/changelog/2023/6/30)，与托管 Whisper 区分。 |
+| Deepgram Nova-2 | [2023 年 9 月 19 日预发布](https://deepgram.com/blog/nova-2-speech-to-text-api)及[11 月 14 日正式 API](https://developers.deepgram.com/changelog/2023/11/14)。 |
+| Deepgram Aura 初代 | [2024 年 3 月 12 日官方 TTS API 发布](https://deepgram.com/blog/aura-text-to-speech-tts-api-voice-ai-agents-launch)，区别于 Aura-2。 |
+| Speechmatics Ursa | [2023 年 3 月 7 日原厂发布](https://www.speechmatics.com/company/articles-and-news/introducing-ursa-the-worlds-most-accurate-speech-to-text)，2B 自监督语音模型，可用于本地推理服务，不推断公开权重。 |
+| Speechmatics Ursa 2 | [2024 年 10 月 11 日 2.88B 官方发布](https://www.speechmatics.com/company/articles-and-news/ursa-2-elevating-speech-recognition-across-52-languages)与[10 月 14 日正式服务公告](https://www.speechmatics.com/company/articles-and-news/next-generation-conversational-ai)。 |
+| AssemblyAI Universal-1 | [2024 年 4 月 3 日官方发布](https://www.assemblyai.com/blog/announcing-universal-1-speech-recognition-model)及[4 月 17 日技术说明](https://www.assemblyai.com/research/universal-1)，600M 语音识别模型。 |
+| AssemblyAI Universal-2 | [2024 年 10 月 30 日技术说明](https://www.assemblyai.com/research/universal-2)与[官方 API 发布](https://www.assemblyai.com/blog/universal-2-conversational-intelligence)。 |
+| AssemblyAI SLAM-1 | [2025 年 4 月 23 日官方 API 公测](https://www.assemblyai.com/blog/slam-1-public-beta)，不推断开放权重。 |
+| AssemblyAI Universal-Streaming | [2025 年 6 月 2 日官方发布](https://www.assemblyai.com/blog/introducing-universal-streaming)，流式识别服务。 |
+| AssemblyAI Universal-3 Pro | [批处理模型官方发布](https://www.assemblyai.com/blog/introducing-universal-3-pro)及[2026 年 3 月 3 日 Streaming 官方发布](https://www.assemblyai.com/blog/universal-3-pro-streaming)，同代两模式合记，批处理首发日不据改版网页推断。 |
+| AssemblyAI Universal-3.5 Pro | [2026 年 6 月 23 日 Realtime 官方发布](https://www.assemblyai.com/blog/universal-3-5-pro-realtime)及[批处理 API 版本日志](https://www.assemblyai.com/changelog?b942b364_page=1)。 |
+| AssemblyAI Universal-3.6 Pro | [2026 年 9 月 29 日 Realtime 官方发布](https://www.assemblyai.com/blog/universal-3-6-pro-realtime)，另行训练后上线统一模型 ID，不按个别场景另计。 |
+| AssemblyAI TTS-1 | [2026 年 10 月 27 日官方 TTS API 发布](https://www.assemblyai.com/blog/text-to-speech-api)。 |
+| AssemblyAI TTS-1.1 | [2026 年 12 月 9 日官方更新与 API](https://www.assemblyai.com/blog/introducing-assemblyai-tts-1-1)，新模型服务版本，声音选项不另计。 |
+| Cartesia Ink Whisper | [官方旧版模型目录](https://docs.cartesia.ai/build-with-cartesia/stt/older-models)列出 2025 年 6 月 4 日稳定版，[原厂发布](https://www.cartesia.ai/blog/introducing-ink-speech-to-text)明确为 Whisper 架构改造，不声称从头训练；与已记录 Ink 2 区分。 |
+
+
 ## 2026-12-19：补录百度初代 ERNIE 和字节 12 月 API 发布
 
 - 百度 [ERNIE 1.0](https://arxiv.org/abs/1904.09223v1) 和 [ERNIE 2.0](https://arxiv.org/abs/1907.12412v1) 都有[飞桨官方原始权重发布记录](https://github.com/PaddlePaddle/ERNIE/blob/legacy/develop/README.zh.md#L110-L117)。ERNIE 2.0 初版与 [AAAI 正式发表版](https://ojs.aaai.org/index.php/AAAI/article/view/6428)署名一致，不重复计篇。
