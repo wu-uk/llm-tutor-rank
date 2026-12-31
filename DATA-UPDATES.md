@@ -1473,6 +1473,39 @@
 | Voyage Multimodal 3.5 | [2026 年 1 月 15 日正式发布](https://blog.voyageai.com/2026/01/15/voyage-multimodal-3-5/)，共享文本/图像/视频编码器。 |
 | Voyage Rerank 3 | [2026 年 9 月 30 日正式发布](https://blog.voyageai.com/2026/09/30/rerank-3/)，3 与 3-lite 同组。 |
 
+## 2026-12-31：补录蚂蚁、360 与检索模型发布来源
+
+本轮只补公开来源。原始训练、模型合并、专项适配及评价模型分别说明，已有报告的新增 checkpoint 不重复计分；未改变教师排名。
+
+| 模型或报告 | 发布来源 |
+| --- | --- |
+| 蚂蚁 GroovaMusic | [2026 年 12 月 30 日官方模型卡与权重目录](https://huggingface.co/inclusionAI/GroovaMusic/tree/e8be8feaf4056f5411bed72fd510f0a5ba0390f0)，发布 Producer 自回归声学模型和解码器，不包含 Composer；学术研究许可，不作商业服务或具名计分证据。 |
+| 蚂蚁 GroovaScore | [2026 年 12 月 7 日报告](https://arxiv.org/abs/2612.11348v1)及[12 月 30 日原厂四文件目录](https://huggingface.co/inclusionAI/GroovaScore/tree/fcf398228fb861a0e5462aac2bccbe39435e9eab)，音乐评价模型，学术研究许可，非生成基座。 |
+| 蚂蚁 Duo-1.2 | [2026 年 12 月 29 日 Causal Base](https://huggingface.co/inclusionAI/Duo-1.2-causal-base/tree/a23ebe992e743ac9407f21e4c24c3b790453010b)及[Distill](https://huggingface.co/inclusionAI/Duo-1.2-distill/tree/a19c93f4aa4cda9983c11296fe121587cb1ad9b9)完整模型包，既有 [Duo 报告](https://arxiv.org/abs/2611.15131)的新权重版本，不重复计分。 |
+| 蚂蚁 Uni-Merge | [2026 年 12 月 23 日报告](https://arxiv.org/abs/2612.38977v1)与[12 月 30 日 Qwen3.5-9B Embodied 合并模型](https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.5-9B-Embodied-9in1/tree/851571d29b613d009429e1a3a25fcab59dac11f1)，训练-free CalibFlow 模型合并，不计新训练基座。 |
+| 360 NAMI-T2I | [2025 年 3 月具名报告](https://arxiv.org/abs/2503.09242v1)及[2026 年 3 月 6 日发布的原厂模型](https://huggingface.co/qihoo360/NAMI-T2I/tree/3789994727ae91d164e51c0dfa20427989997e71)；3 月 9 日卡片更新，保留发布与报告日期区别。 |
+| 360 Light-IF | [2025 年 8 月报告](https://arxiv.org/abs/2508.03178v1)、[11 月 20 日 14B 原厂六分片](https://huggingface.co/qihoo360/Light-IF-14B/tree/2346f0c00fcb5a6cc688bc1a21c14b650e3d7985)，4/8/14/32B 同家族，未完成同期角色核验。 |
+| 360 TinyR1-32B | [2025 年 9 月 28 日原厂权重版本](https://huggingface.co/qihoo360/TinyR1-32B/tree/224f91d40cd82c88defdfc0dae378209fcdfd790)，DeepSeek-R1-Distill-Qwen-32B 派生，Preview/Safety8B 同家族；方法引用不作为正式具名技术报告。 |
+| 360 RzenEmbed v2 | [2025 年 10 月具名报告](https://arxiv.org/abs/2510.27350v1)与[11 月 6 日原厂 7B 四分片](https://huggingface.co/qihoo360/RzenEmbed/tree/ea95c339008f9639420fcb33ba2ba606ea94be78)，嵌入专项模型。 |
+| 360 Zhinao-ChineseModernBert | [2026 年 3 月 18 日 MLM](https://huggingface.co/qihoo360/Zhinao-ChineseModernBert/tree/9d7de7b1a8f05eb80b17bc50007eb7a0cf8ad5ab)及[Embedding 原厂权重](https://huggingface.co/qihoo360/Zhinao-ChineseModernBert-Embedding/tree/a476584b3d44d0af3d998c948f38bfc6b97e40a7)，模型卡称从零训练 1T token，后续嵌入训练同组。 |
+| 360 FG-CLIP / FG-CLIP2 | [两份具名报告](https://arxiv.org/abs/2505.05071v1)及[后续报告](https://arxiv.org/abs/2510.10921v1)、[官方实现](https://github.com/360CVGroup/FG-CLIP)、[原版 FG-CLIP](https://huggingface.co/qihoo360/fg-clip-base/tree/454d76372c2cf5eb48fa0d871fd0534481484d97)与 [FG-CLIP2](https://huggingface.co/qihoo360/fg-clip2-base/tree/430fbc8a912c86fd4de601381b6245a0edab22f0)，版本报告分别保留。 |
+| Mixedbread mxbai-rerank v1 | [2024 年 2 月 29 日官方发布](https://www.mixedbread.com/blog/mxbai-rerank-v1)及[原版权重](https://huggingface.co/mixedbread-ai/mxbai-rerank-large-v1/tree/98f655841d5caf0b16eaff79c2b4ca109d920d17)，xsmall/base/large 同组。 |
+| Mixedbread mxbai-rerank v2 | [2025 年 3 月 13 日发布](https://www.mixedbread.com/blog/mxbai-rerank-v2)、[6 月 4 日具名报告](https://arxiv.org/abs/2506.03487v1)及[1.5B 原厂权重](https://huggingface.co/mixedbread-ai/mxbai-rerank-large-v2/tree/ca7e1ee484c37c0ddd8d178a9a5c33cec575c5e6)，Qwen2.5 后训练 GRPO/细粒度重排，0.5B/1.5B 同组；本轮仅补来源。 |
+| Mixedbread Listwise Rerank v3 / v3.1 | [2026 年 5 月 8 日 v3](https://www.mixedbread.com/blog/listwise-rerank)及[7 月 27 日 v3.1 API](https://www.mixedbread.com/docs/production/model-lifecycle)，列表式指令重排模型；v3 已退役，不重复拆分预览。 |
+| Mixedbread Rerank v4 | [2026 年 12 月 8 日默认重排 API](https://www.mixedbread.com/docs/production/model-lifecycle)，独立型号，未核实原始权重或具名报告。 |
+| Mixedbread Wholembed v3 | [2026 年 3 月 12 日官方日志](https://www.mixedbread.com/docs/changelog)，统一多模态多语言 late-interaction 编码器。 |
+| Mixedbread Wholembed v4 | [2026 年 12 月 8 日 API](https://www.mixedbread.com/docs/production/model-lifecycle)，新 Store 默认嵌入，型号迭代；未核实具名报告。 |
+| Mixedbread Toast 1 | [2026 年 8 月 13 日官方发布](https://www.mixedbread.com/blog/toast-1)与[商业 API](https://www.mixedbread.com/docs/production/model-lifecycle)，专项搜索模型和工具框架分开，未核实完整基础训练细节。 |
+| Mixedbread Embed v1 / 2D-Matryoshka | [2024 年 3 月 4 日 2D](https://www.mixedbread.com/blog/mxbai-embed-2d-large-v1)、[3 月 8 日 Large](https://www.mixedbread.com/blog/mxbai-embed-large-v1)以及[原版权重](https://huggingface.co/mixedbread-ai/mxbai-embed-large-v1/tree/b33106f585b9ce46904ad7443a3b52b7a63e231c)和 [2D](https://huggingface.co/mixedbread-ai/mxbai-embed-2d-large-v1/tree/416c45d154ee4e435b6d19f6bd54440f38a12ee9)，早期家族合记，输出维度和量化不另计。 |
+| Mixedbread ColBERT v1 | [2024 年 3 月 19 日官方日志](https://www.mixedbread.com/docs/changelog)与[原厂权重](https://huggingface.co/mixedbread-ai/mxbai-colbert-large-v1/tree/d092c678f449647d1945569dc17b4d8917a687e0)，基于 Embed Large 的多向量模型，非独立基座。 |
+| deepset × Mixedbread German/English Embed | [2024 年 7 月 18 日官方日志](https://www.mixedbread.com/docs/changelog)及[原厂权重](https://huggingface.co/mixedbread-ai/deepset-mxbai-embed-de-large-v1/tree/cbbec43ebdf8b2d8304d3093781eee56a8cdfb69)，联合德英专项训练。 |
+| Voyage 3 | [2024 年 9 月 18 日 3/3-lite](https://blog.voyageai.com/2024/09/18/voyage-3/)及[2025 年 1 月 7 日 large](https://blog.voyageai.com/2025/01/07/voyage-3-large/)，官方 API 各规格同组。 |
+| Voyage 3.5 | [2025 年 5 月 20 日官方 API](https://blog.voyageai.com/2025/05/20/voyage-3-5/)，3.5/lite 使用新数据混合及蒸馏，非量化。 |
+| Voyage Rerank 2 | [2024 年 9 月 30 日官方 API 发布](https://blog.voyageai.com/2024/09/30/rerank-2/)，与后续 Rerank3 区分，系列规格同组。 |
+| Voyage Code 3 | [2024 年 12 月 4 日官方 API 发布](https://blog.voyageai.com/2024/12/04/voyage-code-3/)，代码检索专项，与后续 Code4 区分。 |
+| Voyage Context 3 | [2025 年 7 月 23 日官方 API 发布](https://blog.voyageai.com/2025/07/23/voyage-context-3/)，上下文嵌入专项，与后续 Context4 区分。 |
+| Voyage Multimodal 3 | [2024 年 11 月 12 日官方 API 发布](https://blog.voyageai.com/2024/11/12/voyage-multimodal-3/)，与后续 Multimodal3.5 区分。 |
+
 ## 2026-12-19：补录百度初代 ERNIE 和字节 12 月 API 发布
 
 - 百度 [ERNIE 1.0](https://arxiv.org/abs/1904.09223v1) 和 [ERNIE 2.0](https://arxiv.org/abs/1907.12412v1) 都有[飞桨官方原始权重发布记录](https://github.com/PaddlePaddle/ERNIE/blob/legacy/develop/README.zh.md#L110-L117)。ERNIE 2.0 初版与 [AAAI 正式发表版](https://ojs.aaai.org/index.php/AAAI/article/view/6428)署名一致，不重复计篇。
