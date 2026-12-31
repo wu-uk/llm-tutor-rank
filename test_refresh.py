@@ -1094,6 +1094,30 @@ class DiscoveryTests(unittest.TestCase):
         self.assertEqual(failures,[])
         self.assertEqual({c['title'] for c in cards},{names[0],names[2]})
 
+    def test_undercovered_document_and_reasoning_model_routes_are_exact(self):
+        cases = [
+            ('DeepGlint-AI', '格灵深瞳 DeepGlint', 'deepglint_unime_original',
+             ['UniME-R1-4B', 'UniME-LLaVA-OneVision-7B'],
+             ['UniME-R1-4B-AWQ', 'UniME-R1-4B-Eval', 'UniME-R1-4B-LoRA']),
+            ('DeepGlint-AI', '格灵深瞳 DeepGlint', 'deepglint_unidoc_original',
+             ['UniDoc-RL-7B'], ['UniDoc-RL-7B-GGUF', 'UniDoc-RL-7B-Dataset']),
+            ('lightonai', 'LightOn', 'lighton_ocr_original',
+             ['LightOnOCR-2-1B', 'LightOnOCR-1B-1025'],
+             ['LightOnOCR-2-1B-GGUF', 'LightOnOCR-2-1B-Eval', 'LightOnOCR-Bench']),
+            ('miromind-ai', 'MiroMind', 'miromind_thinker_original',
+             ['MiroThinker-v1.5-30B', 'MiroThinker-1.7-mini'],
+             ['MiroThinker-v1.5-30B-FP8', 'MiroThinker-1.7-mini-eval', 'MiroThinker-1.7-mini-lora']),
+        ]
+        for account, vendor, family, positives, negatives in cases:
+            with self.subTest(family=family):
+                self.assertIn((vendor, account, family), crawler.ACCOUNTS)
+                self.assertIn(family, crawler.MODEL_CARD_ONLY)
+                rows = [dict(id=account+'/'+n, createdAt='2026-11-22T00:00:00Z')
+                        for n in positives + negatives]
+                rows.append(dict(id='unrelated/'+positives[0], createdAt='2026-11-23T00:00:00Z'))
+                self.assertEqual({x['title'] for x in crawler.select_models(
+                    rows, vendor, account, family, NOW)}, set(positives))
+
     def test_releases_reject_off_repo_and_nonpublished(self):
         repo = "Tencent-Hunyuan/Hy3"
         def release(tag, name=None, **extra):
