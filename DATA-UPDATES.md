@@ -1626,6 +1626,251 @@
 | Skild Brain | [2025 年 7 月 29 日原厂发布](https://skild.ai/blogs/building-the-general-purpose-robotic-brain)及[2026 年 3 月 19 日合作部署说明](https://skild.ai/blogs/reindustrial-revolution)，不等同 [S1 研究发布](https://skild.ai/blogs/s1)已对外开放，未核实具名报告或公开模型权重。 |
 
 
+## 2026-12-31：补录视觉、科学与推理专项模型来源
+
+本节仅登记可核实的公开发布来源，尚未改变榜单；独立报告的同期署名需另行审核。
+
+| 模型或报告 | 发布来源 |
+| --- | --- |
+| 腾讯 ARC LLaMA-Pro | [2024 年 1 月 6 日原厂项目](https://tencentarc.github.io/LLaMA-Pro/)、[具名报告](https://arxiv.org/abs/2401.02415v1)及[原始 8B 权重](https://huggingface.co/TencentARC/LLaMA-Pro-8B/tree/7115e7179060e0623d1ee9ff4476faed7e478d8c)。先冻结旧层并扩展训练新层，随后对所有层进行 SFT；[原始 Instruct 权重](https://huggingface.co/TencentARC/LLaMA-Pro-8B-Instruct/tree/9850c8afce19a69d8fc4a1603a82441157514016)与 Base 同报告合记，个人计分待发布审核。 |
+| 腾讯 ARC InstantMesh | [2024 年 4 月 10 日具名报告](https://arxiv.org/abs/2404.07191v1)、[官方实现](https://github.com/TencentARC/InstantMesh)及[原始 checkpoint](https://huggingface.co/TencentARC/InstantMesh/tree/b785b4ecfb6636ef34a08c748f96f6a5686244d0)。重建模型和已有多视角扩散模块区分，待核计分。 |
+| 腾讯 ARC IBQ | [2024 年 12 月 3 日具名报告](https://arxiv.org/abs/2412.02692v1)及[原厂 AR-XL checkpoint](https://huggingface.co/TencentARC/IBQ-AR-XL/tree/8e16a22fcd03a6d382555a233c82f04041131b04)（12 月 4 日首上传）；训练视觉 tokenizer 和自回归生成模型，与单纯权重量化不同，同报告尺寸合记。 |
+| 腾讯 ARC Divot | [2024 年 12 月 5 日具名报告](https://arxiv.org/abs/2412.04432v1)及[原厂权重](https://huggingface.co/TencentARC/Divot/tree/06adb41b26cdd745754d9322329e939e696e2a71)；视频 tokenizer 与 LoRA 派生语言模型合记，不作独立语言基座计分。 |
+| 腾讯 ARC VideoPainter | [2025 年 3 月 7 日具名报告](https://arxiv.org/abs/2503.05639v1)，[原厂上下文编码器权重](https://huggingface.co/TencentARC/VideoPainter/tree/52bc9fd04553ad177158b8bcf42590670339e226)。训练可插拔编码器，非独立视频基座。 |
+| 蚂蚁 LemonDecider-4B-preview | [官方模型卡与原始权重](https://huggingface.co/inclusionAI/LemonDecider-4B-preview/tree/7f64d78cc66e2ffc96bfd8ca22929f5c73a18167)，12 月 3 日创建，12 月 7 日版本含两个 safetensors；Qwen3.5-4B 专项决策模型，不作独立基座计分。 |
+| 蚂蚁 UBTree | [9 月 30 日报告](https://arxiv.org/abs/2609.39972v1)及[12 月原始 draft 权重](https://huggingface.co/inclusionAI/Qwen3.8-27B-UBTree/tree/be5c5eceb31d627d4d91933adf5e3e10e575fc6a)。DFlash 衍生推测解码模型，依赖目标模型，不作独立基座计分。 |
+| Google DeepMind GraphCast | [2023 年 11 月 14 日发布说明](https://deepmind.google/blog/graphcast-ai-model-for-faster-and-more-accurate-global-weather-forecasting/)及[官方开放权重入口](https://github.com/google-deepmind/weathernext/blob/main/docs/weathernext1_graph/README.md)，独立具名天气预报模型；未核实符合榜单范围的同期角色。 |
+| Google DeepMind GenCast | [2024 年 12 月 4 日原厂发布](https://deepmind.google/blog/gencast-predicts-weather-and-the-risks-of-extreme-conditions-with-sota-accuracy/)列出具名 Nature 报告及开放代码和模型；独立概率预报模型，未核实符合学校范围的同期角色。 |
+| Google WeatherNext 2 | [2025 年 11 月 17 日发布](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/weathernext-2/)及[2026 年 8 月 6 日开放权重说明](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/weathernext-2-cyclones/)；Earth Engine、BigQuery 等已提供，不据产品公告推断个人。 |
+| Google WeatherNext 3 | [2026 年 9 月 3 日发布](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/introducing-weathernext-3/)和[技术报告](https://deepmind.google/research/publications/270151/)，实际产品/API 可用，不宣称已开放原始权重。 |
+| Microsoft Aurora | [2024 年 6 月 3 日原厂发布](https://www.microsoft.com/en-us/research/blog/introducing-aurora-the-first-large-scale-foundation-model-of-the-atmosphere/)、[具名 Nature 论文](https://doi.org/10.1038/s41586-025-09005-y)及[原始模型](https://huggingface.co/microsoft/aurora/tree/0be7e57c685dac86b78c4a19a3ab149d13c6a3dd)。大气基础模型，未核实符合范围的同期师生。 |
+| Microsoft Aurora 1.5 | [2026 年 7 月 9 日官方发布](https://www.microsoft.com/en-us/research/blog/aurora-1-5-extending-open-foundation-models-for-weather-and-earth-system-applications/)及[官方 checkpoint](https://huggingface.co/microsoft/aurora/tree/a96afd7ee6d65e3bd2d476f3be798a25a56f2296)，同一模型族的续训版本，而非量化变体。 |
+| IBM/NASA Prithvi WxC | [2024 年 9 月 23 日联合发布](https://newsroom.ibm.com/2024-09-23-ibm-and-nasa-release-open-source-ai-model-on-hugging-face-for-weather-and-climate-applications)、[具名报告](https://arxiv.org/abs/2409.13598v1)及[2.3B 原始 checkpoint](https://huggingface.co/ibm-nasa-geospatial/Prithvi-WxC-1.0-2300M/tree/e2f62b3e19890f1a5e225bb123acb4b33df85ef8)。同一报告的下游应用不另计。 |
+| IBM/NASA/Jülich Prithvi EO 2 | [2024 年 12 月 6 日技术说明](https://research.ibm.com/blog/prithvi2-geospatial)、[具名报告](https://arxiv.org/abs/2412.02732v1)和[600M 原始 checkpoint](https://huggingface.co/ibm-nasa-geospatial/Prithvi-EO-2.0-600M/tree/2a5cf6cedea1c0b31734021e2a5ac90082825414)。独立地球遥感模型，不与 WxC 混记；300M 同报告。 |
+| IBM/NASA Surya | [2025 年 8 月 20 日原厂发布](https://research.ibm.com/blog/surya-heliophysics-ai-model-sun)、[具名报告](https://arxiv.org/abs/2508.14112v1)和[366M 原始权重](https://huggingface.co/nasa-ibm-ai4science/Surya-1.0/tree/5cc4b5386d5f78fda3896b1389589d4e173bf212)。太阳物理基础模型，未核实符合范围的同期师生。 |
+
+
+## 2026-12-31：补录专项生成、科学模型与区域语言模型
+
+公开发布证据与个人计分分开审核。以下仅补充模型或研究发布入口。
+
+| 模型或报告 | 发布来源 |
+| --- | --- |
+| 腾讯 ARC DI-PCG | [2024 年 12 月 19 日具名报告](https://arxiv.org/abs/2412.15200v1)及[原厂扩散模型 checkpoint](https://huggingface.co/TencentARC/DI-PCG/tree/6c141db3d32d50d366fad3f790dc0acef9995d76)。六种物品生成权重同一报告合记。 |
+| 字节 ByteFF-Pol | [2025 年 8 月 12 日具名报告](https://arxiv.org/abs/2508.08575v1)及[官方原始训练模型](https://huggingface.co/ByteDance-Seed/byteff2/tree/b92ac49058c113625012c1f50d98a7bf9cf4e46e/trained_models)，约 112MB checkpoint，分子力场专项 GNN，不作通用语言模型计分。 |
+| 腾讯 ARC IC-Custom | [2025 年 7 月 2 日报告](https://arxiv.org/abs/2507.01926v1)及[8 月原厂权重](https://huggingface.co/TencentARC/IC-Custom/tree/bdf818a39c045bfedacf8d12d97d99a291860ee8)。LoRA 与输入模块，非独立基座。 |
+| 腾讯 ARC BrushEdit | [2024 年 12 月 13 日报告](https://arxiv.org/abs/2412.10316v1)及[12 月 16 日完整工作流模型目录](https://huggingface.co/TencentARC/BrushEdit/tree/7e00da078a956ba2a9c2c91807c1f126b51489e6)。组合已有模型与编辑组件，不将全部文件容量认作新基座。 |
+| 华为 DynaBERT | [2020 年 4 月 8 日具名报告](https://arxiv.org/abs/2004.04037v1)及[原厂 MNLI checkpoint](https://huggingface.co/huawei-noah/DynaBERT_MNLI/tree/3875b92138f435a9c1d0c604375682e3d4514e8f)。BERT 专项压缩研究，不独立计分。 |
+| 腾讯 ARC BlobCtrl | [2025 年 3 月 17 日报告](https://arxiv.org/abs/2503.13434v1)及[论文作者发布的权重](https://huggingface.co/Yw22/BlobCtrl/tree/d47c64ef4941fddfc9417ac348cb022bdf83ec20)，BlobNet/UNet LoRA 专项控制组件，不独立计分。 |
+| 腾讯 ARC ImageConductor | [2024 年 6 月 21 日报告](https://arxiv.org/abs/2406.15339v1)及[7 月原厂权重](https://huggingface.co/TencentARC/ImageConductor/tree/7bd8a913ad2c519fcb19a788d06f959e1ebc0c1f)，相机和物体运动控制适配，不作独立视频基座。 |
+| DeepL Next-gen 翻译模型 | [2024 年 7 月 17 日正式 Pro 发布](https://www.deepl.com/en/press-release/deepl-launches-next-generation-llm-that-outperforms-gpt-4-google-and-microsoft-for-translation-quality)，未核实公开原始权重或具名报告。 |
+| DeepL Aure / Aure v2 | [11 月 11 日原厂发布](https://www.deepl.com/en/press-release/aure-voice-ai-model)及[11 月 26 日第二版正式发布](https://www.deepl.com/en/press-release/aure-v2)，[官方语音产品](https://www.deepl.com/en/products/voice/aure)与 API 已上线，同一语音产品系列合记。 |
+| A*STAR/AI Singapore MERaLiON AudioLLM | [2024 年 12 月具名报告](https://arxiv.org/abs/2412.09818v1)及[原厂四个权重分片](https://huggingface.co/MERaLiON/MERaLiON-AudioLLM-Whisper-SEA-LION/tree/df3199c9e110a92b1e78b77ebf5acd7009f25f70)，Whisper 与 SEA-LION 续训，未核实符合榜单范围的同期身份。 |
+| MERaLiON SpeechEncoder v1 / 2 | [具名报告](https://arxiv.org/abs/2412.11538v1)、[初版原厂 checkpoint](https://huggingface.co/MERaLiON/MERaLiON-SpeechEncoder-v1/tree/6f25ed4935c4258e2bf4d93d58b3e471965db301)及[多语后续版](https://huggingface.co/MERaLiON/MERaLiON-SpeechEncoder-2/tree/a5b22467851c7ce6791f59a82f35ee9a0d0a5e3b)，同报告族，不重复计分。 |
+| MERaLiON-2 | [2025 年 5 月 28 日官方发布](https://www.mddi.gov.sg/newsroom/opening-address-by-minister-josephine-teo-at-atxsummit-2025/)与[10B 原厂五个权重分片](https://huggingface.co/MERaLiON/MERaLiON-2-10B/tree/57bb08fd110af1f1ef5a6b16d53ac240393d4f93)，3B/ASR 等同系列归组。 |
+| OpenThaiGPT 1.0 / 1.5 | [2024 年 4 月初代官方说明](https://openthai.aieat.or.th/previous-versions-and-resources/openthaigpt-version-1.0)、[9 月 30 日后续版原始 7B 权重](https://huggingface.co/openthaigpt/openthaigpt1.5-7b-instruct/tree/44d757c03171e0ffb98693a48900cbd43426f8f9)及[同族具名技术报告](https://arxiv.org/abs/2411.07238v1)。Llama2/Qwen2.5 分别续训，不按尺寸或转换格式重复计分。 |
+| Mesolitica MaLLaM | [2023 年 11 月 29 日原始 5B 仓库](https://huggingface.co/mesolitica/mallam-5B-4096/tree/dacd008a03239f3f0e6eeb2300c039571283db06)和[厂商训练代码](https://github.com/mesolitica/malaya/tree/5.1/pretrained-model/mistral)，马来语文本从零训练，1.1B 同系列合记；未核实具名报告。 |
+| Murf Falcon | [2025 年 11 月 6 日 Beta](https://murf.ai/api/docs/changelog/2025/11/6)与[11 月 10 日正式 API 发布](https://murf.ai/product-updates/november-10-2025)，商用语音生成服务，不声称开放原始权重。 |
+| Murf Falcon2 | [2026 年 6 月 16 日 API 发布](https://murf.ai/api/docs/changelog/2026/6/16)和[后续 2.1 接口文档](https://murf.ai/api/docs/models/falcon-2-1)，同代模型规格合记，未核实具名报告。 |
+
+
+## 2027-01-01：补录多模态研究与时序预测模型来源
+
+公开发布、模型训练资格与计分身份分别审核。下表仅补录来源。
+
+| 模型或报告 | 发布来源 |
+| --- | --- |
+| 字节 Tar | [2025 年 6 月 23 日具名报告](https://arxiv.org/abs/2506.18898v1)和[7 月 2 日原始 7B 权重](https://huggingface.co/ByteDance-Seed/Tar-7B/tree/b137de641a0a1d3262fdc7d9e7f8ee5c48ac1467)，四个分片约 17.38GB。报告确认全参数续训语言模型与专门图像解码器，同报告多规格合记。 |
+| 字节 ByteMorph BM-Model | [2025 年 6 月 3 日报告](https://arxiv.org/abs/2506.03107v1)及[原厂 checkpoint](https://huggingface.co/ByteDance-Seed/BM-Model/tree/15e2954cffc22c96f9ef0630e07ea14f678ad047)。FLUX 派生编辑评测模型，非独立通用基座。 |
+| 腾讯 ARC Flux-Mini | [2024 年 11 月 26 日原厂发布说明与权重](https://huggingface.co/TencentARC/flux-mini/tree/ecd985ffc2f074c69cfbb3d8f8eb7dfd78f31867)，将 FLUX-dev 裁剪到 3.2B 并蒸馏训练；未核实具名报告，不计分。 |
+| Tencent ARC Mira-v0/v1 | [官方项目](https://github.com/mira-space/Mira)及[2024 年 8 月 v1 原始权重](https://huggingface.co/TencentARC/Mira-v1/tree/aaf6984e813c2acbdd02c966b03ad364134b20f1)。长视频训练模型，不将同项目 [MiraData](https://arxiv.org/abs/2407.06358v1) 数据集报告作者直接认作模型作者。 |
+| 腾讯 ARC SEED-Story | [2024 年 7 月 11 日具名报告](https://arxiv.org/abs/2407.08683v1)及[原厂模型目录](https://huggingface.co/TencentARC/SEED-Story/tree/6aeac525911707c20a6e4ac8f7f0e972e3337e94)。图文故事生成组件含 tokenizer、语言和扩散派生模块，单独计分资格待核。 |
+| 腾讯 ARC ViSFT | [2024 年 1 月 19 日报告](https://arxiv.org/abs/2401.10222v1)及[原厂权重](https://huggingface.co/TencentARC/ViSFT/tree/bfd5ad38bbdf2469fbc5a4928ac82470fde9a117)。视觉指令调优含 LoRA 阶段，保留研究发布来源，不据此认定独立基座。 |
+| 腾讯 ARC MotionCtrl | [2023 年 12 月 6 日报告](https://arxiv.org/abs/2312.03641v1)、[官方项目](https://github.com/TencentARC/MotionCtrl)及[原厂 checkpoint](https://huggingface.co/TencentARC/MotionCtrl/tree/475b66ef80e0d77752cbade485bb56171340071a)。依赖已有视频扩散模型的运动控制专项，不另计独立基座。 |
+| 腾讯 ARC ViT-Lens | [2023 年 11 月 27 日报告](https://arxiv.org/abs/2311.16081v1)及[原厂模型目录](https://huggingface.co/TencentARC/ViT-Lens/tree/a80fe8f1a4039747f4e9a3e40d5287607ef940d3)，通过专用 Lens 对齐模态，冻结预训练 ViT 的研究发布，不计作全新通用基座。 |
+| 腾讯 ARC SmartEdit | [2023 年 12 月 11 日报告](https://arxiv.org/abs/2312.06739v1)、[CVPR 正式论文](https://openaccess.thecvf.com/content/CVPR2024/papers/Huang_SmartEdit_Exploring_Complex_Instruction-based_Image_Editing_with_Multimodal_Large_Language_CVPR_2024_paper.pdf#page=1)与[官方 checkpoint 入口](https://github.com/TencentARC/SmartEdit)。组合现有视觉语言、扩散模型与编辑组件，7B/13B 同报告合记。 |
+| 腾讯 ARC CustomNet | [2023 年 10 月 30 日具名报告](https://arxiv.org/abs/2310.19784v1)与[原厂 checkpoint](https://huggingface.co/TencentARC/CustomNet/tree/af78e38169c59fcdef9dd841780e85e61a2fd4c6)，物体视角可控生成研究，仍需核实训练资格。 |
+| Amazon Chronos 初代 | [2024 年 3 月 12 日具名报告](https://arxiv.org/abs/2403.07815v1)及[原厂时序预测模型](https://huggingface.co/amazon/chronos-t5-base/tree/532b2355ce68626be9929d01754c8cd9def1f06d)，[官方项目](https://github.com/amazon-science/chronos-forecasting)记录发布，尺寸合记。 |
+| Amazon Chronos-Bolt | [2024 年 11 月 26 日原厂发布记录](https://github.com/amazon-science/chronos-forecasting)与[原始权重](https://huggingface.co/amazon/chronos-bolt-base/tree/64e60f42d25e2774fb7b95e1f6ea8d9999d6dcd3)：直接多步预测重新训练，非量化变体。 |
+| Amazon Chronos-2 | [2025 年 10 月 17 日具名报告](https://arxiv.org/abs/2510.15821v1)、[官方技术发布](https://www.amazon.science/blog/introducing-chronos-2-from-univariate-to-universal-forecasting)及[原始模型](https://huggingface.co/amazon/chronos-2/tree/915ec4364a8c2ad819c5cbfaf17fb092943969b0)，可处理多变量预测。 |
+| Amazon Chronos-3 | [2026 年 12 月 6 日官方技术发布](https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language)、[原始模型](https://huggingface.co/amazon/chronos-3-base/tree/b65dbfd2bd25406babf520e5da5a13a5e94beca2)与[12 月 18 日 SageMaker 接入记录](https://github.com/amazon-science/chronos-forecasting)。 |
+| Google TimesFM 初代 | [2023 年 10 月具名报告](https://arxiv.org/abs/2310.10688v1)、[官方实现](https://github.com/google-research/timesfm)和[原厂 200M 模型目录](https://huggingface.co/google/timesfm-1.0-200m/tree/8775f7531211ac864b739fe776b0b255c277e2be)。 |
+| Google TimesFM 2.0 / 2.5 | [官方版本记录](https://github.com/google-research/timesfm/blob/master/v1/README.md)及独立的 [2024 年 12 月 2.0](https://huggingface.co/google/timesfm-2.0-500m-pytorch/tree/dc2443792ce5516872b89b37cf1bc058c3bf0c10)、[2025 年 9 月 2.5](https://huggingface.co/google/timesfm-2.5-200m-pytorch/tree/1d952420fba87f3c6dee4f240de0f1a0fbc790e3)原厂模型；不另计重复格式。 |
+| Google TimesFM 3.0 | [2026 年 8 月 31 日技术公告](https://research.google/blog/timesfm-3-a-zero-shot-foundation-model-for-multivariate-forecasting/)、[版本记录](https://github.com/google-research/timesfm/releases)及[原厂权重](https://huggingface.co/google/timesfm-3.0-pytorch/tree/297aa8f81ab7e152fa70c00de64e2da596d50572)。研究许可模型与 BigQuery 实际服务区分。 |
+| Salesforce Moirai 1.0 / 1.1 | [2024 年 2 月具名报告](https://arxiv.org/abs/2402.02592v1)、[官方实现](https://github.com/SalesforceAIResearch/uni2ts)及[1.1 原始模型](https://huggingface.co/Salesforce/moirai-1.1-R-base/tree/a0358780de4cdd7ac7963b12ae9985d225d55026)，同报告族合记。 |
+| Salesforce Moirai-MoE | [2024 年 10 月具名报告](https://arxiv.org/abs/2410.10469v1)及[11 月原始模型](https://huggingface.co/Salesforce/moirai-moe-1.0-R-base/tree/af123c57cfb02858c599d4e7701dd619a0fc53c0)，独立 MoE 时序预训练模型。 |
+| Salesforce Moirai 2.0 | [2025 年 11 月 12 日具名报告](https://arxiv.org/abs/2511.11698v1)、[官方介绍](https://www.salesforce.com/blog/moirai-2-0/)和[原始 checkpoint](https://huggingface.co/Salesforce/moirai-2.0-R-small/tree/f2ed354ddbca961d7aa80b741f35bbd6e422e9b7)。 |
+| Datadog Toto 初代 | [2025 年 5 月 20 日具名报告](https://arxiv.org/abs/2505.14766v1)、[5 月 21 日原厂发布](https://www.datadoghq.com/blog/ai/toto-boom-unleashed/)及[原始模型](https://huggingface.co/Datadog/Toto-Open-Base-1.0/tree/0411ceb27bdf7fc3e4892e99edc8ad08192dc3c5)，同族较早研究不重复计。 |
+| Datadog Toto 2.0 | [2026 年 5 月 14 日技术发布](https://www.datadoghq.com/blog/ai/toto-2/)、[具名报告](https://arxiv.org/abs/2605.20119v1)及[原厂 22M checkpoint](https://huggingface.co/Datadog/Toto-2.0-22m/tree/685e4ae3e2be8d8998025e53dd98e7fdcb296a89)，[五种规格](https://huggingface.co/collections/Datadog/toto-20)依报告归组。 |
+| Google TabFM | [2026 年 6 月 30 日原厂技术和部署公告](https://research.google/blog/introducing-tabfm-a-zero-shot-foundation-model-for-tabular-data/)，结构化表格零样本预训练模型已进入 BigQuery AI.PREDICT。公告贡献致谢不等同具名报告署名。 |
+
+
+## 2027-01-01：补录小米、腾讯及生物医学领域模型来源
+
+以下记录公开来源，模型资格、正式署名与同期身份尚需分别审核，不据此增加个人计分。
+
+| 模型或报告 | 发布来源 |
+| --- | --- |
+| 小米汽车 PointForward V2 | [2026 年 10 月 20 日具名报告](https://arxiv.org/abs/2610.28120v1)与[12 月 28 日原厂模型目录](https://huggingface.co/xiaomi-research/PointForward-V2/tree/86a2e5b61bc71938b1368cc4a41241a7fd787033)，含 Waymo 195MB checkpoint 和独立 EfficientNet 权重。[前代报告](https://arxiv.org/abs/2605.11594v1)只记录技术沿革，不移植署名。 |
+| 小米 Xiaomi-CocktailASR-1 | [2026 年 9 月 10 日具名报告](https://arxiv.org/abs/2609.11274v1)、[小米官方发布指引](https://github.com/xiaomi-research/xiaomi-cocktailasr-1/blob/main/README_en.md)及其链接的[原始 8B 模型](https://huggingface.co/Ease3/Xiaomi-CocktailASR-1/tree/b99aafe1d6c83ee1d95a596acdb2f256bc17e1ca)，目标说话人语音识别。 |
+| 小米 Milyte | [官方项目](https://github.com/xiaomi-research/milyte)及[2026 年 9 月 10 日原厂模型目录](https://huggingface.co/xiaomi-research/milyte/tree/a1bec4081d1338f894bf8e67b981e30092d87d22)。电解质性质预测模型，报告待发表，不计分。 |
+| 腾讯 QQ-ARC QA-CLIP | [2023 年 8 月原厂项目](https://github.com/TencentARC-QQ/QA-CLIP)与[原厂 checkpoint](https://huggingface.co/TencentARC/QA-CLIP/tree/60aa3f9ca79318227091cde9cbc48c9da3905bd7)，同族 RN50、Base、Large/336 四文件合记，未核实具名报告。 |
+| 腾讯 ARC GFPGAN | [2021 年 1 月具名报告](https://arxiv.org/abs/2101.04061v1)、[官方项目](https://github.com/TencentARC/GFPGAN)与[2022 年 10 月原厂权重目录](https://huggingface.co/TencentARC/GFPGANv1/tree/0098836c4c608c2ceaf171822464fbbaf3a17eff)。基于预训练生成模型的复原专项，不认定独立通用基座。 |
+| 小米 MuseGran | [2026 年 12 月 21 日具名报告](https://arxiv.org/abs/2612.34273v1)、[官方项目](https://github.com/xiaomi-research/musegran)及[原厂发布记录](https://zenodo.org/records/22804440)。区分新模型、派生规划模块，不计个人分。 |
+| 小米汽车 / 清华 AIR DGGT | [2025 年 12 月 2 日具名报告](https://arxiv.org/abs/2512.03004v1)、[清华 AIR 官方报道](https://air.tsinghua.edu.cn/info/1007/2480.htm)、[CVPR 正式版](https://openaccess.thecvf.com/content/CVPR2026/papers/Chen_DGGT_Feedforward_4D_Reconstruction_of_Dynamic_Driving_Scenes_using_Unposed_CVPR_2026_paper.pdf#page=1)与[原厂 checkpoint](https://huggingface.co/xiaomi-research/dggt/tree/735ac9a6486057b1eb886c33a8c6dc79e0b43214)，三个训练数据版本合记；[官方训练代码](https://github.com/xiaomi-research/dggt/blob/main/train.py)冻结预训练主干、仅训练预测头，不计个人分。 |
+| Meta ESM-2 / ESMFold | [2022 年 11 月 1 日官方发布](https://ai.meta.com/blog/protein-folding-esmfold-metagenomics/)和[2023 年 Science 具名报告](https://doi.org/10.1126/science.ade2574)，同报告族合记，ESM Atlas 数据产品不另计。 |
+| Google DeepMind AlphaFold 2 | [官方研究项目](https://deepmind.google/science/alphafold/)及[2021 年 7 月 22 日原厂模型发布公告](https://deepmind.google/blog/enabling-high-accuracy-protein-structure-prediction-at-the-proteome-scale/)，预测数据产品 AlphaFold DB 不另计。 |
+| Google DeepMind / Isomorphic Labs AlphaFold 3 | [2024 年 5 月 8 日 Nature 具名报告](https://doi.org/10.1038/s41586-024-07487-w)、[联合发布公告](https://blog.google/innovation-and-ai/products/google-deepmind-isomorphic-alphafold-3-ai-model/)及[11 月 27 日发布补遗](https://www.nature.com/articles/s41586-024-08416-7)，区分研究服务和后续学术发布。 |
+| EvolutionaryScale ESM Cambrian | [2024 年 12 月 4 日原厂发布与报告入口](https://www.evolutionaryscale.ai/blog/esm-cambrian)，同族多个规格归组，不推断不同规格许可一致。 |
+| Chai Discovery Chai-1 | [2024 年 9 月 9 日官方发布记录](https://www.chaidiscovery.com/news)与[10 月 10 日具名报告](https://doi.org/10.1101/2024.10.10.615955)，分子结构预测研究发布。后续商业准入不直接认作公开模型权重。 |
+| NVIDIA BioNeMo Geneformer | [官方模型说明](https://docs.nvidia.com/bionemo-framework/latest/models/geneformer/)及[版本发布记录](https://docs.nvidia.com/bionemo-framework/latest/main/about/releasenotes-fw/index.html)，重新训练的单细胞表示模型与原始 Geneformer、后续格式转换区分，不沿用原报告署名。 |
+| Chan Zuckerberg Initiative TranscriptFormer | [2025 年 4 月 29 日具名报告 v2](https://www.biorxiv.org/content/10.1101/2025.04.25.650731v2)、[4 月 30 日研究方发布](https://biohub.org/blog/transcriptformer-ai-model-cell-biology/)及[官方模型说明](https://biohub.org/blog/transcriptformer-model-overview/)，三个单细胞模型规格归组。 |
+| Microsoft / Providence Prov-GigaPath | [2024 年 5 月 22 日具名 Nature 报告](https://www.nature.com/articles/s41586-024-07441-w)、[原厂公告](https://www.microsoft.com/en-us/research/blog/gigapath-whole-slide-foundation-model-for-digital-pathology/)与[有准入限制的模型卡](https://huggingface.co/prov-gigapath/prov-gigapath/tree/64f9e26c15019f2d4f6d9113c6822f88bb16b01b)，数字病理图像模型。 |
+| Microsoft GigaPath-Flash / GigaTIME-Flash | [2026 年 7 月 20 日具名报告](https://arxiv.org/abs/2607.18218v1)和[8 月 31 日原厂发布](https://www.microsoft.com/en-us/research/blog/gigapath-flash-and-gigatime-flash-toward-population-scale-discovery-with-efficient-pathology-foundation-models/)，同报告族的高效派生模型，来源覆盖。 |
+| Microsoft BiomedCLIP | [2023 年 3 月 2 日具名报告](https://arxiv.org/abs/2303.00915v1)、[原厂模型卡](https://huggingface.co/microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224/tree/9f341de24bfb00180f1b847274256e9b65a3a32e)与[正式期刊资料](https://github.com/microsoft/BiomedCLIP_data_pipeline)。生物医学图文预训练模型，训练数据集不另列。 |
+| Microsoft BioGPT | [2022 年 9 月具名期刊报告](https://doi.org/10.1093/bib/bbac409)、[官方项目](https://github.com/microsoft/BioGPT)及[原厂模型卡](https://huggingface.co/microsoft/biogpt)，生物医学文本预训练模型，各下游微调版本与基模区分。 |
+
+
+## 2027-01-01：补录具身、音频及视觉生成模型发布来源
+
+以下是公开发布线索，正式报告与同期身份分别核验，不据此新增个人计分。
+
+| 模型或报告 | 发布来源 |
+| --- | --- |
+| X-Humanoid Pelican-VL 1.0 | [2025 年 10 月 30 日具名报告](https://arxiv.org/abs/2511.00108v1)、[11 月 13 日原始 72B 模型目录](https://huggingface.co/X-Humanoid/Pelican1.0-VL-72B/tree/5b1f94a3b65dc1db7544b33d1cadb6b4b7ff9803)及[官方系列](https://huggingface.co/collections/X-Humanoid/pelican-vl-10)。北京人形机器人创新中心来源，各规格合记。 |
+| X-Humanoid Pelican-VLA 0.5 | [2026 年 7 月 7 日具名报告](https://arxiv.org/abs/2607.06655v1)、[7 月 10 日原始预训练权重](https://huggingface.co/X-Humanoid/Pelican-VLA05/tree/0273c1721675749ad31bf3188fac40534c39f031)及[官方项目](https://github.com/Open-X-Humanoid/Pelican-VLA05)。任务微调不另计。 |
+| 智源 RoboBrain 初代 | [2025 年 2 月 28 日报告](https://arxiv.org/abs/2502.21257v1)、[3 月 27 日原厂发布记录](https://github.com/FlagOpen/RoboBrain#-news)及[有准入条件的模型目录](https://huggingface.co/BAAI/RoboBrain/tree/b9c8a417d5c1aab45e7dcbd253ea5244abfc372f)。专项 LoRA 不作为新基座，研究机构来源。 |
+| 智源 RoboBrain 2.0 | [2025 年 7 月 2 日报告](https://arxiv.org/abs/2507.02029v1)、[有准入条件的原厂模型卡](https://huggingface.co/BAAI/RoboBrain2.0-3B/tree/54d322666350067683663dade84f5b074c9100a3)与[官方系列发布记录](https://github.com/FlagOpen/RoboBrain2.5#-news)，6 月 6 日 7B、7 月 3 日 32B、7 月 23 日 3B 同报告合记。 |
+| 智源 RoboBrain-X0-Preview | [2025 年 9 月 29 日官方发布](https://github.com/FlagOpen/RoboBrain-X0)和[原厂模型卡](https://huggingface.co/BAAI/RoboBrain-X0-Preview)，RoboBrain2.0 派生预览模型，未证实后续正式版。 |
+| 智源 RoboBrain 2.5 | [2026 年 1 月 20 日具名报告](https://arxiv.org/abs/2601.14352v1)、[官方发布记录](https://github.com/FlagOpen/RoboBrain2.5)及[1 月 9 日 8B-NV 有准入条件的原厂模型](https://huggingface.co/BAAI/RoboBrain2.5-8B-NV/tree/7ae187cc62e45cfa1c5904903a8f017f11b2037b)，不同集群与尺寸合记。 |
+| 生数科技 Motubrain 2.0 | [2026 年 12 月 1 日官方发布记录](https://github.com/shengshu-ai/Motubrain-2.0)、[技术报告](https://www.motubrain.com/assets/motubrain-2-tech-report.pdf#page=1)及[原厂 Nano-Base 模型卡](https://huggingface.co/GensPI/Motubrain2.0-Nano-Base/tree/11d4ff659eef625fc9af54389b58f1a7e8df7650)，不重复计 MXFP8 与初代报告，团队署名不计个人。 |
+| 腾讯 Unified Audio Schema | [2026 年 4 月 14 日具名报告](https://arxiv.org/abs/2604.12506v1)、[官方项目](https://github.com/Tencent/Unified_Audio_Schema)及[原厂模型目录](https://huggingface.co/tencent/Unified_Audio_Schema/tree/8fb78274339e21d605c75a46c0f7c285d6b50294)。音频语言模型训练，与独立 tokenizer 区分。 |
+| 腾讯 StableToken | [2025 年 9 月 26 日具名报告](https://arxiv.org/abs/2509.22220v1)及[原厂 tokenizer 模型目录](https://huggingface.co/tencent/StableToken/tree/dd19e26b6e7a2ffcc8523d15b80238175c69a2b6)，Unified Audio Schema 明确采用，不另认作独立通用基座。 |
+| 西北工业大学 / WeNet / NEXDATA CN-MultiDialect-ASR | [2026 年 8 月 12 日具名报告](https://arxiv.org/abs/2608.11898v1)、[项目](https://github.com/ASLP-lab/CN-MultiDialect-ASR)与[原始模型](https://huggingface.co/ASLP-lab/CN-MultiDialect-ASR/tree/bea6351ed81a5eabf6e1345dfa9f22fa2bf77f76)。Qwen3-ASR-1.7B 继续训练，具体训练资格及同期角色待核。 |
+| Krea Realtime 14B | [2025 年 10 月 20 日原厂技术发布](https://www.krea.ai/blog/krea-realtime-14b)及[原厂模型卡](https://huggingface.co/krea/krea-realtime-video)，从 Wan2.1 14B 蒸馏，不认定独立基座。 |
+| Krea 2 Raw / Turbo | [2026 年 5 月 12 日原厂发布](https://www.krea.ai/blog/krea-2-image-model)、[6 月 23 日具名技术报告](https://www.krea.ai/blog/krea-2-technical-report)、[有准入条件的 Raw 模型卡](https://huggingface.co/krea/Krea-2-Raw/tree/6b0ece7fffb640c5e3bcbe0a7f10f66b8e60a603)及[开放权重说明](https://www.krea.ai/krea-2-open-source)。从头训练图像主干，Turbo 蒸馏规格归组。 |
+| Krea 3 | [2026 年 10 月 15 日产品及合作 API 发布](https://www.krea.ai/blog/introducing-krea-3)与[11 月 3 日具名技术报告](https://www.krea.ai/blog/krea-3-technical-report)，图像编辑模型，尚未核实公开原始权重。 |
+| Synthesia EXPRESS-1 | [2024 年 4 月 22 日产品发布](https://www.synthesia.io/post/expressive-avatars-powered-by-synthesias-new-express1-model-are-here)及[6 月 2 日技术说明](https://www.synthesia.io/post/synthesia-ai-avatar-nvidia-ceo-jensen-huang-computex-2024)，基于预训练骨干的数字人模型，产品覆盖。 |
+| Synthesia EXPRESS-2 | [2025 年 9 月 4 日原厂技术发布](https://www.synthesia.io/post/express-2-is-synthesias-next-chapter-for-full-body-expressive-ai-avatars)及[11 月 13 日实际产品记录](https://www.synthesia.io/post/synthesia-new-avatars-dont-just-talk-they-take-action)，组成子模型不另记。 |
+| Synthesia EXPRESS-3 | [2026 年 7 月 15 日服务及 API 公告](https://www.synthesia.io/post/interactive-avatar-api-real-time-avatars)及[官方模型服务](https://www.synthesia.io/assistant-express-3)，不声称无条件开放权重。 |
+| Hedra Character 3 | [官方产品及 API 说明](https://www.hedra.com/video-models/hedra-character-3/avatar)确认 2025 年 3 月上线，数字人模型当前标记 legacy，尚未核实具名报告。 |
+| HeyGen Avatar V | [2026 年 4 月 8 日原厂团队技术报告](https://www.heygen.com/research/avatar-v-model)、[4 月 16 日上线记录](https://community.heygen.com/public/resources/avatar-v-live-webinar-recap-top-questions-answered-2026-04-16)及[官方 API](https://developers.heygen.com/docs/avatar-v)。 |
+| Stability AI / Tripo AI TripoSR | [2024 年 3 月 4 日具名报告](https://arxiv.org/abs/2403.02151v1)、[3 月 5 日联合发布](https://stability.ai/news-updates/triposr-3d-generation)及[原厂模型卡](https://huggingface.co/stabilityai/TripoSR/tree/5b521936b01fbe1890f6f9baed0254ab6351c04a)。LRM 架构上的重新训练重建模型，同期身份待核。 |
+| Stability AI Stable Fast 3D | [2024 年 8 月 1 日官方发布及 API](https://stability.ai/news-updates/introducing-stable-fast-3d)、[具名报告](https://arxiv.org/abs/2408.00653v1)与[有准入条件的原厂模型卡](https://huggingface.co/stabilityai/stable-fast-3d/tree/f0c9a8ffd62cb1bbc8a7a53c9f87a0be1b6be778)，重新训练模型，非 TripoSR 格式转换。 |
+| Stability AI Stable Video 4D / 2.0 | [2024 年 7 月 24 日初代发布](https://stability.ai/news-updates/stable-video-4d)、[具名报告](https://arxiv.org/abs/2407.17470v1)、[有准入条件的模型卡](https://huggingface.co/stabilityai/sv4d/tree/f4324d26b8fdd5de12a22f28c81dbaa804ee187f)；[2025 年 5 月 20 日 2.0 上线](https://stability.ai/news-updates/stable-video-4d-20-new-upgrades-for-high-fidelity-novel-views-and-4d-generation-from-a-single-video)、[具名报告](https://arxiv.org/abs/2503.16396v1)及[原厂模型卡](https://huggingface.co/stabilityai/sv4d2.0/tree/61a2e56f58d48627740ab08021a651297e52accc)。两代报告分别保留，基座资格待核。 |
+| HeyGen Avatar 6 | [2026 年 11 月 17 日团队署名报告](https://www.heygen.com/research/avatar-6-model)、[11 月上线记录](https://www.heygen.com/blog/heygen-november-2026-release)及[官方模型服务](https://www.heygen.com/models/heygen-avatar-6)，未核实个人署名和公开权重。 |
+
+
+## 2027-01-01：补录检索、文档与多语种模型来源
+
+公开发布与具名报告、同期师生身份分别审核。以下只补来源。
+
+| 模型或报告 | 发布来源 |
+| --- | --- |
+| 阿里达摩院 GTE 初代 | [2023 年 8 月 7 日具名报告](https://arxiv.org/abs/2308.03281v1)及[作者原始模型卡](https://huggingface.co/thenlper/gte-base/tree/c078288308d8dee004ab72c6191778064285ec0c)，BERT 系列 base/large/small 同报告合记。 |
+| 阿里 mGTE | [2024 年 11 月 EMNLP Industry 正式报告](https://aclanthology.org/2024.emnlp-industry.103/)及[原厂 multilingual-base](https://huggingface.co/Alibaba-NLP/gte-multilingual-base/tree/6dde5e2ebcac02a5459a3cf310346901fa1dc8ff)。官方卡列 embedding/reranking 服务，报告记录从头训练编码器，身份待核。 |
+| 腾讯 BAC Conan-embedding v1 | [2024 年 8 月 28 日具名报告](https://arxiv.org/abs/2408.15710v1)与[原厂模型卡](https://huggingface.co/TencentBAC/Conan-embedding-v1/tree/bb9749a57d4f02fd71722386f8d0f5a9398d7eeb)，CC BY-NC 权重，下游量化不另计。 |
+| 腾讯 BAC Conan-embedding v2 | [2025 年 4 月 15 日原厂发布记录](https://huggingface.co/TencentBAC/Conan-embedding-v2/commits/main)及[原厂模型卡](https://huggingface.co/TencentBAC/Conan-embedding-v2/tree/1e9cb1d9432f65947b90e2e398d8e128fef27dab)，卡内仅提供需申请访问的测试 API 客户端，目录无原始权重；独立基模和技术报告当时均为预告，不记正式开放权重。 |
+| 腾讯优图 Youtu-Embedding | [2025 年 8 月 15 日具名 CoDiEmb 报告](https://arxiv.org/abs/2508.11442v1)、[原厂模型卡](https://huggingface.co/tencent/Youtu-Embedding/tree/f4cbf4cc2943de50352aae5f2aef95cba6e6fde8)和[9 月上传记录](https://huggingface.co/tencent/Youtu-Embedding/commits/main)。多任务适配及融合，来源覆盖，不认定独立基座。 |
+| 商汤 Piccolo2 | [2024 年 5 月 11 日具名报告](https://arxiv.org/abs/2405.06932v1)、[原厂模型卡发布记录](https://huggingface.co/sensenova/piccolo-large-zh-v2)及[项目](https://github.com/OpenSenseNova/piccolo-embedding)；5 月 14 日发布权重、16 日暂撤，转用 SenseNova 平台服务，不声称目前权重仍可下载。 |
+| 百度 PaddleOCR 3.0 / PP-OCRv5 | [2025 年 5 月 20 日官方版本记录](https://github.com/PaddlePaddle/PaddleOCR/blob/main/docs/update/update.en.md)、[7 月 8 日具名报告](https://arxiv.org/abs/2507.05595v1)与[原厂 PP-OCRv5_server_rec 模型目录](https://huggingface.co/PaddlePaddle/PP-OCRv5_server_rec/tree/b26c3587fda8da3c8ec0ce357214b4d661ff1558)。原始 Paddle 推理参数文件 84.39MB；同工具链组合产线不另作独立基座。 |
+| 百度 RT-DocLayout / PP-DocLayoutV3 | [2026 年 6 月 22 日具名报告](https://arxiv.org/abs/2606.23344v1)和[原厂模型目录](https://huggingface.co/PaddlePaddle/PP-DocLayoutV3/tree/241f8bdfc77a7c7bee915a5057aaee58c235a8d3)，PaddleOCR-VL-1.5 的版面检测组件，Paddle 推理参数文件 130.81MB；[V2 前代](https://huggingface.co/PaddlePaddle/PP-DocLayoutV2)仅记录沿革，不与 D²RO/PP-DocLayoutV4 混记。 |
+| 拉脱维亚 TildeOpen 30B | [2025 年 9 月 3 日原厂发布](https://tilde.ai/news/tilde-releases-tildeopen-llm/)、[2026 年 3 月 9 日具名报告](https://arxiv.org/abs/2603.08182v1)与[原厂 13 分片模型](https://huggingface.co/TildeAI/TildeOpen-30b/tree/d7c7cb6bd73907ec9ac1467cf85a3ea64429438a)。[官方翻译产品采用记录](https://tilde.ai/news/tildeopen-powers-ai-translation/)，上下文扩展不另计。 |
+| 越南 VinAI PhoBERT | [2020 年 3 月 2 日具名报告](https://arxiv.org/abs/2003.00744v1)、[官方项目](https://github.com/VinAIResearch/PhoBERT)与[有准入条件的原厂模型卡](https://huggingface.co/vinai/phobert-base/tree/ce23bbd954438fd5299906435183a8f9c93d009a)，越南语预训练，base/large 合记。 |
+| 越南 VinAI BARTpho | [2021 年 9 月 20 日具名报告](https://arxiv.org/abs/2109.09701v1)、[官方项目](https://github.com/VinAIResearch/BARTpho)及[有准入条件的原厂模型卡](https://huggingface.co/vinai/bartpho-syllable/tree/36eee8b4d648dd99da56462edcda3c5c97f7f3de)，词级/音节级模型归组。 |
+| 越南 VinAI PhoWhisper | [2024 年 6 月具名报告](https://arxiv.org/abs/2406.02555v1)、[官方项目](https://github.com/VinAIResearch/PhoWhisper)及[有准入条件的模型卡](https://huggingface.co/vinai/PhoWhisper-small/tree/a86b604c346caf7148c37512eafe783a16420adb)，Whisper 派生微调，五个尺寸归组。 |
+| 越南 VinAI BERTweet | [2020 年 5 月 20 日具名报告](https://arxiv.org/abs/2005.10200v1)、[官方项目](https://github.com/VinAIResearch/BERTweet)及[有准入条件的模型卡](https://huggingface.co/vinai/bertweet-base/tree/b349c1243407b0dcffeabb2337497477286e27ab)，社交文本领域预训练。 |
+| Qualcomm BamiBERT | [2026 年 7 月 2 日具名报告](https://arxiv.org/abs/2607.02259v1)及[原厂模型](https://huggingface.co/Qualcomm-AI-Research/BamiBERT/tree/57bc1340debbe4e348ec549047a763caebe4a977)，从头训练越南语编码器，不沿用 PhoBERT 署名。 |
+| AI4Bharat / Microsoft / IIT Madras IndicTrans2 | [2023 年 5 月 25 日具名报告](https://arxiv.org/abs/2305.16307v1)与[原厂项目及发布记录](https://github.com/AI4Bharat/IndicTrans2)，12 月 1 日新增 Indic-Indic 模型及蒸馏版本同报告归组；实际商用及同期身份待核。 |
+| Mistral Embed | [2023 年 12 月 11 日官方型号记录](https://docs.mistral.ai/models/mistral-embed-23-12)，文本嵌入 API；未核实具名报告或原始开放权重。 |
+| Mistral Codestral Embed | [2025 年 5 月 28 日官方发布](https://docs.mistral.ai/resources/release-notes/2025-05-28-codestral-embed-release)与[官方 API 模型卡](https://docs.mistral.ai/models/model-cards/codestral-embed-25-05)，代码嵌入专项，不与代码生成模型混记。 |
+| KakaoBrain KoGPT 6B | [2021 年 11 月 16 日 Kakao 官方发布](https://www.kakaocorp.com/page/detail/9600)、[原厂项目](https://github.com/kakaobrain/kogpt)及[有准入条件的 FP16 原厂模型目录](https://huggingface.co/kakaobrain/kogpt/tree/KoGPT6B-ryan1.5b-float16)，FP32/FP16 合记，未核实具名报告。 |
+| AI4Bharat / Microsoft IndicBERT v2 | [2022 年 12 月 11 日具名报告](https://arxiv.org/abs/2212.05409v1)、[原厂项目](https://github.com/AI4Bharat/IndicBERT)及[原厂模型目录](https://huggingface.co/ai4bharat/IndicBERTv2-MLM-Back-TLM/tree/main)，同报告训练变体归组，语料与评测集不另计。 |
+
+
+## 2027-01-01：补录文档理解及国际检索模型
+
+本批次只补模型来源；同期具名身份审核另行保留。
+
+| 模型或报告 | 发布来源 |
+| --- | --- |
+| 阿里 mPLUG-DocOwl 初代 | [2023 年 7 月 4 日具名报告](https://arxiv.org/abs/2307.02499v1)、[原厂项目](https://github.com/X-PLUG/mPLUG-DocOwl/tree/main/DocOwl)记录 10 月 13 日发布模型和训练数据。 |
+| 阿里 UReader | [2023 年 10 月 8 日具名报告](https://arxiv.org/abs/2310.05126v1)、[原厂项目](https://github.com/X-PLUG/mPLUG-DocOwl/tree/main/UReader)及[作者权重](https://huggingface.co/Mizukiluke/ureader-v1/tree/98c86812fcc8992f4776567b2221dfcd23559413)，报告仅微调约 1.2% 参数，不作为独立基座。 |
+| 阿里 mPLUG-DocOwl1.5 | [2024 年 3 月具名报告](https://arxiv.org/abs/2403.12895v1)、[3 月 28 日原厂发布](https://github.com/X-PLUG/mPLUG-DocOwl)及[原厂模型](https://huggingface.co/mPLUG/DocOwl1.5/tree/991a8db97e06c07a830316dfa1e27369a52b999f)，16.28GB safetensors 与等价 PyTorch 格式不重复计；同报告训练版本归组。 |
+| 阿里 mPLUG-DocOwl2 | [2024 年 9 月 5 日具名报告](https://arxiv.org/abs/2409.03420v1)、[原厂项目](https://github.com/X-PLUG/mPLUG-DocOwl/tree/main/DocOwl2)及[原厂模型](https://huggingface.co/mPLUG/DocOwl2/tree/205b9e18b0cb503c9ef0dde1e7b120e6925778d9)，17.13GB 原始 safetensors；同期角色待核。 |
+| 阿里 TinyChart | [2024 年 4 月 25 日具名报告](https://arxiv.org/abs/2404.16635v1)、[4 月 26 日原厂发布](https://github.com/X-PLUG/mPLUG-DocOwl)与[原厂 3B-768 权重](https://huggingface.co/mPLUG/TinyChart-3B-768/tree/09cfb4372a61a821f9a32cc20515406b54a245df)，三分片 12.76GB；报告 §4.1 明确完整模型训练，其他视觉编码器版本归组。 |
+| 阿里 PaperOwl | [2023 年 11 月 30 日具名报告](https://arxiv.org/abs/2311.18248v1)及[原厂项目](https://github.com/X-PLUG/mPLUG-DocOwl/tree/main/PaperOwl)，2024 年 1 月数据发布已核，原始模型权重仍待核。 |
+| 阿里 StructuralLM | [2021 年 5 月 24 日具名报告](https://arxiv.org/abs/2105.11210v1)与[原厂 AliceMind](https://github.com/alibaba/AliceMind)模型发布记录；精确原始权重待核。 |
+| 金山 / 华中科技大学 Monkey | [2023 年 11 月 11 日具名报告 v1](https://arxiv.org/abs/2311.06607v1)和[作者项目](https://github.com/Yuliang-Liu/Monkey)、[作者 Monkey-Chat](https://huggingface.co/echo840/Monkey-Chat)。Qwen-VL 派生、非商业研究用途，不推断厂商商业部署。 |
+| 金山 / 华中科技大学 TextMonkey | [2024 年 3 月 7 日具名报告 v1](https://arxiv.org/abs/2403.04473v1)、[作者项目](https://github.com/Yuliang-Liu/Monkey/blob/main/monkey_model/text_monkey/README.md)及[作者模型](https://www.modelscope.cn/models/lvskiller/TextMonkey)。Qwen-VL 派生的非商业研究来源。 |
+| Datalab Chandra 初代 | [2025 年 10 月 30 日官方公告](https://www.datalab.to/blog/introducing-chandra)记录前一周发布及 API 上线，[原厂模型](https://huggingface.co/datalab-to/chandra/tree/bd40c21576564d31ba99f204e28ccd5c4c1751fa)，Qwen 派生 OCR；未核具名报告。 |
+| Datalab Chandra 2 | [2026 年 3 月 18 日官方发布](https://www.datalab.to/blog/chandra-2)及[原厂 4B 权重](https://huggingface.co/datalab-to/chandra-ocr-2/tree/f656dff3516a3ead1bb03bd8abc81ee76ad3170a)，[10 月 14 日 2.5 API 上线](https://www.datalab.to/blog/chandra-2-5)，1.5、2.1、2.5 迭代归组，不将 API 当开放权重。 |
+| Datalab Surya OCR 2 | [2026 年 5 月 27 日官方发布](https://www.datalab.to/blog/surya-2)和[原厂 650M 模型](https://huggingface.co/datalab-to/surya-ocr-2/tree/a4f629809eec889a2c4fa23e197e85b6027e4d96)，文本检测与视觉语言模型组合，权重有定制许可限制；与 NASA/IBM Surya 无关。 |
+| Datalab Surya OCR 2.5 | [2026 年 10 月 29 日官方发布](https://www.datalab.to/blog/surya-2-5)和[原厂 689M 模型](https://huggingface.co/datalab-to/surya-ocr-2.5/tree/4b3f4752bd4d40680afdf756f8fced3b3b55e714)，扩词表训练版本，量化与 MTP 不另计，权重有许可限制。 |
+| Datalab Lumen Parse Flash | [2026 年 12 月 3 日官方公告](https://www.datalab.to/blog/introducing-lumen-parse-flash)说明从头训练并部署于 API fast 模式，未核开放权重或具名报告。 |
+| IBM Granite Docling V2 | [2026 年 11 月 27 日具名报告](https://arxiv.org/abs/2611.37727v1)、[11 月 30 日官方发布](https://research.ibm.com/blog/new-granite-models-help-agents-put-enterprise-documents-to-work)和[2B 原厂模型](https://huggingface.co/ibm-granite/granite-docling-v2-2b/tree/1188de9c73d1944d15bbd03ea8691fffe9d1ac09)，同代 500M 合记，Flash 推测解码不另计。 |
+| IBM Granite Vision 5.0 | [2026 年 11 月 30 日官方发布](https://research.ibm.com/blog/new-granite-models-help-agents-put-enterprise-documents-to-work)与[原厂 4B 模型](https://huggingface.co/ibm-granite/granite-vision-5.0-4b/tree/3f336654d2c97e104c69039dbaa86aad50754069)，更新训练数据及 RL，独立具名报告待核。 |
+| IBM Granite Embedding Vision R2 | [2026 年 11 月 25 日具名报告](https://arxiv.org/abs/2611.35217v1)、[11 月 30 日官方发布](https://research.ibm.com/blog/new-granite-models-help-agents-put-enterprise-documents-to-work)及[原厂 748M 模型](https://huggingface.co/ibm-granite/granite-embedding-748m-vision-r2/tree/7998c8b63ecc66aa266005eff1bba8b920c1b2d5)，已有视觉与文本编码器、蒸馏检索适配，不直接认定独立底座。 |
+| Snowflake Arctic Embed 初代 | [2024 年 4 月 16 日官方发布](https://www.snowflake.com/en/blog/introducing-snowflake-arctic-embed-snowflakes-state-of-the-art-text-embedding-family-of-models/)、[5 月 8 日具名报告](https://arxiv.org/abs/2405.05374v1)、[原厂 large 权重](https://huggingface.co/Snowflake/snowflake-arctic-embed-l/tree/d8fb21ca8d905d2832ee8b96c894d3298964346b)与[同日 Cortex API 预览](https://docs.snowflake.com/en/release-notes/2024/other/2024-05-08-embed-text-model)；基于既有编码器，五规格合记。 |
+| Snowflake Arctic Embed 2.0 | [2024 年 12 月 4 日官方发布](https://www.snowflake.com/en/blog/engineering/snowflake-arctic-embed-2-multilingual/)、[12 月 3 日具名报告](https://arxiv.org/abs/2412.04506v1)及[原厂 large 权重](https://huggingface.co/Snowflake/snowflake-arctic-embed-l-v2.0/tree/ac6544c8a46e00af67e330e85a9028c66b8cfd9a)，M/GTE multilingual 与 L/XLM-R Large 两规格合记，[1.5](https://www.snowflake.com/en/blog/engineering/arctic-embed-m-v1-5-enterprise-retrieval/)作为版本沿革。 |
+| Illuin Technology / Equall.ai ColPali 与 ColQwen | [2024 年 6 月 27 日具名报告](https://arxiv.org/abs/2407.01449v1)、[ViDoRe 官方项目](https://huggingface.co/vidore)、[ColPali 原始适配器](https://huggingface.co/vidore/colpali-v1.2/tree/6e6cf48566f6fbb8eb429a4bf90f39006d703317)与[ColQwen2 后续适配器](https://huggingface.co/vidore/colqwen2-v1.0/tree/2b6ac8fb37f46a49e4841e599583d00ae8a20117)，报告明确 LoRA 与投影训练、目录无完整基座权重，来源覆盖。 |
+
+
+## 2027-01-01：补录阿里早期预训练与语音模型来源
+
+以下为模型发布或研究来源补全；原始模型、派生适配和具名报告分别审核，不调整榜单分数。
+
+| 模型或报告 | 发布来源 |
+| --- | --- |
+| 阿里 StructBERT | [2019 年 8 月 13 日具名报告](https://arxiv.org/abs/1908.04577v1)、[2021 年 3 月 15 日系列发布](https://github.com/alibaba/AliceMind)及[原厂预训练权重下载表](https://github.com/alibaba/AliceMind/blob/main/StructBERT/README.md)，基于 BERT 的结构预训练任务，英文、中文及尺寸同组。 |
+| 阿里 PALM | [2020 年 4 月 14 日具名报告](https://arxiv.org/abs/2004.07159v1)、[2021 年 3 月 15 日原厂发布](https://github.com/alibaba/AliceMind)及[原厂 257M 预训练模型下载表](https://github.com/alibaba/AliceMind/blob/main/PALM/README.md)，自编码和自回归预训练；与 Google PaLM 不混记。 |
+| 阿里 VECO | [2020 年 10 月 30 日具名报告](https://arxiv.org/abs/2010.16046v1)、[2021 年 3 月 15 日官方发布](https://github.com/alibaba/AliceMind)与[550M NLU、660M NLG 原厂下载表](https://github.com/alibaba/AliceMind/blob/main/VECO/README.md)，多语种编码器、解码器预训练。 |
+| 阿里 Lattice-BERT | [2021 年 4 月 15 日具名报告](https://arxiv.org/abs/2104.07204v1)、[3 月 15 日原厂发布记录](https://github.com/alibaba/AliceMind)与[原厂 TensorFlow 检查点下载表](https://github.com/alibaba/AliceMind/blob/main/LatticeBERT/README.md)，多粒度语言预训练，tiny/lite/base 同组；同期身份待核。 |
+| 阿里 SDCUP | [2021 年 9 月 6 日原厂发布](https://github.com/alibaba/AliceMind)、[原厂模型下载表](https://github.com/alibaba/AliceMind/blob/main/SDCUP/README.md)和[2021 年 3 月具名报告](https://arxiv.org/abs/2103.04399v1)，表格语义解析，中英文及尺寸归组。 |
+| 阿里 PLUG 27B | [2022 年 9 月 1 日官方发布](https://github.com/alibaba/AliceMind)、[原厂预训练模型说明](https://github.com/alibaba/AliceMind/blob/main/PLUG/README.md)与[原厂任务模型卡](https://www.modelscope.cn/models/damo/nlp_plug_question-generation_27B)。原始检查点约 55GB，需申请下载，未声称公开无条件访问；独立具名报告未核。 |
+| 阿里 mPLUG 初代 | [2022 年 5 月 24 日具名报告](https://arxiv.org/abs/2205.12005v1)、[9 月 1 日官方发布](https://github.com/alibaba/AliceMind)和[原厂模型下载表](https://github.com/X-PLUG/mPLUG)，端到端图文预训练，尺寸、续训权重归组。 |
+| 阿里 mPLUG-2 | [2023 年 2 月 1 日具名报告](https://arxiv.org/abs/2302.00402v1)及[原厂预训练下载表](https://github.com/X-PLUG/mPLUG-2)，文本、图像、视频共享模块，不与 mPLUG-Owl2 混记。 |
+| 阿里 ChatPLUG | [2023 年 4 月 16 日具名报告](https://arxiv.org/abs/2304.07849v1)、[同日官方发布](https://github.com/alibaba/AliceMind)与[原厂项目](https://github.com/X-PLUG/ChatPLUG)，文档和对话预训练、搜索增强指令微调，报告记载智能音箱和消息应用部署；不与 PLUG 混记。 |
+| 阿里 Youku-mPLUG / mPLUG-video | [2023 年 6 月 8 日官方发布](https://github.com/alibaba/AliceMind)、[具名报告](https://arxiv.org/abs/2306.04362v1)及[原厂 1.3B、2.7B 检查点下载表](https://github.com/X-PLUG/Youku-mPLUG)，视频预训练研究，数据集不另计。 |
+| Useful Sensors / Moonshine ASR 初代 | [2024 年 10 月 21 日具名报告](https://arxiv.org/abs/2410.15608v1)、[原厂 base 权重](https://huggingface.co/moonshine-ai/moonshine-base/tree/7a73d8d55ac0ba2ef3ae761593f6784b51f96dcf)和[官方项目](https://github.com/moonshine-ai/moonshine)，从头训练边缘端英语 ASR，tiny/base 同代归组。 |
+| Useful Sensors / Moonshine v2 | [2026 年 2 月 12 日具名报告](https://arxiv.org/abs/2602.12241v1)及[原厂 streaming-tiny](https://huggingface.co/moonshine-ai/moonshine-streaming-tiny/tree/f8e9dfd8c562c257c151a907b7b7f2fe8ff8511a)，新流式编码器及训练，tiny/small/medium 归组。 |
+| IBM Granite Speech 3.3 | [2025 年 4 月 16 日官方发布](https://www.ibm.com/new/announcements/ibm-granite-3-3-speech-recognition-refined-reasoning-rag-loras)、[5 月 13 日具名报告](https://arxiv.org/abs/2505.08699v1)和[原厂 8B 权重](https://huggingface.co/ibm-granite/granite-speech-3.3-8b/tree/5670dcfae4a296e6993ac53eb25f638c6aaa54d0)，已有 Granite Instruct 语音对齐和 LoRA，2B/8B 合记，不作独立基座。 |
+| IBM Granite 4.0 1B Speech | [2026 年 3 月 6 日原厂模型卡](https://huggingface.co/ibm-granite/granite-4.0-1b-speech/tree/bd87ab862416353633ea431fe49b1614003623c5)，基于 4.0-1B-base 模态对齐，原报告不重复计。 |
+| IBM Granite Speech 4.1 | [2026 年 4 月 29 日官方发布](https://research.ibm.com/blog/granite-4-1-ai-foundation-models)及[原厂 2B 模型](https://huggingface.co/ibm-granite/granite-speech-4.1-2b/tree/823ca793aa49925d4eb2e758709b7f2c98513e8e)，基于 4.0-1B-base 中间检查点模态对齐，Plus/NAR 同代归组，量化不另计。 |
+| IBM Granite Speech 5.0 TurboCTC | [2026 年 8 月 25 日官方发布](https://research.ibm.com/blog/introducing-granite-4-2)、[9 月 17 日具名报告](https://arxiv.org/abs/2609.20104v1)与[原厂 470M 权重](https://huggingface.co/ibm-granite/granite-speech-5.0-470m-turboctc/tree/b8e0718e5b6d70b2e079add8a07c7689c95b89f1)，新训练的 Conformer 编码器，NC 同组。 |
+| Suno Bark | [2023 年 4 月 20 日官方发布记录](https://github.com/suno-ai/bark)与[原厂模型](https://huggingface.co/suno/bark/tree/70a8a7d34168586dc5d028fa9666aceade177992)，三个 Transformer 生成音频 token，small/large 同组，未核独立具名报告。 |
+| MyShell MeloTTS | [2024 年 2 月 29 日原厂上传记录](https://huggingface.co/myshell-ai/MeloTTS-English/commits/main)、[原厂模型](https://huggingface.co/myshell-ai/MeloTTS-English/tree/bb4fb7346d566d277ba8c8c7dbfdf6786139b8ef)和[官方项目](https://github.com/myshell-ai/MeloTTS)，基于既有语音合成实现，六语种归组，软件署名不替代具名报告。 |
+| Hugging Face Distil-Whisper | [2023 年 11 月 1 日具名报告](https://arxiv.org/abs/2311.00430v1)、[原厂项目](https://github.com/huggingface/distil-whisper)及[后续 large-v3 模型](https://huggingface.co/distil-whisper/distil-large-v3/tree/8d451f7dd78e428d06b6b2f4ee2b2b43f24932f5)，Whisper 知识蒸馏，尺寸和同报告版本归组。 |
+| Coqui XTTS / v2 | [2023 年 11 月 6 日原厂 model.pth 上传记录](https://huggingface.co/coqui/XTTS-v2/commits/main)、[原厂模型](https://huggingface.co/coqui/XTTS-v2/tree/6c2b0d75eae4b7047358e3b6bd9325f857d43f77)和[2024 年 6 月 7 日具名报告](https://arxiv.org/abs/2406.04904v1)，基于 Tortoise 改架构并训练 16 语种，Coqui Public Model License 有使用限制。 |
+
+
+## 2027-01-01：补录中文预训练、企业检索及多语种来源
+
+模型发布与训练资格分开审核；本批新增来源并不直接修改个人分数。
+
+| 模型或报告 | 发布来源 |
+| --- | --- |
+| 哈工大讯飞联合实验室 PERT | [2022 年 3 月 14 日具名报告](https://arxiv.org/abs/2203.06906v1)、[2 月 24 日发布](https://github.com/ymcui/PERT/blob/main/README_EN.md)和[原厂中文基座](https://huggingface.co/hfl/chinese-pert-base/tree/54f84f9b553c9184d92e1d476010299aac42cf86)，排列语言模型预训练；中英文及尺寸归组，转换权重不含预训练任务头。 |
+| 哈工大讯飞联合实验室 MiniRBT | [2023 年 4 月 3 日具名报告](https://arxiv.org/abs/2304.00717v1)、[原厂模型下载表](https://github.com/iflytek/MiniRBT)与[原厂 h288 权重](https://huggingface.co/hfl/minirbt-h288/tree/dc4eebb0cf6f9e7094142ac28fbf971517c6a366)，通用全词掩码双阶段蒸馏，尺寸及对照版本归组。 |
+| 哈工大讯飞联合实验室 CharBERT | [2020 年 11 月 3 日具名报告](https://arxiv.org/abs/2011.01513v1)、[实验室目录](https://github.com/iflytek/HFL-Anthology)与[作者原始预训练下载表](https://github.com/mawentao277/CharBERT)，字符级增强与噪声语言模型预训练，BERT/RoBERTa 版本合记；历史外链未实测下载。 |
+| 哈工大讯飞联合实验室 VLE | [2023 年 3 月 9 日发布记录](https://github.com/ymcui/Chinese-BERT-wwm)、[官方项目](https://github.com/iflytek/VLE)与[原厂 base 权重](https://huggingface.co/hfl/vle-base/tree/41e7a276a6e158b17b69b5cc747a64863272c8e1)，图文编码预训练，base/large 合记，独立具名报告待核。 |
+| 哈工大讯飞联合实验室 Chinese-MobileBERT | [实验室档案](https://github.com/iflytek/HFL-Anthology)和[原作者权重下载表](https://github.com/ymcui/Chinese-MobileBERT)，2020 年项目采用 RoBERTa-wwm-ext 蒸馏训练、原始 TensorFlow 权重；未核精确对外发布日期或独立具名报告。 |
+| 华为 CeMAT | [2022 年 3 月 17 日具名报告](https://arxiv.org/abs/2203.09210v1)、[ACL 正式报告](https://aclanthology.org/2022.acl-long.442/)与[原厂预训练模型下载表](https://github.com/huawei-noah/Pretrained-Language-Model/blob/master/CeMAT/README.md)，多语种条件掩码预训练，AR/NAR 合记，NAR 受 CC BY-NC 许可限制。 |
+| 百度 ERNIE-Tiny | [2021 年 6 月 4 日具名报告](https://arxiv.org/abs/2106.02241v1)及[原厂 PaddleNLP 发布目录](https://github.com/PaddlePaddle/PaddleNLP/blob/develop/slm/model_zoo/ernie-3.0/README.md)，四阶段渐进蒸馏，目录引用该报告；历史精确检查点与现行格式对应待核，不与后续 ERNIE-Tiny-8K API 混记。 |
+| 香侬科技 ChineseBERT | [2021 年 6 月 30 日具名报告](https://arxiv.org/abs/2106.16038v1)、[ACL 正式版](https://aclanthology.org/2021.acl-long.161/)与[原厂 PyTorch 基座](https://huggingface.co/ShannonAI/ChineseBERT-base/tree/aa8b6fa9c3427f77b0911b07ab35f2b1b8bf248b)，中文字形拼音预训练，base/large 归组。 |
+| HFL 作者中文 LLaMA / Alpaca 1–3 | [2023 年 4 月 17 日具名报告](https://arxiv.org/abs/2304.08177v1)、[初代项目](https://github.com/ymcui/Chinese-LLaMA-Alpaca)、[2023 年 7 月 31 日二代发布](https://github.com/ymcui/Chinese-LLaMA-Alpaca-2/discussions/18)及[三代项目](https://github.com/ymcui/Chinese-LLaMA-Alpaca-3/blob/main/README_EN.md)。词表扩充、中文增量预训练及指令优化，初代明确 LoRA，后代引用同一报告；不把适配、合并、量化认作独立基座；首页无厂商署名，记作者研究来源。 |
+| Vectara Boomerang | [2023 年 9 月 28 日官方发布](https://www.vectara.com/blog/how-boomerang-takes-retrieval-augmented-generation-to-the-next-level-via-grounded-generation)，多语种嵌入模型，公告记录客户可创建新索引，未核具名报告或原始权重。 |
+| Vectara Boomerang V2 | [2026 年 9 月 18 日官网技术公告](https://www.vectara.com/blog/boomerang-v2-next-generation-of-multimodal-enterprise-search)及[官方模型文档](https://docs.vectara.com/docs/platform-architecture/models)，新多模态检索模型，Matryoshka 输出维度不另计，权重与报告待核。 |
+| Vectara Mockingbird | [2024 年 7 月 16 日厂商发布](https://www.vectara.com/blog/mockingbird-is-a-rag-specific-llm-that-beats-gpt-4-gemini-1-5-pro-in-rag-output-quality)和[官方模型文档](https://docs.vectara.com/docs/platform-architecture/models)，RAG 专项微调模型，平台部署，不认定独立从头训练。 |
+| Vectara HHEM v1/v2 | [2024 年 8 月 5 日 2.1 发布与前代记录](https://www.vectara.com/blog/hhem-2-1-a-better-hallucination-detection-model)、[原厂 HHEM 权重目录](https://huggingface.co/vectara/hallucination_evaluation_model/tree/de9a5e6ba9ba49531a022dba17e35ffeb2a6fad8)、[现行 API](https://docs.vectara.com/docs/rest-api/evaluate-factual-consistency)，2.3 商业服务，文本事实一致性分类器，非 LLM 基座，家族合记。 |
+| LandingAI DPT-3 | [2026 年 9 月 8 日发布](https://landing.ai/blog/introducing-agentic-document-extraction-gen2)及[官方解析 API](https://docs.landing.ai/dpt3/parse-models)，Pro/Verity 归组，12 月 Verity GA；独立训练、具名报告和开放权重待核。 |
+| Marqo FashionCLIP/FashionSigLIP | [2025 年 10 月 26 日官网技术介绍](https://www.marqo.ai/blog/search-model-for-fashion)、[官方项目](https://github.com/marqo-ai/marqo-FashionCLIP)与[2024 年已建立的原厂模型目录](https://huggingface.co/Marqo/marqo-fashionCLIP/tree/44f4c655124ed71e90cbf528d82f508d69d8a81b)，CLIP/SigLIP 微调，合记，不将后续博客视为首次发布。 |
+| LandingAI DPT-2 | [2025 年 9 月 30 日官方发布](https://www.landing.ai/news/landingai-expands-agentic-document-intelligence-with-a-document-pre-trained-transformer)及[同日模型与 API 介绍](https://landing.ai/developers/document-pre-trained-transformer-2)，专用文档视觉模型，DPT-1 为前代；未核具名报告和原始权重。 |
+| Illuin Technology / Unbabel / Equall / Diabolocom CroissantLLM | [2024 年 2 月 1 日具名报告](https://arxiv.org/pdf/2402.00786v1)、[2 月 5 日作者发布](https://huggingface.co/blog/manu/croissant-llm-blog)与[原始基座](https://huggingface.co/croissantllm/CroissantLLMBase/tree/47baabdf7ed66de1d33e159e62a5aa947c7e2553)，1.3B 法英双语预训练，chat 和中间检查点归组，同期角色待核。 |
+| 西班牙 BSC Salamandra | [2025 年 2 月 12 日报告](https://arxiv.org/pdf/2502.08489v1)、[研究机构原厂 7B](https://huggingface.co/BSC-LT/salamandra-7b/tree/0f5fa8e72408190ff526e8917beda21b9da7764f)及[官方项目](https://github.com/langtech-bsc/salamandra)，从头训练多语种和代码，2/7/40B 同报告。首页为机构团队署名，不推断个人厂商分数。 |
+| 希腊 Athena Research Center / ILSP Meltemi 与 Krikri | [2024 年 3 月 28 日官方发布](https://www.ilsp.gr/en/news/meltemi-en/)、[7 月 30 日具名报告](https://arxiv.org/abs/2407.20743v1)和[Meltemi 原始权重](https://huggingface.co/ilsp/Meltemi-7B-v1/tree/990f82fbca1ceeeb5a9ab412e5f86fe497d2abbc)；[2025 年 5 月 19 日 Krikri 具名报告](https://arxiv.org/abs/2505.13772v1)及[原厂 8B](https://huggingface.co/ilsp/Llama-Krikri-8B-Base/tree/0383614fccad6679644b03319b3841d927a0db3f)，分别基于 Mistral7B、Llama3.1-8B 续训，研究机构同组来源，不认定独立从头训练。 |
+
+
 ## 2026-12-19：补录百度初代 ERNIE 和字节 12 月 API 发布
 
 - 百度 [ERNIE 1.0](https://arxiv.org/abs/1904.09223v1) 和 [ERNIE 2.0](https://arxiv.org/abs/1907.12412v1) 都有[飞桨官方原始权重发布记录](https://github.com/PaddlePaddle/ERNIE/blob/legacy/develop/README.zh.md#L110-L117)。ERNIE 2.0 初版与 [AAAI 正式发表版](https://ojs.aaai.org/index.php/AAAI/article/view/6428)署名一致，不重复计篇。
@@ -2128,7 +2373,7 @@
 - [ChemDFM-R v1](https://arxiv.org/abs/2507.21990v1) 是上交与苏州国家实验室等团队的联合研究，核验了 [OpenDFM 发布的原始权重](https://huggingface.co/OpenDFM/ChemDFM-R-14B/tree/d428014430af2a303687b1cd33c073d84bd20f0b)。俞凯、陈露各有 5 条同期在读共同署名。该研究不与上游基座、初代 ChemDFM 或同报告版本重复计数。
 - [Cross-Lingual F5-TTS 2 v1](https://arxiv.org/abs/2609.15184v1) 是 X-LANCE 等团队的新报告，有[独立训练并公开的权重](https://huggingface.co/QingyuLiu1/Cross-Lingual_F5-TTS_2/tree/main)。吉利汽车研究院有正式署名参与，未核实独立发布或生产采用。该篇补录 12 条署名证据，跨篇已计的共同署名不加分。
 - [GROW v1](https://arxiv.org/abs/2608.03215v1) 和 [WavCube v1](https://arxiv.org/abs/2605.06407v1) 是上交等团队与腾讯研究人员的联合研究，分别有[原始训练权重](https://huggingface.co/yhaha/GROW/tree/main/03_grow_nfe10)和[原始编码器项目权重](https://huggingface.co/yhaha/WavCube/tree/main/WavCube/checkpoints)。陈谐在两篇分别有 4 条和 5 条同期共同署名。不将两项研究列为混元基座或产品上线。
-- [百度 ERNIE 5.5 Flash Base 官方模型卡](https://huggingface.co/baidu/ERNIE-5.5-Flash-Base)确认采用 [Multi-View MoE 论文](https://arxiv.org/abs/2610.40577v1)所述 Multi-Router 方法。仅补录方法报告，不把它当作一个独立基座，也不据厂商署名推断师生身份。
+- [百度 ERNIE 5.5 Flash Base 官方模型卡与原始 128 分片](https://huggingface.co/baidu/ERNIE-5.5-Flash-Base/tree/028544b2ffceea189b2d8768ed2b9d09b06f2343)确认采用 [Multi-View MoE 论文](https://arxiv.org/abs/2610.40577v1)所述 Multi-Router 方法。仅补录方法报告，不把它当作一个独立基座，也不据厂商署名推断师生身份。
 - 本轮净增 5 对去重组合。采集新增精确原始型号，继续排除镜像、评测和转换版本。
 
 ## 2026-12-10：补录材料模型 MatVerse 和语音模型 X-Voice
