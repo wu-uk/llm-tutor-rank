@@ -1583,7 +1583,7 @@
 | GigaAI GigaBrain-0 / 0.1 | [2025 年 10 月 22 日报告](https://arxiv.org/abs/2510.19430v1)与[原厂 3.5B 四分片模型](https://huggingface.co/open-gigaai/GigaBrain-0-3.5B-Base/tree/6b169fe5d01353a91974a0cf418de30bb04c9394)，同一报告系列记一组。 |
 | GigaAI GigaWorld-0 | [2025 年 11 月 25 日报告](https://arxiv.org/abs/2511.19861v1)及[原始 2B 视频预训练模型](https://huggingface.co/open-gigaai/GigaWorld-0-Video-Pretrain-2b/tree/605b89ff8fdacc8941444abcffa596aca92b8224)，同报告其他规格不另计。 |
 | GigaAI GigaBrain-0.7 | [2026 年 8 月 16 日报告](https://arxiv.org/abs/2608.15875v1)和[原厂 3.5B 模型目录](https://huggingface.co/open-gigaai/GigaBrain-0.7-3.5B-Base/tree/2936d6f263279a58d4f9153b2efa597812c194cb)，具身续训模型，未核实同期身份。 |
-| GigaAI GigaBrain-WBC-0.5 | [2026 年 8 月 18 日报告](https://arxiv.org/abs/2608.18234v1)及[原厂部署与训练检查点目录](https://huggingface.co/open-gigaai/GigaBrain-WBC-0.5/tree/2aba857fc8bb0415aee2433d292c5b7cd8055cdd)。全身控制专项，部署 ONNX 不另计基座。 |
+| GigaAI GigaBrain-WBC-0.5 | [2026 年 8 月 18 日报告](https://arxiv.org/abs/2608.18234v1)及[11 月 5 日具名正式 v5](https://arxiv.org/abs/2608.18234v5)，[原厂部署与训练检查点目录](https://huggingface.co/open-gigaai/GigaBrain-WBC-0.5/tree/2aba857fc8bb0415aee2433d292c5b7cd8055cdd)。全身控制专项，部署 ONNX 不另计基座；同期角色及训练资格仍需完整复核。 |
 | GigaAI GigaWorld-1 | [官方项目](https://github.com/open-gigaai/giga-world-1)及[2026 年 7 月第一阶段模型目录](https://huggingface.co/open-gigaai/Giga-World-1/tree/1ece4913704187329d4fbcfd928166287d0ebc3f)，仅记录已发布的 Nano/Pro 专项世界模型，不推断后续阶段发布。 |
 | GigaAI GigaWorld-Policy-0.5 | [2026 年 7 月 15 日报告](https://arxiv.org/abs/2607.13960v1)、[官方项目](https://github.com/open-gigaai/giga-world-policy)及[原厂三分片权重](https://huggingface.co/open-gigaai/Giga-World-Policy-0.5/tree/b130a71b01ceff08aba8c43f7f6ef5e0d4f4d368)，独立世界动作训练模型。 |
 | Deepgram Nova 初代 | [2023 年 4 月 13 日官方发布](https://deepgram.com/blog/nova-speech-to-text-whisper-api)、[6 月 30 日官方 API 记录](https://developers.deepgram.com/changelog/2023/6/30)，与托管 Whisper 区分。 |
@@ -1601,6 +1601,29 @@
 | AssemblyAI TTS-1 | [2026 年 10 月 27 日官方 TTS API 发布](https://www.assemblyai.com/blog/text-to-speech-api)。 |
 | AssemblyAI TTS-1.1 | [2026 年 12 月 9 日官方更新与 API](https://www.assemblyai.com/blog/introducing-assemblyai-tts-1-1)，新模型服务版本，声音选项不另计。 |
 | Cartesia Ink Whisper | [官方旧版模型目录](https://docs.cartesia.ai/build-with-cartesia/stt/older-models)列出 2025 年 6 月 4 日稳定版，[原厂发布](https://www.cartesia.ai/blog/introducing-ink-speech-to-text)明确为 Whisper 架构改造，不声称从头训练；与已记录 Ink 2 区分。 |
+
+
+## 2026-12-31：补录具身智能与语音 API 发布
+
+以下为新增或进一步核实的官方发布来源，不改变当前教师排名；团队署名、未核实同期身份及非独立基座变体不据此计分。
+
+| 模型或报告 | 发布来源 |
+| --- | --- |
+| 阿里通义 Qwen-Audio-4 | [12 月 30 日百炼发布记录](https://help.aliyun.com/en/model-studio/newly-released-models)列出 `qwen-audio-4-asr-streaming`、`qwen-audio-4-asr`、`qwen-audio-4-tts` 与 `qwen-audio-4-live`；[Live 文档](https://www.alibabacloud.com/help/en/model-studio/qwen-audio-live)列出北京和新加坡服务。同一语音 API 系列合记，未核实原始权重和具名报告。 |
+| 腾讯混元 Hy-ASR 3.0 正式版 | [12 月 30 日更新的腾讯云正式版文档](https://cloud.tencent.com/document/product/1093/135476)确认实时识别 PaaS 已提供，调用引擎为 `Hy-ASR`。这是文档日期而非已核实的首发日；未发现具名报告。 |
+| 蚂蚁 SingGuard-RSI-4B | [官方模型卡及权重](https://huggingface.co/inclusionAI/SingGuard-RSI-4B/tree/a0b65c4900196e1779ba1e43a08c941ef6489fc6)，仓库创建于 12 月 29 日，12 月 31 日版本含十个 safetensors 文件。基于 Qwen3.5-4B 训练的决策安全模型，报告引用为团队署名，不作独立通用基模计分。 |
+| 百度千帆 ASR v1 | [11 月 20 日升级公告](https://ai.baidu.com/support/news?action=detail&id=3292)及[12 月 25 日 API 文档](https://ai.baidu.com/ai-doc/SPEECH/Imwdf094e)列出 `qianfan-asr-v1`；实时、短句及异步转写等同系列合记，未核实具名报告。 |
+| 百度端到端语音语言大模型 Lite/Flex | [7 月 29 日 Lite 商用](https://ai.baidu.com/support/news?action=detail&id=3276)、[9 月 16 日 Flex 公测](https://ai.baidu.com/support/news?action=detail&id=3285)、[12 月 30 日 Flex WebSocket 文档](https://ai.baidu.com/ai-doc/SPEECH/Wmtlcgi7c)和[Pro/Lite API](https://ai.baidu.com/ai-doc/SPEECH/nmcytnwei)；同一端到端语音产品系列登记，未核实独立具名报告。 |
+| Generalist GEN-1 | [4 月 2 日官方公布](https://generalistai.com/blog/gen-1)说明面向早期合作伙伴开放；与 [GEN-0 研究说明](https://generalistai.com/blog/gen-0)区分，不声称公开权重。 |
+| Generalist GEN-1.6 | [12 月 8 日原厂技术说明](https://generalistai.com/blog/gen-1.6)确认从零预训练、面向早期合作伙伴提供，API 仍是候补登记；团队署名。 |
+| 1X Redwood | [2025 年 6 月 11 日技术说明](https://www.1x.tech/discover/redwood-ai)与[原厂 AI 产品页](https://www.1x.tech/ai)提供 160M 机器人策略来源；不声称公开下载。 |
+| 1X World Model 后续版 | [2025 年 6 月 16 日技术介绍](https://www.1x.tech/discover/redwood-ai-world-model)及[技术 PDF](https://www.1x.tech/1x-world-model.pdf#page=1)，与此前 2024 Challenge 区分。[12 月 29 日交付公告](https://www.1x.tech/discover/1x-delivery-update)确认仅早期限定客户交付 NEO，未确认全面开放模型。 |
+| DYNA Dynamism v1 | [2025 年 6 月原厂技术说明](https://www.dyna.co/research/dyna-1)描述实际任务验证，团队署名；不宣称有公开权重或通用 API。 |
+| Hugging Face LeRobot SmolVLA | [2025 年 6 月 2 日具名报告](https://arxiv.org/abs/2506.01844v1)和[原始权重](https://huggingface.co/lerobot/smolvla_base/tree/5e8d12a6e2975b0e5e5fce7c8caf47c371d257b6)，450M 视觉语言策略含专项动作模块，不据海外作者或未核实角色计分。 |
+| RLWRLD RLDX-1 / RLDX-1.1 | [2026 年 5 月 6 日具名报告](https://arxiv.org/abs/2605.03269v2)、[官方博客](https://www.rlwrld.ai/en/insight/blog/14)及[1 原始权重](https://huggingface.co/RLWRLD/RLDX-1-PT/tree/38fb9498af6650915a79cd44cb3169026072081d)、[11 月 10 日 1.1 权重](https://huggingface.co/RLWRLD/RLDX-1.1-PT-IMG/tree/fb1653dac40697b9aa88acaff11b0bdcff3ba45f)。两个版本分别有三个原生分片，同一报告族合记，未核实符合学校范围的同期角色。 |
+| Figure Helix | [2025 年 2 月 20 日原厂技术介绍](https://www.figure.ai/news/helix)及[Figure 03 产品说明](https://www.figure.ai/news/introducing-figure-03)，实机应用证据，未核实公开模型权重。 |
+| Figure Helix 02 / 2.5 | [1 月 27 日 Helix 02](https://www.figure.ai/news/helix-02)及[9 月 17 日 Helix 2.5](https://www.figure.ai/news/helix-2-5-zero-shot-30-home-generalization)独立技术版本说明，按后续系列登记；仅确认原厂公开演示，未宣称全面商用或对外 API。 |
+| Skild Brain | [2025 年 7 月 29 日原厂发布](https://skild.ai/blogs/building-the-general-purpose-robotic-brain)及[2026 年 3 月 19 日合作部署说明](https://skild.ai/blogs/reindustrial-revolution)，不等同 [S1 研究发布](https://skild.ai/blogs/s1)已对外开放，未核实具名报告或公开模型权重。 |
 
 
 ## 2026-12-19：补录百度初代 ERNIE 和字节 12 月 API 发布
@@ -2008,7 +2031,7 @@
 
 - 在已收录的 [AssemLM](https://arxiv.org/abs/2604.08983v2) 中补核两位教师的共同署名，新增 2 对。其中一位已见于 [4 月初版](https://arxiv.org/abs/2604.08983v1)，另一位到 6 月修订版才列名。两个版本不重复收录。
 - 阿里 [Qwen-Audio-3.1-Captioner](https://arxiv.org/abs/2612.14740v1) 提供[商用 API](https://help.aliyun.com/en/model-studio/qwen-audio-3-1-captioner)，仅补发布来源。
-- 百度 [Unlimited OCR 2](https://arxiv.org/abs/2610.39308v2) 已[发布原始权重](https://huggingface.co/baidu/Unlimited-OCR-2/tree/main)；[P-MTP](https://arxiv.org/abs/2606.24447v1) 被正式发布的 [HPD-Parsing §3.4](https://arxiv.org/html/2607.18839v1#S3.SS4) 采用。两份报告暂不计分。
+- 百度 [Unlimited OCR 2](https://arxiv.org/abs/2610.39308v2) 已[发布原始权重](https://huggingface.co/baidu/Unlimited-OCR-2/tree/main)，[12 月 29 日商业增强版 API](https://ai.baidu.com/ai-doc/OCR/Rmy8ehkow)可通过 `backend=Unlimited-OCR_Max` 调用，不另计独立报告；[P-MTP](https://arxiv.org/abs/2606.24447v1) 被正式发布的 [HPD-Parsing §3.4](https://arxiv.org/html/2607.18839v1#S3.SS4) 采用。两份报告暂不计分。
 
 ## 2026-12-11：补录 Amphion 双工语音、蚂蚁视觉与电信机器人模型
 
